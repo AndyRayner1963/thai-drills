@@ -1,0 +1,301 @@
+id	situation	family	form	thai	english
+20-001	Fresh Market	At the Stall	polite	วันนี้ รับ อะไร ครับ	What would you like today?
+20-002	Fresh Market	At the Stall	everyday	เอา อะไร ครับ พี่	What are you after?
+20-003	Fresh Market	At the Stall	polite	ผัก สด ทุก วัน นะ ครับ	The vegetables are fresh every day.
+20-004	Fresh Market	At the Stall	polite	เลือก ได้ เลย ครับ	Go ahead and choose.
+20-005	Fresh Market	At the Stall	you	ผม ขอ เลือก เอง นะ ครับ	Let me pick them myself.
+20-006	Fresh Market	At the Stall	you	มะม่วง ขาย ยังไง ครับ	How are the mangoes sold?
+21-001	Optician	Why You Have Come	polite	มา ทำ แว่นตา ใหม่ หรือ วัด สายตา ครับ	Are you here for new glasses or an eye test?
+21-002	Optician	Why You Have Come	everyday	วัด สายตา มั้ย พี่	An eye test?
+21-003	Optician	Why You Have Come	polite	ใส่ แว่นตา มา นาน แล้ว เหรอ ครับ	Have you worn glasses for long?
+21-004	Optician	Why You Have Come	polite	วัด สายตา ครั้ง สุดท้าย เมื่อไหร่ ครับ	When was your last eye test?
+21-005	Optician	Why You Have Come	you	ผม อยาก วัด สายตา ครับ	I'd like an eye test.
+21-006	Optician	Why You Have Come	you	ผม อยาก ทำ แว่นตา ใหม่ ครับ	I'd like new glasses.
+22-001	Home and Hardware Store	What You Are Looking For	polite	ต้องการ อะไร ครับ	What do you need?
+22-002	Home and Hardware Store	What You Are Looking For	everyday	หา ของ อะไร พี่	What are you looking for?
+22-003	Home and Hardware Store	What You Are Looking For	polite	ของ ใช้ ใน บ้าน อยู่ ชั้น สอง ครับ	Household goods are on floor two.
+22-004	Home and Hardware Store	What You Are Looking For	polite	หลอดไฟ อยู่ ทาง นี้ ครับ	Light bulbs are this way.
+22-005	Home and Hardware Store	What You Are Looking For	you	ผม หา หลอดไฟ ครับ	I'm looking for light bulbs.
+22-006	Home and Hardware Store	What You Are Looking For	you	พัดลม อยู่ ชั้น ไหน ครับ	Which floor are the fans on?
+24-001	Restaurant Booking	Starting the Call	polite	สวัสดี ครับ | ร้านอาหาร ครับ	Hello, restaurant.
+24-002	Restaurant Booking	Starting the Call	everyday	ฮัลโหล | ร้าน ครับ	Hello, restaurant here.
+24-003	Restaurant Booking	Starting the Call	polite	จอง โต๊ะ ใช่ ไหม ครับ	You'd like to book a table, is that right?
+24-004	Restaurant Booking	Starting the Call	polite	จอง วัน ไหน ครับ	Which day is the booking for?
+24-005	Restaurant Booking	Starting the Call	you	ผม อยาก จอง โต๊ะ ครับ	I'd like to book a table.
+24-006	Restaurant Booking	Starting the Call	you	จอง วันเสาร์ นี้ ครับ	For this Saturday.
+25-001	Barber	What You Want	polite	ตัด ทรง ไหน ครับ	Which style would you like?
+25-002	Barber	What You Want	everyday	ตัด ยังไง ดี พี่	How do you want it cut?
+25-003	Barber	What You Want	polite	ตัด เหมือน ครั้ง ที่แล้ว ไหม ครับ	The same as last time?
+25-004	Barber	What You Want	polite	มี รูป ไหม ครับ	Do you have a picture?
+25-005	Barber	What You Want	you	ขอ ทรง นี้ ครับ	This style, please.
+25-006	Barber	What You Want	you	ตัด เหมือน ครั้ง ที่แล้ว ครับ	The same as last time.
+20-007	Fresh Market	Price by the Kilo	polite	โล ละ แปด สิบ บาท ครับ	Eighty baht a kilo.
+20-008	Fresh Market	Price by the Kilo	polite	ครึ่ง โล สี่ สิบ ห้า บาท ครับ	Forty-five baht for half a kilo.
+20-009	Fresh Market	Price by the Kilo	everyday	โล ละ ร้อย พี่	A hundred a kilo.
+20-010	Fresh Market	Price by the Kilo	polite	กุ้ง โล ละ สาม ร้อย ครับ	Prawns are three hundred a kilo.
+20-011	Fresh Market	Price by the Kilo	you	โล ละ เท่าไหร่ ครับ	How much a kilo?
+20-012	Fresh Market	Price by the Kilo	you	ขอ ครึ่ง โล ครับ	Half a kilo, please.
+21-007	Optician	The Eye Test	polite	นั่ง ตรง นี้ ครับ | มอง ข้างหน้า	Sit here and look straight ahead.
+21-008	Optician	The Eye Test	polite	อ่าน ตัว เล็ก ได้ ไหม ครับ	Can you read the small letters?
+21-009	Optician	The Eye Test	everyday	อ่าน ได้ มั้ย พี่	Can you read it?
+21-010	Optician	The Eye Test	polite	ปิด ตา ซ้าย ก่อน นะ ครับ	Cover your left eye first.
+21-011	Optician	The Eye Test	you	อ่าน ได้ ครับ	I can read it.
+21-012	Optician	The Eye Test	you	อ่าน ไม่ ได้ ครับ | เล็ก ไป	I can't read it.  It's too small.
+22-007	Home and Hardware Store	Which Model	polite	รุ่น ไหน ครับ	Which model?
+22-008	Home and Hardware Store	Which Model	everyday	เอา รุ่น ไหน พี่	Which model do you want?
+22-009	Home and Hardware Store	Which Model	polite	รุ่น นี้ ขาย ดี ที่สุด ครับ	This model is the best seller.
+22-010	Home and Hardware Store	Which Model	polite	รุ่น ใหม่ แพง กว่า สอง พัน บาท ครับ	The new model is two thousand baht more.
+22-011	Home and Hardware Store	Which Model	you	รุ่น นี้ ดี กว่า รุ่น นั้น ยังไง ครับ	How is this model better than that one?
+22-012	Home and Hardware Store	Which Model	you	รุ่น ไหน ดี ที่สุด ครับ	Which model is the best?
+24-007	Restaurant Booking	How Many People	polite	กี่ ท่าน ครับ	For how many people?
+24-008	Restaurant Booking	How Many People	polite	สอง ท่าน ใช่ ไหม ครับ	For two, is that right?
+24-009	Restaurant Booking	How Many People	everyday	มา กี่ ท่าน ครับ พี่	How many of you?
+24-010	Restaurant Booking	How Many People	polite	มี เด็ก มา ด้วย ไหม ครับ	Are there any children coming?
+24-011	Restaurant Booking	How Many People	you	สี่ คน ครับ	Four people.
+24-012	Restaurant Booking	How Many People	you	ไม่ มี เด็ก ครับ	No children.
+25-007	Barber	How Short	polite	สั้น แค่ไหน ครับ	How short?
+25-008	Barber	How Short	everyday	สั้น มั้ย พี่	Short?
+25-009	Barber	How Short	polite	เอา สั้น มาก หรือ สั้น นิดหน่อย ครับ	Very short or a little shorter?
+25-010	Barber	How Short	polite	สั้น กว่า นี้ ไหม ครับ	Shorter than this?
+25-011	Barber	How Short	you	ไม่ ต้อง สั้น มาก ครับ	Not too short.
+25-012	Barber	How Short	you	สั้น อีก หน่อย ครับ	A bit shorter.
+20-013	Fresh Market	By the Piece or the Bunch	polite	ลูก ละ ยี่สิบ บาท ครับ	Twenty baht each.
+20-014	Fresh Market	By the Piece or the Bunch	polite	กำ ละ สิบ บาท ครับ	Ten baht a bunch.
+20-015	Fresh Market	By the Piece or the Bunch	everyday	สาม กำ ยี่สิบ พี่	Three bunches for twenty.
+20-016	Fresh Market	By the Piece or the Bunch	polite	ผักชี กำ ละ สิบ ห้า บาท ครับ	Coriander is fifteen baht a bunch.
+20-017	Fresh Market	By the Piece or the Bunch	you	ขอ ผักชี สอง กำ ครับ	Two bunches of coriander, please.
+20-018	Fresh Market	By the Piece or the Bunch	you	ลูก ละ เท่าไหร่ ครับ	How much each?
+21-013	Optician	Which Is Clearer	polite	แบบ หนึ่ง หรือ แบบ สอง ชัด กว่า ครับ	Is one or two clearer?
+21-014	Optician	Which Is Clearer	everyday	อัน ไหน ชัด กว่า พี่	Which is clearer?
+21-015	Optician	Which Is Clearer	polite	ตอนนี้ ชัด ขึ้น ไหม ครับ	Is it clearer now?
+21-016	Optician	Which Is Clearer	polite	เห็น ชัด ไหม ครับ	Can you see clearly?
+21-017	Optician	Which Is Clearer	you	แบบ สอง ชัด กว่า ครับ	Two is clearer.
+21-018	Optician	Which Is Clearer	you	ไม่ ค่อย ชัด ครับ	It's not very clear.
+22-013	Home and Hardware Store	What Size	polite	ขนาด เท่าไหร่ ครับ	What size?
+22-014	Home and Hardware Store	What Size	everyday	ห้อง ใหญ่ มั้ย พี่	Is it a big room?
+22-015	Home and Hardware Store	What Size	polite	ต้องการ ขนาด ใหญ่ หรือ เล็ก ครับ	Do you need a large one or a small one?
+22-016	Home and Hardware Store	What Size	polite	ขนาด นี้ ใช้ กับ ห้อง นอน ได้ ครับ	This size is right for a bedroom.
+22-017	Home and Hardware Store	What Size	you	ขอ ขนาด เล็ก ครับ	The small size, please.
+22-018	Home and Hardware Store	What Size	you	ขนาด นี้ ใหญ่ ไป ครับ	This size is too big.
+24-013	Restaurant Booking	What Time	polite	กี่ โมง ครับ	What time?
+24-014	Restaurant Booking	What Time	everyday	มา กี่ โมง ดี พี่	What time will you come?
+24-015	Restaurant Booking	What Time	polite	หนึ่ง ทุ่ม หรือ สอง ทุ่ม ครับ	Seven or eight o'clock?
+24-016	Restaurant Booking	What Time	polite	หก โมง ครึ่ง ได้ ไหม ครับ	Would half past six do?
+24-017	Restaurant Booking	What Time	you	หนึ่ง ทุ่ม ครับ	Seven o'clock.
+24-018	Restaurant Booking	What Time	you	หนึ่ง ทุ่ม ครึ่ง ได้ ไหม ครับ	Is half past seven possible?
+25-013	Barber	A Trim	polite	เล็ม นิดหน่อย ใช่ ไหม ครับ	Just a trim, is that right?
+25-014	Barber	A Trim	everyday	เล็ม หรือ ตัด สั้น พี่	A trim or a short cut?
+25-015	Barber	A Trim	polite	เล็ม ข้างหลัง ด้วย ไหม ครับ	Trim the back as well?
+25-016	Barber	A Trim	polite	ข้างบน เล็ม อย่าง เดียว นะ ครับ	Just a trim on top.
+25-017	Barber	A Trim	you	เล็ม นิดหน่อย พอ ครับ	Just a little trim.
+25-018	Barber	A Trim	you	ข้างบน ไม่ ต้อง ตัด เยอะ ครับ	Not much off the top.
+20-019	Fresh Market	How Many	polite	เอา กี่ โล ครับ	How many kilos would you like?
+20-020	Fresh Market	How Many	everyday	เอา กี่ ลูก พี่	How many do you want?
+20-021	Fresh Market	How Many	polite	สอง โล พอ ไหม ครับ	Is two kilos enough?
+20-022	Fresh Market	How Many	polite	เอา แค่ นี้ ใช่ ไหม ครับ	Just this, is that right?
+20-023	Fresh Market	How Many	you	เอา หนึ่ง โล ครับ	One kilo, please.
+20-024	Fresh Market	How Many	you	ขอ สี่ ลูก ครับ	Four of them, please.
+21-019	Optician	The Result	polite	สายตา สั้น ขึ้น นิดหน่อย ครับ	You've become a little more short-sighted.
+21-020	Optician	The Result	polite	สายตา เหมือนเดิม ครับ | ไม่ ต้อง เปลี่ยน เลนส์	Your eyesight is the same.  No need to change the lenses.
+21-021	Optician	The Result	everyday	สายตา ยาว แล้ว นะ พี่	You're long-sighted now.
+21-022	Optician	The Result	polite	ตา ขวา สั้น กว่า ตา ซ้าย ครับ	Your right eye is more short-sighted than your left.
+21-023	Optician	The Result	you	สายตา ผม เปลี่ยน ไหม ครับ	Has my eyesight changed?
+21-024	Optician	The Result	you	ต้อง เปลี่ยน เลนส์ ไหม ครับ	Do I need new lenses?
+22-019	Home and Hardware Store	Whether It Is in Stock	polite	รุ่น นี้ มี ใน สต็อก ครับ	This model is in stock.
+22-020	Home and Hardware Store	Whether It Is in Stock	polite	ไม่ มี สต็อก ครับ | ต้อง สั่ง ของ	It's not in stock.  We'd have to order it.
+22-021	Home and Hardware Store	Whether It Is in Stock	everyday	สต็อก หมด อะ พี่	We're out of stock.
+22-022	Home and Hardware Store	Whether It Is in Stock	polite	ของ จะ มา อาทิตย์ หน้า ครับ	It will come in next week.
+22-023	Home and Hardware Store	Whether It Is in Stock	you	มี สต็อก ไหม ครับ	Is it in stock?
+22-024	Home and Hardware Store	Whether It Is in Stock	you	ต้อง รอ กี่ วัน ครับ	How many days is the wait?
+24-019	Restaurant Booking	No Table at That Time	polite	หนึ่ง ทุ่ม เต็ม แล้ว ครับ	Seven o'clock is fully booked.
+24-020	Restaurant Booking	No Table at That Time	everyday	เต็ม แล้ว อะ พี่	We're full.
+24-021	Restaurant Booking	No Table at That Time	polite	มี โต๊ะ ว่าง ตอน สอง ทุ่ม ครับ	There's a table free at eight.
+24-022	Restaurant Booking	No Table at That Time	polite	วันเสาร์ เต็ม หมด แล้ว ครับ | วันอาทิตย์ ได้ ไหม ครับ	Saturday is fully booked.  Would Sunday do?
+24-023	Restaurant Booking	No Table at That Time	you	งั้น สอง ทุ่ม ก็ ได้ ครับ	Then eight o'clock is fine.
+24-024	Restaurant Booking	No Table at That Time	you	วัน อื่น มี โต๊ะ ว่าง ไหม ครับ	Is there a table free on another day?
+25-019	Barber	The Clippers	polite	ข้างๆ ไถ ไหม ครับ	Clippers on the sides?
+25-020	Barber	The Clippers	everyday	ไถ ข้าง มั้ย พี่	Clipper the sides?
+25-021	Barber	The Clippers	polite	ไถ เบอร์ อะไร ครับ	Which clipper number?
+25-022	Barber	The Clippers	polite	ข้างหลัง ไถ สั้น นะ ครับ	I'll clipper the back short.
+25-023	Barber	The Clippers	you	ไถ เบอร์ สอง ครับ	Number two.
+25-024	Barber	The Clippers	you	ข้างๆ ไม่ ต้อง ไถ ครับ	No clippers on the sides.
+20-025	Fresh Market	Ripe and Sweet	polite	มะม่วง หวาน มาก ครับ	The mangoes are very sweet.
+20-026	Fresh Market	Ripe and Sweet	everyday	หวาน นะ พี่ | ชิม ได้	They're sweet.  Have a taste.
+20-027	Fresh Market	Ripe and Sweet	polite	ลูก นี้ สุก แล้ว ครับ | กิน ได้ วันนี้	This one is ripe.  You can eat it today.
+20-028	Fresh Market	Ripe and Sweet	polite	ลูก นี้ ยัง ไม่ สุก ครับ | อีก สอง วัน กิน ได้	This one isn't ripe yet.  It'll be ready in two days.
+20-029	Fresh Market	Ripe and Sweet	you	หวาน ไหม ครับ	Are they sweet?
+20-030	Fresh Market	Ripe and Sweet	you	ขอ ลูก ที่ สุก แล้ว ครับ	A ripe one, please.
+21-025	Optician	Lenses	polite	เลนส์ มี สาม แบบ ครับ	There are three kinds of lens.
+21-026	Optician	Lenses	polite	เลนส์ บาง แพง กว่า ครับ	Thin lenses cost more.
+21-027	Optician	Lenses	everyday	เอา เลนส์ บาง มั้ย พี่	Want thin lenses?
+21-028	Optician	Lenses	polite	ใช้ คอมพิวเตอร์ เยอะ ไหม ครับ	Do you use a computer a lot?
+21-029	Optician	Lenses	you	เลนส์ แบบ ไหน ดี ครับ	Which kind of lens is good?
+21-030	Optician	Lenses	you	ผม ใช้ คอมพิวเตอร์ ทุก วัน ครับ	I use a computer every day.
+22-025	Home and Hardware Store	The Delivery Date	polite	ส่ง ได้ วันเสาร์ นี้ ครับ	We can deliver this Saturday.
+22-026	Home and Hardware Store	The Delivery Date	polite	สะดวก รับ ของ วัน ไหน ครับ	Which day suits you for delivery?
+22-027	Home and Hardware Store	The Delivery Date	everyday	ส่ง พรุ่งนี้ ได้ เลย พี่	We can deliver tomorrow.
+22-028	Home and Hardware Store	The Delivery Date	polite	ส่ง ฟรี ใน กรุงเทพฯ ครับ	Delivery is free in Bangkok.
+22-029	Home and Hardware Store	The Delivery Date	you	ส่ง ได้ วัน ไหน ครับ	Which day can you deliver?
+22-030	Home and Hardware Store	The Delivery Date	you	ส่ง วันจันทร์ ได้ ไหม ครับ	Can you deliver on Monday?
+24-025	Restaurant Booking	Where You Sit	polite	นั่ง ข้างใน หรือ ข้างนอก ดี ครับ	Would you prefer inside or outside?
+24-026	Restaurant Booking	Where You Sit	everyday	ข้างนอก ได้ มั้ย พี่	Is outside all right?
+24-027	Restaurant Booking	Where You Sit	polite	โต๊ะ ริม หน้าต่าง เต็ม แล้ว ครับ	The window tables are all taken.
+24-028	Restaurant Booking	Where You Sit	polite	มี โต๊ะ ริม น้ำ ครับ	There's a table by the water.
+24-029	Restaurant Booking	Where You Sit	you	ขอ โต๊ะ ริม หน้าต่าง ครับ	A table by the window, please.
+24-030	Restaurant Booking	Where You Sit	you	ขอ โต๊ะ ข้างใน ครับ	A table inside, please.
+25-025	Barber	A Wash	polite	สระ ผม ไหม ครับ	Would you like a wash?
+25-026	Barber	A Wash	everyday	สระ มั้ย พี่	A wash?
+25-027	Barber	A Wash	polite	สระ ก่อน หรือ หลัง ตัด ครับ	A wash before or after the cut?
+25-028	Barber	A Wash	polite	น้ำ ร้อน ไป ไหม ครับ	Is the water too hot?
+25-029	Barber	A Wash	you	สระ ด้วย ครับ	A wash as well, please.
+25-030	Barber	A Wash	you	ไม่ ต้อง สระ ครับ	No wash, thanks.
+20-031	Fresh Market	Fish and Prawns	polite	ปลา สด มาก ครับ | มา ตอน เช้า	The fish is very fresh.  It came in this morning.
+20-032	Fresh Market	Fish and Prawns	everyday	กุ้ง สด นะ พี่	The prawns are fresh.
+20-033	Fresh Market	Fish and Prawns	polite	ให้ หั่น ไหม ครับ	Shall I cut it up for you?
+20-034	Fresh Market	Fish and Prawns	polite	ให้ ปอก ไหม ครับ	Shall I peel it for you?
+20-035	Fresh Market	Fish and Prawns	you	ปลา มา วันนี้ ใช่ ไหม ครับ	The fish came in today, is that right?
+20-036	Fresh Market	Fish and Prawns	you	ช่วย หั่น ให้ หน่อย ครับ	Could you cut it up for me?
+21-031	Optician	Frames	polite	เลือก กรอบ ได้ เลย ครับ	Go ahead and choose a frame.
+21-032	Optician	Frames	polite	กรอบ นี้ เบา มาก ครับ	This frame is very light.
+21-033	Optician	Frames	everyday	กรอบ นี้ สวย นะ พี่	This frame looks good.
+21-034	Optician	Frames	polite	ใช้ กรอบ เก่า ได้ ครับ	You can use your old frame.
+21-035	Optician	Frames	you	ผม ใช้ กรอบ เก่า ได้ ไหม ครับ	Can I use my old frame?
+21-036	Optician	Frames	you	ขอ ลอง กรอบ นี้ หน่อย ครับ	Let me try this frame.
+22-031	Home and Hardware Store	Installation	polite	ติดตั้ง ด้วย ไหม ครับ	Do you want it installed as well?
+22-032	Home and Hardware Store	Installation	polite	ค่า ติดตั้ง ห้า ร้อย บาท ครับ	Installation is five hundred baht.
+22-033	Home and Hardware Store	Installation	everyday	ติดตั้ง ฟรี นะ พี่	Installation is free.
+22-034	Home and Hardware Store	Installation	polite	ช่าง จะ ไป ติดตั้ง วัน เดียว กัน ครับ	The technician will install it the same day.
+22-035	Home and Hardware Store	Installation	you	รวม ค่า ติดตั้ง ไหม ครับ	Does that include installation?
+22-036	Home and Hardware Store	Installation	you	ช่าง มา ติดตั้ง กี่ โมง ครับ	What time will the technician come to install it?
+24-031	Restaurant Booking	Your Name and Number	polite	จอง ใน ชื่อ อะไร ครับ	What name is the booking in?
+24-032	Restaurant Booking	Your Name and Number	everyday	ชื่อ อะไร นะ พี่	What was the name?
+24-033	Restaurant Booking	Your Name and Number	polite	ขอ เบอร์ โทร ด้วย ครับ	Your phone number as well, please.
+24-034	Restaurant Booking	Your Name and Number	polite	ชื่อ คุณ แอนดี้ | สี่ ท่าน | หนึ่ง ทุ่ม นะ ครับ	Khun Andy, four people, seven o'clock.
+24-035	Restaurant Booking	Your Name and Number	you	จอง ใน ชื่อ แอนดี้ ครับ	The booking is in the name of Andy.
+24-036	Restaurant Booking	Your Name and Number	you	เบอร์ นี้ ได้ เลย ครับ	This number is fine.
+25-031	Barber	Checking the Cut	polite	ดู ข้างหลัง นะ ครับ	Have a look at the back.
+25-032	Barber	Checking the Cut	everyday	แบบ นี้ ได้ มั้ย พี่	Is this all right?
+25-033	Barber	Checking the Cut	polite	สั้น พอ ไหม ครับ	Is it short enough?
+25-034	Barber	Checking the Cut	polite	ตัด อีก ไหม ครับ	Shall I take more off?
+25-035	Barber	Checking the Cut	you	ดี แล้ว ครับ	That's good.
+25-036	Barber	Checking the Cut	you	ข้างหลัง สั้น อีก หน่อย ครับ	A bit shorter at the back.
+20-037	Fresh Market	Anything Else at the Market	polite	เอา อะไร อีก ไหม ครับ	Anything else?
+20-038	Fresh Market	Anything Else at the Market	everyday	เอา ผัก ด้วย มั้ย พี่	Vegetables as well?
+20-039	Fresh Market	Anything Else at the Market	polite	รับ พริก ด้วย ไหม ครับ	Would you like chillies as well?
+20-040	Fresh Market	Anything Else at the Market	polite	แถม ผักชี ให้ หนึ่ง กำ ครับ	I'll throw in a bunch of coriander.
+20-041	Fresh Market	Anything Else at the Market	you	เอา มะนาว ด้วย ครับ	Limes as well, please.
+20-042	Fresh Market	Anything Else at the Market	you	พอ แล้ว ครับ | ขอบคุณ ครับ	That's enough, thank you.
+21-037	Optician	The Price of Glasses	polite	กรอบ สอง พัน ห้า ร้อย บาท ครับ	The frame is 2,500 baht.
+21-038	Optician	The Price of Glasses	polite	เลนส์ คู่ ละ สาม พัน บาท ครับ	Lenses are 3,000 baht a pair.
+21-039	Optician	The Price of Glasses	everyday	ทั้งหมด ห้า พัน ห้า พี่	Five thousand five hundred altogether.
+21-040	Optician	The Price of Glasses	polite	ลด ให้ สิบ เปอร์เซ็นต์ ครับ	I'll give you ten per cent off.
+21-041	Optician	The Price of Glasses	you	เลนส์ อย่าง เดียว เท่าไหร่ ครับ	How much for lenses only?
+21-042	Optician	The Price of Glasses	you	มี แบบ ที่ ถูก กว่า นี้ ไหม ครับ	Do you have something cheaper than this?
+22-037	Home and Hardware Store	The Appointment	polite	ช่าง จะ โทร ไป ก่อน นะ ครับ	The technician will call first.
+22-038	Home and Hardware Store	The Appointment	everyday	ช่าง ไป ตอน บ่าย นะ พี่	The technician will come in the afternoon.
+22-039	Home and Hardware Store	The Appointment	polite	สะดวก ตอน เช้า หรือ ตอน บ่าย ครับ	Does morning or afternoon suit you?
+22-040	Home and Hardware Store	The Appointment	polite	ขอ ที่อยู่ กับ เบอร์ โทร ด้วย ครับ	Your address and phone number, please.
+22-041	Home and Hardware Store	The Appointment	you	ตอน เช้า สะดวก กว่า ครับ	Morning suits me better.
+22-042	Home and Hardware Store	The Appointment	you	ผม อยู่ บ้าน ทุก วัน ครับ	I'm at home every day.
+24-037	Restaurant Booking	Confirming	polite	ขอ ยืนยัน อีก ที นะ ครับ	Let me confirm that once more.
+24-038	Restaurant Booking	Confirming	polite	จะ โทร ไป ยืนยัน ก่อน หนึ่ง วัน ครับ	We'll call to confirm the day before.
+24-039	Restaurant Booking	Confirming	everyday	พรุ่งนี้ โทร ยืนยัน นะ พี่	We'll call tomorrow to confirm.
+24-040	Restaurant Booking	Confirming	polite	ยืนยัน วันเสาร์ | สอง ทุ่ม | สี่ ท่าน ครับ	Confirming Saturday, eight o'clock, four people.
+24-041	Restaurant Booking	Confirming	you	ยืนยัน ครับ	I confirm.
+24-042	Restaurant Booking	Confirming	you	ผม โทร มา ยืนยัน ครับ	I'm calling to confirm.
+25-037	Barber	A Shave	polite	โกน หนวด ด้วย ไหม ครับ	A shave as well?
+25-038	Barber	A Shave	everyday	โกน มั้ย พี่	A shave?
+25-039	Barber	A Shave	polite	เล็ม หนวด ไหม ครับ	Trim your beard?
+25-040	Barber	A Shave	polite	มอง ทาง นี้ หน่อย ครับ	Look this way, please.
+25-041	Barber	A Shave	you	ไม่ ต้อง โกน ครับ	No shave, thanks.
+25-042	Barber	A Shave	you	โกน ด้วย ครับ	A shave as well, please.
+20-043	Fresh Market	The Market Total	polite	ทั้งหมด ร้อย หก สิบ บาท ครับ	That's 160 baht altogether.
+20-044	Fresh Market	The Market Total	polite	ทั้งหมด สอง ร้อย เจ็ด สิบ ห้า บาท ครับ	That's 275 baht altogether.
+20-045	Fresh Market	The Market Total	everyday	ร้อย สี่ สิบ ครับ พี่	A hundred and forty.
+20-046	Fresh Market	The Market Total	polite	ลด ให้ ห้า บาท ครับ	I'll take five baht off.
+20-047	Fresh Market	The Market Total	you	ทั้งหมด กี่ บาท ครับ	How many baht altogether?
+20-048	Fresh Market	The Market Total	you	แถม หน่อย ได้ ไหม ครับ	Could you throw a little extra in?
+21-043	Optician	When They Are Ready	polite	แว่นตา เสร็จ วันศุกร์ ครับ	The glasses will be ready on Friday.
+21-044	Optician	When They Are Ready	polite	รอ ประมาณ เจ็ด วัน นะ ครับ	It takes about seven days.
+21-045	Optician	When They Are Ready	everyday	อาทิตย์ หน้า มา รับ ได้ พี่	You can collect them next week.
+21-046	Optician	When They Are Ready	polite	เสร็จ แล้ว จะ โทร บอก นะ ครับ	We'll call you when they're ready.
+21-047	Optician	When They Are Ready	you	แว่นตา เสร็จ เมื่อไหร่ ครับ	When will the glasses be ready?
+21-048	Optician	When They Are Ready	you	ผม มา รับ วันเสาร์ ได้ ไหม ครับ	Can I collect them on Saturday?
+22-043	Home and Hardware Store	The Guarantee	polite	ประกัน สอง ปี ครับ	It's guaranteed for two years.
+22-044	Home and Hardware Store	The Guarantee	everyday	มี ประกัน ปี หนึ่ง พี่	There's a year's guarantee.
+22-045	Home and Hardware Store	The Guarantee	polite	เก็บ ใบเสร็จ ไว้ กับ ใบ ประกัน นะ ครับ	Keep the receipt with the guarantee card.
+22-046	Home and Hardware Store	The Guarantee	polite	จ่าย ที่ เคาน์เตอร์ ข้างหน้า ครับ	Pay at the counter at the front.
+22-047	Home and Hardware Store	The Guarantee	you	ประกัน กี่ ปี ครับ	How many years is the guarantee?
+22-048	Home and Hardware Store	The Guarantee	you	ถ้า เสีย | ผม ต้อง โทร หา ใคร ครับ	If it breaks, who do I call?
+24-043	Restaurant Booking	Holding the Table	polite	เก็บ โต๊ะ ไว้ ให้ สิบ ห้า นาที นะ ครับ	We hold the table for fifteen minutes.
+24-044	Restaurant Booking	Holding the Table	everyday	มา ช้า ได้ สิบ ห้า นาที นะ พี่	You can be up to fifteen minutes late.
+24-045	Restaurant Booking	Holding the Table	polite	ถ้า มา ช้า | ช่วย โทร บอก ด้วย ครับ	If you're running late, please call and tell us.
+24-046	Restaurant Booking	Holding the Table	polite	ร้าน ปิด สี่ ทุ่ม นะ ครับ	We close at ten.
+24-047	Restaurant Booking	Holding the Table	you	ผม จะ ไป ช้า สิบ นาที ครับ	I'll be ten minutes late.
+24-048	Restaurant Booking	Holding the Table	you	เก็บ โต๊ะ ไว้ ให้ ได้ ไหม ครับ	Could you hold the table for me?
+25-043	Barber	Talk in the Chair	polite	วันนี้ ไม่ ทำงาน เหรอ ครับ	Not working today?
+25-044	Barber	Talk in the Chair	everyday	ไม่ ได้ เจอ กัน นาน เลย พี่	Haven't seen you in a long time.
+25-045	Barber	Talk in the Chair	polite	ผม ยาว เร็ว นะ ครับ	Your hair grows fast.
+25-046	Barber	Talk in the Chair	polite	ตัด ครั้ง สุดท้าย เมื่อไหร่ ครับ	When did you last have it cut?
+25-047	Barber	Talk in the Chair	you	ตัด เมื่อ เดือน ที่แล้ว ครับ	I had it cut last month.
+25-048	Barber	Talk in the Chair	you	วันนี้ ผม ว่าง ครับ	I'm free today.
+20-049	Fresh Market	Sold Out at the Market	polite	วันนี้ หมด แล้ว ครับ | พรุ่งนี้ มา ใหม่ นะ ครับ	It's all gone today.  Come again tomorrow.
+20-050	Fresh Market	Sold Out at the Market	everyday	หมด แล้ว พี่ | พรุ่งนี้ มา เร็วๆ นะ	All gone.  Come early tomorrow.
+20-051	Fresh Market	Sold Out at the Market	polite	พรุ่งนี้ มี กุ้ง ตัว ใหญ่ ครับ	Tomorrow there'll be big prawns.
+20-052	Fresh Market	Sold Out at the Market	polite	ร้าน เปิด หก โมง เช้า ครับ	The stall opens at six in the morning.
+20-053	Fresh Market	Sold Out at the Market	you	พรุ่งนี้ มี ปลา ไหม ครับ	Will there be fish tomorrow?
+20-054	Fresh Market	Sold Out at the Market	you	ร้าน เปิด ทุก วัน ไหม ครับ	Is the stall open every day?
+21-049	Optician	Trying Them On	polite	ลอง ใส่ ดู นะ ครับ	Try them on.
+21-050	Optician	Trying Them On	everyday	ใส่ แล้ว เป็น ไง พี่	How do they feel?
+21-051	Optician	Trying Them On	polite	แว่นตา คับ ไป ไหม ครับ	Are the glasses too tight?
+21-052	Optician	Trying Them On	polite	เดิน ดู นะ ครับ | ปวดหัว ไหม ครับ	Walk around a little.  Any headache?
+21-053	Optician	Trying Them On	you	ชัด มาก ครับ	Very clear.
+21-054	Optician	Trying Them On	you	หลวม ไป นิดหน่อย ครับ	They're a little loose.
+22-049	Home and Hardware Store	The Price in the Store	polite	ตอนนี้ ลด สาม พัน บาท ครับ	It's three thousand baht off at the moment.
+22-050	Home and Hardware Store	The Price in the Store	polite	ราคา นี้ ถึง วันอาทิตย์ ครับ	This price runs until Sunday.
+22-051	Home and Hardware Store	The Price in the Store	everyday	ซื้อ วันนี้ ถูก กว่า นะ พี่	It's cheaper if you buy today.
+22-052	Home and Hardware Store	The Price in the Store	polite	จ่าย บัตรเครดิต ได้ ครับ	You can pay by credit card.
+22-053	Home and Hardware Store	The Price in the Store	you	รุ่น นี้ ราคา เท่าไหร่ ครับ	How much is this model?
+22-054	Home and Hardware Store	The Price in the Store	you	ลด ได้ อีก หน่อย ไหม ครับ	Could you take a little more off?
+24-049	Restaurant Booking	Special Requests	polite	มี วันเกิด ไหม ครับ	Is it anyone's birthday?
+24-050	Restaurant Booking	Special Requests	everyday	วันเกิด ใคร พี่	Whose birthday?
+24-051	Restaurant Booking	Special Requests	polite	ต้องการ อะไร พิเศษ ไหม ครับ	Do you need anything special?
+24-052	Restaurant Booking	Special Requests	polite	มี คน แพ้ อาหาร อะไร ไหม ครับ	Is anyone allergic to any food?
+24-053	Restaurant Booking	Special Requests	you	เป็น วันเกิด เพื่อน ครับ	It's a friend's birthday.
+24-054	Restaurant Booking	Special Requests	you	ไม่ มี ครับ | ขอบคุณ ครับ	No, thank you.
+25-049	Barber	Waiting for a Chair	polite	รอ สอง คิว นะ ครับ	There are two ahead of you.
+25-050	Barber	Waiting for a Chair	everyday	นั่ง รอ ก่อน นะ พี่	Have a seat and wait.
+25-051	Barber	Waiting for a Chair	polite	รอ ประมาณ ยี่สิบ นาที ครับ	About a twenty-minute wait.
+25-052	Barber	Waiting for a Chair	polite	เชิญ นั่ง เก้าอี้ นี้ ครับ	Take this chair, please.
+25-053	Barber	Waiting for a Chair	you	ต้อง รอ นาน ไหม ครับ	Is it a long wait?
+25-054	Barber	Waiting for a Chair	you	ผม จอง ไว้ บ่าย สาม ครับ	I booked for three o'clock.
+20-055	Fresh Market	Bags at the Market	polite	ใส่ ถุง รวม กัน ได้ ไหม ครับ	Can it all go in one bag together?
+20-056	Fresh Market	Bags at the Market	everyday	ถุง เดียว นะ พี่	One bag, yes?
+20-057	Fresh Market	Bags at the Market	polite	ผักชี ใส่ ถุง แยก นะ ครับ	The coriander goes in a separate bag.
+20-058	Fresh Market	Bags at the Market	polite	มี ถุง มา เอง ไหม ครับ	Have you brought your own bag?
+20-059	Fresh Market	Bags at the Market	you	ใส่ ถุง เดียว ได้ ครับ	One bag is fine.
+20-060	Fresh Market	Bags at the Market	you	ผม ไม่ เอา ผักชี ครับ	I don't want coriander.
+21-055	Optician	Guarantee and Payment	polite	เลนส์ มี ประกัน หนึ่ง ปี ครับ	The lenses are guaranteed for a year.
+21-056	Optician	Guarantee and Payment	everyday	มา ล้าง แว่นตา ได้ ทุก วัน นะ พี่	Come in any day to have them cleaned.
+21-057	Optician	Guarantee and Payment	polite	ถ้า ใส่ ไม่ สบาย | กลับ มา ได้ เลย ครับ	If they're not comfortable, just come back.
+21-058	Optician	Guarantee and Payment	polite	จ่าย ครึ่ง หนึ่ง ก่อน นะ ครับ	Please pay half now.
+21-059	Optician	Guarantee and Payment	you	มี ประกัน ไหม ครับ	Is there a guarantee?
+21-060	Optician	Guarantee and Payment	you	จ่าย ทั้งหมด วันนี้ เลย ได้ ไหม ครับ	Can I pay it all today?
+22-055	Home and Hardware Store	Small Things	polite	เอา กี่ อัน ครับ	How many would you like?
+22-056	Home and Hardware Store	Small Things	everyday	อัน เล็ก หรือ อัน ใหญ่ พี่	The small one or the big one?
+22-057	Home and Hardware Store	Small Things	polite	แบบ นี้ ใช้ ได้ เหมือนกัน ครับ	This kind works just as well.
+22-058	Home and Hardware Store	Small Things	polite	เดี๋ยว เรียก ช่าง มา ดู ให้ ครับ	I'll call a technician to have a look for you.
+22-059	Home and Hardware Store	Small Things	you	ขอ สอง อัน ครับ	Two, please.
+22-060	Home and Hardware Store	Small Things	you	อัน นี้ ใช้ ยังไง ครับ	How do you use this one?
+24-055	Restaurant Booking	Changing or Cancelling	polite	เลื่อน เป็น วัน ไหน ครับ	Which day would you like to move it to?
+24-056	Restaurant Booking	Changing or Cancelling	everyday	ยกเลิก เหรอ พี่	You're cancelling?
+24-057	Restaurant Booking	Changing or Cancelling	polite	ยกเลิก แล้ว นะ ครับ	That's cancelled.
+24-058	Restaurant Booking	Changing or Cancelling	polite	เปลี่ยน เป็น หก ท่าน ได้ ครับ	We can change it to six people.
+24-059	Restaurant Booking	Changing or Cancelling	you	ขอ เลื่อน เป็น วันอาทิตย์ ครับ	I'd like to move it to Sunday.
+24-060	Restaurant Booking	Changing or Cancelling	you	ขอ ยกเลิก ครับ | ขอโทษ ครับ	I'd like to cancel.  Sorry.
+25-055	Barber	Paying the Barber	polite	ตัดผม สอง ร้อย บาท ครับ	A haircut is two hundred baht.
+25-056	Barber	Paying the Barber	polite	ตัด กับ สระ สาม ร้อย ห้า สิบ ครับ	Cut and wash is three hundred and fifty.
+25-057	Barber	Paying the Barber	everyday	ร้อย ห้า สิบ ครับ พี่	A hundred and fifty.
+25-058	Barber	Paying the Barber	polite	ครั้ง หน้า โทร มา จอง ได้ นะ ครับ	Next time you can call to book.
+25-059	Barber	Paying the Barber	you	ตัด อย่าง เดียว เท่าไหร่ ครับ	How much for just a cut?
+25-060	Barber	Paying the Barber	you	ขอบคุณ ครับ | เดือน หน้า มา ใหม่	Thank you.  I'll be back next month.
