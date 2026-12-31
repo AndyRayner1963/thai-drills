@@ -13147,6 +13147,7024 @@
    "en": "I didn't park.",
    "bytes": 49824,
    "voice": "niwat"
+  },
+  {
+   "id": "20-001",
+   "situation": "Fresh Market",
+   "family": "At the Stall",
+   "form": "polite",
+   "th": "วันนี้รับอะไรครับ",
+   "en": "What would you like today?",
+   "bytes": 53136,
+   "voice": "niwat"
+  },
+  {
+   "id": "20-002",
+   "situation": "Fresh Market",
+   "family": "At the Stall",
+   "form": "everyday",
+   "th": "เอาอะไรครับพี่",
+   "en": "What are you after?",
+   "bytes": 50976,
+   "voice": "niwat"
+  },
+  {
+   "id": "20-003",
+   "situation": "Fresh Market",
+   "family": "At the Stall",
+   "form": "polite",
+   "th": "ผักสดทุกวันนะครับ",
+   "en": "The vegetables are fresh every day.",
+   "bytes": 58752,
+   "voice": "niwat"
+  },
+  {
+   "id": "20-004",
+   "situation": "Fresh Market",
+   "family": "At the Stall",
+   "form": "polite",
+   "th": "เลือกได้เลยครับ",
+   "en": "Go ahead and choose.",
+   "bytes": 48816,
+   "voice": "niwat"
+  },
+  {
+   "id": "20-005",
+   "situation": "Fresh Market",
+   "family": "At the Stall",
+   "form": "you",
+   "th": "ผมขอเลือกเองนะครับ",
+   "en": "Let me pick them myself.",
+   "bytes": 56160,
+   "voice": "niwat"
+  },
+  {
+   "id": "20-006",
+   "situation": "Fresh Market",
+   "family": "At the Stall",
+   "form": "you",
+   "th": "มะม่วงขายยังไงครับ",
+   "en": "How are the mangoes sold?",
+   "bytes": 54576,
+   "voice": "niwat"
+  },
+  {
+   "id": "21-001",
+   "situation": "Optician",
+   "family": "Why You Have Come",
+   "form": "polite",
+   "th": "มาทำแว่นตาใหม่หรือวัดสายตาครับ",
+   "en": "Are you here for new glasses or an eye test?",
+   "nw": [
+    [
+     "สายตา",
+     "eyesight"
+    ]
+   ],
+   "bytes": 80352,
+   "voice": "niwat"
+  },
+  {
+   "id": "21-002",
+   "situation": "Optician",
+   "family": "Why You Have Come",
+   "form": "everyday",
+   "th": "วัดสายตามั้ยพี่",
+   "en": "An eye test?",
+   "nw": [
+    [
+     "สายตา",
+     "eyesight"
+    ]
+   ],
+   "bytes": 52128,
+   "voice": "niwat"
+  },
+  {
+   "id": "21-003",
+   "situation": "Optician",
+   "family": "Why You Have Come",
+   "form": "polite",
+   "th": "ใส่แว่นตามานานแล้วเหรอครับ",
+   "en": "Have you worn glasses for long?",
+   "bytes": 64368,
+   "voice": "niwat"
+  },
+  {
+   "id": "21-004",
+   "situation": "Optician",
+   "family": "Why You Have Come",
+   "form": "polite",
+   "th": "วัดสายตาครั้งสุดท้ายเมื่อไหร่ครับ",
+   "en": "When was your last eye test?",
+   "nw": [
+    [
+     "สายตา",
+     "eyesight"
+    ]
+   ],
+   "bytes": 66816,
+   "voice": "niwat"
+  },
+  {
+   "id": "21-005",
+   "situation": "Optician",
+   "family": "Why You Have Come",
+   "form": "you",
+   "th": "ผมอยากวัดสายตาครับ",
+   "en": "I'd like an eye test.",
+   "nw": [
+    [
+     "สายตา",
+     "eyesight"
+    ]
+   ],
+   "bytes": 55440,
+   "voice": "niwat"
+  },
+  {
+   "id": "21-006",
+   "situation": "Optician",
+   "family": "Why You Have Come",
+   "form": "you",
+   "th": "ผมอยากทำแว่นตาใหม่ครับ",
+   "en": "I'd like new glasses.",
+   "bytes": 60048,
+   "voice": "niwat"
+  },
+  {
+   "id": "22-001",
+   "situation": "Home and Hardware Store",
+   "family": "What You Are Looking For",
+   "form": "polite",
+   "th": "ต้องการอะไรครับ",
+   "en": "What do you need?",
+   "bytes": 48528,
+   "voice": "niwat"
+  },
+  {
+   "id": "22-002",
+   "situation": "Home and Hardware Store",
+   "family": "What You Are Looking For",
+   "form": "everyday",
+   "th": "หาของอะไรพี่",
+   "en": "What are you looking for?",
+   "bytes": 52128,
+   "voice": "niwat"
+  },
+  {
+   "id": "22-003",
+   "situation": "Home and Hardware Store",
+   "family": "What You Are Looking For",
+   "form": "polite",
+   "th": "ของใช้ในบ้านอยู่ชั้นสองครับ",
+   "en": "Household goods are on floor two.",
+   "bytes": 65952,
+   "voice": "niwat"
+  },
+  {
+   "id": "22-004",
+   "situation": "Home and Hardware Store",
+   "family": "What You Are Looking For",
+   "form": "polite",
+   "th": "หลอดไฟอยู่ทางนี้ครับ",
+   "en": "Light bulbs are this way.",
+   "bytes": 56592,
+   "voice": "niwat"
+  },
+  {
+   "id": "22-005",
+   "situation": "Home and Hardware Store",
+   "family": "What You Are Looking For",
+   "form": "you",
+   "th": "ผมหาหลอดไฟครับ",
+   "en": "I'm looking for light bulbs.",
+   "bytes": 54576,
+   "voice": "niwat"
+  },
+  {
+   "id": "22-006",
+   "situation": "Home and Hardware Store",
+   "family": "What You Are Looking For",
+   "form": "you",
+   "th": "พัดลมอยู่ชั้นไหนครับ",
+   "en": "Which floor are the fans on?",
+   "bytes": 57312,
+   "voice": "niwat"
+  },
+  {
+   "id": "24-001",
+   "situation": "Restaurant Booking",
+   "family": "Starting the Call",
+   "form": "polite",
+   "th": "สวัสดีครับ ร้านอาหารครับ",
+   "en": "Hello, restaurant.",
+   "bytes": 67680,
+   "voice": "niwat"
+  },
+  {
+   "id": "24-002",
+   "situation": "Restaurant Booking",
+   "family": "Starting the Call",
+   "form": "everyday",
+   "th": "ฮัลโหล ร้านครับ",
+   "en": "Hello, restaurant here.",
+   "bytes": 62496,
+   "voice": "niwat"
+  },
+  {
+   "id": "24-003",
+   "situation": "Restaurant Booking",
+   "family": "Starting the Call",
+   "form": "polite",
+   "th": "จองโต๊ะใช่ไหมครับ",
+   "en": "You'd like to book a table, is that right?",
+   "bytes": 59472,
+   "voice": "niwat"
+  },
+  {
+   "id": "24-004",
+   "situation": "Restaurant Booking",
+   "family": "Starting the Call",
+   "form": "polite",
+   "th": "จองวันไหนครับ",
+   "en": "Which day is the booking for?",
+   "bytes": 51264,
+   "voice": "niwat"
+  },
+  {
+   "id": "24-005",
+   "situation": "Restaurant Booking",
+   "family": "Starting the Call",
+   "form": "you",
+   "th": "ผมอยากจองโต๊ะครับ",
+   "en": "I'd like to book a table.",
+   "bytes": 53856,
+   "voice": "niwat"
+  },
+  {
+   "id": "24-006",
+   "situation": "Restaurant Booking",
+   "family": "Starting the Call",
+   "form": "you",
+   "th": "จองวันเสาร์นี้ครับ",
+   "en": "For this Saturday.",
+   "bytes": 51120,
+   "voice": "niwat"
+  },
+  {
+   "id": "25-001",
+   "situation": "Barber",
+   "family": "What You Want",
+   "form": "polite",
+   "th": "ตัดทรงไหนครับ",
+   "en": "Which style would you like?",
+   "nw": [
+    [
+     "ทรง",
+     "style (of a haircut)"
+    ]
+   ],
+   "bytes": 50112,
+   "voice": "niwat"
+  },
+  {
+   "id": "25-002",
+   "situation": "Barber",
+   "family": "What You Want",
+   "form": "everyday",
+   "th": "ตัดยังไงดีพี่",
+   "en": "How do you want it cut?",
+   "bytes": 51552,
+   "voice": "niwat"
+  },
+  {
+   "id": "25-003",
+   "situation": "Barber",
+   "family": "What You Want",
+   "form": "polite",
+   "th": "ตัดเหมือนครั้งที่แล้วไหมครับ",
+   "en": "The same as last time?",
+   "bytes": 58752,
+   "voice": "niwat"
+  },
+  {
+   "id": "25-004",
+   "situation": "Barber",
+   "family": "What You Want",
+   "form": "polite",
+   "th": "มีรูปไหมครับ",
+   "en": "Do you have a picture?",
+   "bytes": 48960,
+   "voice": "niwat"
+  },
+  {
+   "id": "25-005",
+   "situation": "Barber",
+   "family": "What You Want",
+   "form": "you",
+   "th": "ขอทรงนี้ครับ",
+   "en": "This style, please.",
+   "nw": [
+    [
+     "ทรง",
+     "style (of a haircut)"
+    ]
+   ],
+   "bytes": 50688,
+   "voice": "niwat"
+  },
+  {
+   "id": "25-006",
+   "situation": "Barber",
+   "family": "What You Want",
+   "form": "you",
+   "th": "ตัดเหมือนครั้งที่แล้วครับ",
+   "en": "The same as last time.",
+   "bytes": 56160,
+   "voice": "niwat"
+  },
+  {
+   "id": "20-007",
+   "situation": "Fresh Market",
+   "family": "Price by the Kilo",
+   "form": "polite",
+   "th": "โลละแปดสิบบาทครับ",
+   "en": "Eighty baht a kilo.",
+   "nw": [
+    [
+     "โล",
+     "kilo (market word for กิโล)"
+    ]
+   ],
+   "bytes": 55728,
+   "voice": "niwat"
+  },
+  {
+   "id": "20-008",
+   "situation": "Fresh Market",
+   "family": "Price by the Kilo",
+   "form": "polite",
+   "th": "ครึ่งโลสี่สิบห้าบาทครับ",
+   "en": "Forty-five baht for half a kilo.",
+   "nw": [
+    [
+     "โล",
+     "kilo (market word for กิโล)"
+    ]
+   ],
+   "bytes": 64224,
+   "voice": "niwat"
+  },
+  {
+   "id": "20-009",
+   "situation": "Fresh Market",
+   "family": "Price by the Kilo",
+   "form": "everyday",
+   "th": "โลละร้อยพี่",
+   "en": "A hundred a kilo.",
+   "nw": [
+    [
+     "โล",
+     "kilo (market word for กิโล)"
+    ]
+   ],
+   "bytes": 50976,
+   "voice": "niwat"
+  },
+  {
+   "id": "20-010",
+   "situation": "Fresh Market",
+   "family": "Price by the Kilo",
+   "form": "polite",
+   "th": "กุ้งโลละสามร้อยครับ",
+   "en": "Prawns are three hundred a kilo.",
+   "nw": [
+    [
+     "โล",
+     "kilo (market word for กิโล)"
+    ]
+   ],
+   "bytes": 60480,
+   "voice": "niwat"
+  },
+  {
+   "id": "20-011",
+   "situation": "Fresh Market",
+   "family": "Price by the Kilo",
+   "form": "you",
+   "th": "โลละเท่าไหร่ครับ",
+   "en": "How much a kilo?",
+   "nw": [
+    [
+     "โล",
+     "kilo (market word for กิโล)"
+    ]
+   ],
+   "bytes": 50112,
+   "voice": "niwat"
+  },
+  {
+   "id": "20-012",
+   "situation": "Fresh Market",
+   "family": "Price by the Kilo",
+   "form": "you",
+   "th": "ขอครึ่งโลครับ",
+   "en": "Half a kilo, please.",
+   "nw": [
+    [
+     "โล",
+     "kilo (market word for กิโล)"
+    ]
+   ],
+   "bytes": 53280,
+   "voice": "niwat"
+  },
+  {
+   "id": "21-007",
+   "situation": "Optician",
+   "family": "The Eye Test",
+   "form": "polite",
+   "th": "นั่งตรงนี้ครับ มองข้างหน้า",
+   "en": "Sit here and look straight ahead.",
+   "bytes": 71712,
+   "voice": "niwat"
+  },
+  {
+   "id": "21-008",
+   "situation": "Optician",
+   "family": "The Eye Test",
+   "form": "polite",
+   "th": "อ่านตัวเล็กได้ไหมครับ",
+   "en": "Can you read the small letters?",
+   "bytes": 56736,
+   "voice": "niwat"
+  },
+  {
+   "id": "21-009",
+   "situation": "Optician",
+   "family": "The Eye Test",
+   "form": "everyday",
+   "th": "อ่านได้มั้ยพี่",
+   "en": "Can you read it?",
+   "bytes": 48096,
+   "voice": "niwat"
+  },
+  {
+   "id": "21-010",
+   "situation": "Optician",
+   "family": "The Eye Test",
+   "form": "polite",
+   "th": "ปิดตาซ้ายก่อนนะครับ",
+   "en": "Cover your left eye first.",
+   "bytes": 56304,
+   "voice": "niwat"
+  },
+  {
+   "id": "21-011",
+   "situation": "Optician",
+   "family": "The Eye Test",
+   "form": "you",
+   "th": "อ่านได้ครับ",
+   "en": "I can read it.",
+   "bytes": 44496,
+   "voice": "niwat"
+  },
+  {
+   "id": "21-012",
+   "situation": "Optician",
+   "family": "The Eye Test",
+   "form": "you",
+   "th": "อ่านไม่ได้ครับ เล็กไป",
+   "en": "I can't read it. It's too small.",
+   "bytes": 73440,
+   "voice": "niwat"
+  },
+  {
+   "id": "22-007",
+   "situation": "Home and Hardware Store",
+   "family": "Which Model",
+   "form": "polite",
+   "th": "รุ่นไหนครับ",
+   "en": "Which model?",
+   "nw": [
+    [
+     "รุ่น",
+     "model"
+    ]
+   ],
+   "bytes": 44640,
+   "voice": "niwat"
+  },
+  {
+   "id": "22-008",
+   "situation": "Home and Hardware Store",
+   "family": "Which Model",
+   "form": "everyday",
+   "th": "เอารุ่นไหนพี่",
+   "en": "Which model do you want?",
+   "nw": [
+    [
+     "รุ่น",
+     "model"
+    ]
+   ],
+   "bytes": 51840,
+   "voice": "niwat"
+  },
+  {
+   "id": "22-009",
+   "situation": "Home and Hardware Store",
+   "family": "Which Model",
+   "form": "polite",
+   "th": "รุ่นนี้ขายดีที่สุดครับ",
+   "en": "This model is the best seller.",
+   "nw": [
+    [
+     "รุ่น",
+     "model"
+    ]
+   ],
+   "bytes": 60480,
+   "voice": "niwat"
+  },
+  {
+   "id": "22-010",
+   "situation": "Home and Hardware Store",
+   "family": "Which Model",
+   "form": "polite",
+   "th": "รุ่นใหม่แพงกว่าสองพันบาทครับ",
+   "en": "The new model is two thousand baht more.",
+   "nw": [
+    [
+     "รุ่น",
+     "model"
+    ]
+   ],
+   "bytes": 70992,
+   "voice": "niwat"
+  },
+  {
+   "id": "22-011",
+   "situation": "Home and Hardware Store",
+   "family": "Which Model",
+   "form": "you",
+   "th": "รุ่นนี้ดีกว่ารุ่นนั้นยังไงครับ",
+   "en": "How is this model better than that one?",
+   "nw": [
+    [
+     "รุ่น",
+     "model"
+    ]
+   ],
+   "bytes": 65808,
+   "voice": "niwat"
+  },
+  {
+   "id": "22-012",
+   "situation": "Home and Hardware Store",
+   "family": "Which Model",
+   "form": "you",
+   "th": "รุ่นไหนดีที่สุดครับ",
+   "en": "Which model is the best?",
+   "nw": [
+    [
+     "รุ่น",
+     "model"
+    ]
+   ],
+   "bytes": 55440,
+   "voice": "niwat"
+  },
+  {
+   "id": "24-007",
+   "situation": "Restaurant Booking",
+   "family": "How Many People",
+   "form": "polite",
+   "th": "กี่ท่านครับ",
+   "en": "For how many people?",
+   "nw": [
+    [
+     "ท่าน",
+     "polite word for a person, as in \"how many people\""
+    ]
+   ],
+   "bytes": 47088,
+   "voice": "niwat"
+  },
+  {
+   "id": "24-008",
+   "situation": "Restaurant Booking",
+   "family": "How Many People",
+   "form": "polite",
+   "th": "สองท่านใช่ไหมครับ",
+   "en": "For two, is that right?",
+   "nw": [
+    [
+     "ท่าน",
+     "polite word for a person, as in \"how many people\""
+    ]
+   ],
+   "bytes": 56592,
+   "voice": "niwat"
+  },
+  {
+   "id": "24-009",
+   "situation": "Restaurant Booking",
+   "family": "How Many People",
+   "form": "everyday",
+   "th": "มากี่ท่านครับพี่",
+   "en": "How many of you?",
+   "nw": [
+    [
+     "ท่าน",
+     "polite word for a person, as in \"how many people\""
+    ]
+   ],
+   "bytes": 54000,
+   "voice": "niwat"
+  },
+  {
+   "id": "24-010",
+   "situation": "Restaurant Booking",
+   "family": "How Many People",
+   "form": "polite",
+   "th": "มีเด็กมาด้วยไหมครับ",
+   "en": "Are there any children coming?",
+   "bytes": 56448,
+   "voice": "niwat"
+  },
+  {
+   "id": "24-011",
+   "situation": "Restaurant Booking",
+   "family": "How Many People",
+   "form": "you",
+   "th": "สี่คนครับ",
+   "en": "Four people.",
+   "bytes": 45072,
+   "voice": "niwat"
+  },
+  {
+   "id": "24-012",
+   "situation": "Restaurant Booking",
+   "family": "How Many People",
+   "form": "you",
+   "th": "ไม่มีเด็กครับ",
+   "en": "No children.",
+   "bytes": 46656,
+   "voice": "niwat"
+  },
+  {
+   "id": "25-007",
+   "situation": "Barber",
+   "family": "How Short",
+   "form": "polite",
+   "th": "สั้นแค่ไหนครับ",
+   "en": "How short?",
+   "bytes": 47376,
+   "voice": "niwat"
+  },
+  {
+   "id": "25-008",
+   "situation": "Barber",
+   "family": "How Short",
+   "form": "everyday",
+   "th": "สั้นมั้ยพี่",
+   "en": "Short?",
+   "bytes": 45792,
+   "voice": "niwat"
+  },
+  {
+   "id": "25-009",
+   "situation": "Barber",
+   "family": "How Short",
+   "form": "polite",
+   "th": "เอาสั้นมากหรือสั้นนิดหน่อยครับ",
+   "en": "Very short or a little shorter?",
+   "bytes": 65232,
+   "voice": "niwat"
+  },
+  {
+   "id": "25-010",
+   "situation": "Barber",
+   "family": "How Short",
+   "form": "polite",
+   "th": "สั้นกว่านี้ไหมครับ",
+   "en": "Shorter than this?",
+   "bytes": 52272,
+   "voice": "niwat"
+  },
+  {
+   "id": "25-011",
+   "situation": "Barber",
+   "family": "How Short",
+   "form": "you",
+   "th": "ไม่ต้องสั้นมากครับ",
+   "en": "Not too short.",
+   "bytes": 52272,
+   "voice": "niwat"
+  },
+  {
+   "id": "25-012",
+   "situation": "Barber",
+   "family": "How Short",
+   "form": "you",
+   "th": "สั้นอีกหน่อยครับ",
+   "en": "A bit shorter.",
+   "bytes": 47952,
+   "voice": "niwat"
+  },
+  {
+   "id": "20-013",
+   "situation": "Fresh Market",
+   "family": "By the Piece or the Bunch",
+   "form": "polite",
+   "th": "ลูกละยี่สิบบาทครับ",
+   "en": "Twenty baht each.",
+   "bytes": 55008,
+   "voice": "niwat"
+  },
+  {
+   "id": "20-014",
+   "situation": "Fresh Market",
+   "family": "By the Piece or the Bunch",
+   "form": "polite",
+   "th": "กำละสิบบาทครับ",
+   "en": "Ten baht a bunch.",
+   "nw": [
+    [
+     "กำ",
+     "bunch (of herbs, vegetables)"
+    ]
+   ],
+   "bytes": 51840,
+   "voice": "niwat"
+  },
+  {
+   "id": "20-015",
+   "situation": "Fresh Market",
+   "family": "By the Piece or the Bunch",
+   "form": "everyday",
+   "th": "สามกำยี่สิบพี่",
+   "en": "Three bunches for twenty.",
+   "nw": [
+    [
+     "กำ",
+     "bunch (of herbs, vegetables)"
+    ]
+   ],
+   "bytes": 57456,
+   "voice": "niwat"
+  },
+  {
+   "id": "20-016",
+   "situation": "Fresh Market",
+   "family": "By the Piece or the Bunch",
+   "form": "polite",
+   "th": "ผักชีกำละสิบห้าบาทครับ",
+   "en": "Coriander is fifteen baht a bunch.",
+   "nw": [
+    [
+     "ผักชี",
+     "coriander"
+    ],
+    [
+     "กำ",
+     "bunch (of herbs, vegetables)"
+    ]
+   ],
+   "bytes": 67536,
+   "voice": "niwat"
+  },
+  {
+   "id": "20-017",
+   "situation": "Fresh Market",
+   "family": "By the Piece or the Bunch",
+   "form": "you",
+   "th": "ขอผักชีสองกำครับ",
+   "en": "Two bunches of coriander, please.",
+   "nw": [
+    [
+     "ผักชี",
+     "coriander"
+    ],
+    [
+     "กำ",
+     "bunch (of herbs, vegetables)"
+    ]
+   ],
+   "bytes": 63936,
+   "voice": "niwat"
+  },
+  {
+   "id": "20-018",
+   "situation": "Fresh Market",
+   "family": "By the Piece or the Bunch",
+   "form": "you",
+   "th": "ลูกละเท่าไหร่ครับ",
+   "en": "How much each?",
+   "bytes": 49104,
+   "voice": "niwat"
+  },
+  {
+   "id": "21-013",
+   "situation": "Optician",
+   "family": "Which Is Clearer",
+   "form": "polite",
+   "th": "แบบหนึ่งหรือแบบสองชัดกว่าครับ",
+   "en": "Is one or two clearer?",
+   "bytes": 66096,
+   "voice": "niwat"
+  },
+  {
+   "id": "21-014",
+   "situation": "Optician",
+   "family": "Which Is Clearer",
+   "form": "everyday",
+   "th": "อันไหนชัดกว่าพี่",
+   "en": "Which is clearer?",
+   "bytes": 53280,
+   "voice": "niwat"
+  },
+  {
+   "id": "21-015",
+   "situation": "Optician",
+   "family": "Which Is Clearer",
+   "form": "polite",
+   "th": "ตอนนี้ชัดขึ้นไหมครับ",
+   "en": "Is it clearer now?",
+   "bytes": 54720,
+   "voice": "niwat"
+  },
+  {
+   "id": "21-016",
+   "situation": "Optician",
+   "family": "Which Is Clearer",
+   "form": "polite",
+   "th": "เห็นชัดไหมครับ",
+   "en": "Can you see clearly?",
+   "bytes": 49680,
+   "voice": "niwat"
+  },
+  {
+   "id": "21-017",
+   "situation": "Optician",
+   "family": "Which Is Clearer",
+   "form": "you",
+   "th": "แบบสองชัดกว่าครับ",
+   "en": "Two is clearer.",
+   "bytes": 54432,
+   "voice": "niwat"
+  },
+  {
+   "id": "21-018",
+   "situation": "Optician",
+   "family": "Which Is Clearer",
+   "form": "you",
+   "th": "ไม่ค่อยชัดครับ",
+   "en": "It's not very clear.",
+   "bytes": 50112,
+   "voice": "niwat"
+  },
+  {
+   "id": "22-013",
+   "situation": "Home and Hardware Store",
+   "family": "What Size",
+   "form": "polite",
+   "th": "ขนาดเท่าไหร่ครับ",
+   "en": "What size?",
+   "bytes": 48240,
+   "voice": "niwat"
+  },
+  {
+   "id": "22-014",
+   "situation": "Home and Hardware Store",
+   "family": "What Size",
+   "form": "everyday",
+   "th": "ห้องใหญ่มั้ยพี่",
+   "en": "Is it a big room?",
+   "bytes": 50112,
+   "voice": "niwat"
+  },
+  {
+   "id": "22-015",
+   "situation": "Home and Hardware Store",
+   "family": "What Size",
+   "form": "polite",
+   "th": "ต้องการขนาดใหญ่หรือเล็กครับ",
+   "en": "Do you need a large one or a small one?",
+   "bytes": 68400,
+   "voice": "niwat"
+  },
+  {
+   "id": "22-016",
+   "situation": "Home and Hardware Store",
+   "family": "What Size",
+   "form": "polite",
+   "th": "ขนาดนี้ใช้กับห้องนอนได้ครับ",
+   "en": "This size is right for a bedroom.",
+   "bytes": 64944,
+   "voice": "niwat"
+  },
+  {
+   "id": "22-017",
+   "situation": "Home and Hardware Store",
+   "family": "What Size",
+   "form": "you",
+   "th": "ขอขนาดเล็กครับ",
+   "en": "The small size, please.",
+   "bytes": 54144,
+   "voice": "niwat"
+  },
+  {
+   "id": "22-018",
+   "situation": "Home and Hardware Store",
+   "family": "What Size",
+   "form": "you",
+   "th": "ขนาดนี้ใหญ่ไปครับ",
+   "en": "This size is too big.",
+   "bytes": 54144,
+   "voice": "niwat"
+  },
+  {
+   "id": "24-013",
+   "situation": "Restaurant Booking",
+   "family": "What Time",
+   "form": "polite",
+   "th": "กี่โมงครับ",
+   "en": "What time?",
+   "bytes": 43776,
+   "voice": "niwat"
+  },
+  {
+   "id": "24-014",
+   "situation": "Restaurant Booking",
+   "family": "What Time",
+   "form": "everyday",
+   "th": "มากี่โมงดีพี่",
+   "en": "What time will you come?",
+   "bytes": 53568,
+   "voice": "niwat"
+  },
+  {
+   "id": "24-015",
+   "situation": "Restaurant Booking",
+   "family": "What Time",
+   "form": "polite",
+   "th": "หนึ่งทุ่มหรือสองทุ่มครับ",
+   "en": "Seven or eight o'clock?",
+   "bytes": 57888,
+   "voice": "niwat"
+  },
+  {
+   "id": "24-016",
+   "situation": "Restaurant Booking",
+   "family": "What Time",
+   "form": "polite",
+   "th": "หกโมงครึ่งได้ไหมครับ",
+   "en": "Would half past six do?",
+   "bytes": 58320,
+   "voice": "niwat"
+  },
+  {
+   "id": "24-017",
+   "situation": "Restaurant Booking",
+   "family": "What Time",
+   "form": "you",
+   "th": "หนึ่งทุ่มครับ",
+   "en": "Seven o'clock.",
+   "bytes": 46224,
+   "voice": "niwat"
+  },
+  {
+   "id": "24-018",
+   "situation": "Restaurant Booking",
+   "family": "What Time",
+   "form": "you",
+   "th": "หนึ่งทุ่มครึ่งได้ไหมครับ",
+   "en": "Is half past seven possible?",
+   "bytes": 60336,
+   "voice": "niwat"
+  },
+  {
+   "id": "25-013",
+   "situation": "Barber",
+   "family": "A Trim",
+   "form": "polite",
+   "th": "เล็มนิดหน่อยใช่ไหมครับ",
+   "en": "Just a trim, is that right?",
+   "nw": [
+    [
+     "เล็ม",
+     "to trim"
+    ]
+   ],
+   "bytes": 60480,
+   "voice": "niwat"
+  },
+  {
+   "id": "25-014",
+   "situation": "Barber",
+   "family": "A Trim",
+   "form": "everyday",
+   "th": "เล็มหรือตัดสั้นพี่",
+   "en": "A trim or a short cut?",
+   "nw": [
+    [
+     "เล็ม",
+     "to trim"
+    ]
+   ],
+   "bytes": 56304,
+   "voice": "niwat"
+  },
+  {
+   "id": "25-015",
+   "situation": "Barber",
+   "family": "A Trim",
+   "form": "polite",
+   "th": "เล็มข้างหลังด้วยไหมครับ",
+   "en": "Trim the back as well?",
+   "nw": [
+    [
+     "เล็ม",
+     "to trim"
+    ]
+   ],
+   "bytes": 57168,
+   "voice": "niwat"
+  },
+  {
+   "id": "25-016",
+   "situation": "Barber",
+   "family": "A Trim",
+   "form": "polite",
+   "th": "ข้างบนเล็มอย่างเดียวนะครับ",
+   "en": "Just a trim on top.",
+   "nw": [
+    [
+     "เล็ม",
+     "to trim"
+    ]
+   ],
+   "bytes": 57168,
+   "voice": "niwat"
+  },
+  {
+   "id": "25-017",
+   "situation": "Barber",
+   "family": "A Trim",
+   "form": "you",
+   "th": "เล็มนิดหน่อยพอครับ",
+   "en": "Just a little trim.",
+   "nw": [
+    [
+     "เล็ม",
+     "to trim"
+    ]
+   ],
+   "bytes": 52704,
+   "voice": "niwat"
+  },
+  {
+   "id": "25-018",
+   "situation": "Barber",
+   "family": "A Trim",
+   "form": "you",
+   "th": "ข้างบนไม่ต้องตัดเยอะครับ",
+   "en": "Not much off the top.",
+   "bytes": 58176,
+   "voice": "niwat"
+  },
+  {
+   "id": "20-019",
+   "situation": "Fresh Market",
+   "family": "How Many",
+   "form": "polite",
+   "th": "เอากี่โลครับ",
+   "en": "How many kilos would you like?",
+   "nw": [
+    [
+     "โล",
+     "kilo (market word for กิโล)"
+    ]
+   ],
+   "bytes": 51984,
+   "voice": "niwat"
+  },
+  {
+   "id": "20-020",
+   "situation": "Fresh Market",
+   "family": "How Many",
+   "form": "everyday",
+   "th": "เอากี่ลูกพี่",
+   "en": "How many do you want?",
+   "bytes": 50832,
+   "voice": "niwat"
+  },
+  {
+   "id": "20-021",
+   "situation": "Fresh Market",
+   "family": "How Many",
+   "form": "polite",
+   "th": "สองโลพอไหมครับ",
+   "en": "Is two kilos enough?",
+   "nw": [
+    [
+     "โล",
+     "kilo (market word for กิโล)"
+    ]
+   ],
+   "bytes": 55008,
+   "voice": "niwat"
+  },
+  {
+   "id": "20-022",
+   "situation": "Fresh Market",
+   "family": "How Many",
+   "form": "polite",
+   "th": "เอาแค่นี้ใช่ไหมครับ",
+   "en": "Just this, is that right?",
+   "bytes": 57024,
+   "voice": "niwat"
+  },
+  {
+   "id": "20-023",
+   "situation": "Fresh Market",
+   "family": "How Many",
+   "form": "you",
+   "th": "เอาหนึ่งโลครับ",
+   "en": "One kilo, please.",
+   "nw": [
+    [
+     "โล",
+     "kilo (market word for กิโล)"
+    ]
+   ],
+   "bytes": 51120,
+   "voice": "niwat"
+  },
+  {
+   "id": "20-024",
+   "situation": "Fresh Market",
+   "family": "How Many",
+   "form": "you",
+   "th": "ขอสี่ลูกครับ",
+   "en": "Four of them, please.",
+   "bytes": 50544,
+   "voice": "niwat"
+  },
+  {
+   "id": "21-019",
+   "situation": "Optician",
+   "family": "The Result",
+   "form": "polite",
+   "th": "สายตาสั้นขึ้นนิดหน่อยครับ",
+   "en": "You've become a little more short-sighted.",
+   "nw": [
+    [
+     "สายตา",
+     "eyesight"
+    ]
+   ],
+   "bytes": 63648,
+   "voice": "niwat"
+  },
+  {
+   "id": "21-020",
+   "situation": "Optician",
+   "family": "The Result",
+   "form": "polite",
+   "th": "สายตาเหมือนเดิมครับ ไม่ต้องเปลี่ยนเลนส์",
+   "en": "Your eyesight is the same. No need to change the lenses.",
+   "nw": [
+    [
+     "สายตา",
+     "eyesight"
+    ],
+    [
+     "เลนส์",
+     "lens"
+    ]
+   ],
+   "bytes": 89280,
+   "voice": "niwat"
+  },
+  {
+   "id": "21-021",
+   "situation": "Optician",
+   "family": "The Result",
+   "form": "everyday",
+   "th": "สายตายาวแล้วนะพี่",
+   "en": "You're long-sighted now.",
+   "nw": [
+    [
+     "สายตา",
+     "eyesight"
+    ]
+   ],
+   "bytes": 58320,
+   "voice": "niwat"
+  },
+  {
+   "id": "21-022",
+   "situation": "Optician",
+   "family": "The Result",
+   "form": "polite",
+   "th": "ตาขวาสั้นกว่าตาซ้ายครับ",
+   "en": "Your right eye is more short-sighted than your left.",
+   "bytes": 67392,
+   "voice": "niwat"
+  },
+  {
+   "id": "21-023",
+   "situation": "Optician",
+   "family": "The Result",
+   "form": "you",
+   "th": "สายตาผมเปลี่ยนไหมครับ",
+   "en": "Has my eyesight changed?",
+   "nw": [
+    [
+     "สายตา",
+     "eyesight"
+    ]
+   ],
+   "bytes": 57744,
+   "voice": "niwat"
+  },
+  {
+   "id": "21-024",
+   "situation": "Optician",
+   "family": "The Result",
+   "form": "you",
+   "th": "ต้องเปลี่ยนเลนส์ไหมครับ",
+   "en": "Do I need new lenses?",
+   "nw": [
+    [
+     "เลนส์",
+     "lens"
+    ]
+   ],
+   "bytes": 53280,
+   "voice": "niwat"
+  },
+  {
+   "id": "22-019",
+   "situation": "Home and Hardware Store",
+   "family": "Whether It Is in Stock",
+   "form": "polite",
+   "th": "รุ่นนี้มีในสต็อกครับ",
+   "en": "This model is in stock.",
+   "nw": [
+    [
+     "รุ่น",
+     "model"
+    ],
+    [
+     "สต็อก",
+     "stock"
+    ]
+   ],
+   "bytes": 57456,
+   "voice": "niwat"
+  },
+  {
+   "id": "22-020",
+   "situation": "Home and Hardware Store",
+   "family": "Whether It Is in Stock",
+   "form": "polite",
+   "th": "ไม่มีสต็อกครับ ต้องสั่งของ",
+   "en": "It's not in stock. We'd have to order it.",
+   "nw": [
+    [
+     "สต็อก",
+     "stock"
+    ]
+   ],
+   "bytes": 79488,
+   "voice": "niwat"
+  },
+  {
+   "id": "22-021",
+   "situation": "Home and Hardware Store",
+   "family": "Whether It Is in Stock",
+   "form": "everyday",
+   "th": "สต็อกหมดอะพี่",
+   "en": "We're out of stock.",
+   "nw": [
+    [
+     "สต็อก",
+     "stock"
+    ]
+   ],
+   "bytes": 51264,
+   "voice": "niwat"
+  },
+  {
+   "id": "22-022",
+   "situation": "Home and Hardware Store",
+   "family": "Whether It Is in Stock",
+   "form": "polite",
+   "th": "ของจะมาอาทิตย์หน้าครับ",
+   "en": "It will come in next week.",
+   "bytes": 57744,
+   "voice": "niwat"
+  },
+  {
+   "id": "22-023",
+   "situation": "Home and Hardware Store",
+   "family": "Whether It Is in Stock",
+   "form": "you",
+   "th": "มีสต็อกไหมครับ",
+   "en": "Is it in stock?",
+   "nw": [
+    [
+     "สต็อก",
+     "stock"
+    ]
+   ],
+   "bytes": 49824,
+   "voice": "niwat"
+  },
+  {
+   "id": "22-024",
+   "situation": "Home and Hardware Store",
+   "family": "Whether It Is in Stock",
+   "form": "you",
+   "th": "ต้องรอกี่วันครับ",
+   "en": "How many days is the wait?",
+   "bytes": 54720,
+   "voice": "niwat"
+  },
+  {
+   "id": "24-019",
+   "situation": "Restaurant Booking",
+   "family": "No Table at That Time",
+   "form": "polite",
+   "th": "หนึ่งทุ่มเต็มแล้วครับ",
+   "en": "Seven o'clock is fully booked.",
+   "bytes": 56736,
+   "voice": "niwat"
+  },
+  {
+   "id": "24-020",
+   "situation": "Restaurant Booking",
+   "family": "No Table at That Time",
+   "form": "everyday",
+   "th": "เต็มแล้วอะพี่",
+   "en": "We're full.",
+   "bytes": 47376,
+   "voice": "niwat"
+  },
+  {
+   "id": "24-021",
+   "situation": "Restaurant Booking",
+   "family": "No Table at That Time",
+   "form": "polite",
+   "th": "มีโต๊ะว่างตอนสองทุ่มครับ",
+   "en": "There's a table free at eight.",
+   "bytes": 61344,
+   "voice": "niwat"
+  },
+  {
+   "id": "24-022",
+   "situation": "Restaurant Booking",
+   "family": "No Table at That Time",
+   "form": "polite",
+   "th": "วันเสาร์เต็มหมดแล้วครับ วันอาทิตย์ได้ไหมครับ",
+   "en": "Saturday is fully booked. Would Sunday do?",
+   "bytes": 97488,
+   "voice": "niwat"
+  },
+  {
+   "id": "24-023",
+   "situation": "Restaurant Booking",
+   "family": "No Table at That Time",
+   "form": "you",
+   "th": "งั้นสองทุ่มก็ได้ครับ",
+   "en": "Then eight o'clock is fine.",
+   "bytes": 57456,
+   "voice": "niwat"
+  },
+  {
+   "id": "24-024",
+   "situation": "Restaurant Booking",
+   "family": "No Table at That Time",
+   "form": "you",
+   "th": "วันอื่นมีโต๊ะว่างไหมครับ",
+   "en": "Is there a table free on another day?",
+   "bytes": 62784,
+   "voice": "niwat"
+  },
+  {
+   "id": "25-019",
+   "situation": "Barber",
+   "family": "The Clippers",
+   "form": "polite",
+   "th": "ข้างๆ ไถไหมครับ",
+   "en": "Clippers on the sides?",
+   "nw": [
+    [
+     "ไถ",
+     "to cut with clippers"
+    ]
+   ],
+   "bytes": 54864,
+   "voice": "niwat"
+  },
+  {
+   "id": "25-020",
+   "situation": "Barber",
+   "family": "The Clippers",
+   "form": "everyday",
+   "th": "ไถข้างมั้ยพี่",
+   "en": "Clipper the sides?",
+   "nw": [
+    [
+     "ไถ",
+     "to cut with clippers"
+    ]
+   ],
+   "bytes": 51552,
+   "voice": "niwat"
+  },
+  {
+   "id": "25-021",
+   "situation": "Barber",
+   "family": "The Clippers",
+   "form": "polite",
+   "th": "ไถเบอร์อะไรครับ",
+   "en": "Which clipper number?",
+   "nw": [
+    [
+     "ไถ",
+     "to cut with clippers"
+    ]
+   ],
+   "bytes": 50112,
+   "voice": "niwat"
+  },
+  {
+   "id": "25-022",
+   "situation": "Barber",
+   "family": "The Clippers",
+   "form": "polite",
+   "th": "ข้างหลังไถสั้นนะครับ",
+   "en": "I'll clipper the back short.",
+   "nw": [
+    [
+     "ไถ",
+     "to cut with clippers"
+    ]
+   ],
+   "bytes": 57744,
+   "voice": "niwat"
+  },
+  {
+   "id": "25-023",
+   "situation": "Barber",
+   "family": "The Clippers",
+   "form": "you",
+   "th": "ไถเบอร์สองครับ",
+   "en": "Number two.",
+   "nw": [
+    [
+     "ไถ",
+     "to cut with clippers"
+    ]
+   ],
+   "bytes": 48960,
+   "voice": "niwat"
+  },
+  {
+   "id": "25-024",
+   "situation": "Barber",
+   "family": "The Clippers",
+   "form": "you",
+   "th": "ข้างๆ ไม่ต้องไถครับ",
+   "en": "No clippers on the sides.",
+   "nw": [
+    [
+     "ไถ",
+     "to cut with clippers"
+    ]
+   ],
+   "bytes": 59328,
+   "voice": "niwat"
+  },
+  {
+   "id": "20-025",
+   "situation": "Fresh Market",
+   "family": "Ripe and Sweet",
+   "form": "polite",
+   "th": "มะม่วงหวานมากครับ",
+   "en": "The mangoes are very sweet.",
+   "bytes": 55008,
+   "voice": "niwat"
+  },
+  {
+   "id": "20-026",
+   "situation": "Fresh Market",
+   "family": "Ripe and Sweet",
+   "form": "everyday",
+   "th": "หวานนะพี่ ชิมได้",
+   "en": "They're sweet. Have a taste.",
+   "bytes": 72000,
+   "voice": "niwat"
+  },
+  {
+   "id": "20-027",
+   "situation": "Fresh Market",
+   "family": "Ripe and Sweet",
+   "form": "polite",
+   "th": "ลูกนี้สุกแล้วครับ กินได้วันนี้",
+   "en": "This one is ripe. You can eat it today.",
+   "bytes": 84528,
+   "voice": "niwat"
+  },
+  {
+   "id": "20-028",
+   "situation": "Fresh Market",
+   "family": "Ripe and Sweet",
+   "form": "polite",
+   "th": "ลูกนี้ยังไม่สุกครับ อีกสองวันกินได้",
+   "en": "This one isn't ripe yet. It'll be ready in two days.",
+   "bytes": 98352,
+   "voice": "niwat"
+  },
+  {
+   "id": "20-029",
+   "situation": "Fresh Market",
+   "family": "Ripe and Sweet",
+   "form": "you",
+   "th": "หวานไหมครับ",
+   "en": "Are they sweet?",
+   "bytes": 45504,
+   "voice": "niwat"
+  },
+  {
+   "id": "20-030",
+   "situation": "Fresh Market",
+   "family": "Ripe and Sweet",
+   "form": "you",
+   "th": "ขอลูกที่สุกแล้วครับ",
+   "en": "A ripe one, please.",
+   "bytes": 57456,
+   "voice": "niwat"
+  },
+  {
+   "id": "21-025",
+   "situation": "Optician",
+   "family": "Lenses",
+   "form": "polite",
+   "th": "เลนส์มีสามแบบครับ",
+   "en": "There are three kinds of lens.",
+   "nw": [
+    [
+     "เลนส์",
+     "lens"
+    ]
+   ],
+   "bytes": 55872,
+   "voice": "niwat"
+  },
+  {
+   "id": "21-026",
+   "situation": "Optician",
+   "family": "Lenses",
+   "form": "polite",
+   "th": "เลนส์บางแพงกว่าครับ",
+   "en": "Thin lenses cost more.",
+   "nw": [
+    [
+     "เลนส์",
+     "lens"
+    ]
+   ],
+   "bytes": 56304,
+   "voice": "niwat"
+  },
+  {
+   "id": "21-027",
+   "situation": "Optician",
+   "family": "Lenses",
+   "form": "everyday",
+   "th": "เอาเลนส์บางมั้ยพี่",
+   "en": "Want thin lenses?",
+   "nw": [
+    [
+     "เลนส์",
+     "lens"
+    ]
+   ],
+   "bytes": 52848,
+   "voice": "niwat"
+  },
+  {
+   "id": "21-028",
+   "situation": "Optician",
+   "family": "Lenses",
+   "form": "polite",
+   "th": "ใช้คอมพิวเตอร์เยอะไหมครับ",
+   "en": "Do you use a computer a lot?",
+   "bytes": 59904,
+   "voice": "niwat"
+  },
+  {
+   "id": "21-029",
+   "situation": "Optician",
+   "family": "Lenses",
+   "form": "you",
+   "th": "เลนส์แบบไหนดีครับ",
+   "en": "Which kind of lens is good?",
+   "nw": [
+    [
+     "เลนส์",
+     "lens"
+    ]
+   ],
+   "bytes": 54576,
+   "voice": "niwat"
+  },
+  {
+   "id": "21-030",
+   "situation": "Optician",
+   "family": "Lenses",
+   "form": "you",
+   "th": "ผมใช้คอมพิวเตอร์ทุกวันครับ",
+   "en": "I use a computer every day.",
+   "bytes": 62640,
+   "voice": "niwat"
+  },
+  {
+   "id": "22-025",
+   "situation": "Home and Hardware Store",
+   "family": "The Delivery Date",
+   "form": "polite",
+   "th": "ส่งได้วันเสาร์นี้ครับ",
+   "en": "We can deliver this Saturday.",
+   "bytes": 57456,
+   "voice": "niwat"
+  },
+  {
+   "id": "22-026",
+   "situation": "Home and Hardware Store",
+   "family": "The Delivery Date",
+   "form": "polite",
+   "th": "สะดวกรับของวันไหนครับ",
+   "en": "Which day suits you for delivery?",
+   "bytes": 59472,
+   "voice": "niwat"
+  },
+  {
+   "id": "22-027",
+   "situation": "Home and Hardware Store",
+   "family": "The Delivery Date",
+   "form": "everyday",
+   "th": "ส่งพรุ่งนี้ได้เลยพี่",
+   "en": "We can deliver tomorrow.",
+   "bytes": 57312,
+   "voice": "niwat"
+  },
+  {
+   "id": "22-028",
+   "situation": "Home and Hardware Store",
+   "family": "The Delivery Date",
+   "form": "polite",
+   "th": "ส่งฟรีในกรุงเทพฯครับ",
+   "en": "Delivery is free in Bangkok.",
+   "nw": [
+    [
+     "ฟรี",
+     "free (no charge)"
+    ]
+   ],
+   "bytes": 60192,
+   "voice": "niwat"
+  },
+  {
+   "id": "22-029",
+   "situation": "Home and Hardware Store",
+   "family": "The Delivery Date",
+   "form": "you",
+   "th": "ส่งได้วันไหนครับ",
+   "en": "Which day can you deliver?",
+   "bytes": 52992,
+   "voice": "niwat"
+  },
+  {
+   "id": "22-030",
+   "situation": "Home and Hardware Store",
+   "family": "The Delivery Date",
+   "form": "you",
+   "th": "ส่งวันจันทร์ได้ไหมครับ",
+   "en": "Can you deliver on Monday?",
+   "bytes": 56736,
+   "voice": "niwat"
+  },
+  {
+   "id": "24-025",
+   "situation": "Restaurant Booking",
+   "family": "Where You Sit",
+   "form": "polite",
+   "th": "นั่งข้างในหรือข้างนอกดีครับ",
+   "en": "Would you prefer inside or outside?",
+   "bytes": 66672,
+   "voice": "niwat"
+  },
+  {
+   "id": "24-026",
+   "situation": "Restaurant Booking",
+   "family": "Where You Sit",
+   "form": "everyday",
+   "th": "ข้างนอกได้มั้ยพี่",
+   "en": "Is outside all right?",
+   "bytes": 54576,
+   "voice": "niwat"
+  },
+  {
+   "id": "24-027",
+   "situation": "Restaurant Booking",
+   "family": "Where You Sit",
+   "form": "polite",
+   "th": "โต๊ะริมหน้าต่างเต็มแล้วครับ",
+   "en": "The window tables are all taken.",
+   "nw": [
+    [
+     "ริม",
+     "beside, at the edge of"
+    ]
+   ],
+   "bytes": 62640,
+   "voice": "niwat"
+  },
+  {
+   "id": "24-028",
+   "situation": "Restaurant Booking",
+   "family": "Where You Sit",
+   "form": "polite",
+   "th": "มีโต๊ะริมน้ำครับ",
+   "en": "There's a table by the water.",
+   "nw": [
+    [
+     "ริม",
+     "beside, at the edge of"
+    ]
+   ],
+   "bytes": 53856,
+   "voice": "niwat"
+  },
+  {
+   "id": "24-029",
+   "situation": "Restaurant Booking",
+   "family": "Where You Sit",
+   "form": "you",
+   "th": "ขอโต๊ะริมหน้าต่างครับ",
+   "en": "A table by the window, please.",
+   "nw": [
+    [
+     "ริม",
+     "beside, at the edge of"
+    ]
+   ],
+   "bytes": 60480,
+   "voice": "niwat"
+  },
+  {
+   "id": "24-030",
+   "situation": "Restaurant Booking",
+   "family": "Where You Sit",
+   "form": "you",
+   "th": "ขอโต๊ะข้างในครับ",
+   "en": "A table inside, please.",
+   "bytes": 55296,
+   "voice": "niwat"
+  },
+  {
+   "id": "25-025",
+   "situation": "Barber",
+   "family": "A Wash",
+   "form": "polite",
+   "th": "สระผมไหมครับ",
+   "en": "Would you like a wash?",
+   "bytes": 48384,
+   "voice": "niwat"
+  },
+  {
+   "id": "25-026",
+   "situation": "Barber",
+   "family": "A Wash",
+   "form": "everyday",
+   "th": "สระมั้ยพี่",
+   "en": "A wash?",
+   "bytes": 44352,
+   "voice": "niwat"
+  },
+  {
+   "id": "25-027",
+   "situation": "Barber",
+   "family": "A Wash",
+   "form": "polite",
+   "th": "สระก่อนหรือหลังตัดครับ",
+   "en": "A wash before or after the cut?",
+   "bytes": 61056,
+   "voice": "niwat"
+  },
+  {
+   "id": "25-028",
+   "situation": "Barber",
+   "family": "A Wash",
+   "form": "polite",
+   "th": "น้ำร้อนไปไหมครับ",
+   "en": "Is the water too hot?",
+   "bytes": 53856,
+   "voice": "niwat"
+  },
+  {
+   "id": "25-029",
+   "situation": "Barber",
+   "family": "A Wash",
+   "form": "you",
+   "th": "สระด้วยครับ",
+   "en": "A wash as well, please.",
+   "bytes": 48528,
+   "voice": "niwat"
+  },
+  {
+   "id": "25-030",
+   "situation": "Barber",
+   "family": "A Wash",
+   "form": "you",
+   "th": "ไม่ต้องสระครับ",
+   "en": "No wash, thanks.",
+   "bytes": 50544,
+   "voice": "niwat"
+  },
+  {
+   "id": "20-031",
+   "situation": "Fresh Market",
+   "family": "Fish and Prawns",
+   "form": "polite",
+   "th": "ปลาสดมากครับ มาตอนเช้า",
+   "en": "The fish is very fresh. It came in this morning.",
+   "bytes": 84240,
+   "voice": "niwat"
+  },
+  {
+   "id": "20-032",
+   "situation": "Fresh Market",
+   "family": "Fish and Prawns",
+   "form": "everyday",
+   "th": "กุ้งสดนะพี่",
+   "en": "The prawns are fresh.",
+   "bytes": 50688,
+   "voice": "niwat"
+  },
+  {
+   "id": "20-033",
+   "situation": "Fresh Market",
+   "family": "Fish and Prawns",
+   "form": "polite",
+   "th": "ให้หั่นไหมครับ",
+   "en": "Shall I cut it up for you?",
+   "bytes": 50400,
+   "voice": "niwat"
+  },
+  {
+   "id": "20-034",
+   "situation": "Fresh Market",
+   "family": "Fish and Prawns",
+   "form": "polite",
+   "th": "ให้ปอกไหมครับ",
+   "en": "Shall I peel it for you?",
+   "bytes": 49536,
+   "voice": "niwat"
+  },
+  {
+   "id": "20-035",
+   "situation": "Fresh Market",
+   "family": "Fish and Prawns",
+   "form": "you",
+   "th": "ปลามาวันนี้ใช่ไหมครับ",
+   "en": "The fish came in today, is that right?",
+   "bytes": 63072,
+   "voice": "niwat"
+  },
+  {
+   "id": "20-036",
+   "situation": "Fresh Market",
+   "family": "Fish and Prawns",
+   "form": "you",
+   "th": "ช่วยหั่นให้หน่อยครับ",
+   "en": "Could you cut it up for me?",
+   "bytes": 52128,
+   "voice": "niwat"
+  },
+  {
+   "id": "21-031",
+   "situation": "Optician",
+   "family": "Frames",
+   "form": "polite",
+   "th": "เลือกกรอบได้เลยครับ",
+   "en": "Go ahead and choose a frame.",
+   "nw": [
+    [
+     "กรอบ",
+     "frame (he knows it as crispy)"
+    ]
+   ],
+   "bytes": 54576,
+   "voice": "niwat"
+  },
+  {
+   "id": "21-032",
+   "situation": "Optician",
+   "family": "Frames",
+   "form": "polite",
+   "th": "กรอบนี้เบามากครับ",
+   "en": "This frame is very light.",
+   "nw": [
+    [
+     "กรอบ",
+     "frame (he knows it as crispy)"
+    ]
+   ],
+   "bytes": 54864,
+   "voice": "niwat"
+  },
+  {
+   "id": "21-033",
+   "situation": "Optician",
+   "family": "Frames",
+   "form": "everyday",
+   "th": "กรอบนี้สวยนะพี่",
+   "en": "This frame looks good.",
+   "nw": [
+    [
+     "กรอบ",
+     "frame (he knows it as crispy)"
+    ]
+   ],
+   "bytes": 55008,
+   "voice": "niwat"
+  },
+  {
+   "id": "21-034",
+   "situation": "Optician",
+   "family": "Frames",
+   "form": "polite",
+   "th": "ใช้กรอบเก่าได้ครับ",
+   "en": "You can use your old frame.",
+   "nw": [
+    [
+     "กรอบ",
+     "frame (he knows it as crispy)"
+    ]
+   ],
+   "bytes": 55872,
+   "voice": "niwat"
+  },
+  {
+   "id": "21-035",
+   "situation": "Optician",
+   "family": "Frames",
+   "form": "you",
+   "th": "ผมใช้กรอบเก่าได้ไหมครับ",
+   "en": "Can I use my old frame?",
+   "nw": [
+    [
+     "กรอบ",
+     "frame (he knows it as crispy)"
+    ]
+   ],
+   "bytes": 61632,
+   "voice": "niwat"
+  },
+  {
+   "id": "21-036",
+   "situation": "Optician",
+   "family": "Frames",
+   "form": "you",
+   "th": "ขอลองกรอบนี้หน่อยครับ",
+   "en": "Let me try this frame.",
+   "nw": [
+    [
+     "กรอบ",
+     "frame (he knows it as crispy)"
+    ]
+   ],
+   "bytes": 56880,
+   "voice": "niwat"
+  },
+  {
+   "id": "22-031",
+   "situation": "Home and Hardware Store",
+   "family": "Installation",
+   "form": "polite",
+   "th": "ติดตั้งด้วยไหมครับ",
+   "en": "Do you want it installed as well?",
+   "nw": [
+    [
+     "ติดตั้ง",
+     "to install"
+    ]
+   ],
+   "bytes": 55440,
+   "voice": "niwat"
+  },
+  {
+   "id": "22-032",
+   "situation": "Home and Hardware Store",
+   "family": "Installation",
+   "form": "polite",
+   "th": "ค่าติดตั้งห้าร้อยบาทครับ",
+   "en": "Installation is five hundred baht.",
+   "nw": [
+    [
+     "ติดตั้ง",
+     "to install"
+    ]
+   ],
+   "bytes": 64944,
+   "voice": "niwat"
+  },
+  {
+   "id": "22-033",
+   "situation": "Home and Hardware Store",
+   "family": "Installation",
+   "form": "everyday",
+   "th": "ติดตั้งฟรีนะพี่",
+   "en": "Installation is free.",
+   "nw": [
+    [
+     "ติดตั้ง",
+     "to install"
+    ],
+    [
+     "ฟรี",
+     "free (no charge)"
+    ]
+   ],
+   "bytes": 55584,
+   "voice": "niwat"
+  },
+  {
+   "id": "22-034",
+   "situation": "Home and Hardware Store",
+   "family": "Installation",
+   "form": "polite",
+   "th": "ช่างจะไปติดตั้งวันเดียวกันครับ",
+   "en": "The technician will install it the same day.",
+   "nw": [
+    [
+     "ติดตั้ง",
+     "to install"
+    ]
+   ],
+   "bytes": 69552,
+   "voice": "niwat"
+  },
+  {
+   "id": "22-035",
+   "situation": "Home and Hardware Store",
+   "family": "Installation",
+   "form": "you",
+   "th": "รวมค่าติดตั้งไหมครับ",
+   "en": "Does that include installation?",
+   "nw": [
+    [
+     "ติดตั้ง",
+     "to install"
+    ]
+   ],
+   "bytes": 58752,
+   "voice": "niwat"
+  },
+  {
+   "id": "22-036",
+   "situation": "Home and Hardware Store",
+   "family": "Installation",
+   "form": "you",
+   "th": "ช่างมาติดตั้งกี่โมงครับ",
+   "en": "What time will the technician come to install it?",
+   "nw": [
+    [
+     "ติดตั้ง",
+     "to install"
+    ]
+   ],
+   "bytes": 66096,
+   "voice": "niwat"
+  },
+  {
+   "id": "24-031",
+   "situation": "Restaurant Booking",
+   "family": "Your Name and Number",
+   "form": "polite",
+   "th": "จองในชื่ออะไรครับ",
+   "en": "What name is the booking in?",
+   "bytes": 55152,
+   "voice": "niwat"
+  },
+  {
+   "id": "24-032",
+   "situation": "Restaurant Booking",
+   "family": "Your Name and Number",
+   "form": "everyday",
+   "th": "ชื่ออะไรนะพี่",
+   "en": "What was the name?",
+   "bytes": 50112,
+   "voice": "niwat"
+  },
+  {
+   "id": "24-033",
+   "situation": "Restaurant Booking",
+   "family": "Your Name and Number",
+   "form": "polite",
+   "th": "ขอเบอร์โทรด้วยครับ",
+   "en": "Your phone number as well, please.",
+   "bytes": 56736,
+   "voice": "niwat"
+  },
+  {
+   "id": "24-034",
+   "situation": "Restaurant Booking",
+   "family": "Your Name and Number",
+   "form": "polite",
+   "th": "ชื่อคุณแอนดี้ สี่ท่าน หนึ่งทุ่มนะครับ",
+   "en": "Khun Andy, four people, seven o'clock.",
+   "nw": [
+    [
+     "ท่าน",
+     "polite word for a person, as in \"how many people\""
+    ]
+   ],
+   "bytes": 100368,
+   "voice": "niwat"
+  },
+  {
+   "id": "24-035",
+   "situation": "Restaurant Booking",
+   "family": "Your Name and Number",
+   "form": "you",
+   "th": "จองในชื่อแอนดี้ครับ",
+   "en": "The booking is in the name of Andy.",
+   "bytes": 58464,
+   "voice": "niwat"
+  },
+  {
+   "id": "24-036",
+   "situation": "Restaurant Booking",
+   "family": "Your Name and Number",
+   "form": "you",
+   "th": "เบอร์นี้ได้เลยครับ",
+   "en": "This number is fine.",
+   "bytes": 51408,
+   "voice": "niwat"
+  },
+  {
+   "id": "25-031",
+   "situation": "Barber",
+   "family": "Checking the Cut",
+   "form": "polite",
+   "th": "ดูข้างหลังนะครับ",
+   "en": "Have a look at the back.",
+   "bytes": 52560,
+   "voice": "niwat"
+  },
+  {
+   "id": "25-032",
+   "situation": "Barber",
+   "family": "Checking the Cut",
+   "form": "everyday",
+   "th": "แบบนี้ได้มั้ยพี่",
+   "en": "Is this all right?",
+   "bytes": 52416,
+   "voice": "niwat"
+  },
+  {
+   "id": "25-033",
+   "situation": "Barber",
+   "family": "Checking the Cut",
+   "form": "polite",
+   "th": "สั้นพอไหมครับ",
+   "en": "Is it short enough?",
+   "bytes": 50400,
+   "voice": "niwat"
+  },
+  {
+   "id": "25-034",
+   "situation": "Barber",
+   "family": "Checking the Cut",
+   "form": "polite",
+   "th": "ตัดอีกไหมครับ",
+   "en": "Shall I take more off?",
+   "bytes": 49968,
+   "voice": "niwat"
+  },
+  {
+   "id": "25-035",
+   "situation": "Barber",
+   "family": "Checking the Cut",
+   "form": "you",
+   "th": "ดีแล้วครับ",
+   "en": "That's good.",
+   "bytes": 44640,
+   "voice": "niwat"
+  },
+  {
+   "id": "25-036",
+   "situation": "Barber",
+   "family": "Checking the Cut",
+   "form": "you",
+   "th": "ข้างหลังสั้นอีกหน่อยครับ",
+   "en": "A bit shorter at the back.",
+   "bytes": 58320,
+   "voice": "niwat"
+  },
+  {
+   "id": "20-037",
+   "situation": "Fresh Market",
+   "family": "Anything Else at the Market",
+   "form": "polite",
+   "th": "เอาอะไรอีกไหมครับ",
+   "en": "Anything else?",
+   "bytes": 50544,
+   "voice": "niwat"
+  },
+  {
+   "id": "20-038",
+   "situation": "Fresh Market",
+   "family": "Anything Else at the Market",
+   "form": "everyday",
+   "th": "เอาผักด้วยมั้ยพี่",
+   "en": "Vegetables as well?",
+   "bytes": 53424,
+   "voice": "niwat"
+  },
+  {
+   "id": "20-039",
+   "situation": "Fresh Market",
+   "family": "Anything Else at the Market",
+   "form": "polite",
+   "th": "รับพริกด้วยไหมครับ",
+   "en": "Would you like chillies as well?",
+   "bytes": 55872,
+   "voice": "niwat"
+  },
+  {
+   "id": "20-040",
+   "situation": "Fresh Market",
+   "family": "Anything Else at the Market",
+   "form": "polite",
+   "th": "แถมผักชีให้หนึ่งกำครับ",
+   "en": "I'll throw in a bunch of coriander.",
+   "nw": [
+    [
+     "ผักชี",
+     "coriander"
+    ],
+    [
+     "กำ",
+     "bunch (of herbs, vegetables)"
+    ]
+   ],
+   "bytes": 63648,
+   "voice": "niwat"
+  },
+  {
+   "id": "20-041",
+   "situation": "Fresh Market",
+   "family": "Anything Else at the Market",
+   "form": "you",
+   "th": "เอามะนาวด้วยครับ",
+   "en": "Limes as well, please.",
+   "bytes": 52992,
+   "voice": "niwat"
+  },
+  {
+   "id": "20-042",
+   "situation": "Fresh Market",
+   "family": "Anything Else at the Market",
+   "form": "you",
+   "th": "พอแล้วครับ ขอบคุณครับ",
+   "en": "That's enough, thank you.",
+   "bytes": 65376,
+   "voice": "niwat"
+  },
+  {
+   "id": "21-037",
+   "situation": "Optician",
+   "family": "The Price of Glasses",
+   "form": "polite",
+   "th": "กรอบสองพันห้าร้อยบาทครับ",
+   "en": "The frame is 2,500 baht.",
+   "nw": [
+    [
+     "กรอบ",
+     "frame (he knows it as crispy)"
+    ]
+   ],
+   "bytes": 67968,
+   "voice": "niwat"
+  },
+  {
+   "id": "21-038",
+   "situation": "Optician",
+   "family": "The Price of Glasses",
+   "form": "polite",
+   "th": "เลนส์คู่ละสามพันบาทครับ",
+   "en": "Lenses are 3,000 baht a pair.",
+   "nw": [
+    [
+     "เลนส์",
+     "lens"
+    ]
+   ],
+   "bytes": 66240,
+   "voice": "niwat"
+  },
+  {
+   "id": "21-039",
+   "situation": "Optician",
+   "family": "The Price of Glasses",
+   "form": "everyday",
+   "th": "ทั้งหมดห้าพันห้าพี่",
+   "en": "Five thousand five hundred altogether.",
+   "bytes": 64800,
+   "voice": "niwat"
+  },
+  {
+   "id": "21-040",
+   "situation": "Optician",
+   "family": "The Price of Glasses",
+   "form": "polite",
+   "th": "ลดให้สิบเปอร์เซ็นต์ครับ",
+   "en": "I'll give you ten per cent off.",
+   "bytes": 56448,
+   "voice": "niwat"
+  },
+  {
+   "id": "21-041",
+   "situation": "Optician",
+   "family": "The Price of Glasses",
+   "form": "you",
+   "th": "เลนส์อย่างเดียวเท่าไหร่ครับ",
+   "en": "How much for lenses only?",
+   "nw": [
+    [
+     "เลนส์",
+     "lens"
+    ]
+   ],
+   "bytes": 56880,
+   "voice": "niwat"
+  },
+  {
+   "id": "21-042",
+   "situation": "Optician",
+   "family": "The Price of Glasses",
+   "form": "you",
+   "th": "มีแบบที่ถูกกว่านี้ไหมครับ",
+   "en": "Do you have something cheaper than this?",
+   "bytes": 62496,
+   "voice": "niwat"
+  },
+  {
+   "id": "22-037",
+   "situation": "Home and Hardware Store",
+   "family": "The Appointment",
+   "form": "polite",
+   "th": "ช่างจะโทรไปก่อนนะครับ",
+   "en": "The technician will call first.",
+   "bytes": 59328,
+   "voice": "niwat"
+  },
+  {
+   "id": "22-038",
+   "situation": "Home and Hardware Store",
+   "family": "The Appointment",
+   "form": "everyday",
+   "th": "ช่างไปตอนบ่ายนะพี่",
+   "en": "The technician will come in the afternoon.",
+   "bytes": 62496,
+   "voice": "niwat"
+  },
+  {
+   "id": "22-039",
+   "situation": "Home and Hardware Store",
+   "family": "The Appointment",
+   "form": "polite",
+   "th": "สะดวกตอนเช้าหรือตอนบ่ายครับ",
+   "en": "Does morning or afternoon suit you?",
+   "bytes": 66960,
+   "voice": "niwat"
+  },
+  {
+   "id": "22-040",
+   "situation": "Home and Hardware Store",
+   "family": "The Appointment",
+   "form": "polite",
+   "th": "ขอที่อยู่กับเบอร์โทรด้วยครับ",
+   "en": "Your address and phone number, please.",
+   "nw": [
+    [
+     "ที่อยู่",
+     "address"
+    ]
+   ],
+   "bytes": 65808,
+   "voice": "niwat"
+  },
+  {
+   "id": "22-041",
+   "situation": "Home and Hardware Store",
+   "family": "The Appointment",
+   "form": "you",
+   "th": "ตอนเช้าสะดวกกว่าครับ",
+   "en": "Morning suits me better.",
+   "bytes": 55872,
+   "voice": "niwat"
+  },
+  {
+   "id": "22-042",
+   "situation": "Home and Hardware Store",
+   "family": "The Appointment",
+   "form": "you",
+   "th": "ผมอยู่บ้านทุกวันครับ",
+   "en": "I'm at home every day.",
+   "bytes": 55728,
+   "voice": "niwat"
+  },
+  {
+   "id": "24-037",
+   "situation": "Restaurant Booking",
+   "family": "Confirming",
+   "form": "polite",
+   "th": "ขอยืนยันอีกทีนะครับ",
+   "en": "Let me confirm that once more.",
+   "nw": [
+    [
+     "ยืนยัน",
+     "to confirm"
+    ]
+   ],
+   "bytes": 59904,
+   "voice": "niwat"
+  },
+  {
+   "id": "24-038",
+   "situation": "Restaurant Booking",
+   "family": "Confirming",
+   "form": "polite",
+   "th": "จะโทรไปยืนยันก่อนหนึ่งวันครับ",
+   "en": "We'll call to confirm the day before.",
+   "nw": [
+    [
+     "ยืนยัน",
+     "to confirm"
+    ]
+   ],
+   "bytes": 67824,
+   "voice": "niwat"
+  },
+  {
+   "id": "24-039",
+   "situation": "Restaurant Booking",
+   "family": "Confirming",
+   "form": "everyday",
+   "th": "พรุ่งนี้โทรยืนยันนะพี่",
+   "en": "We'll call tomorrow to confirm.",
+   "nw": [
+    [
+     "ยืนยัน",
+     "to confirm"
+    ]
+   ],
+   "bytes": 63216,
+   "voice": "niwat"
+  },
+  {
+   "id": "24-040",
+   "situation": "Restaurant Booking",
+   "family": "Confirming",
+   "form": "polite",
+   "th": "ยืนยันวันเสาร์ สองทุ่ม สี่ท่านครับ",
+   "en": "Confirming Saturday, eight o'clock, four people.",
+   "nw": [
+    [
+     "ยืนยัน",
+     "to confirm"
+    ],
+    [
+     "ท่าน",
+     "polite word for a person, as in \"how many people\""
+    ]
+   ],
+   "bytes": 102240,
+   "voice": "niwat"
+  },
+  {
+   "id": "24-041",
+   "situation": "Restaurant Booking",
+   "family": "Confirming",
+   "form": "you",
+   "th": "ยืนยันครับ",
+   "en": "I confirm.",
+   "nw": [
+    [
+     "ยืนยัน",
+     "to confirm"
+    ]
+   ],
+   "bytes": 45216,
+   "voice": "niwat"
+  },
+  {
+   "id": "24-042",
+   "situation": "Restaurant Booking",
+   "family": "Confirming",
+   "form": "you",
+   "th": "ผมโทรมายืนยันครับ",
+   "en": "I'm calling to confirm.",
+   "nw": [
+    [
+     "ยืนยัน",
+     "to confirm"
+    ]
+   ],
+   "bytes": 56592,
+   "voice": "niwat"
+  },
+  {
+   "id": "25-037",
+   "situation": "Barber",
+   "family": "A Shave",
+   "form": "polite",
+   "th": "โกนหนวดด้วยไหมครับ",
+   "en": "A shave as well?",
+   "bytes": 51264,
+   "voice": "niwat"
+  },
+  {
+   "id": "25-038",
+   "situation": "Barber",
+   "family": "A Shave",
+   "form": "everyday",
+   "th": "โกนมั้ยพี่",
+   "en": "A shave?",
+   "bytes": 44928,
+   "voice": "niwat"
+  },
+  {
+   "id": "25-039",
+   "situation": "Barber",
+   "family": "A Shave",
+   "form": "polite",
+   "th": "เล็มหนวดไหมครับ",
+   "en": "Trim your beard?",
+   "nw": [
+    [
+     "เล็ม",
+     "to trim"
+    ]
+   ],
+   "bytes": 48240,
+   "voice": "niwat"
+  },
+  {
+   "id": "25-040",
+   "situation": "Barber",
+   "family": "A Shave",
+   "form": "polite",
+   "th": "มองทางนี้หน่อยครับ",
+   "en": "Look this way, please.",
+   "bytes": 54432,
+   "voice": "niwat"
+  },
+  {
+   "id": "25-041",
+   "situation": "Barber",
+   "family": "A Shave",
+   "form": "you",
+   "th": "ไม่ต้องโกนครับ",
+   "en": "No shave, thanks.",
+   "bytes": 51984,
+   "voice": "niwat"
+  },
+  {
+   "id": "25-042",
+   "situation": "Barber",
+   "family": "A Shave",
+   "form": "you",
+   "th": "โกนด้วยครับ",
+   "en": "A shave as well, please.",
+   "bytes": 49248,
+   "voice": "niwat"
+  },
+  {
+   "id": "20-043",
+   "situation": "Fresh Market",
+   "family": "The Market Total",
+   "form": "polite",
+   "th": "ทั้งหมดร้อยหกสิบบาทครับ",
+   "en": "That's 160 baht altogether.",
+   "bytes": 66816,
+   "voice": "niwat"
+  },
+  {
+   "id": "20-044",
+   "situation": "Fresh Market",
+   "family": "The Market Total",
+   "form": "polite",
+   "th": "ทั้งหมดสองร้อยเจ็ดสิบห้าบาทครับ",
+   "en": "That's 275 baht altogether.",
+   "bytes": 74592,
+   "voice": "niwat"
+  },
+  {
+   "id": "20-045",
+   "situation": "Fresh Market",
+   "family": "The Market Total",
+   "form": "everyday",
+   "th": "ร้อยสี่สิบครับพี่",
+   "en": "A hundred and forty.",
+   "bytes": 56160,
+   "voice": "niwat"
+  },
+  {
+   "id": "20-046",
+   "situation": "Fresh Market",
+   "family": "The Market Total",
+   "form": "polite",
+   "th": "ลดให้ห้าบาทครับ",
+   "en": "I'll take five baht off.",
+   "bytes": 54720,
+   "voice": "niwat"
+  },
+  {
+   "id": "20-047",
+   "situation": "Fresh Market",
+   "family": "The Market Total",
+   "form": "you",
+   "th": "ทั้งหมดกี่บาทครับ",
+   "en": "How many baht altogether?",
+   "bytes": 54432,
+   "voice": "niwat"
+  },
+  {
+   "id": "20-048",
+   "situation": "Fresh Market",
+   "family": "The Market Total",
+   "form": "you",
+   "th": "แถมหน่อยได้ไหมครับ",
+   "en": "Could you throw a little extra in?",
+   "bytes": 55152,
+   "voice": "niwat"
+  },
+  {
+   "id": "21-043",
+   "situation": "Optician",
+   "family": "When They Are Ready",
+   "form": "polite",
+   "th": "แว่นตาเสร็จวันศุกร์ครับ",
+   "en": "The glasses will be ready on Friday.",
+   "bytes": 62208,
+   "voice": "niwat"
+  },
+  {
+   "id": "21-044",
+   "situation": "Optician",
+   "family": "When They Are Ready",
+   "form": "polite",
+   "th": "รอประมาณเจ็ดวันนะครับ",
+   "en": "It takes about seven days.",
+   "bytes": 60192,
+   "voice": "niwat"
+  },
+  {
+   "id": "21-045",
+   "situation": "Optician",
+   "family": "When They Are Ready",
+   "form": "everyday",
+   "th": "อาทิตย์หน้ามารับได้พี่",
+   "en": "You can collect them next week.",
+   "bytes": 62640,
+   "voice": "niwat"
+  },
+  {
+   "id": "21-046",
+   "situation": "Optician",
+   "family": "When They Are Ready",
+   "form": "polite",
+   "th": "เสร็จแล้วจะโทรบอกนะครับ",
+   "en": "We'll call you when they're ready.",
+   "bytes": 59904,
+   "voice": "niwat"
+  },
+  {
+   "id": "21-047",
+   "situation": "Optician",
+   "family": "When They Are Ready",
+   "form": "you",
+   "th": "แว่นตาเสร็จเมื่อไหร่ครับ",
+   "en": "When will the glasses be ready?",
+   "bytes": 58032,
+   "voice": "niwat"
+  },
+  {
+   "id": "21-048",
+   "situation": "Optician",
+   "family": "When They Are Ready",
+   "form": "you",
+   "th": "ผมมารับวันเสาร์ได้ไหมครับ",
+   "en": "Can I collect them on Saturday?",
+   "bytes": 62640,
+   "voice": "niwat"
+  },
+  {
+   "id": "22-043",
+   "situation": "Home and Hardware Store",
+   "family": "The Guarantee",
+   "form": "polite",
+   "th": "ประกันสองปีครับ",
+   "en": "It's guaranteed for two years.",
+   "bytes": 56304,
+   "voice": "niwat"
+  },
+  {
+   "id": "22-044",
+   "situation": "Home and Hardware Store",
+   "family": "The Guarantee",
+   "form": "everyday",
+   "th": "มีประกันปีหนึ่งพี่",
+   "en": "There's a year's guarantee.",
+   "bytes": 56592,
+   "voice": "niwat"
+  },
+  {
+   "id": "22-045",
+   "situation": "Home and Hardware Store",
+   "family": "The Guarantee",
+   "form": "polite",
+   "th": "เก็บใบเสร็จไว้กับใบประกันนะครับ",
+   "en": "Keep the receipt with the guarantee card.",
+   "bytes": 70704,
+   "voice": "niwat"
+  },
+  {
+   "id": "22-046",
+   "situation": "Home and Hardware Store",
+   "family": "The Guarantee",
+   "form": "polite",
+   "th": "จ่ายที่เคาน์เตอร์ข้างหน้าครับ",
+   "en": "Pay at the counter at the front.",
+   "bytes": 59616,
+   "voice": "niwat"
+  },
+  {
+   "id": "22-047",
+   "situation": "Home and Hardware Store",
+   "family": "The Guarantee",
+   "form": "you",
+   "th": "ประกันกี่ปีครับ",
+   "en": "How many years is the guarantee?",
+   "bytes": 55296,
+   "voice": "niwat"
+  },
+  {
+   "id": "22-048",
+   "situation": "Home and Hardware Store",
+   "family": "The Guarantee",
+   "form": "you",
+   "th": "ถ้าเสีย ผมต้องโทรหาใครครับ",
+   "en": "If it breaks, who do I call?",
+   "bytes": 75600,
+   "voice": "niwat"
+  },
+  {
+   "id": "24-043",
+   "situation": "Restaurant Booking",
+   "family": "Holding the Table",
+   "form": "polite",
+   "th": "เก็บโต๊ะไว้ให้สิบห้านาทีนะครับ",
+   "en": "We hold the table for fifteen minutes.",
+   "bytes": 68400,
+   "voice": "niwat"
+  },
+  {
+   "id": "24-044",
+   "situation": "Restaurant Booking",
+   "family": "Holding the Table",
+   "form": "everyday",
+   "th": "มาช้าได้สิบห้านาทีนะพี่",
+   "en": "You can be up to fifteen minutes late.",
+   "bytes": 67104,
+   "voice": "niwat"
+  },
+  {
+   "id": "24-045",
+   "situation": "Restaurant Booking",
+   "family": "Holding the Table",
+   "form": "polite",
+   "th": "ถ้ามาช้า ช่วยโทรบอกด้วยครับ",
+   "en": "If you're running late, please call and tell us.",
+   "bytes": 77904,
+   "voice": "niwat"
+  },
+  {
+   "id": "24-046",
+   "situation": "Restaurant Booking",
+   "family": "Holding the Table",
+   "form": "polite",
+   "th": "ร้านปิดสี่ทุ่มนะครับ",
+   "en": "We close at ten.",
+   "bytes": 54864,
+   "voice": "niwat"
+  },
+  {
+   "id": "24-047",
+   "situation": "Restaurant Booking",
+   "family": "Holding the Table",
+   "form": "you",
+   "th": "ผมจะไปช้าสิบนาทีครับ",
+   "en": "I'll be ten minutes late.",
+   "bytes": 59328,
+   "voice": "niwat"
+  },
+  {
+   "id": "24-048",
+   "situation": "Restaurant Booking",
+   "family": "Holding the Table",
+   "form": "you",
+   "th": "เก็บโต๊ะไว้ให้ได้ไหมครับ",
+   "en": "Could you hold the table for me?",
+   "bytes": 57744,
+   "voice": "niwat"
+  },
+  {
+   "id": "25-043",
+   "situation": "Barber",
+   "family": "Talk in the Chair",
+   "form": "polite",
+   "th": "วันนี้ไม่ทำงานเหรอครับ",
+   "en": "Not working today?",
+   "bytes": 57312,
+   "voice": "niwat"
+  },
+  {
+   "id": "25-044",
+   "situation": "Barber",
+   "family": "Talk in the Chair",
+   "form": "everyday",
+   "th": "ไม่ได้เจอกันนานเลยพี่",
+   "en": "Haven't seen you in a long time.",
+   "bytes": 62064,
+   "voice": "niwat"
+  },
+  {
+   "id": "25-045",
+   "situation": "Barber",
+   "family": "Talk in the Chair",
+   "form": "polite",
+   "th": "ผมยาวเร็วนะครับ",
+   "en": "Your hair grows fast.",
+   "bytes": 53424,
+   "voice": "niwat"
+  },
+  {
+   "id": "25-046",
+   "situation": "Barber",
+   "family": "Talk in the Chair",
+   "form": "polite",
+   "th": "ตัดครั้งสุดท้ายเมื่อไหร่ครับ",
+   "en": "When did you last have it cut?",
+   "bytes": 59760,
+   "voice": "niwat"
+  },
+  {
+   "id": "25-047",
+   "situation": "Barber",
+   "family": "Talk in the Chair",
+   "form": "you",
+   "th": "ตัดเมื่อเดือนที่แล้วครับ",
+   "en": "I had it cut last month.",
+   "bytes": 55872,
+   "voice": "niwat"
+  },
+  {
+   "id": "25-048",
+   "situation": "Barber",
+   "family": "Talk in the Chair",
+   "form": "you",
+   "th": "วันนี้ผมว่างครับ",
+   "en": "I'm free today.",
+   "bytes": 52272,
+   "voice": "niwat"
+  },
+  {
+   "id": "20-049",
+   "situation": "Fresh Market",
+   "family": "Sold Out at the Market",
+   "form": "polite",
+   "th": "วันนี้หมดแล้วครับ พรุ่งนี้มาใหม่นะครับ",
+   "en": "It's all gone today. Come again tomorrow.",
+   "bytes": 89856,
+   "voice": "niwat"
+  },
+  {
+   "id": "20-050",
+   "situation": "Fresh Market",
+   "family": "Sold Out at the Market",
+   "form": "everyday",
+   "th": "หมดแล้วพี่ พรุ่งนี้มาเร็วๆ นะ",
+   "en": "All gone. Come early tomorrow.",
+   "bytes": 82368,
+   "voice": "niwat"
+  },
+  {
+   "id": "20-051",
+   "situation": "Fresh Market",
+   "family": "Sold Out at the Market",
+   "form": "polite",
+   "th": "พรุ่งนี้มีกุ้งตัวใหญ่ครับ",
+   "en": "Tomorrow there'll be big prawns.",
+   "bytes": 62208,
+   "voice": "niwat"
+  },
+  {
+   "id": "20-052",
+   "situation": "Fresh Market",
+   "family": "Sold Out at the Market",
+   "form": "polite",
+   "th": "ร้านเปิดหกโมงเช้าครับ",
+   "en": "The stall opens at six in the morning.",
+   "bytes": 64656,
+   "voice": "niwat"
+  },
+  {
+   "id": "20-053",
+   "situation": "Fresh Market",
+   "family": "Sold Out at the Market",
+   "form": "you",
+   "th": "พรุ่งนี้มีปลาไหมครับ",
+   "en": "Will there be fish tomorrow?",
+   "bytes": 56160,
+   "voice": "niwat"
+  },
+  {
+   "id": "20-054",
+   "situation": "Fresh Market",
+   "family": "Sold Out at the Market",
+   "form": "you",
+   "th": "ร้านเปิดทุกวันไหมครับ",
+   "en": "Is the stall open every day?",
+   "bytes": 59184,
+   "voice": "niwat"
+  },
+  {
+   "id": "21-049",
+   "situation": "Optician",
+   "family": "Trying Them On",
+   "form": "polite",
+   "th": "ลองใส่ดูนะครับ",
+   "en": "Try them on.",
+   "bytes": 50400,
+   "voice": "niwat"
+  },
+  {
+   "id": "21-050",
+   "situation": "Optician",
+   "family": "Trying Them On",
+   "form": "everyday",
+   "th": "ใส่แล้วเป็นไงพี่",
+   "en": "How do they feel?",
+   "bytes": 53856,
+   "voice": "niwat"
+  },
+  {
+   "id": "21-051",
+   "situation": "Optician",
+   "family": "Trying Them On",
+   "form": "polite",
+   "th": "แว่นตาคับไปไหมครับ",
+   "en": "Are the glasses too tight?",
+   "bytes": 56304,
+   "voice": "niwat"
+  },
+  {
+   "id": "21-052",
+   "situation": "Optician",
+   "family": "Trying Them On",
+   "form": "polite",
+   "th": "เดินดูนะครับ ปวดหัวไหมครับ",
+   "en": "Walk around a little. Any headache?",
+   "bytes": 77472,
+   "voice": "niwat"
+  },
+  {
+   "id": "21-053",
+   "situation": "Optician",
+   "family": "Trying Them On",
+   "form": "you",
+   "th": "ชัดมากครับ",
+   "en": "Very clear.",
+   "bytes": 47088,
+   "voice": "niwat"
+  },
+  {
+   "id": "21-054",
+   "situation": "Optician",
+   "family": "Trying Them On",
+   "form": "you",
+   "th": "หลวมไปนิดหน่อยครับ",
+   "en": "They're a little loose.",
+   "bytes": 52128,
+   "voice": "niwat"
+  },
+  {
+   "id": "22-049",
+   "situation": "Home and Hardware Store",
+   "family": "The Price in the Store",
+   "form": "polite",
+   "th": "ตอนนี้ลดสามพันบาทครับ",
+   "en": "It's three thousand baht off at the moment.",
+   "bytes": 65808,
+   "voice": "niwat"
+  },
+  {
+   "id": "22-050",
+   "situation": "Home and Hardware Store",
+   "family": "The Price in the Store",
+   "form": "polite",
+   "th": "ราคานี้ถึงวันอาทิตย์ครับ",
+   "en": "This price runs until Sunday.",
+   "bytes": 62496,
+   "voice": "niwat"
+  },
+  {
+   "id": "22-051",
+   "situation": "Home and Hardware Store",
+   "family": "The Price in the Store",
+   "form": "everyday",
+   "th": "ซื้อวันนี้ถูกกว่านะพี่",
+   "en": "It's cheaper if you buy today.",
+   "bytes": 61776,
+   "voice": "niwat"
+  },
+  {
+   "id": "22-052",
+   "situation": "Home and Hardware Store",
+   "family": "The Price in the Store",
+   "form": "polite",
+   "th": "จ่ายบัตรเครดิตได้ครับ",
+   "en": "You can pay by credit card.",
+   "bytes": 56880,
+   "voice": "niwat"
+  },
+  {
+   "id": "22-053",
+   "situation": "Home and Hardware Store",
+   "family": "The Price in the Store",
+   "form": "you",
+   "th": "รุ่นนี้ราคาเท่าไหร่ครับ",
+   "en": "How much is this model?",
+   "nw": [
+    [
+     "รุ่น",
+     "model"
+    ]
+   ],
+   "bytes": 56592,
+   "voice": "niwat"
+  },
+  {
+   "id": "22-054",
+   "situation": "Home and Hardware Store",
+   "family": "The Price in the Store",
+   "form": "you",
+   "th": "ลดได้อีกหน่อยไหมครับ",
+   "en": "Could you take a little more off?",
+   "bytes": 57456,
+   "voice": "niwat"
+  },
+  {
+   "id": "24-049",
+   "situation": "Restaurant Booking",
+   "family": "Special Requests",
+   "form": "polite",
+   "th": "มีวันเกิดไหมครับ",
+   "en": "Is it anyone's birthday?",
+   "bytes": 54000,
+   "voice": "niwat"
+  },
+  {
+   "id": "24-050",
+   "situation": "Restaurant Booking",
+   "family": "Special Requests",
+   "form": "everyday",
+   "th": "วันเกิดใครพี่",
+   "en": "Whose birthday?",
+   "bytes": 51120,
+   "voice": "niwat"
+  },
+  {
+   "id": "24-051",
+   "situation": "Restaurant Booking",
+   "family": "Special Requests",
+   "form": "polite",
+   "th": "ต้องการอะไรพิเศษไหมครับ",
+   "en": "Do you need anything special?",
+   "bytes": 60768,
+   "voice": "niwat"
+  },
+  {
+   "id": "24-052",
+   "situation": "Restaurant Booking",
+   "family": "Special Requests",
+   "form": "polite",
+   "th": "มีคนแพ้อาหารอะไรไหมครับ",
+   "en": "Is anyone allergic to any food?",
+   "bytes": 64800,
+   "voice": "niwat"
+  },
+  {
+   "id": "24-053",
+   "situation": "Restaurant Booking",
+   "family": "Special Requests",
+   "form": "you",
+   "th": "เป็นวันเกิดเพื่อนครับ",
+   "en": "It's a friend's birthday.",
+   "bytes": 53856,
+   "voice": "niwat"
+  },
+  {
+   "id": "24-054",
+   "situation": "Restaurant Booking",
+   "family": "Special Requests",
+   "form": "you",
+   "th": "ไม่มีครับ ขอบคุณครับ",
+   "en": "No, thank you.",
+   "bytes": 62784,
+   "voice": "niwat"
+  },
+  {
+   "id": "25-049",
+   "situation": "Barber",
+   "family": "Waiting for a Chair",
+   "form": "polite",
+   "th": "รอสองคิวนะครับ",
+   "en": "There are two ahead of you.",
+   "bytes": 53712,
+   "voice": "niwat"
+  },
+  {
+   "id": "25-050",
+   "situation": "Barber",
+   "family": "Waiting for a Chair",
+   "form": "everyday",
+   "th": "นั่งรอก่อนนะพี่",
+   "en": "Have a seat and wait.",
+   "bytes": 53856,
+   "voice": "niwat"
+  },
+  {
+   "id": "25-051",
+   "situation": "Barber",
+   "family": "Waiting for a Chair",
+   "form": "polite",
+   "th": "รอประมาณยี่สิบนาทีครับ",
+   "en": "About a twenty-minute wait.",
+   "bytes": 61056,
+   "voice": "niwat"
+  },
+  {
+   "id": "25-052",
+   "situation": "Barber",
+   "family": "Waiting for a Chair",
+   "form": "polite",
+   "th": "เชิญนั่งเก้าอี้นี้ครับ",
+   "en": "Take this chair, please.",
+   "bytes": 57024,
+   "voice": "niwat"
+  },
+  {
+   "id": "25-053",
+   "situation": "Barber",
+   "family": "Waiting for a Chair",
+   "form": "you",
+   "th": "ต้องรอนานไหมครับ",
+   "en": "Is it a long wait?",
+   "bytes": 51408,
+   "voice": "niwat"
+  },
+  {
+   "id": "25-054",
+   "situation": "Barber",
+   "family": "Waiting for a Chair",
+   "form": "you",
+   "th": "ผมจองไว้บ่ายสามครับ",
+   "en": "I booked for three o'clock.",
+   "bytes": 58464,
+   "voice": "niwat"
+  },
+  {
+   "id": "20-055",
+   "situation": "Fresh Market",
+   "family": "Bags at the Market",
+   "form": "polite",
+   "th": "ใส่ถุงรวมกันได้ไหมครับ",
+   "en": "Can it all go in one bag together?",
+   "bytes": 62352,
+   "voice": "niwat"
+  },
+  {
+   "id": "20-056",
+   "situation": "Fresh Market",
+   "family": "Bags at the Market",
+   "form": "everyday",
+   "th": "ถุงเดียวนะพี่",
+   "en": "One bag, yes?",
+   "bytes": 52416,
+   "voice": "niwat"
+  },
+  {
+   "id": "20-057",
+   "situation": "Fresh Market",
+   "family": "Bags at the Market",
+   "form": "polite",
+   "th": "ผักชีใส่ถุงแยกนะครับ",
+   "en": "The coriander goes in a separate bag.",
+   "nw": [
+    [
+     "ผักชี",
+     "coriander"
+    ]
+   ],
+   "bytes": 63216,
+   "voice": "niwat"
+  },
+  {
+   "id": "20-058",
+   "situation": "Fresh Market",
+   "family": "Bags at the Market",
+   "form": "polite",
+   "th": "มีถุงมาเองไหมครับ",
+   "en": "Have you brought your own bag?",
+   "bytes": 55728,
+   "voice": "niwat"
+  },
+  {
+   "id": "20-059",
+   "situation": "Fresh Market",
+   "family": "Bags at the Market",
+   "form": "you",
+   "th": "ใส่ถุงเดียวได้ครับ",
+   "en": "One bag is fine.",
+   "bytes": 53280,
+   "voice": "niwat"
+  },
+  {
+   "id": "20-060",
+   "situation": "Fresh Market",
+   "family": "Bags at the Market",
+   "form": "you",
+   "th": "ผมไม่เอาผักชีครับ",
+   "en": "I don't want coriander.",
+   "nw": [
+    [
+     "ผักชี",
+     "coriander"
+    ]
+   ],
+   "bytes": 54432,
+   "voice": "niwat"
+  },
+  {
+   "id": "21-055",
+   "situation": "Optician",
+   "family": "Guarantee and Payment",
+   "form": "polite",
+   "th": "เลนส์มีประกันหนึ่งปีครับ",
+   "en": "The lenses are guaranteed for a year.",
+   "nw": [
+    [
+     "เลนส์",
+     "lens"
+    ]
+   ],
+   "bytes": 61920,
+   "voice": "niwat"
+  },
+  {
+   "id": "21-056",
+   "situation": "Optician",
+   "family": "Guarantee and Payment",
+   "form": "everyday",
+   "th": "มาล้างแว่นตาได้ทุกวันนะพี่",
+   "en": "Come in any day to have them cleaned.",
+   "bytes": 67392,
+   "voice": "niwat"
+  },
+  {
+   "id": "21-057",
+   "situation": "Optician",
+   "family": "Guarantee and Payment",
+   "form": "polite",
+   "th": "ถ้าใส่ไม่สบาย กลับมาได้เลยครับ",
+   "en": "If they're not comfortable, just come back.",
+   "bytes": 80208,
+   "voice": "niwat"
+  },
+  {
+   "id": "21-058",
+   "situation": "Optician",
+   "family": "Guarantee and Payment",
+   "form": "polite",
+   "th": "จ่ายครึ่งหนึ่งก่อนนะครับ",
+   "en": "Please pay half now.",
+   "bytes": 56304,
+   "voice": "niwat"
+  },
+  {
+   "id": "21-059",
+   "situation": "Optician",
+   "family": "Guarantee and Payment",
+   "form": "you",
+   "th": "มีประกันไหมครับ",
+   "en": "Is there a guarantee?",
+   "bytes": 50832,
+   "voice": "niwat"
+  },
+  {
+   "id": "21-060",
+   "situation": "Optician",
+   "family": "Guarantee and Payment",
+   "form": "you",
+   "th": "จ่ายทั้งหมดวันนี้เลยได้ไหมครับ",
+   "en": "Can I pay it all today?",
+   "bytes": 60768,
+   "voice": "niwat"
+  },
+  {
+   "id": "22-055",
+   "situation": "Home and Hardware Store",
+   "family": "Small Things",
+   "form": "polite",
+   "th": "เอากี่อันครับ",
+   "en": "How many would you like?",
+   "bytes": 49680,
+   "voice": "niwat"
+  },
+  {
+   "id": "22-056",
+   "situation": "Home and Hardware Store",
+   "family": "Small Things",
+   "form": "everyday",
+   "th": "อันเล็กหรืออันใหญ่พี่",
+   "en": "The small one or the big one?",
+   "bytes": 60336,
+   "voice": "niwat"
+  },
+  {
+   "id": "22-057",
+   "situation": "Home and Hardware Store",
+   "family": "Small Things",
+   "form": "polite",
+   "th": "แบบนี้ใช้ได้เหมือนกันครับ",
+   "en": "This kind works just as well.",
+   "bytes": 62352,
+   "voice": "niwat"
+  },
+  {
+   "id": "22-058",
+   "situation": "Home and Hardware Store",
+   "family": "Small Things",
+   "form": "polite",
+   "th": "เดี๋ยวเรียกช่างมาดูให้ครับ",
+   "en": "I'll call a technician to have a look for you.",
+   "bytes": 64224,
+   "voice": "niwat"
+  },
+  {
+   "id": "22-059",
+   "situation": "Home and Hardware Store",
+   "family": "Small Things",
+   "form": "you",
+   "th": "ขอสองอันครับ",
+   "en": "Two, please.",
+   "bytes": 49680,
+   "voice": "niwat"
+  },
+  {
+   "id": "22-060",
+   "situation": "Home and Hardware Store",
+   "family": "Small Things",
+   "form": "you",
+   "th": "อันนี้ใช้ยังไงครับ",
+   "en": "How do you use this one?",
+   "bytes": 53424,
+   "voice": "niwat"
+  },
+  {
+   "id": "24-055",
+   "situation": "Restaurant Booking",
+   "family": "Changing or Cancelling",
+   "form": "polite",
+   "th": "เลื่อนเป็นวันไหนครับ",
+   "en": "Which day would you like to move it to?",
+   "nw": [
+    [
+     "เลื่อน",
+     "to move to another time, to postpone"
+    ]
+   ],
+   "bytes": 55296,
+   "voice": "niwat"
+  },
+  {
+   "id": "24-056",
+   "situation": "Restaurant Booking",
+   "family": "Changing or Cancelling",
+   "form": "everyday",
+   "th": "ยกเลิกเหรอพี่",
+   "en": "You're cancelling?",
+   "bytes": 50112,
+   "voice": "niwat"
+  },
+  {
+   "id": "24-057",
+   "situation": "Restaurant Booking",
+   "family": "Changing or Cancelling",
+   "form": "polite",
+   "th": "ยกเลิกแล้วนะครับ",
+   "en": "That's cancelled.",
+   "bytes": 51120,
+   "voice": "niwat"
+  },
+  {
+   "id": "24-058",
+   "situation": "Restaurant Booking",
+   "family": "Changing or Cancelling",
+   "form": "polite",
+   "th": "เปลี่ยนเป็นหกท่านได้ครับ",
+   "en": "We can change it to six people.",
+   "nw": [
+    [
+     "ท่าน",
+     "polite word for a person, as in \"how many people\""
+    ]
+   ],
+   "bytes": 58608,
+   "voice": "niwat"
+  },
+  {
+   "id": "24-059",
+   "situation": "Restaurant Booking",
+   "family": "Changing or Cancelling",
+   "form": "you",
+   "th": "ขอเลื่อนเป็นวันอาทิตย์ครับ",
+   "en": "I'd like to move it to Sunday.",
+   "nw": [
+    [
+     "เลื่อน",
+     "to move to another time, to postpone"
+    ]
+   ],
+   "bytes": 58896,
+   "voice": "niwat"
+  },
+  {
+   "id": "24-060",
+   "situation": "Restaurant Booking",
+   "family": "Changing or Cancelling",
+   "form": "you",
+   "th": "ขอยกเลิกครับ ขอโทษครับ",
+   "en": "I'd like to cancel. Sorry.",
+   "bytes": 74736,
+   "voice": "niwat"
+  },
+  {
+   "id": "25-055",
+   "situation": "Barber",
+   "family": "Paying the Barber",
+   "form": "polite",
+   "th": "ตัดผมสองร้อยบาทครับ",
+   "en": "A haircut is two hundred baht.",
+   "bytes": 61920,
+   "voice": "niwat"
+  },
+  {
+   "id": "25-056",
+   "situation": "Barber",
+   "family": "Paying the Barber",
+   "form": "polite",
+   "th": "ตัดกับสระสามร้อยห้าสิบครับ",
+   "en": "Cut and wash is three hundred and fifty.",
+   "bytes": 65376,
+   "voice": "niwat"
+  },
+  {
+   "id": "25-057",
+   "situation": "Barber",
+   "family": "Paying the Barber",
+   "form": "everyday",
+   "th": "ร้อยห้าสิบครับพี่",
+   "en": "A hundred and fifty.",
+   "bytes": 55872,
+   "voice": "niwat"
+  },
+  {
+   "id": "25-058",
+   "situation": "Barber",
+   "family": "Paying the Barber",
+   "form": "polite",
+   "th": "ครั้งหน้าโทรมาจองได้นะครับ",
+   "en": "Next time you can call to book.",
+   "bytes": 63072,
+   "voice": "niwat"
+  },
+  {
+   "id": "25-059",
+   "situation": "Barber",
+   "family": "Paying the Barber",
+   "form": "you",
+   "th": "ตัดอย่างเดียวเท่าไหร่ครับ",
+   "en": "How much for just a cut?",
+   "bytes": 55296,
+   "voice": "niwat"
+  },
+  {
+   "id": "25-060",
+   "situation": "Barber",
+   "family": "Paying the Barber",
+   "form": "you",
+   "th": "ขอบคุณครับ เดือนหน้ามาใหม่",
+   "en": "Thank you. I'll be back next month.",
+   "bytes": 77040,
+   "voice": "niwat"
+  },
+  {
+   "id": "26-001",
+   "situation": "Massage",
+   "family": "Which Massage",
+   "form": "polite",
+   "th": "นวดอะไรดีครับ",
+   "en": "Which massage would you like?",
+   "bytes": 51696,
+   "voice": "niwat"
+  },
+  {
+   "id": "26-002",
+   "situation": "Massage",
+   "family": "Which Massage",
+   "form": "everyday",
+   "th": "นวดไรพี่",
+   "en": "What massage?",
+   "bytes": 47952,
+   "voice": "niwat"
+  },
+  {
+   "id": "26-003",
+   "situation": "Massage",
+   "family": "Which Massage",
+   "form": "polite",
+   "th": "นวดไทยหรือนวดน้ำมันครับ",
+   "en": "Thai massage or oil massage?",
+   "bytes": 64944,
+   "voice": "niwat"
+  },
+  {
+   "id": "26-004",
+   "situation": "Massage",
+   "family": "Which Massage",
+   "form": "polite",
+   "th": "นวดเท้าหรือนวดตัวครับ",
+   "en": "Foot massage or body massage?",
+   "bytes": 62496,
+   "voice": "niwat"
+  },
+  {
+   "id": "26-005",
+   "situation": "Massage",
+   "family": "Which Massage",
+   "form": "you",
+   "th": "นวดไทยครับ",
+   "en": "Thai massage, please.",
+   "bytes": 49536,
+   "voice": "niwat"
+  },
+  {
+   "id": "26-006",
+   "situation": "Massage",
+   "family": "Which Massage",
+   "form": "you",
+   "th": "นวดไหล่กับหลังครับ",
+   "en": "Shoulders and back, please.",
+   "bytes": 56160,
+   "voice": "niwat"
+  },
+  {
+   "id": "27-001",
+   "situation": "Laundry",
+   "family": "Dropping It Off",
+   "form": "polite",
+   "th": "ซักหรือซักแห้งครับ",
+   "en": "Wash or dry-clean?",
+   "bytes": 55152,
+   "voice": "niwat"
+  },
+  {
+   "id": "27-002",
+   "situation": "Laundry",
+   "family": "Dropping It Off",
+   "form": "everyday",
+   "th": "ซักอย่างเดียวหรือรีดด้วยพี่",
+   "en": "Wash only, or iron as well?",
+   "bytes": 66384,
+   "voice": "niwat"
+  },
+  {
+   "id": "27-003",
+   "situation": "Laundry",
+   "family": "Dropping It Off",
+   "form": "polite",
+   "th": "ซักรีดใช่ไหมครับ",
+   "en": "Wash and iron, is that right?",
+   "bytes": 57312,
+   "voice": "niwat"
+  },
+  {
+   "id": "27-004",
+   "situation": "Laundry",
+   "family": "Dropping It Off",
+   "form": "polite",
+   "th": "มีกี่ชิ้นครับ",
+   "en": "How many items are there?",
+   "bytes": 51120,
+   "voice": "niwat"
+  },
+  {
+   "id": "27-005",
+   "situation": "Laundry",
+   "family": "Dropping It Off",
+   "form": "you",
+   "th": "ซักกับรีดครับ",
+   "en": "Wash and iron, please.",
+   "bytes": 53136,
+   "voice": "niwat"
+  },
+  {
+   "id": "27-006",
+   "situation": "Laundry",
+   "family": "Dropping It Off",
+   "form": "you",
+   "th": "ซักแห้งครับ",
+   "en": "Dry-clean, please.",
+   "bytes": 50112,
+   "voice": "niwat"
+  },
+  {
+   "id": "28-001",
+   "situation": "Tailor",
+   "family": "What Needs Doing",
+   "form": "polite",
+   "th": "ตัดใหม่หรือแก้ครับ",
+   "en": "Something new made, or an alteration?",
+   "bytes": 60912,
+   "voice": "niwat"
+  },
+  {
+   "id": "28-002",
+   "situation": "Tailor",
+   "family": "What Needs Doing",
+   "form": "everyday",
+   "th": "แก้ตรงไหนพี่",
+   "en": "Where does it need altering?",
+   "bytes": 52128,
+   "voice": "niwat"
+  },
+  {
+   "id": "28-003",
+   "situation": "Tailor",
+   "family": "What Needs Doing",
+   "form": "polite",
+   "th": "แก้กางเกงใช่ไหมครับ",
+   "en": "Trousers to alter, is that right?",
+   "bytes": 61776,
+   "voice": "niwat"
+  },
+  {
+   "id": "28-004",
+   "situation": "Tailor",
+   "family": "What Needs Doing",
+   "form": "polite",
+   "th": "ตัดเสื้อใหม่ไหมครับ",
+   "en": "Would you like a new shirt made?",
+   "bytes": 55584,
+   "voice": "niwat"
+  },
+  {
+   "id": "28-005",
+   "situation": "Tailor",
+   "family": "What Needs Doing",
+   "form": "you",
+   "th": "ผมอยากแก้กางเกงครับ",
+   "en": "I'd like these trousers altered.",
+   "bytes": 58896,
+   "voice": "niwat"
+  },
+  {
+   "id": "28-006",
+   "situation": "Tailor",
+   "family": "What Needs Doing",
+   "form": "you",
+   "th": "ผมอยากตัดเสื้อใหม่ครับ",
+   "en": "I'd like a new shirt made.",
+   "bytes": 57168,
+   "voice": "niwat"
+  },
+  {
+   "id": "29-001",
+   "situation": "Bike Shop",
+   "family": "What Is Wrong with It",
+   "form": "polite",
+   "th": "จักรยานเป็นอะไรครับ",
+   "en": "What's wrong with the bike?",
+   "bytes": 54720,
+   "voice": "niwat"
+  },
+  {
+   "id": "29-002",
+   "situation": "Bike Shop",
+   "family": "What Is Wrong with It",
+   "form": "everyday",
+   "th": "รถเป็นไรพี่",
+   "en": "What's up with the bike?",
+   "bytes": 51264,
+   "voice": "niwat"
+  },
+  {
+   "id": "29-003",
+   "situation": "Bike Shop",
+   "family": "What Is Wrong with It",
+   "form": "polite",
+   "th": "เสียตรงไหนครับ",
+   "en": "Where is it faulty?",
+   "bytes": 50112,
+   "voice": "niwat"
+  },
+  {
+   "id": "29-004",
+   "situation": "Bike Shop",
+   "family": "What Is Wrong with It",
+   "form": "polite",
+   "th": "เป็นมานานหรือยังครับ",
+   "en": "Has it been like this for long?",
+   "bytes": 55728,
+   "voice": "niwat"
+  },
+  {
+   "id": "29-005",
+   "situation": "Bike Shop",
+   "family": "What Is Wrong with It",
+   "form": "you",
+   "th": "ยางรั่วครับ",
+   "en": "The tyre has a puncture.",
+   "nw": [
+    [
+     "ยาง",
+     "tyre (he knows it in eraser)"
+    ]
+   ],
+   "bytes": 49104,
+   "voice": "niwat"
+  },
+  {
+   "id": "29-006",
+   "situation": "Bike Shop",
+   "family": "What Is Wrong with It",
+   "form": "you",
+   "th": "เบรกไม่ค่อยดีครับ",
+   "en": "The brakes aren't very good.",
+   "nw": [
+    [
+     "เบรก",
+     "brake"
+    ]
+   ],
+   "bytes": 54720,
+   "voice": "niwat"
+  },
+  {
+   "id": "30-001",
+   "situation": "Motorbike Taxi",
+   "family": "Where You Are Going",
+   "form": "polite",
+   "th": "ไปที่ไหนครับ",
+   "en": "Where are you going?",
+   "bytes": 46368,
+   "voice": "niwat"
+  },
+  {
+   "id": "30-002",
+   "situation": "Motorbike Taxi",
+   "family": "Where You Are Going",
+   "form": "everyday",
+   "th": "ไปไหนดีพี่",
+   "en": "Where to?",
+   "bytes": 46224,
+   "voice": "niwat"
+  },
+  {
+   "id": "30-003",
+   "situation": "Motorbike Taxi",
+   "family": "Where You Are Going",
+   "form": "polite",
+   "th": "ไปปากซอยใช่ไหมครับ",
+   "en": "To the top of the soi, is that right?",
+   "bytes": 63072,
+   "voice": "niwat"
+  },
+  {
+   "id": "30-004",
+   "situation": "Motorbike Taxi",
+   "family": "Where You Are Going",
+   "form": "polite",
+   "th": "ไปรถไฟฟ้าใช่ไหมครับ",
+   "en": "To the Skytrain, is that right?",
+   "bytes": 61488,
+   "voice": "niwat"
+  },
+  {
+   "id": "30-005",
+   "situation": "Motorbike Taxi",
+   "family": "Where You Are Going",
+   "form": "you",
+   "th": "ไปปากซอยครับ",
+   "en": "To the top of the soi, please.",
+   "bytes": 54432,
+   "voice": "niwat"
+  },
+  {
+   "id": "30-006",
+   "situation": "Motorbike Taxi",
+   "family": "Where You Are Going",
+   "form": "you",
+   "th": "ไปรถไฟฟ้าครับ",
+   "en": "To the Skytrain, please.",
+   "bytes": 54144,
+   "voice": "niwat"
+  },
+  {
+   "id": "26-007",
+   "situation": "Massage",
+   "family": "How Long",
+   "form": "polite",
+   "th": "นวดกี่ชั่วโมงครับ",
+   "en": "How many hours?",
+   "bytes": 51408,
+   "voice": "niwat"
+  },
+  {
+   "id": "26-008",
+   "situation": "Massage",
+   "family": "How Long",
+   "form": "everyday",
+   "th": "ชั่วโมงเดียวหรือสองชั่วโมงพี่",
+   "en": "One hour or two?",
+   "bytes": 62208,
+   "voice": "niwat"
+  },
+  {
+   "id": "26-009",
+   "situation": "Massage",
+   "family": "How Long",
+   "form": "polite",
+   "th": "หนึ่งชั่วโมงสามร้อยบาทครับ",
+   "en": "One hour is three hundred baht.",
+   "bytes": 64224,
+   "voice": "niwat"
+  },
+  {
+   "id": "26-010",
+   "situation": "Massage",
+   "family": "How Long",
+   "form": "polite",
+   "th": "สองชั่วโมงห้าร้อยห้าสิบบาทครับ",
+   "en": "Two hours is five hundred and fifty baht.",
+   "bytes": 72720,
+   "voice": "niwat"
+  },
+  {
+   "id": "26-011",
+   "situation": "Massage",
+   "family": "How Long",
+   "form": "you",
+   "th": "หนึ่งชั่วโมงครับ",
+   "en": "One hour, please.",
+   "bytes": 51984,
+   "voice": "niwat"
+  },
+  {
+   "id": "26-012",
+   "situation": "Massage",
+   "family": "How Long",
+   "form": "you",
+   "th": "ชั่วโมงครึ่งได้ไหมครับ",
+   "en": "Can I have an hour and a half?",
+   "bytes": 56880,
+   "voice": "niwat"
+  },
+  {
+   "id": "27-007",
+   "situation": "Laundry",
+   "family": "Counting the Items",
+   "form": "polite",
+   "th": "เสื้อห้าตัว กางเกงสองตัวนะครับ",
+   "en": "Five shirts and two pairs of trousers.",
+   "bytes": 81648,
+   "voice": "niwat"
+  },
+  {
+   "id": "27-008",
+   "situation": "Laundry",
+   "family": "Counting the Items",
+   "form": "polite",
+   "th": "ทั้งหมดเจ็ดชิ้นครับ",
+   "en": "Seven items altogether.",
+   "bytes": 55440,
+   "voice": "niwat"
+  },
+  {
+   "id": "27-009",
+   "situation": "Laundry",
+   "family": "Counting the Items",
+   "form": "everyday",
+   "th": "นับแล้วแปดชิ้นพี่",
+   "en": "I count eight items.",
+   "bytes": 57456,
+   "voice": "niwat"
+  },
+  {
+   "id": "27-010",
+   "situation": "Laundry",
+   "family": "Counting the Items",
+   "form": "polite",
+   "th": "ขอนับก่อนนะครับ",
+   "en": "Let me count them first.",
+   "bytes": 53136,
+   "voice": "niwat"
+  },
+  {
+   "id": "27-011",
+   "situation": "Laundry",
+   "family": "Counting the Items",
+   "form": "you",
+   "th": "มีเสื้อสามตัวครับ",
+   "en": "There are three shirts.",
+   "bytes": 53280,
+   "voice": "niwat"
+  },
+  {
+   "id": "27-012",
+   "situation": "Laundry",
+   "family": "Counting the Items",
+   "form": "you",
+   "th": "ทั้งหมดกี่ชิ้นครับ",
+   "en": "How many items altogether?",
+   "bytes": 55584,
+   "voice": "niwat"
+  },
+  {
+   "id": "28-007",
+   "situation": "Tailor",
+   "family": "How Much Shorter",
+   "form": "polite",
+   "th": "แก้ให้สั้นลงเท่าไหร่ครับ",
+   "en": "How much shorter shall I make them?",
+   "bytes": 60192,
+   "voice": "niwat"
+  },
+  {
+   "id": "28-008",
+   "situation": "Tailor",
+   "family": "How Much Shorter",
+   "form": "everyday",
+   "th": "สั้นลงกี่นิ้วพี่",
+   "en": "How many inches shorter?",
+   "nw": [
+    [
+     "นิ้ว",
+     "inch (he knows it as finger)"
+    ]
+   ],
+   "bytes": 55728,
+   "voice": "niwat"
+  },
+  {
+   "id": "28-009",
+   "situation": "Tailor",
+   "family": "How Much Shorter",
+   "form": "polite",
+   "th": "สั้นลงสองนิ้วใช่ไหมครับ",
+   "en": "Two inches shorter, is that right?",
+   "nw": [
+    [
+     "นิ้ว",
+     "inch (he knows it as finger)"
+    ]
+   ],
+   "bytes": 66096,
+   "voice": "niwat"
+  },
+  {
+   "id": "28-010",
+   "situation": "Tailor",
+   "family": "How Much Shorter",
+   "form": "polite",
+   "th": "ขายาวไปนิดหน่อยนะครับ",
+   "en": "The legs are a little too long.",
+   "bytes": 60912,
+   "voice": "niwat"
+  },
+  {
+   "id": "28-011",
+   "situation": "Tailor",
+   "family": "How Much Shorter",
+   "form": "you",
+   "th": "สั้นลงหนึ่งนิ้วครับ",
+   "en": "One inch shorter, please.",
+   "nw": [
+    [
+     "นิ้ว",
+     "inch (he knows it as finger)"
+    ]
+   ],
+   "bytes": 56880,
+   "voice": "niwat"
+  },
+  {
+   "id": "28-012",
+   "situation": "Tailor",
+   "family": "How Much Shorter",
+   "form": "you",
+   "th": "ขายาวไปครับ",
+   "en": "The legs are too long.",
+   "bytes": 50400,
+   "voice": "niwat"
+  },
+  {
+   "id": "29-007",
+   "situation": "Bike Shop",
+   "family": "Tyres",
+   "form": "polite",
+   "th": "ยางหน้าหรือยางหลังครับ",
+   "en": "Front tyre or back tyre?",
+   "nw": [
+    [
+     "ยาง",
+     "tyre (he knows it in eraser)"
+    ]
+   ],
+   "bytes": 58608,
+   "voice": "niwat"
+  },
+  {
+   "id": "29-008",
+   "situation": "Bike Shop",
+   "family": "Tyres",
+   "form": "everyday",
+   "th": "ยางรั่วเหรอพี่",
+   "en": "A puncture?",
+   "nw": [
+    [
+     "ยาง",
+     "tyre (he knows it in eraser)"
+    ]
+   ],
+   "bytes": 48096,
+   "voice": "niwat"
+  },
+  {
+   "id": "29-009",
+   "situation": "Bike Shop",
+   "family": "Tyres",
+   "form": "polite",
+   "th": "ต้องเปลี่ยนยางใหม่ครับ",
+   "en": "The tyre needs replacing.",
+   "nw": [
+    [
+     "ยาง",
+     "tyre (he knows it in eraser)"
+    ]
+   ],
+   "bytes": 54576,
+   "voice": "niwat"
+  },
+  {
+   "id": "29-010",
+   "situation": "Bike Shop",
+   "family": "Tyres",
+   "form": "polite",
+   "th": "ปะยางได้ครับ ไม่ต้องเปลี่ยน",
+   "en": "I can patch the tyre. No need to replace it.",
+   "nw": [
+    [
+     "ปะ",
+     "to patch"
+    ],
+    [
+     "ยาง",
+     "tyre (he knows it in eraser)"
+    ]
+   ],
+   "bytes": 76464,
+   "voice": "niwat"
+  },
+  {
+   "id": "29-011",
+   "situation": "Bike Shop",
+   "family": "Tyres",
+   "form": "you",
+   "th": "ยางหลังครับ",
+   "en": "The back tyre.",
+   "nw": [
+    [
+     "ยาง",
+     "tyre (he knows it in eraser)"
+    ]
+   ],
+   "bytes": 46656,
+   "voice": "niwat"
+  },
+  {
+   "id": "29-012",
+   "situation": "Bike Shop",
+   "family": "Tyres",
+   "form": "you",
+   "th": "ปะได้ไหมครับ",
+   "en": "Can you patch it?",
+   "nw": [
+    [
+     "ปะ",
+     "to patch"
+    ]
+   ],
+   "bytes": 45792,
+   "voice": "niwat"
+  },
+  {
+   "id": "30-007",
+   "situation": "Motorbike Taxi",
+   "family": "The Fare by Motorbike",
+   "form": "polite",
+   "th": "ยี่สิบบาทครับ",
+   "en": "Twenty baht.",
+   "bytes": 48240,
+   "voice": "niwat"
+  },
+  {
+   "id": "30-008",
+   "situation": "Motorbike Taxi",
+   "family": "The Fare by Motorbike",
+   "form": "polite",
+   "th": "ไปปากซอยสิบห้าบาทครับ",
+   "en": "Fifteen baht to the top of the soi.",
+   "bytes": 65232,
+   "voice": "niwat"
+  },
+  {
+   "id": "30-009",
+   "situation": "Motorbike Taxi",
+   "family": "The Fare by Motorbike",
+   "form": "everyday",
+   "th": "สามสิบพี่",
+   "en": "Thirty.",
+   "bytes": 46512,
+   "voice": "niwat"
+  },
+  {
+   "id": "30-010",
+   "situation": "Motorbike Taxi",
+   "family": "The Fare by Motorbike",
+   "form": "polite",
+   "th": "ไกลหน่อย สี่สิบบาทครับ",
+   "en": "It's a bit far: forty baht.",
+   "bytes": 69120,
+   "voice": "niwat"
+  },
+  {
+   "id": "30-011",
+   "situation": "Motorbike Taxi",
+   "family": "The Fare by Motorbike",
+   "form": "you",
+   "th": "ไปปากซอยเท่าไหร่ครับ",
+   "en": "How much to the top of the soi?",
+   "bytes": 58896,
+   "voice": "niwat"
+  },
+  {
+   "id": "30-012",
+   "situation": "Motorbike Taxi",
+   "family": "The Fare by Motorbike",
+   "form": "you",
+   "th": "ยี่สิบบาทได้ไหมครับ",
+   "en": "Would you take twenty baht?",
+   "bytes": 56160,
+   "voice": "niwat"
+  },
+  {
+   "id": "26-013",
+   "situation": "Massage",
+   "family": "Getting Ready",
+   "form": "polite",
+   "th": "เปลี่ยนเสื้อผ้าก่อนนะครับ",
+   "en": "Please get changed first.",
+   "bytes": 58176,
+   "voice": "niwat"
+  },
+  {
+   "id": "26-014",
+   "situation": "Massage",
+   "family": "Getting Ready",
+   "form": "everyday",
+   "th": "เปลี่ยนชุดก่อนพี่",
+   "en": "Get changed first.",
+   "bytes": 52272,
+   "voice": "niwat"
+  },
+  {
+   "id": "26-015",
+   "situation": "Massage",
+   "family": "Getting Ready",
+   "form": "polite",
+   "th": "ล้างเท้าก่อนนะครับ",
+   "en": "We'll wash your feet first.",
+   "bytes": 56592,
+   "voice": "niwat"
+  },
+  {
+   "id": "26-016",
+   "situation": "Massage",
+   "family": "Getting Ready",
+   "form": "polite",
+   "th": "เชิญห้องนี้ครับ",
+   "en": "This room, please.",
+   "bytes": 51408,
+   "voice": "niwat"
+  },
+  {
+   "id": "26-017",
+   "situation": "Massage",
+   "family": "Getting Ready",
+   "form": "you",
+   "th": "เปลี่ยนเสื้อผ้าที่ไหนครับ",
+   "en": "Where do I get changed?",
+   "bytes": 55296,
+   "voice": "niwat"
+  },
+  {
+   "id": "26-018",
+   "situation": "Massage",
+   "family": "Getting Ready",
+   "form": "you",
+   "th": "เก็บของไว้ที่ไหนครับ",
+   "en": "Where do I leave my things?",
+   "bytes": 56016,
+   "voice": "niwat"
+  },
+  {
+   "id": "27-013",
+   "situation": "Laundry",
+   "family": "By the Kilo or the Piece",
+   "form": "polite",
+   "th": "ซักกิโลละห้าสิบบาทครับ",
+   "en": "Washing is fifty baht a kilo.",
+   "nw": [
+    [
+     "กิโล",
+     "kilo"
+    ]
+   ],
+   "bytes": 63936,
+   "voice": "niwat"
+  },
+  {
+   "id": "27-014",
+   "situation": "Laundry",
+   "family": "By the Kilo or the Piece",
+   "form": "polite",
+   "th": "รีดชิ้นละสิบห้าบาทครับ",
+   "en": "Ironing is fifteen baht an item.",
+   "bytes": 65520,
+   "voice": "niwat"
+  },
+  {
+   "id": "27-015",
+   "situation": "Laundry",
+   "family": "By the Kilo or the Piece",
+   "form": "everyday",
+   "th": "สามกิโลร้อยห้าสิบพี่",
+   "en": "Three kilos, a hundred and fifty.",
+   "nw": [
+    [
+     "กิโล",
+     "kilo"
+    ]
+   ],
+   "bytes": 66240,
+   "voice": "niwat"
+  },
+  {
+   "id": "27-016",
+   "situation": "Laundry",
+   "family": "By the Kilo or the Piece",
+   "form": "polite",
+   "th": "ซักแห้งตัวละร้อยยี่สิบบาทครับ",
+   "en": "Dry-cleaning is a hundred and twenty baht an item.",
+   "bytes": 73008,
+   "voice": "niwat"
+  },
+  {
+   "id": "27-017",
+   "situation": "Laundry",
+   "family": "By the Kilo or the Piece",
+   "form": "you",
+   "th": "กิโลละกี่บาทครับ",
+   "en": "How many baht a kilo?",
+   "nw": [
+    [
+     "กิโล",
+     "kilo"
+    ]
+   ],
+   "bytes": 54000,
+   "voice": "niwat"
+  },
+  {
+   "id": "27-018",
+   "situation": "Laundry",
+   "family": "By the Kilo or the Piece",
+   "form": "you",
+   "th": "ซักแห้งตัวละเท่าไหร่ครับ",
+   "en": "How much is dry-cleaning per item?",
+   "bytes": 61776,
+   "voice": "niwat"
+  },
+  {
+   "id": "28-013",
+   "situation": "Tailor",
+   "family": "The Waist",
+   "form": "polite",
+   "th": "เอวหลวมไปใช่ไหมครับ",
+   "en": "The waist is too loose, is that right?",
+   "nw": [
+    [
+     "เอว",
+     "waist"
+    ]
+   ],
+   "bytes": 61632,
+   "voice": "niwat"
+  },
+  {
+   "id": "28-014",
+   "situation": "Tailor",
+   "family": "The Waist",
+   "form": "everyday",
+   "th": "เอวคับเหรอพี่",
+   "en": "Waist too tight?",
+   "nw": [
+    [
+     "เอว",
+     "waist"
+    ]
+   ],
+   "bytes": 50400,
+   "voice": "niwat"
+  },
+  {
+   "id": "28-015",
+   "situation": "Tailor",
+   "family": "The Waist",
+   "form": "polite",
+   "th": "แก้เอวเข้าหนึ่งนิ้วนะครับ",
+   "en": "I'll take the waist in an inch.",
+   "nw": [
+    [
+     "เอว",
+     "waist"
+    ],
+    [
+     "นิ้ว",
+     "inch (he knows it as finger)"
+    ]
+   ],
+   "bytes": 58752,
+   "voice": "niwat"
+  },
+  {
+   "id": "28-016",
+   "situation": "Tailor",
+   "family": "The Waist",
+   "form": "polite",
+   "th": "เอวแก้ออกได้อีกนิ้วเดียวครับ",
+   "en": "The waist can be let out by only one more inch.",
+   "nw": [
+    [
+     "เอว",
+     "waist"
+    ],
+    [
+     "นิ้ว",
+     "inch (he knows it as finger)"
+    ]
+   ],
+   "bytes": 69408,
+   "voice": "niwat"
+  },
+  {
+   "id": "28-017",
+   "situation": "Tailor",
+   "family": "The Waist",
+   "form": "you",
+   "th": "เอวหลวมไปครับ",
+   "en": "The waist is too loose.",
+   "nw": [
+    [
+     "เอว",
+     "waist"
+    ]
+   ],
+   "bytes": 50256,
+   "voice": "niwat"
+  },
+  {
+   "id": "28-018",
+   "situation": "Tailor",
+   "family": "The Waist",
+   "form": "you",
+   "th": "แก้เอวออกได้ไหมครับ",
+   "en": "Can you let the waist out?",
+   "nw": [
+    [
+     "เอว",
+     "waist"
+    ]
+   ],
+   "bytes": 55728,
+   "voice": "niwat"
+  },
+  {
+   "id": "29-013",
+   "situation": "Bike Shop",
+   "family": "Brakes",
+   "form": "polite",
+   "th": "เบรกหน้าหรือเบรกหลังครับ",
+   "en": "Front brake or back brake?",
+   "nw": [
+    [
+     "เบรก",
+     "brake"
+    ]
+   ],
+   "bytes": 59616,
+   "voice": "niwat"
+  },
+  {
+   "id": "29-014",
+   "situation": "Bike Shop",
+   "family": "Brakes",
+   "form": "polite",
+   "th": "เบรกต้องเปลี่ยนครับ",
+   "en": "The brakes need replacing.",
+   "nw": [
+    [
+     "เบรก",
+     "brake"
+    ]
+   ],
+   "bytes": 53424,
+   "voice": "niwat"
+  },
+  {
+   "id": "29-015",
+   "situation": "Bike Shop",
+   "family": "Brakes",
+   "form": "everyday",
+   "th": "เบรกหมดแล้วพี่",
+   "en": "The brakes are worn out.",
+   "nw": [
+    [
+     "เบรก",
+     "brake"
+    ]
+   ],
+   "bytes": 54432,
+   "voice": "niwat"
+  },
+  {
+   "id": "29-016",
+   "situation": "Bike Shop",
+   "family": "Brakes",
+   "form": "polite",
+   "th": "ตั้งเบรกให้ใหม่ได้ครับ",
+   "en": "I can adjust the brakes for you.",
+   "nw": [
+    [
+     "เบรก",
+     "brake"
+    ]
+   ],
+   "bytes": 57888,
+   "voice": "niwat"
+  },
+  {
+   "id": "29-017",
+   "situation": "Bike Shop",
+   "family": "Brakes",
+   "form": "you",
+   "th": "เบรกหลังครับ",
+   "en": "The back brake.",
+   "nw": [
+    [
+     "เบรก",
+     "brake"
+    ]
+   ],
+   "bytes": 47088,
+   "voice": "niwat"
+  },
+  {
+   "id": "29-018",
+   "situation": "Bike Shop",
+   "family": "Brakes",
+   "form": "you",
+   "th": "ช่วยดูเบรกให้หน่อยครับ",
+   "en": "Could you look at the brakes for me?",
+   "nw": [
+    [
+     "เบรก",
+     "brake"
+    ]
+   ],
+   "bytes": 57456,
+   "voice": "niwat"
+  },
+  {
+   "id": "30-013",
+   "situation": "Motorbike Taxi",
+   "family": "The Helmet",
+   "form": "polite",
+   "th": "ใส่หมวกกันน็อกด้วยนะครับ",
+   "en": "Put the helmet on, please.",
+   "nw": [
+    [
+     "หมวกกันน็อก",
+     "crash helmet"
+    ]
+   ],
+   "bytes": 61920,
+   "voice": "niwat"
+  },
+  {
+   "id": "30-014",
+   "situation": "Motorbike Taxi",
+   "family": "The Helmet",
+   "form": "everyday",
+   "th": "เอาหมวกกันน็อกมั้ยพี่",
+   "en": "Want a helmet?",
+   "nw": [
+    [
+     "หมวกกันน็อก",
+     "crash helmet"
+    ]
+   ],
+   "bytes": 54144,
+   "voice": "niwat"
+  },
+  {
+   "id": "30-015",
+   "situation": "Motorbike Taxi",
+   "family": "The Helmet",
+   "form": "polite",
+   "th": "หมวกกันน็อกอยู่ข้างหลังครับ",
+   "en": "The helmet is at the back.",
+   "nw": [
+    [
+     "หมวกกันน็อก",
+     "crash helmet"
+    ]
+   ],
+   "bytes": 60192,
+   "voice": "niwat"
+  },
+  {
+   "id": "30-016",
+   "situation": "Motorbike Taxi",
+   "family": "The Helmet",
+   "form": "polite",
+   "th": "ไม่ใส่หมวกกันน็อกไม่ได้นะครับ",
+   "en": "You have to wear a helmet.",
+   "nw": [
+    [
+     "หมวกกันน็อก",
+     "crash helmet"
+    ]
+   ],
+   "bytes": 61200,
+   "voice": "niwat"
+  },
+  {
+   "id": "30-017",
+   "situation": "Motorbike Taxi",
+   "family": "The Helmet",
+   "form": "you",
+   "th": "ขอหมวกกันน็อกด้วยครับ",
+   "en": "A helmet, please.",
+   "nw": [
+    [
+     "หมวกกันน็อก",
+     "crash helmet"
+    ]
+   ],
+   "bytes": 56016,
+   "voice": "niwat"
+  },
+  {
+   "id": "30-018",
+   "situation": "Motorbike Taxi",
+   "family": "The Helmet",
+   "form": "you",
+   "th": "หมวกกันน็อกเล็กไปครับ",
+   "en": "The helmet is too small.",
+   "nw": [
+    [
+     "หมวกกันน็อก",
+     "crash helmet"
+    ]
+   ],
+   "bytes": 56880,
+   "voice": "niwat"
+  },
+  {
+   "id": "26-019",
+   "situation": "Massage",
+   "family": "Face Down, Face Up",
+   "form": "polite",
+   "th": "นอนคว่ำนะครับ",
+   "en": "Lie face down, please.",
+   "nw": [
+    [
+     "คว่ำ",
+     "face down"
+    ]
+   ],
+   "bytes": 53280,
+   "voice": "niwat"
+  },
+  {
+   "id": "26-020",
+   "situation": "Massage",
+   "family": "Face Down, Face Up",
+   "form": "polite",
+   "th": "นอนหงายนะครับ",
+   "en": "Lie on your back, please.",
+   "nw": [
+    [
+     "หงาย",
+     "face up, on your back"
+    ]
+   ],
+   "bytes": 52128,
+   "voice": "niwat"
+  },
+  {
+   "id": "26-021",
+   "situation": "Massage",
+   "family": "Face Down, Face Up",
+   "form": "everyday",
+   "th": "นอนคว่ำก่อนพี่",
+   "en": "Face down first.",
+   "nw": [
+    [
+     "คว่ำ",
+     "face down"
+    ]
+   ],
+   "bytes": 54000,
+   "voice": "niwat"
+  },
+  {
+   "id": "26-022",
+   "situation": "Massage",
+   "family": "Face Down, Face Up",
+   "form": "polite",
+   "th": "นอนหงายแล้วครับ สบายไหมครับ",
+   "en": "On your back now. Comfortable?",
+   "nw": [
+    [
+     "หงาย",
+     "face up, on your back"
+    ]
+   ],
+   "bytes": 77904,
+   "voice": "niwat"
+  },
+  {
+   "id": "26-023",
+   "situation": "Massage",
+   "family": "Face Down, Face Up",
+   "form": "you",
+   "th": "นอนคว่ำใช่ไหมครับ",
+   "en": "Face down, is that right?",
+   "nw": [
+    [
+     "คว่ำ",
+     "face down"
+    ]
+   ],
+   "bytes": 57024,
+   "voice": "niwat"
+  },
+  {
+   "id": "26-024",
+   "situation": "Massage",
+   "family": "Face Down, Face Up",
+   "form": "you",
+   "th": "นอนหงายหรือนอนคว่ำครับ",
+   "en": "On my back or face down?",
+   "nw": [
+    [
+     "หงาย",
+     "face up, on your back"
+    ],
+    [
+     "คว่ำ",
+     "face down"
+    ]
+   ],
+   "bytes": 60912,
+   "voice": "niwat"
+  },
+  {
+   "id": "27-019",
+   "situation": "Laundry",
+   "family": "When It Is Ready",
+   "form": "polite",
+   "th": "ได้พรุ่งนี้ตอนเย็นครับ",
+   "en": "It'll be ready tomorrow evening.",
+   "bytes": 59328,
+   "voice": "niwat"
+  },
+  {
+   "id": "27-020",
+   "situation": "Laundry",
+   "family": "When It Is Ready",
+   "form": "polite",
+   "th": "ซักแห้งรอสามวันครับ",
+   "en": "Dry-cleaning takes three days.",
+   "bytes": 61056,
+   "voice": "niwat"
+  },
+  {
+   "id": "27-021",
+   "situation": "Laundry",
+   "family": "When It Is Ready",
+   "form": "everyday",
+   "th": "วันศุกร์ได้พี่",
+   "en": "Ready on Friday.",
+   "bytes": 51696,
+   "voice": "niwat"
+  },
+  {
+   "id": "27-022",
+   "situation": "Laundry",
+   "family": "When It Is Ready",
+   "form": "polite",
+   "th": "รับได้หลังห้าโมงเย็นครับ",
+   "en": "You can collect after five in the evening.",
+   "bytes": 65088,
+   "voice": "niwat"
+  },
+  {
+   "id": "27-023",
+   "situation": "Laundry",
+   "family": "When It Is Ready",
+   "form": "you",
+   "th": "ได้วันไหนครับ",
+   "en": "Which day will it be ready?",
+   "bytes": 49968,
+   "voice": "niwat"
+  },
+  {
+   "id": "27-024",
+   "situation": "Laundry",
+   "family": "When It Is Ready",
+   "form": "you",
+   "th": "พรุ่งนี้เช้าได้ไหมครับ",
+   "en": "Can it be ready tomorrow morning?",
+   "bytes": 58608,
+   "voice": "niwat"
+  },
+  {
+   "id": "28-019",
+   "situation": "Tailor",
+   "family": "Measuring",
+   "form": "polite",
+   "th": "ขอวัดตัวก่อนนะครับ",
+   "en": "Let me measure you first.",
+   "bytes": 55296,
+   "voice": "niwat"
+  },
+  {
+   "id": "28-020",
+   "situation": "Tailor",
+   "family": "Measuring",
+   "form": "everyday",
+   "th": "วัดเอวก่อนพี่",
+   "en": "Waist first.",
+   "nw": [
+    [
+     "เอว",
+     "waist"
+    ]
+   ],
+   "bytes": 51408,
+   "voice": "niwat"
+  },
+  {
+   "id": "28-021",
+   "situation": "Tailor",
+   "family": "Measuring",
+   "form": "polite",
+   "th": "ยืนตรงๆ นะครับ",
+   "en": "Stand up straight, please.",
+   "bytes": 55440,
+   "voice": "niwat"
+  },
+  {
+   "id": "28-022",
+   "situation": "Tailor",
+   "family": "Measuring",
+   "form": "polite",
+   "th": "ยกแขนขึ้นหน่อยครับ",
+   "en": "Lift your arms a little.",
+   "bytes": 54576,
+   "voice": "niwat"
+  },
+  {
+   "id": "28-023",
+   "situation": "Tailor",
+   "family": "Measuring",
+   "form": "you",
+   "th": "วัดแขนด้วยไหมครับ",
+   "en": "Are you measuring the arms as well?",
+   "bytes": 56736,
+   "voice": "niwat"
+  },
+  {
+   "id": "28-024",
+   "situation": "Tailor",
+   "family": "Measuring",
+   "form": "you",
+   "th": "ผมต้องยืนตรงไหนครับ",
+   "en": "Where should I stand?",
+   "bytes": 55008,
+   "voice": "niwat"
+  },
+  {
+   "id": "29-019",
+   "situation": "Bike Shop",
+   "family": "Chain and Gears",
+   "form": "polite",
+   "th": "โซ่ต้องล้างครับ",
+   "en": "The chain needs cleaning.",
+   "nw": [
+    [
+     "โซ่",
+     "chain"
+    ]
+   ],
+   "bytes": 51984,
+   "voice": "niwat"
+  },
+  {
+   "id": "29-020",
+   "situation": "Bike Shop",
+   "family": "Chain and Gears",
+   "form": "polite",
+   "th": "เกียร์เปลี่ยนยากใช่ไหมครับ",
+   "en": "The gears are hard to change, is that right?",
+   "nw": [
+    [
+     "เกียร์",
+     "gear"
+    ]
+   ],
+   "bytes": 64224,
+   "voice": "niwat"
+  },
+  {
+   "id": "29-021",
+   "situation": "Bike Shop",
+   "family": "Chain and Gears",
+   "form": "everyday",
+   "th": "โซ่เก่าแล้วพี่",
+   "en": "The chain's old.",
+   "nw": [
+    [
+     "โซ่",
+     "chain"
+    ]
+   ],
+   "bytes": 50112,
+   "voice": "niwat"
+  },
+  {
+   "id": "29-022",
+   "situation": "Bike Shop",
+   "family": "Chain and Gears",
+   "form": "polite",
+   "th": "เปลี่ยนโซ่ใหม่ดีกว่าครับ",
+   "en": "Better to fit a new chain.",
+   "nw": [
+    [
+     "โซ่",
+     "chain"
+    ]
+   ],
+   "bytes": 57456,
+   "voice": "niwat"
+  },
+  {
+   "id": "29-023",
+   "situation": "Bike Shop",
+   "family": "Chain and Gears",
+   "form": "you",
+   "th": "เกียร์เปลี่ยนไม่ได้ครับ",
+   "en": "The gears won't change.",
+   "nw": [
+    [
+     "เกียร์",
+     "gear"
+    ]
+   ],
+   "bytes": 53136,
+   "voice": "niwat"
+  },
+  {
+   "id": "29-024",
+   "situation": "Bike Shop",
+   "family": "Chain and Gears",
+   "form": "you",
+   "th": "โซ่มีเสียงดังครับ",
+   "en": "The chain is noisy.",
+   "nw": [
+    [
+     "โซ่",
+     "chain"
+    ]
+   ],
+   "bytes": 53424,
+   "voice": "niwat"
+  },
+  {
+   "id": "30-019",
+   "situation": "Motorbike Taxi",
+   "family": "Getting On",
+   "form": "polite",
+   "th": "ขึ้นได้เลยครับ",
+   "en": "Get on.",
+   "bytes": 44928,
+   "voice": "niwat"
+  },
+  {
+   "id": "30-020",
+   "situation": "Motorbike Taxi",
+   "family": "Getting On",
+   "form": "everyday",
+   "th": "ขึ้นเลยพี่",
+   "en": "Hop on.",
+   "bytes": 45072,
+   "voice": "niwat"
+  },
+  {
+   "id": "30-021",
+   "situation": "Motorbike Taxi",
+   "family": "Getting On",
+   "form": "polite",
+   "th": "นั่งดีๆ นะครับ",
+   "en": "Sit tight.",
+   "bytes": 48528,
+   "voice": "niwat"
+  },
+  {
+   "id": "30-022",
+   "situation": "Motorbike Taxi",
+   "family": "Getting On",
+   "form": "polite",
+   "th": "ถือของไหวไหมครับ",
+   "en": "Can you manage your things?",
+   "bytes": 52992,
+   "voice": "niwat"
+  },
+  {
+   "id": "30-023",
+   "situation": "Motorbike Taxi",
+   "family": "Getting On",
+   "form": "you",
+   "th": "ขับช้าๆ หน่อยนะครับ",
+   "en": "Ride slowly, please.",
+   "bytes": 56448,
+   "voice": "niwat"
+  },
+  {
+   "id": "30-024",
+   "situation": "Motorbike Taxi",
+   "family": "Getting On",
+   "form": "you",
+   "th": "รอสักครู่ครับ ผมยังไม่พร้อม",
+   "en": "One moment. I'm not ready yet.",
+   "bytes": 82944,
+   "voice": "niwat"
+  },
+  {
+   "id": "26-025",
+   "situation": "Massage",
+   "family": "Turning Over, Sitting Up",
+   "form": "polite",
+   "th": "พลิกตัวนะครับ",
+   "en": "Turn over, please.",
+   "nw": [
+    [
+     "พลิก",
+     "to turn over"
+    ]
+   ],
+   "bytes": 50544,
+   "voice": "niwat"
+  },
+  {
+   "id": "26-026",
+   "situation": "Massage",
+   "family": "Turning Over, Sitting Up",
+   "form": "everyday",
+   "th": "พลิกตัวหน่อยพี่",
+   "en": "Turn over.",
+   "nw": [
+    [
+     "พลิก",
+     "to turn over"
+    ]
+   ],
+   "bytes": 48672,
+   "voice": "niwat"
+  },
+  {
+   "id": "26-027",
+   "situation": "Massage",
+   "family": "Turning Over, Sitting Up",
+   "form": "polite",
+   "th": "ลุกขึ้นนั่งนะครับ",
+   "en": "Sit up, please.",
+   "bytes": 52992,
+   "voice": "niwat"
+  },
+  {
+   "id": "26-028",
+   "situation": "Massage",
+   "family": "Turning Over, Sitting Up",
+   "form": "polite",
+   "th": "นั่งหลังตรงนะครับ",
+   "en": "Sit with your back straight.",
+   "bytes": 54576,
+   "voice": "niwat"
+  },
+  {
+   "id": "26-029",
+   "situation": "Massage",
+   "family": "Turning Over, Sitting Up",
+   "form": "you",
+   "th": "พลิกตัวทางไหนครับ",
+   "en": "Which way do I turn?",
+   "nw": [
+    [
+     "พลิก",
+     "to turn over"
+    ]
+   ],
+   "bytes": 53136,
+   "voice": "niwat"
+  },
+  {
+   "id": "26-030",
+   "situation": "Massage",
+   "family": "Turning Over, Sitting Up",
+   "form": "you",
+   "th": "ผมลุกได้แล้วใช่ไหมครับ",
+   "en": "I can get up now, is that right?",
+   "bytes": 64512,
+   "voice": "niwat"
+  },
+  {
+   "id": "27-025",
+   "situation": "Laundry",
+   "family": "Express Service",
+   "form": "polite",
+   "th": "ด่วนไหมครับ",
+   "en": "Is it urgent?",
+   "bytes": 45360,
+   "voice": "niwat"
+  },
+  {
+   "id": "27-026",
+   "situation": "Laundry",
+   "family": "Express Service",
+   "form": "everyday",
+   "th": "เอาด่วนมั้ยพี่",
+   "en": "Want it express?",
+   "bytes": 49248,
+   "voice": "niwat"
+  },
+  {
+   "id": "27-027",
+   "situation": "Laundry",
+   "family": "Express Service",
+   "form": "polite",
+   "th": "ซักด่วนเพิ่มห้าสิบบาทครับ",
+   "en": "Express washing is fifty baht extra.",
+   "bytes": 68544,
+   "voice": "niwat"
+  },
+  {
+   "id": "27-028",
+   "situation": "Laundry",
+   "family": "Express Service",
+   "form": "polite",
+   "th": "ด่วนได้วันนี้ตอนเย็นครับ",
+   "en": "Express will be ready this evening.",
+   "bytes": 62064,
+   "voice": "niwat"
+  },
+  {
+   "id": "27-029",
+   "situation": "Laundry",
+   "family": "Express Service",
+   "form": "you",
+   "th": "ไม่ด่วนครับ",
+   "en": "It's not urgent.",
+   "bytes": 45936,
+   "voice": "niwat"
+  },
+  {
+   "id": "27-030",
+   "situation": "Laundry",
+   "family": "Express Service",
+   "form": "you",
+   "th": "ผมต้องใช้พรุ่งนี้ครับ",
+   "en": "I need it tomorrow.",
+   "bytes": 55152,
+   "voice": "niwat"
+  },
+  {
+   "id": "28-025",
+   "situation": "Tailor",
+   "family": "Zips and Stitching",
+   "form": "polite",
+   "th": "ซิปเสียใช่ไหมครับ",
+   "en": "The zip is broken, is that right?",
+   "nw": [
+    [
+     "ซิป",
+     "zip"
+    ]
+   ],
+   "bytes": 58464,
+   "voice": "niwat"
+  },
+  {
+   "id": "28-026",
+   "situation": "Tailor",
+   "family": "Zips and Stitching",
+   "form": "polite",
+   "th": "เปลี่ยนซิปใหม่ร้อยบาทครับ",
+   "en": "A new zip is a hundred baht.",
+   "nw": [
+    [
+     "ซิป",
+     "zip"
+    ]
+   ],
+   "bytes": 61200,
+   "voice": "niwat"
+  },
+  {
+   "id": "28-027",
+   "situation": "Tailor",
+   "family": "Zips and Stitching",
+   "form": "everyday",
+   "th": "เย็บตรงนี้นะพี่",
+   "en": "I'll stitch it here.",
+   "nw": [
+    [
+     "เย็บ",
+     "to sew, to stitch"
+    ]
+   ],
+   "bytes": 53280,
+   "voice": "niwat"
+  },
+  {
+   "id": "28-028",
+   "situation": "Tailor",
+   "family": "Zips and Stitching",
+   "form": "polite",
+   "th": "ตรงนี้ขาด เย็บให้ได้ครับ",
+   "en": "It's torn here. I can stitch it for you.",
+   "nw": [
+    [
+     "เย็บ",
+     "to sew, to stitch"
+    ]
+   ],
+   "bytes": 77760,
+   "voice": "niwat"
+  },
+  {
+   "id": "28-029",
+   "situation": "Tailor",
+   "family": "Zips and Stitching",
+   "form": "you",
+   "th": "ช่วยเปลี่ยนซิปให้หน่อยครับ",
+   "en": "Could you replace the zip for me?",
+   "nw": [
+    [
+     "ซิป",
+     "zip"
+    ]
+   ],
+   "bytes": 57456,
+   "voice": "niwat"
+  },
+  {
+   "id": "28-030",
+   "situation": "Tailor",
+   "family": "Zips and Stitching",
+   "form": "you",
+   "th": "เย็บตรงนี้ได้ไหมครับ",
+   "en": "Can you stitch it here?",
+   "nw": [
+    [
+     "เย็บ",
+     "to sew, to stitch"
+    ]
+   ],
+   "bytes": 53712,
+   "voice": "niwat"
+  },
+  {
+   "id": "29-025",
+   "situation": "Bike Shop",
+   "family": "Parts",
+   "form": "polite",
+   "th": "ต้องสั่งอะไหล่ครับ",
+   "en": "I have to order the part.",
+   "bytes": 51552,
+   "voice": "niwat"
+  },
+  {
+   "id": "29-026",
+   "situation": "Bike Shop",
+   "family": "Parts",
+   "form": "everyday",
+   "th": "อะไหล่ไม่มีอะพี่",
+   "en": "I haven't got the part.",
+   "bytes": 52992,
+   "voice": "niwat"
+  },
+  {
+   "id": "29-027",
+   "situation": "Bike Shop",
+   "family": "Parts",
+   "form": "polite",
+   "th": "อะไหล่มาอาทิตย์หน้าครับ",
+   "en": "The part comes next week.",
+   "bytes": 57744,
+   "voice": "niwat"
+  },
+  {
+   "id": "29-028",
+   "situation": "Bike Shop",
+   "family": "Parts",
+   "form": "polite",
+   "th": "มีอะไหล่ในร้านครับ ทำได้เลย",
+   "en": "I have the part in the shop. I can do it now.",
+   "bytes": 81648,
+   "voice": "niwat"
+  },
+  {
+   "id": "29-029",
+   "situation": "Bike Shop",
+   "family": "Parts",
+   "form": "you",
+   "th": "มีอะไหล่ไหมครับ",
+   "en": "Do you have the part?",
+   "bytes": 49824,
+   "voice": "niwat"
+  },
+  {
+   "id": "29-030",
+   "situation": "Bike Shop",
+   "family": "Parts",
+   "form": "you",
+   "th": "อะไหล่มาเมื่อไหร่ครับ",
+   "en": "When does the part come?",
+   "bytes": 52704,
+   "voice": "niwat"
+  },
+  {
+   "id": "30-025",
+   "situation": "Motorbike Taxi",
+   "family": "Which Side to Stop",
+   "form": "polite",
+   "th": "จอดฝั่งไหนครับ",
+   "en": "Which side shall I stop on?",
+   "bytes": 52128,
+   "voice": "niwat"
+  },
+  {
+   "id": "30-026",
+   "situation": "Motorbike Taxi",
+   "family": "Which Side to Stop",
+   "form": "everyday",
+   "th": "ฝั่งนี้หรือฝั่งนั้นพี่",
+   "en": "This side or that side?",
+   "bytes": 58464,
+   "voice": "niwat"
+  },
+  {
+   "id": "30-027",
+   "situation": "Motorbike Taxi",
+   "family": "Which Side to Stop",
+   "form": "polite",
+   "th": "จอดฝั่งซ้ายใช่ไหมครับ",
+   "en": "Stop on the left side, is that right?",
+   "bytes": 64944,
+   "voice": "niwat"
+  },
+  {
+   "id": "30-028",
+   "situation": "Motorbike Taxi",
+   "family": "Which Side to Stop",
+   "form": "polite",
+   "th": "ต้องข้ามไปฝั่งนั้นไหมครับ",
+   "en": "Do you need to cross to that side?",
+   "bytes": 60480,
+   "voice": "niwat"
+  },
+  {
+   "id": "30-029",
+   "situation": "Motorbike Taxi",
+   "family": "Which Side to Stop",
+   "form": "you",
+   "th": "จอดฝั่งนี้ครับ",
+   "en": "Stop on this side, please.",
+   "bytes": 54288,
+   "voice": "niwat"
+  },
+  {
+   "id": "30-030",
+   "situation": "Motorbike Taxi",
+   "family": "Which Side to Stop",
+   "form": "you",
+   "th": "ฝั่งตรงข้ามครับ",
+   "en": "The opposite side, please.",
+   "bytes": 54144,
+   "voice": "niwat"
+  },
+  {
+   "id": "26-031",
+   "situation": "Massage",
+   "family": "The Pressure",
+   "form": "polite",
+   "th": "แรงไปไหมครับ",
+   "en": "Is it too hard?",
+   "bytes": 48672,
+   "voice": "niwat"
+  },
+  {
+   "id": "26-032",
+   "situation": "Massage",
+   "family": "The Pressure",
+   "form": "everyday",
+   "th": "เบาไปมั้ยพี่",
+   "en": "Too soft?",
+   "bytes": 48240,
+   "voice": "niwat"
+  },
+  {
+   "id": "26-033",
+   "situation": "Massage",
+   "family": "The Pressure",
+   "form": "polite",
+   "th": "เอาแรงแค่ไหนครับ",
+   "en": "How hard would you like it?",
+   "bytes": 52416,
+   "voice": "niwat"
+  },
+  {
+   "id": "26-034",
+   "situation": "Massage",
+   "family": "The Pressure",
+   "form": "polite",
+   "th": "แรงขึ้นอีกไหมครับ",
+   "en": "Any harder?",
+   "bytes": 50832,
+   "voice": "niwat"
+  },
+  {
+   "id": "26-035",
+   "situation": "Massage",
+   "family": "The Pressure",
+   "form": "you",
+   "th": "เบาหน่อยครับ",
+   "en": "A bit softer, please.",
+   "bytes": 49680,
+   "voice": "niwat"
+  },
+  {
+   "id": "26-036",
+   "situation": "Massage",
+   "family": "The Pressure",
+   "form": "you",
+   "th": "แรงอีกหน่อยได้ครับ",
+   "en": "A bit harder is fine.",
+   "bytes": 54432,
+   "voice": "niwat"
+  },
+  {
+   "id": "27-031",
+   "situation": "Laundry",
+   "family": "Stains",
+   "form": "polite",
+   "th": "มีคราบตรงไหนไหมครับ",
+   "en": "Are there any stains anywhere?",
+   "nw": [
+    [
+     "คราบ",
+     "stain"
+    ]
+   ],
+   "bytes": 57456,
+   "voice": "niwat"
+  },
+  {
+   "id": "27-032",
+   "situation": "Laundry",
+   "family": "Stains",
+   "form": "polite",
+   "th": "คราบนี้ออกยากครับ",
+   "en": "This stain is hard to get out.",
+   "nw": [
+    [
+     "คราบ",
+     "stain"
+    ]
+   ],
+   "bytes": 58032,
+   "voice": "niwat"
+  },
+  {
+   "id": "27-033",
+   "situation": "Laundry",
+   "family": "Stains",
+   "form": "everyday",
+   "th": "คราบไม่ออกอะพี่",
+   "en": "The stain won't come out.",
+   "nw": [
+    [
+     "คราบ",
+     "stain"
+    ]
+   ],
+   "bytes": 56016,
+   "voice": "niwat"
+  },
+  {
+   "id": "27-034",
+   "situation": "Laundry",
+   "family": "Stains",
+   "form": "polite",
+   "th": "คราบกาแฟหรือคราบไวน์ครับ",
+   "en": "A coffee stain or a wine stain?",
+   "nw": [
+    [
+     "คราบ",
+     "stain"
+    ]
+   ],
+   "bytes": 63936,
+   "voice": "niwat"
+  },
+  {
+   "id": "27-035",
+   "situation": "Laundry",
+   "family": "Stains",
+   "form": "you",
+   "th": "มีคราบตรงนี้ครับ",
+   "en": "There's a stain here.",
+   "nw": [
+    [
+     "คราบ",
+     "stain"
+    ]
+   ],
+   "bytes": 51840,
+   "voice": "niwat"
+  },
+  {
+   "id": "27-036",
+   "situation": "Laundry",
+   "family": "Stains",
+   "form": "you",
+   "th": "คราบนี้ออกไหมครับ",
+   "en": "Will this stain come out?",
+   "nw": [
+    [
+     "คราบ",
+     "stain"
+    ]
+   ],
+   "bytes": 54720,
+   "voice": "niwat"
+  },
+  {
+   "id": "28-031",
+   "situation": "Tailor",
+   "family": "Choosing the Cloth",
+   "form": "polite",
+   "th": "เลือกผ้าก่อนนะครับ",
+   "en": "Choose the cloth first.",
+   "bytes": 53280,
+   "voice": "niwat"
+  },
+  {
+   "id": "28-032",
+   "situation": "Tailor",
+   "family": "Choosing the Cloth",
+   "form": "everyday",
+   "th": "ผ้านี้ดีนะพี่",
+   "en": "This cloth is good.",
+   "bytes": 52416,
+   "voice": "niwat"
+  },
+  {
+   "id": "28-033",
+   "situation": "Tailor",
+   "family": "Choosing the Cloth",
+   "form": "polite",
+   "th": "ผ้าหนาหรือผ้าบางครับ",
+   "en": "Thick cloth or thin?",
+   "bytes": 54144,
+   "voice": "niwat"
+  },
+  {
+   "id": "28-034",
+   "situation": "Tailor",
+   "family": "Choosing the Cloth",
+   "form": "polite",
+   "th": "ผ้านี้เมตรละสี่ร้อยบาทครับ",
+   "en": "This cloth is four hundred baht a metre.",
+   "bytes": 69264,
+   "voice": "niwat"
+  },
+  {
+   "id": "28-035",
+   "situation": "Tailor",
+   "family": "Choosing the Cloth",
+   "form": "you",
+   "th": "ขอผ้าบางครับ",
+   "en": "Thin cloth, please.",
+   "bytes": 51120,
+   "voice": "niwat"
+  },
+  {
+   "id": "28-036",
+   "situation": "Tailor",
+   "family": "Choosing the Cloth",
+   "form": "you",
+   "th": "ผ้านี้ร้อนไหมครับ",
+   "en": "Is this cloth hot to wear?",
+   "bytes": 54144,
+   "voice": "niwat"
+  },
+  {
+   "id": "29-031",
+   "situation": "Bike Shop",
+   "family": "The Cost of the Repair",
+   "form": "polite",
+   "th": "ค่าอะไหล่ห้าร้อยบาทครับ",
+   "en": "The part is five hundred baht.",
+   "bytes": 60768,
+   "voice": "niwat"
+  },
+  {
+   "id": "29-032",
+   "situation": "Bike Shop",
+   "family": "The Cost of the Repair",
+   "form": "polite",
+   "th": "ค่าซ่อมสองร้อยบาทครับ",
+   "en": "The repair is two hundred baht.",
+   "bytes": 62496,
+   "voice": "niwat"
+  },
+  {
+   "id": "29-033",
+   "situation": "Bike Shop",
+   "family": "The Cost of the Repair",
+   "form": "everyday",
+   "th": "ทั้งหมดเจ็ดร้อยพี่",
+   "en": "Seven hundred altogether.",
+   "bytes": 55728,
+   "voice": "niwat"
+  },
+  {
+   "id": "29-034",
+   "situation": "Bike Shop",
+   "family": "The Cost of the Repair",
+   "form": "polite",
+   "th": "ปะยางห้าสิบบาทครับ",
+   "en": "Patching a tyre is fifty baht.",
+   "nw": [
+    [
+     "ปะ",
+     "to patch"
+    ],
+    [
+     "ยาง",
+     "tyre (he knows it in eraser)"
+    ]
+   ],
+   "bytes": 59472,
+   "voice": "niwat"
+  },
+  {
+   "id": "29-035",
+   "situation": "Bike Shop",
+   "family": "The Cost of the Repair",
+   "form": "you",
+   "th": "ซ่อมทั้งหมดเท่าไหร่ครับ",
+   "en": "How much is the whole repair?",
+   "bytes": 57312,
+   "voice": "niwat"
+  },
+  {
+   "id": "29-036",
+   "situation": "Bike Shop",
+   "family": "The Cost of the Repair",
+   "form": "you",
+   "th": "แพงไปครับ ซ่อมเบรกอย่างเดียวก่อน",
+   "en": "That's too much. Just the brakes for now.",
+   "nw": [
+    [
+     "เบรก",
+     "brake"
+    ]
+   ],
+   "bytes": 82800,
+   "voice": "niwat"
+  },
+  {
+   "id": "30-031",
+   "situation": "Motorbike Taxi",
+   "family": "The Way There",
+   "form": "polite",
+   "th": "เข้าซอยนี้ใช่ไหมครับ",
+   "en": "Into this soi, is that right?",
+   "bytes": 59472,
+   "voice": "niwat"
+  },
+  {
+   "id": "30-032",
+   "situation": "Motorbike Taxi",
+   "family": "The Way There",
+   "form": "everyday",
+   "th": "ซอยไหนพี่",
+   "en": "Which soi?",
+   "bytes": 47088,
+   "voice": "niwat"
+  },
+  {
+   "id": "30-033",
+   "situation": "Motorbike Taxi",
+   "family": "The Way There",
+   "form": "polite",
+   "th": "ไปทางนี้เร็วกว่านะครับ",
+   "en": "It's quicker this way.",
+   "bytes": 56448,
+   "voice": "niwat"
+  },
+  {
+   "id": "30-034",
+   "situation": "Motorbike Taxi",
+   "family": "The Way There",
+   "form": "polite",
+   "th": "ซอยนี้รถติดครับ ไปอีกทางนะครับ",
+   "en": "This soi is jammed. I'll go the other way.",
+   "bytes": 85248,
+   "voice": "niwat"
+  },
+  {
+   "id": "30-035",
+   "situation": "Motorbike Taxi",
+   "family": "The Way There",
+   "form": "you",
+   "th": "เข้าซอยหน้าครับ",
+   "en": "Into the next soi, please.",
+   "bytes": 54576,
+   "voice": "niwat"
+  },
+  {
+   "id": "30-036",
+   "situation": "Motorbike Taxi",
+   "family": "The Way There",
+   "form": "you",
+   "th": "ตรงไปอีกนิดครับ",
+   "en": "Straight on a little more.",
+   "bytes": 53568,
+   "voice": "niwat"
+  },
+  {
+   "id": "26-037",
+   "situation": "Massage",
+   "family": "Where It Aches",
+   "form": "polite",
+   "th": "ปวดตรงไหนบ้างครับ",
+   "en": "Where do you ache?",
+   "bytes": 51120,
+   "voice": "niwat"
+  },
+  {
+   "id": "26-038",
+   "situation": "Massage",
+   "family": "Where It Aches",
+   "form": "everyday",
+   "th": "ตรงนี้เจ็บมั้ยพี่",
+   "en": "Does it hurt here?",
+   "bytes": 53136,
+   "voice": "niwat"
+  },
+  {
+   "id": "26-039",
+   "situation": "Massage",
+   "family": "Where It Aches",
+   "form": "polite",
+   "th": "ไหล่ตึงมากนะครับ",
+   "en": "Your shoulders are very tight.",
+   "nw": [
+    [
+     "ตึง",
+     "tight (of a muscle)"
+    ]
+   ],
+   "bytes": 54864,
+   "voice": "niwat"
+  },
+  {
+   "id": "26-040",
+   "situation": "Massage",
+   "family": "Where It Aches",
+   "form": "polite",
+   "th": "นั่งทำงานเยอะใช่ไหมครับ",
+   "en": "You sit at work a lot, is that right?",
+   "bytes": 64080,
+   "voice": "niwat"
+  },
+  {
+   "id": "26-041",
+   "situation": "Massage",
+   "family": "Where It Aches",
+   "form": "you",
+   "th": "ปวดไหล่กับคอครับ",
+   "en": "My shoulders and neck ache.",
+   "bytes": 54576,
+   "voice": "niwat"
+  },
+  {
+   "id": "26-042",
+   "situation": "Massage",
+   "family": "Where It Aches",
+   "form": "you",
+   "th": "ตรงนั้นเจ็บครับ",
+   "en": "It hurts there.",
+   "bytes": 48672,
+   "voice": "niwat"
+  },
+  {
+   "id": "27-037",
+   "situation": "Laundry",
+   "family": "Buttons and Tears",
+   "form": "polite",
+   "th": "กระดุมหายหนึ่งเม็ดครับ",
+   "en": "One button is missing.",
+   "nw": [
+    [
+     "กระดุม",
+     "button"
+    ]
+   ],
+   "bytes": 55872,
+   "voice": "niwat"
+  },
+  {
+   "id": "27-038",
+   "situation": "Laundry",
+   "family": "Buttons and Tears",
+   "form": "everyday",
+   "th": "กระดุมหายนะพี่",
+   "en": "There's a button missing.",
+   "nw": [
+    [
+     "กระดุม",
+     "button"
+    ]
+   ],
+   "bytes": 54000,
+   "voice": "niwat"
+  },
+  {
+   "id": "27-039",
+   "situation": "Laundry",
+   "family": "Buttons and Tears",
+   "form": "polite",
+   "th": "เสื้อตัวนี้ขาดตรงนี้ครับ",
+   "en": "This shirt is torn here.",
+   "bytes": 58896,
+   "voice": "niwat"
+  },
+  {
+   "id": "27-040",
+   "situation": "Laundry",
+   "family": "Buttons and Tears",
+   "form": "polite",
+   "th": "ซ่อมกระดุมให้ได้ครับ",
+   "en": "We can fix the button for you.",
+   "nw": [
+    [
+     "กระดุม",
+     "button"
+    ]
+   ],
+   "bytes": 56448,
+   "voice": "niwat"
+  },
+  {
+   "id": "27-041",
+   "situation": "Laundry",
+   "family": "Buttons and Tears",
+   "form": "you",
+   "th": "ช่วยซ่อมกระดุมให้หน่อยครับ",
+   "en": "Could you fix the button for me?",
+   "nw": [
+    [
+     "กระดุม",
+     "button"
+    ]
+   ],
+   "bytes": 58752,
+   "voice": "niwat"
+  },
+  {
+   "id": "27-042",
+   "situation": "Laundry",
+   "family": "Buttons and Tears",
+   "form": "you",
+   "th": "เสื้อขาดตรงไหนครับ",
+   "en": "Where is the shirt torn?",
+   "bytes": 54144,
+   "voice": "niwat"
+  },
+  {
+   "id": "28-037",
+   "situation": "Tailor",
+   "family": "The Fitting Date",
+   "form": "polite",
+   "th": "มาลองวันศุกร์นะครับ",
+   "en": "Come for a fitting on Friday.",
+   "bytes": 56736,
+   "voice": "niwat"
+  },
+  {
+   "id": "28-038",
+   "situation": "Tailor",
+   "family": "The Fitting Date",
+   "form": "polite",
+   "th": "ลองครั้งแรกอาทิตย์หน้าครับ",
+   "en": "The first fitting is next week.",
+   "bytes": 63504,
+   "voice": "niwat"
+  },
+  {
+   "id": "28-039",
+   "situation": "Tailor",
+   "family": "The Fitting Date",
+   "form": "everyday",
+   "th": "มาลองก่อนนะพี่",
+   "en": "Come and try it first.",
+   "bytes": 53568,
+   "voice": "niwat"
+  },
+  {
+   "id": "28-040",
+   "situation": "Tailor",
+   "family": "The Fitting Date",
+   "form": "polite",
+   "th": "ต้องลองสองครั้งครับ",
+   "en": "You need two fittings.",
+   "bytes": 54000,
+   "voice": "niwat"
+  },
+  {
+   "id": "28-041",
+   "situation": "Tailor",
+   "family": "The Fitting Date",
+   "form": "you",
+   "th": "มาลองวันไหนครับ",
+   "en": "Which day do I come for the fitting?",
+   "bytes": 55296,
+   "voice": "niwat"
+  },
+  {
+   "id": "28-042",
+   "situation": "Tailor",
+   "family": "The Fitting Date",
+   "form": "you",
+   "th": "ต้องลองกี่ครั้งครับ",
+   "en": "How many fittings do I need?",
+   "bytes": 55728,
+   "voice": "niwat"
+  },
+  {
+   "id": "29-037",
+   "situation": "Bike Shop",
+   "family": "When It Will Be Ready",
+   "form": "polite",
+   "th": "เสร็จวันนี้ตอนเย็นครับ",
+   "en": "Ready this evening.",
+   "bytes": 56160,
+   "voice": "niwat"
+  },
+  {
+   "id": "29-038",
+   "situation": "Bike Shop",
+   "family": "When It Will Be Ready",
+   "form": "polite",
+   "th": "รอได้ไหมครับ ครึ่งชั่วโมงเสร็จ",
+   "en": "Can you wait? Half an hour and it's done.",
+   "bytes": 78768,
+   "voice": "niwat"
+  },
+  {
+   "id": "29-039",
+   "situation": "Bike Shop",
+   "family": "When It Will Be Ready",
+   "form": "everyday",
+   "th": "พรุ่งนี้มารับนะพี่",
+   "en": "Collect it tomorrow.",
+   "bytes": 57168,
+   "voice": "niwat"
+  },
+  {
+   "id": "29-040",
+   "situation": "Bike Shop",
+   "family": "When It Will Be Ready",
+   "form": "polite",
+   "th": "ฝากรถไว้ได้ครับ",
+   "en": "You can leave the bike here.",
+   "bytes": 53280,
+   "voice": "niwat"
+  },
+  {
+   "id": "29-041",
+   "situation": "Bike Shop",
+   "family": "When It Will Be Ready",
+   "form": "you",
+   "th": "ผมรอได้ครับ",
+   "en": "I can wait.",
+   "bytes": 46512,
+   "voice": "niwat"
+  },
+  {
+   "id": "29-042",
+   "situation": "Bike Shop",
+   "family": "When It Will Be Ready",
+   "form": "you",
+   "th": "ผมมารับพรุ่งนี้ครับ",
+   "en": "I'll collect it tomorrow.",
+   "bytes": 55872,
+   "voice": "niwat"
+  },
+  {
+   "id": "30-037",
+   "situation": "Motorbike Taxi",
+   "family": "Arriving",
+   "form": "polite",
+   "th": "ถึงแล้วครับ",
+   "en": "Here we are.",
+   "bytes": 44064,
+   "voice": "niwat"
+  },
+  {
+   "id": "30-038",
+   "situation": "Motorbike Taxi",
+   "family": "Arriving",
+   "form": "everyday",
+   "th": "ตรงนี้ใช่ป่ะพี่",
+   "en": "Is this the place?",
+   "bytes": 52416,
+   "voice": "niwat"
+  },
+  {
+   "id": "30-039",
+   "situation": "Motorbike Taxi",
+   "family": "Arriving",
+   "form": "polite",
+   "th": "จอดหน้าร้านนี้ได้ไหมครับ",
+   "en": "Can I stop outside this shop?",
+   "bytes": 59040,
+   "voice": "niwat"
+  },
+  {
+   "id": "30-040",
+   "situation": "Motorbike Taxi",
+   "family": "Arriving",
+   "form": "polite",
+   "th": "เลยไปอีกไหมครับ",
+   "en": "Shall I go on further?",
+   "bytes": 52416,
+   "voice": "niwat"
+  },
+  {
+   "id": "30-041",
+   "situation": "Motorbike Taxi",
+   "family": "Arriving",
+   "form": "you",
+   "th": "ลงตรงนี้ครับ",
+   "en": "I'll get off here.",
+   "bytes": 49392,
+   "voice": "niwat"
+  },
+  {
+   "id": "30-042",
+   "situation": "Motorbike Taxi",
+   "family": "Arriving",
+   "form": "you",
+   "th": "เลยไปอีกหน่อยครับ",
+   "en": "A little further on, please.",
+   "bytes": 56016,
+   "voice": "niwat"
+  },
+  {
+   "id": "26-043",
+   "situation": "Massage",
+   "family": "During the Massage",
+   "form": "polite",
+   "th": "เจ็บบอกนะครับ",
+   "en": "Tell me if it hurts.",
+   "bytes": 49968,
+   "voice": "niwat"
+  },
+  {
+   "id": "26-044",
+   "situation": "Massage",
+   "family": "During the Massage",
+   "form": "everyday",
+   "th": "หลับได้เลยนะพี่",
+   "en": "Go ahead and sleep.",
+   "bytes": 52272,
+   "voice": "niwat"
+  },
+  {
+   "id": "26-045",
+   "situation": "Massage",
+   "family": "During the Massage",
+   "form": "polite",
+   "th": "หนาวไหมครับ",
+   "en": "Are you cold?",
+   "bytes": 45072,
+   "voice": "niwat"
+  },
+  {
+   "id": "26-046",
+   "situation": "Massage",
+   "family": "During the Massage",
+   "form": "polite",
+   "th": "ปิดแอร์ไหมครับ",
+   "en": "Shall I turn the air-con off?",
+   "bytes": 51840,
+   "voice": "niwat"
+  },
+  {
+   "id": "26-047",
+   "situation": "Massage",
+   "family": "During the Massage",
+   "form": "you",
+   "th": "หนาวนิดหน่อยครับ",
+   "en": "I'm a little cold.",
+   "bytes": 49536,
+   "voice": "niwat"
+  },
+  {
+   "id": "26-048",
+   "situation": "Massage",
+   "family": "During the Massage",
+   "form": "you",
+   "th": "ตรงนี้นวดอีกหน่อยครับ",
+   "en": "A bit more massage here, please.",
+   "bytes": 60336,
+   "voice": "niwat"
+  },
+  {
+   "id": "27-043",
+   "situation": "Laundry",
+   "family": "Hung or Folded",
+   "form": "polite",
+   "th": "แขวนหรือพับครับ",
+   "en": "On hangers or folded?",
+   "bytes": 51696,
+   "voice": "niwat"
+  },
+  {
+   "id": "27-044",
+   "situation": "Laundry",
+   "family": "Hung or Folded",
+   "form": "everyday",
+   "th": "พับมั้ยพี่",
+   "en": "Folded?",
+   "bytes": 45504,
+   "voice": "niwat"
+  },
+  {
+   "id": "27-045",
+   "situation": "Laundry",
+   "family": "Hung or Folded",
+   "form": "polite",
+   "th": "เสื้อเชิ้ตแขวนทุกตัวนะครับ",
+   "en": "All the shirts go on hangers.",
+   "bytes": 61920,
+   "voice": "niwat"
+  },
+  {
+   "id": "27-046",
+   "situation": "Laundry",
+   "family": "Hung or Folded",
+   "form": "polite",
+   "th": "รีดกางเกงด้วยไหมครับ",
+   "en": "Shall we iron the trousers as well?",
+   "bytes": 60336,
+   "voice": "niwat"
+  },
+  {
+   "id": "27-047",
+   "situation": "Laundry",
+   "family": "Hung or Folded",
+   "form": "you",
+   "th": "เสื้อแขวนครับ กางเกงพับ",
+   "en": "Shirts on hangers, trousers folded.",
+   "bytes": 71424,
+   "voice": "niwat"
+  },
+  {
+   "id": "27-048",
+   "situation": "Laundry",
+   "family": "Hung or Folded",
+   "form": "you",
+   "th": "ไม่ต้องรีดกางเกงครับ",
+   "en": "No need to iron the trousers.",
+   "bytes": 57888,
+   "voice": "niwat"
+  },
+  {
+   "id": "28-043",
+   "situation": "Tailor",
+   "family": "At the Fitting",
+   "form": "polite",
+   "th": "ใส่แล้วเป็นยังไงครับ",
+   "en": "How does it feel on?",
+   "bytes": 55152,
+   "voice": "niwat"
+  },
+  {
+   "id": "28-044",
+   "situation": "Tailor",
+   "family": "At the Fitting",
+   "form": "everyday",
+   "th": "คับไปมั้ยพี่",
+   "en": "Too tight?",
+   "bytes": 47664,
+   "voice": "niwat"
+  },
+  {
+   "id": "28-045",
+   "situation": "Tailor",
+   "family": "At the Fitting",
+   "form": "polite",
+   "th": "แขนยาวพอดีไหมครับ",
+   "en": "Are the sleeves the right length?",
+   "bytes": 56736,
+   "voice": "niwat"
+  },
+  {
+   "id": "28-046",
+   "situation": "Tailor",
+   "family": "At the Fitting",
+   "form": "polite",
+   "th": "ตรงไหล่พอดีแล้วครับ",
+   "en": "It fits at the shoulders now.",
+   "bytes": 56592,
+   "voice": "niwat"
+  },
+  {
+   "id": "28-047",
+   "situation": "Tailor",
+   "family": "At the Fitting",
+   "form": "you",
+   "th": "แขนยาวไปนิดหน่อยครับ",
+   "en": "The sleeves are a little too long.",
+   "bytes": 59904,
+   "voice": "niwat"
+  },
+  {
+   "id": "28-048",
+   "situation": "Tailor",
+   "family": "At the Fitting",
+   "form": "you",
+   "th": "ตรงเอวคับไปครับ",
+   "en": "It's too tight at the waist.",
+   "nw": [
+    [
+     "เอว",
+     "waist"
+    ]
+   ],
+   "bytes": 54288,
+   "voice": "niwat"
+  },
+  {
+   "id": "29-043",
+   "situation": "Bike Shop",
+   "family": "A Service",
+   "form": "polite",
+   "th": "ล้างรถด้วยไหมครับ",
+   "en": "Shall I wash the bike as well?",
+   "bytes": 55440,
+   "voice": "niwat"
+  },
+  {
+   "id": "29-044",
+   "situation": "Bike Shop",
+   "family": "A Service",
+   "form": "everyday",
+   "th": "เช็คทั้งคันมั้ยพี่",
+   "en": "Check the whole bike?",
+   "bytes": 54576,
+   "voice": "niwat"
+  },
+  {
+   "id": "29-045",
+   "situation": "Bike Shop",
+   "family": "A Service",
+   "form": "polite",
+   "th": "ควรเช็คทุกหกเดือนครับ",
+   "en": "It should be checked every six months.",
+   "bytes": 59904,
+   "voice": "niwat"
+  },
+  {
+   "id": "29-046",
+   "situation": "Bike Shop",
+   "family": "A Service",
+   "form": "polite",
+   "th": "ลมยางอ่อนครับ เดี๋ยวเติมให้",
+   "en": "The tyres are soft. I'll pump them up.",
+   "nw": [
+    [
+     "ยาง",
+     "tyre (he knows it in eraser)"
+    ]
+   ],
+   "bytes": 81504,
+   "voice": "niwat"
+  },
+  {
+   "id": "29-047",
+   "situation": "Bike Shop",
+   "family": "A Service",
+   "form": "you",
+   "th": "ช่วยเช็คทั้งคันครับ",
+   "en": "Please check the whole bike.",
+   "bytes": 55152,
+   "voice": "niwat"
+  },
+  {
+   "id": "29-048",
+   "situation": "Bike Shop",
+   "family": "A Service",
+   "form": "you",
+   "th": "ช่วยเติมลมให้หน่อยครับ",
+   "en": "Could you pump the tyres up for me?",
+   "bytes": 58608,
+   "voice": "niwat"
+  },
+  {
+   "id": "30-043",
+   "situation": "Motorbike Taxi",
+   "family": "Paying the Rider",
+   "form": "polite",
+   "th": "มียี่สิบบาทไหมครับ",
+   "en": "Do you have twenty baht?",
+   "bytes": 55440,
+   "voice": "niwat"
+  },
+  {
+   "id": "30-044",
+   "situation": "Motorbike Taxi",
+   "family": "Paying the Rider",
+   "form": "everyday",
+   "th": "ไม่มีทอนอะพี่",
+   "en": "I've got no change.",
+   "bytes": 52704,
+   "voice": "niwat"
+  },
+  {
+   "id": "30-045",
+   "situation": "Motorbike Taxi",
+   "family": "Paying the Rider",
+   "form": "polite",
+   "th": "สแกนจ่ายได้ครับ",
+   "en": "You can scan to pay.",
+   "bytes": 53136,
+   "voice": "niwat"
+  },
+  {
+   "id": "30-046",
+   "situation": "Motorbike Taxi",
+   "family": "Paying the Rider",
+   "form": "polite",
+   "th": "ทอนแปดสิบบาทครับ",
+   "en": "Eighty baht change.",
+   "bytes": 53856,
+   "voice": "niwat"
+  },
+  {
+   "id": "30-047",
+   "situation": "Motorbike Taxi",
+   "family": "Paying the Rider",
+   "form": "you",
+   "th": "มีแต่แบงค์ร้อยครับ",
+   "en": "I only have a hundred-baht note.",
+   "bytes": 56304,
+   "voice": "niwat"
+  },
+  {
+   "id": "30-048",
+   "situation": "Motorbike Taxi",
+   "family": "Paying the Rider",
+   "form": "you",
+   "th": "เก็บไว้เลยครับ",
+   "en": "Keep it.",
+   "bytes": 46080,
+   "voice": "niwat"
+  },
+  {
+   "id": "26-049",
+   "situation": "Massage",
+   "family": "Finishing",
+   "form": "polite",
+   "th": "เสร็จแล้วครับ",
+   "en": "All finished.",
+   "bytes": 46512,
+   "voice": "niwat"
+  },
+  {
+   "id": "26-050",
+   "situation": "Massage",
+   "family": "Finishing",
+   "form": "everyday",
+   "th": "เสร็จแล้วพี่ ลุกช้าๆ นะ",
+   "en": "All done. Get up slowly.",
+   "bytes": 76176,
+   "voice": "niwat"
+  },
+  {
+   "id": "26-051",
+   "situation": "Massage",
+   "family": "Finishing",
+   "form": "polite",
+   "th": "ดื่มชาร้อนก่อนนะครับ",
+   "en": "Have some hot tea first.",
+   "bytes": 57744,
+   "voice": "niwat"
+  },
+  {
+   "id": "26-052",
+   "situation": "Massage",
+   "family": "Finishing",
+   "form": "polite",
+   "th": "รู้สึกดีขึ้นไหมครับ",
+   "en": "Do you feel better?",
+   "bytes": 52704,
+   "voice": "niwat"
+  },
+  {
+   "id": "26-053",
+   "situation": "Massage",
+   "family": "Finishing",
+   "form": "you",
+   "th": "สบายมากครับ",
+   "en": "That feels great.",
+   "bytes": 49392,
+   "voice": "niwat"
+  },
+  {
+   "id": "26-054",
+   "situation": "Massage",
+   "family": "Finishing",
+   "form": "you",
+   "th": "ดีขึ้นเยอะครับ",
+   "en": "Much better.",
+   "bytes": 46944,
+   "voice": "niwat"
+  },
+  {
+   "id": "27-049",
+   "situation": "Laundry",
+   "family": "Collecting It",
+   "form": "polite",
+   "th": "มารับผ้าใช่ไหมครับ",
+   "en": "Here to collect your laundry?",
+   "bytes": 56016,
+   "voice": "niwat"
+  },
+  {
+   "id": "27-050",
+   "situation": "Laundry",
+   "family": "Collecting It",
+   "form": "everyday",
+   "th": "รับผ้าเหรอพี่",
+   "en": "Collecting laundry?",
+   "bytes": 51840,
+   "voice": "niwat"
+  },
+  {
+   "id": "27-051",
+   "situation": "Laundry",
+   "family": "Collecting It",
+   "form": "polite",
+   "th": "ขอใบรับผ้าด้วยครับ",
+   "en": "Your laundry ticket, please.",
+   "bytes": 58896,
+   "voice": "niwat"
+  },
+  {
+   "id": "27-052",
+   "situation": "Laundry",
+   "family": "Collecting It",
+   "form": "polite",
+   "th": "ชื่ออะไรครับ เบอร์โทรอะไร",
+   "en": "What name, and what phone number?",
+   "bytes": 70128,
+   "voice": "niwat"
+  },
+  {
+   "id": "27-053",
+   "situation": "Laundry",
+   "family": "Collecting It",
+   "form": "you",
+   "th": "ผมมารับผ้าครับ",
+   "en": "I've come to collect my laundry.",
+   "bytes": 55440,
+   "voice": "niwat"
+  },
+  {
+   "id": "27-054",
+   "situation": "Laundry",
+   "family": "Collecting It",
+   "form": "you",
+   "th": "ผมทำใบรับผ้าหายครับ",
+   "en": "I've lost my laundry ticket.",
+   "bytes": 60624,
+   "voice": "niwat"
+  },
+  {
+   "id": "28-049",
+   "situation": "Tailor",
+   "family": "When and How Much",
+   "form": "polite",
+   "th": "แก้กางเกงร้อยห้าสิบบาทครับ",
+   "en": "Altering trousers is a hundred and fifty baht.",
+   "bytes": 70848,
+   "voice": "niwat"
+  },
+  {
+   "id": "28-050",
+   "situation": "Tailor",
+   "family": "When and How Much",
+   "form": "polite",
+   "th": "เสร็จพรุ่งนี้ตอนบ่ายครับ",
+   "en": "Ready tomorrow afternoon.",
+   "bytes": 58464,
+   "voice": "niwat"
+  },
+  {
+   "id": "28-051",
+   "situation": "Tailor",
+   "family": "When and How Much",
+   "form": "everyday",
+   "th": "รอรับได้เลยพี่ ยี่สิบนาที",
+   "en": "You can wait for it. Twenty minutes.",
+   "bytes": 84528,
+   "voice": "niwat"
+  },
+  {
+   "id": "28-052",
+   "situation": "Tailor",
+   "family": "When and How Much",
+   "form": "polite",
+   "th": "ตัดเสื้อรอหนึ่งอาทิตย์ครับ",
+   "en": "A shirt takes a week to make.",
+   "bytes": 59040,
+   "voice": "niwat"
+  },
+  {
+   "id": "28-053",
+   "situation": "Tailor",
+   "family": "When and How Much",
+   "form": "you",
+   "th": "เสร็จวันไหนครับ",
+   "en": "Which day will it be ready?",
+   "bytes": 52128,
+   "voice": "niwat"
+  },
+  {
+   "id": "28-054",
+   "situation": "Tailor",
+   "family": "When and How Much",
+   "form": "you",
+   "th": "รอรับวันนี้ได้ไหมครับ",
+   "en": "Can I wait and take it today?",
+   "bytes": 59184,
+   "voice": "niwat"
+  },
+  {
+   "id": "29-049",
+   "situation": "Bike Shop",
+   "family": "Collecting the Bike",
+   "form": "polite",
+   "th": "เสร็จแล้วครับ ลองขี่ดูนะครับ",
+   "en": "It's done. Try riding it.",
+   "bytes": 77184,
+   "voice": "niwat"
+  },
+  {
+   "id": "29-050",
+   "situation": "Bike Shop",
+   "family": "Collecting the Bike",
+   "form": "everyday",
+   "th": "ลองเบรกดูพี่",
+   "en": "Try the brakes.",
+   "nw": [
+    [
+     "เบรก",
+     "brake"
+    ]
+   ],
+   "bytes": 51120,
+   "voice": "niwat"
+  },
+  {
+   "id": "29-051",
+   "situation": "Bike Shop",
+   "family": "Collecting the Bike",
+   "form": "polite",
+   "th": "เปลี่ยนยางกับโซ่ให้แล้วครับ",
+   "en": "I've replaced the tyre and the chain.",
+   "nw": [
+    [
+     "ยาง",
+     "tyre (he knows it in eraser)"
+    ],
+    [
+     "โซ่",
+     "chain"
+    ]
+   ],
+   "bytes": 61200,
+   "voice": "niwat"
+  },
+  {
+   "id": "29-052",
+   "situation": "Bike Shop",
+   "family": "Collecting the Bike",
+   "form": "polite",
+   "th": "เกียร์ตั้งใหม่แล้วครับ",
+   "en": "The gears have been adjusted.",
+   "nw": [
+    [
+     "เกียร์",
+     "gear"
+    ]
+   ],
+   "bytes": 52848,
+   "voice": "niwat"
+  },
+  {
+   "id": "29-053",
+   "situation": "Bike Shop",
+   "family": "Collecting the Bike",
+   "form": "you",
+   "th": "ดีขึ้นมากครับ",
+   "en": "Much better.",
+   "bytes": 47952,
+   "voice": "niwat"
+  },
+  {
+   "id": "29-054",
+   "situation": "Bike Shop",
+   "family": "Collecting the Bike",
+   "form": "you",
+   "th": "เบรกดีแล้วครับ ขอบคุณครับ",
+   "en": "The brakes are good now. Thank you.",
+   "nw": [
+    [
+     "เบรก",
+     "brake"
+    ]
+   ],
+   "bytes": 76896,
+   "voice": "niwat"
+  },
+  {
+   "id": "30-049",
+   "situation": "Motorbike Taxi",
+   "family": "Waiting and Return Trips",
+   "form": "polite",
+   "th": "ให้รอไหมครับ",
+   "en": "Shall I wait?",
+   "bytes": 46944,
+   "voice": "niwat"
+  },
+  {
+   "id": "30-050",
+   "situation": "Motorbike Taxi",
+   "family": "Waiting and Return Trips",
+   "form": "everyday",
+   "th": "รอมั้ยพี่",
+   "en": "Want me to wait?",
+   "bytes": 47664,
+   "voice": "niwat"
+  },
+  {
+   "id": "30-051",
+   "situation": "Motorbike Taxi",
+   "family": "Waiting and Return Trips",
+   "form": "polite",
+   "th": "ไปกลับห้าสิบบาทครับ",
+   "en": "There and back is fifty baht.",
+   "bytes": 58608,
+   "voice": "niwat"
+  },
+  {
+   "id": "30-052",
+   "situation": "Motorbike Taxi",
+   "family": "Waiting and Return Trips",
+   "form": "polite",
+   "th": "รอได้ห้านาทีนะครับ",
+   "en": "I can wait five minutes.",
+   "bytes": 57600,
+   "voice": "niwat"
+  },
+  {
+   "id": "30-053",
+   "situation": "Motorbike Taxi",
+   "family": "Waiting and Return Trips",
+   "form": "you",
+   "th": "รอผมห้านาทีได้ไหมครับ",
+   "en": "Could you wait five minutes for me?",
+   "bytes": 63360,
+   "voice": "niwat"
+  },
+  {
+   "id": "30-054",
+   "situation": "Motorbike Taxi",
+   "family": "Waiting and Return Trips",
+   "form": "you",
+   "th": "ไม่ต้องรอครับ",
+   "en": "No need to wait.",
+   "bytes": 48240,
+   "voice": "niwat"
+  },
+  {
+   "id": "26-055",
+   "situation": "Massage",
+   "family": "Paying, and Next Time",
+   "form": "polite",
+   "th": "จ่ายเงินข้างล่างนะครับ",
+   "en": "Please pay downstairs.",
+   "bytes": 56304,
+   "voice": "niwat"
+  },
+  {
+   "id": "26-056",
+   "situation": "Massage",
+   "family": "Paying, and Next Time",
+   "form": "everyday",
+   "th": "ครั้งหน้ามาใหม่นะพี่",
+   "en": "Come again.",
+   "bytes": 53568,
+   "voice": "niwat"
+  },
+  {
+   "id": "26-057",
+   "situation": "Massage",
+   "family": "Paying, and Next Time",
+   "form": "polite",
+   "th": "ครั้งหน้าจองก่อนได้นะครับ",
+   "en": "Next time you can book ahead.",
+   "bytes": 60048,
+   "voice": "niwat"
+  },
+  {
+   "id": "26-058",
+   "situation": "Massage",
+   "family": "Paying, and Next Time",
+   "form": "polite",
+   "th": "ซื้อสิบครั้งแถมหนึ่งครั้งครับ",
+   "en": "Buy ten sessions and get one free.",
+   "bytes": 65808,
+   "voice": "niwat"
+  },
+  {
+   "id": "26-059",
+   "situation": "Massage",
+   "family": "Paying, and Next Time",
+   "form": "you",
+   "th": "ครั้งหน้าขอคุณนวดอีกได้ไหมครับ",
+   "en": "Can I ask for you again next time?",
+   "bytes": 66816,
+   "voice": "niwat"
+  },
+  {
+   "id": "26-060",
+   "situation": "Massage",
+   "family": "Paying, and Next Time",
+   "form": "you",
+   "th": "พรุ่งนี้มีคิวว่างไหมครับ",
+   "en": "Do you have a slot free tomorrow?",
+   "bytes": 61200,
+   "voice": "niwat"
+  },
+  {
+   "id": "27-055",
+   "situation": "Laundry",
+   "family": "Paying, and a Missing Item",
+   "form": "polite",
+   "th": "ทั้งหมดสองร้อยแปดสิบบาทครับ",
+   "en": "That's 280 baht altogether.",
+   "bytes": 67824,
+   "voice": "niwat"
+  },
+  {
+   "id": "27-056",
+   "situation": "Laundry",
+   "family": "Paying, and a Missing Item",
+   "form": "everyday",
+   "th": "สามร้อยยี่สิบครับพี่",
+   "en": "Three hundred and twenty.",
+   "bytes": 59760,
+   "voice": "niwat"
+  },
+  {
+   "id": "27-057",
+   "situation": "Laundry",
+   "family": "Paying, and a Missing Item",
+   "form": "polite",
+   "th": "จ่ายตอนมารับก็ได้ครับ",
+   "en": "You can pay when you collect.",
+   "bytes": 59040,
+   "voice": "niwat"
+  },
+  {
+   "id": "27-058",
+   "situation": "Laundry",
+   "family": "Paying, and a Missing Item",
+   "form": "polite",
+   "th": "ยังไม่เสร็จอีกหนึ่งตัวครับ",
+   "en": "One item isn't ready yet.",
+   "bytes": 59184,
+   "voice": "niwat"
+  },
+  {
+   "id": "27-059",
+   "situation": "Laundry",
+   "family": "Paying, and a Missing Item",
+   "form": "you",
+   "th": "จ่ายตอนนี้เลยครับ",
+   "en": "I'll pay now.",
+   "bytes": 50832,
+   "voice": "niwat"
+  },
+  {
+   "id": "27-060",
+   "situation": "Laundry",
+   "family": "Paying, and a Missing Item",
+   "form": "you",
+   "th": "เสื้อผมหายไปหนึ่งตัวครับ",
+   "en": "One of my shirts is missing.",
+   "bytes": 60912,
+   "voice": "niwat"
+  },
+  {
+   "id": "28-055",
+   "situation": "Tailor",
+   "family": "The Deposit",
+   "form": "polite",
+   "th": "ขอมัดจำครึ่งหนึ่งก่อนครับ",
+   "en": "Half as a deposit first, please.",
+   "bytes": 63936,
+   "voice": "niwat"
+  },
+  {
+   "id": "28-056",
+   "situation": "Tailor",
+   "family": "The Deposit",
+   "form": "polite",
+   "th": "มัดจำห้าร้อยบาทครับ",
+   "en": "The deposit is five hundred baht.",
+   "bytes": 60624,
+   "voice": "niwat"
+  },
+  {
+   "id": "28-057",
+   "situation": "Tailor",
+   "family": "The Deposit",
+   "form": "everyday",
+   "th": "ไม่ต้องมัดจำพี่",
+   "en": "No deposit needed.",
+   "bytes": 52992,
+   "voice": "niwat"
+  },
+  {
+   "id": "28-058",
+   "situation": "Tailor",
+   "family": "The Deposit",
+   "form": "polite",
+   "th": "จ่ายอีกครึ่งตอนมารับครับ",
+   "en": "Pay the other half when you collect.",
+   "bytes": 61488,
+   "voice": "niwat"
+  },
+  {
+   "id": "28-059",
+   "situation": "Tailor",
+   "family": "The Deposit",
+   "form": "you",
+   "th": "ต้องมัดจำเท่าไหร่ครับ",
+   "en": "How much is the deposit?",
+   "bytes": 54144,
+   "voice": "niwat"
+  },
+  {
+   "id": "28-060",
+   "situation": "Tailor",
+   "family": "The Deposit",
+   "form": "you",
+   "th": "ผมจ่ายมัดจำแล้วครับ",
+   "en": "I've paid the deposit.",
+   "bytes": 55872,
+   "voice": "niwat"
+  },
+  {
+   "id": "29-055",
+   "situation": "Bike Shop",
+   "family": "Lights and Helmets",
+   "form": "polite",
+   "th": "ต้องการหมวกไหมครับ",
+   "en": "Do you need a helmet?",
+   "bytes": 52128,
+   "voice": "niwat"
+  },
+  {
+   "id": "29-056",
+   "situation": "Bike Shop",
+   "family": "Lights and Helmets",
+   "form": "everyday",
+   "th": "เอาไฟหน้ามั้ยพี่",
+   "en": "Want a front light?",
+   "bytes": 53136,
+   "voice": "niwat"
+  },
+  {
+   "id": "29-057",
+   "situation": "Bike Shop",
+   "family": "Lights and Helmets",
+   "form": "polite",
+   "th": "ไฟหลังอันละสองร้อยครับ",
+   "en": "Back lights are two hundred each.",
+   "bytes": 61056,
+   "voice": "niwat"
+  },
+  {
+   "id": "29-058",
+   "situation": "Bike Shop",
+   "family": "Lights and Helmets",
+   "form": "polite",
+   "th": "หมวกไซซ์อะไรครับ",
+   "en": "What size helmet?",
+   "bytes": 50976,
+   "voice": "niwat"
+  },
+  {
+   "id": "29-059",
+   "situation": "Bike Shop",
+   "family": "Lights and Helmets",
+   "form": "you",
+   "th": "ขอดูไฟหน้าหน่อยครับ",
+   "en": "Let me see the front lights.",
+   "bytes": 57024,
+   "voice": "niwat"
+  },
+  {
+   "id": "29-060",
+   "situation": "Bike Shop",
+   "family": "Lights and Helmets",
+   "form": "you",
+   "th": "หมวกนี้เท่าไหร่ครับ",
+   "en": "How much is this helmet?",
+   "bytes": 52992,
+   "voice": "niwat"
+  },
+  {
+   "id": "30-055",
+   "situation": "Motorbike Taxi",
+   "family": "The Motorbike Stand",
+   "form": "polite",
+   "th": "วินอยู่ปากซอยครับ",
+   "en": "The motorbike stand is at the top of the soi.",
+   "bytes": 62352,
+   "voice": "niwat"
+  },
+  {
+   "id": "30-056",
+   "situation": "Motorbike Taxi",
+   "family": "The Motorbike Stand",
+   "form": "everyday",
+   "th": "วันนี้วินคิวยาวพี่",
+   "en": "There's a long queue at the stand today.",
+   "bytes": 63648,
+   "voice": "niwat"
+  },
+  {
+   "id": "30-057",
+   "situation": "Motorbike Taxi",
+   "family": "The Motorbike Stand",
+   "form": "polite",
+   "th": "ฝนตก ไปไม่ได้ครับ",
+   "en": "It's raining. I can't go.",
+   "bytes": 67680,
+   "voice": "niwat"
+  },
+  {
+   "id": "30-058",
+   "situation": "Motorbike Taxi",
+   "family": "The Motorbike Stand",
+   "form": "polite",
+   "th": "รอคิวก่อนนะครับ",
+   "en": "Wait your turn, please.",
+   "bytes": 54576,
+   "voice": "niwat"
+  },
+  {
+   "id": "30-059",
+   "situation": "Motorbike Taxi",
+   "family": "The Motorbike Stand",
+   "form": "you",
+   "th": "วินอยู่ที่ไหนครับ",
+   "en": "Where is the motorbike stand?",
+   "bytes": 54144,
+   "voice": "niwat"
+  },
+  {
+   "id": "30-060",
+   "situation": "Motorbike Taxi",
+   "family": "The Motorbike Stand",
+   "form": "you",
+   "th": "ไปได้เลยไหมครับ",
+   "en": "Can we go straight away?",
+   "bytes": 50976,
+   "voice": "niwat"
   }
  ]
 }
