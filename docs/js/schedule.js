@@ -58,14 +58,15 @@ function shuffled(list, rng) {
  *   4. If time is still left: the same set again in a fresh random order, pass after pass, until the time is filled.
  * Returns { queue: [ids in play order], newIds, seconds }.
  */
-export function buildSession(sentences, progress, today, targetSeconds, newPer10, rng = Math.random) {
+export function buildSession(sentences, progress, today, targetSeconds, newPer10, rng = Math.random, allowNew = null) {
   const order = new Map(sentences.map((s, i) => [s.id, i]));
   const byId = new Map(sentences.map(s => [s.id, s]));
   const active = sentences.filter(s => status(progress[s.id]) === 'active');
   const bySoonest = (a, b) => (progress[a.id].due < progress[b.id].due ? -1 : progress[a.id].due > progress[b.id].due ? 1 : order.get(a.id) - order.get(b.id));
   const due = active.filter(s => progress[s.id].due <= today).sort(bySoonest);
   const early = active.filter(s => progress[s.id].due > today && progress[s.id].last !== today).sort(bySoonest);
-  const fresh = sentences.filter(s => status(progress[s.id]) === 'new');
+  // allowNew, when given, says which sentences may be started; ones already started come back regardless.
+  const fresh = sentences.filter(s => status(progress[s.id]) === 'new' && (!allowNew || allowNew(s)));
 
   let used = 0;
   const reviews = [], news = [];

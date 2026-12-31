@@ -1,11 +1,11 @@
 // Everything the phone remembers, in localStorage under one prefix.
 //   progress   id -> record (see schedule.js)
-//   settings   { token, owner, repo, newPer10, showText, minutes }
+//   settings   { token, owner, repo, newPer10, showText, minutes, off }   off: situations not to start new sentences from
 //   session    the session in hand, so a closed app can pick it up again
 //   pending    finished sessions not yet copied to the data repository
 
 const PREFIX = 'thai-drills.';
-const DEFAULTS = { token: '', owner: 'AndyRayner1963', repo: 'thai-drills-data', newPer10: 8, showText: false, minutes: 20 };
+const DEFAULTS = { token: '', owner: 'AndyRayner1963', repo: 'thai-drills-data', newPer10: 8, showText: false, minutes: 20, off: [] };
 
 function read(key, fallback) {
   try { const v = localStorage.getItem(PREFIX + key); return v === null ? fallback : JSON.parse(v); } catch { return fallback; }

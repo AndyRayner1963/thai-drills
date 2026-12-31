@@ -98,3 +98,15 @@ progress::-moz-progress-bar { background: var(--go); }
 
 #toast { position: fixed; left: 16px; right: 16px; bottom: calc(24px + var(--sb)); background: #2E343B; color: var(--text); border-radius: 14px; padding: 12px 14px; font-size: 14px; text-align: center; opacity: 0; pointer-events: none; transition: opacity .2s; }
 #toast.show { opacity: 1; }
+
+/* situations */
+.muted { color: var(--muted); font-weight: 400; }
+.pickrow { display: flex; justify-content: space-between; align-items: center; width: 100%; flex: none; text-align: left; }
+.pickrow .muted { font-size: 13.5px; }
+.picks { display: flex; flex-direction: column; gap: 8px; }
+.pick { display: flex; align-items: center; gap: 12px; width: 100%; padding: 13px 14px; border-radius: 14px; border: 1px solid var(--line); background: var(--card); color: var(--text); font: inherit; text-align: left; }
+.pick .tick { flex: none; width: 24px; height: 24px; border-radius: 7px; border: 1.5px solid var(--line); display: flex; align-items: center; justify-content: center; font-size: 15px; font-weight: 700; color: var(--go-ink); }
+.pick.on .tick { background: var(--go); border-color: var(--go); }
+.pick .name { flex: 1; font-size: 15.5px; font-weight: 600; }
+.pick .muted { font-size: 12.5px; white-space: nowrap; }
+.pick:not(.on) .name { color: var(--muted); }

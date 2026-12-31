@@ -81,3 +81,15 @@ test('a short session never exceeds the time asked for', () => {
     assert.ok(total <= t, `${t}: ${total}`);
   }
 });
+
+test('new sentences come only from the situations allowed; started ones still return', () => {
+  const list = [
+    { id: 'a1', situation: 'A', bytes: 60000 }, { id: 'a2', situation: 'A', bytes: 60000 },
+    { id: 'b1', situation: 'B', bytes: 60000 }, { id: 'b2', situation: 'B', bytes: 60000 },
+  ];
+  const progress = { a1: { n: 1, last: '2027-01-01', due: '2027-01-02', plays: 2, dropped: false } };
+  const plan = buildSession(list, progress, '2027-01-03', 600, 8, () => 0.5, s => s.situation === 'B');
+  assert.deepEqual(plan.newIds.sort(), ['b1', 'b2']);
+  assert.ok(plan.queue.includes('a1'), 'the started sentence from A is still reviewed');
+  assert.ok(!plan.queue.includes('a2'), 'the unstarted sentence from A is left alone');
+});

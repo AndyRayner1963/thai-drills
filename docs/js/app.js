@@ -98,7 +98,8 @@ function indexAt(ends, t) {
 // ---------------------------------------------------------------- session life
 async function startSession(minutes) {
   store.saveSettings({ minutes }); state.settings = store.settings();
-  const plan = buildSession(state.sentences, state.progress, today(), minutes * 60, state.settings.newPer10);
+  const off = new Set(state.settings.off || []);
+  const plan = buildSession(state.sentences, state.progress, today(), minutes * 60, state.settings.newPer10, Math.random, s => !off.has(s.situation));
   if (!plan.queue.length) { toast('Nothing to play: every sentence is retired or dropped.'); return; }
   state.session = { id: uuid(), date: today(), queue: plan.queue, newIds: plan.newIds, ends: [], total: 0, pos: 0,
     startedAt: new Date().toISOString(), hiddenTicks: 0, resumed: 0 };
@@ -236,11 +237,18 @@ function home() {
   }
   kids.push(h('div.stats',
     stat(sum.due, 'due today'), stat(sum.active, 'in rotation'), stat(sum.fresh, 'not started'), stat(sum.retired + sum.dropped, 'finished')));
+  const sits = situationList();
+  const on = sits.filter(x => x.on);
+  const waiting = on.reduce((n, x) => n + x.fresh, 0);
+  kids.push(h('button.btn.secondary.pickrow', { type: 'button', 'data-action': 'situations', onclick: () => go('situations') },
+    h('span', on.length === sits.length ? `All ${sits.length} situations` : `${on.length} of ${sits.length} situations`),
+    h('span.muted', `${waiting} not started  ›`)));
   kids.push(h('p.section-title', 'Session length'));
   kids.push(h('div.seg', LENGTHS.map(m => h('button' + (m === state.settings.minutes ? '.on' : ''), { type: 'button', 'data-minutes': m,
     onclick: () => { store.saveSettings({ minutes: m }); state.settings = store.settings(); render(); } }, `${m} min`))));
   kids.push(h('button.big', { type: 'button', 'data-action': 'build', disabled: !!(saved && saved.queue && saved.queue.length), onclick: () => startSession(state.settings.minutes) }, 'Build session'));
-  kids.push(h('p.hint', `Up to ${Math.round(state.settings.minutes / 10 * state.settings.newPer10)} new sentences, after any that are due.  Stop whenever you like: the app counts only what you heard.`));
+  kids.push(h('p.hint', waiting ? `Up to ${Math.round(state.settings.minutes / 10 * state.settings.newPer10)} new sentences, after any that are due.  Stop whenever you like: the app counts only what you heard.`
+    : 'No new sentences are left in the ticked situations, so a session will be reviews only.  Tick more situations to start new ones.'));
   return [
     h('header.head', h('div.titles', h('h1', 'Thai Drills'), h('p', `${sum.total} sentences`)),
       h('button.end', { type: 'button', 'data-action': 'settings', onclick: () => go('settings') }, 'Settings')),
@@ -248,6 +256,37 @@ function home() {
     h('main.main.pad-bottom', kids),
   ];
 }
+// One entry for each situation, in the order of the sentence list: how many sentences, how many not yet
+// started, and whether new sentences may come from it.
+function situationList() {
+  const off = new Set(state.settings.off || []);
+  const map = new Map();
+  for (const s of state.sentences) {
+    if (!map.has(s.situation)) map.set(s.situation, { name: s.situation, no: s.id.slice(0, 2), total: 0, fresh: 0, on: !off.has(s.situation) });
+    const x = map.get(s.situation); x.total += 1;
+    if (!state.progress[s.id]) x.fresh += 1;
+  }
+  return [...map.values()].sort((a, b) => (a.no < b.no ? -1 : a.no > b.no ? 1 : 0));
+}
+function setOff(list) { store.saveSettings({ off: list }); state.settings = store.settings(); render(); }
+
+function situations() {
+  const sits = situationList();
+  const off = new Set(state.settings.off || []);
+  const rows = sits.map(x => h('button.pick' + (x.on ? '.on' : ''), { type: 'button', 'data-situation': x.name, 'aria-pressed': x.on ? 'true' : 'false',
+    onclick: () => { if (off.has(x.name)) off.delete(x.name); else off.add(x.name); setOff([...off]); } },
+    h('span.tick', x.on ? '✓' : ''), h('span.name', x.name), h('span.muted', `${x.total - x.fresh} of ${x.total} started`)));
+  return [
+    h('header.head.withback', h('button.back', { type: 'button', 'data-action': 'home', onclick: () => go('home') }, '‹ Back'), h('div.titles', h('h1', 'Situations'))),
+    h('main.main.pad-bottom',
+      h('p.hint', 'New sentences come only from the ticked situations.  A sentence you have already started keeps coming back until it is finished, ticked or not.'),
+      h('div.btnrow',
+        h('button.btn.secondary', { type: 'button', 'data-action': 'all', onclick: () => setOff([]) }, 'Tick all'),
+        h('button.btn.secondary', { type: 'button', 'data-action': 'none', onclick: () => setOff(sits.map(x => x.name)) }, 'Untick all')),
+      h('div.picks', rows)),
+  ];
+}
+
 function stat(n, label) { return h('div.stat', h('b', String(n)), h('span', label)); }
 
 async function resumeSaved() {
@@ -392,7 +431,7 @@ async function testConnection() {
 }
 
 function render() {
-  const screens = { home, building, player, review, settings,
+  const screens = { home, building, player, review, settings, situations,
     loading: () => [h('main.main', h('p.hint', 'Loading…'))],
     error: () => [h('main.main', h('div.banner.bad', state.error))] };
   if (state.screen !== 'settings') state.confirmReset = false;
