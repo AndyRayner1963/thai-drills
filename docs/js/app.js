@@ -470,7 +470,14 @@ async function registerWorker() {
   if (!('serviceWorker' in navigator)) return;
   try {
     const reg = await navigator.serviceWorker.register('sw.js', { updateViaCache: 'none' });
-    if (reg.waiting && navigator.serviceWorker.controller) reg.waiting.postMessage({ type: 'SKIP_WAITING' });
+    // A new version takes over as soon as it has been fetched, so the next launch shows it.  The page
+    // in hand keeps the files it loaded.
+    const promote = w => { if (w && navigator.serviceWorker.controller) w.postMessage({ type: 'SKIP_WAITING' }); };
+    promote(reg.waiting);
+    reg.addEventListener('updatefound', () => {
+      const w = reg.installing;
+      if (w) w.addEventListener('statechange', () => { if (w.state === 'installed') promote(w); });
+    });
   } catch { /* the app works without it, online */ }
 }
 
