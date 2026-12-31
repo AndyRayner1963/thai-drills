@@ -3001,6 +3001,3006 @@
    "en": "Thank you. How much is that altogether?",
    "bytes": 79344,
    "voice": "niwat"
+  },
+  {
+   "id": "06-001",
+   "situation": "Ordering Food",
+   "family": "Arriving",
+   "form": "polite",
+   "th": "มากี่คนครับ",
+   "en": "How many of you are there?",
+   "bytes": 49968,
+   "voice": "niwat"
+  },
+  {
+   "id": "06-002",
+   "situation": "Ordering Food",
+   "family": "Arriving",
+   "form": "everyday",
+   "th": "กี่คนครับพี่",
+   "en": "How many?",
+   "bytes": 48672,
+   "voice": "niwat"
+  },
+  {
+   "id": "06-003",
+   "situation": "Ordering Food",
+   "family": "Arriving",
+   "form": "polite",
+   "th": "จองโต๊ะไว้ไหมครับ",
+   "en": "Have you booked a table?",
+   "bytes": 51984,
+   "voice": "niwat"
+  },
+  {
+   "id": "06-004",
+   "situation": "Ordering Food",
+   "family": "Arriving",
+   "form": "polite",
+   "th": "นั่งข้างในหรือข้างนอกครับ",
+   "en": "Would you like to sit inside or outside?",
+   "bytes": 65088,
+   "voice": "niwat"
+  },
+  {
+   "id": "06-005",
+   "situation": "Ordering Food",
+   "family": "Arriving",
+   "form": "you",
+   "th": "สองคนครับ",
+   "en": "Two of us.",
+   "bytes": 46224,
+   "voice": "niwat"
+  },
+  {
+   "id": "06-006",
+   "situation": "Ordering Food",
+   "family": "Arriving",
+   "form": "you",
+   "th": "ไม่ได้จองครับ",
+   "en": "I haven't booked.",
+   "bytes": 47664,
+   "voice": "niwat"
+  },
+  {
+   "id": "07-001",
+   "situation": "Bar",
+   "family": "What to Drink",
+   "form": "polite",
+   "th": "ดื่มอะไรดีครับ",
+   "en": "What would you like to drink?",
+   "bytes": 51264,
+   "voice": "niwat"
+  },
+  {
+   "id": "07-002",
+   "situation": "Bar",
+   "family": "What to Drink",
+   "form": "everyday",
+   "th": "ดื่มไรดีพี่",
+   "en": "What are you drinking?",
+   "bytes": 50400,
+   "voice": "niwat"
+  },
+  {
+   "id": "07-003",
+   "situation": "Bar",
+   "family": "What to Drink",
+   "form": "polite",
+   "th": "รับเบียร์หรือไวน์ครับ",
+   "en": "Beer or wine?",
+   "bytes": 50976,
+   "voice": "niwat"
+  },
+  {
+   "id": "07-004",
+   "situation": "Bar",
+   "family": "What to Drink",
+   "form": "polite",
+   "th": "เบียร์มีสามยี่ห้อครับ",
+   "en": "We have three brands of beer.",
+   "bytes": 56880,
+   "voice": "niwat"
+  },
+  {
+   "id": "07-005",
+   "situation": "Bar",
+   "family": "What to Drink",
+   "form": "you",
+   "th": "ขอเบียร์ขวดหนึ่งครับ",
+   "en": "A bottle of beer, please.",
+   "bytes": 55440,
+   "voice": "niwat"
+  },
+  {
+   "id": "07-006",
+   "situation": "Bar",
+   "family": "What to Drink",
+   "form": "you",
+   "th": "มีเบียร์อะไรบ้างครับ",
+   "en": "What beers do you have?",
+   "bytes": 53568,
+   "voice": "niwat"
+  },
+  {
+   "id": "08-001",
+   "situation": "Other Shops",
+   "family": "Browsing",
+   "form": "polite",
+   "th": "สวัสดีครับ หาอะไรอยู่ครับ",
+   "en": "Hello. What are you looking for?",
+   "bytes": 74736,
+   "voice": "niwat"
+  },
+  {
+   "id": "08-002",
+   "situation": "Other Shops",
+   "family": "Browsing",
+   "form": "everyday",
+   "th": "ดูได้เลยนะพี่",
+   "en": "Go ahead and look.",
+   "bytes": 51264,
+   "voice": "niwat"
+  },
+  {
+   "id": "08-003",
+   "situation": "Other Shops",
+   "family": "Browsing",
+   "form": "polite",
+   "th": "สนใจตัวไหนครับ",
+   "en": "Which one are you interested in?",
+   "bytes": 55584,
+   "voice": "niwat"
+  },
+  {
+   "id": "08-004",
+   "situation": "Other Shops",
+   "family": "Browsing",
+   "form": "polite",
+   "th": "ให้ช่วยอะไรไหมครับ",
+   "en": "Can I help you with anything?",
+   "bytes": 54288,
+   "voice": "niwat"
+  },
+  {
+   "id": "08-005",
+   "situation": "Other Shops",
+   "family": "Browsing",
+   "form": "you",
+   "th": "ขอดูก่อนนะครับ",
+   "en": "I'm just looking, thanks.",
+   "bytes": 55152,
+   "voice": "niwat"
+  },
+  {
+   "id": "08-006",
+   "situation": "Other Shops",
+   "family": "Browsing",
+   "form": "you",
+   "th": "ผมหาเสื้ออยู่ครับ",
+   "en": "I'm looking for a shirt.",
+   "bytes": 52848,
+   "voice": "niwat"
+  },
+  {
+   "id": "09-001",
+   "situation": "Light Chat",
+   "family": "Where You Are From",
+   "form": "polite",
+   "th": "คุณมาจากประเทศอะไรครับ",
+   "en": "Which country are you from?",
+   "bytes": 58608,
+   "voice": "niwat"
+  },
+  {
+   "id": "09-002",
+   "situation": "Light Chat",
+   "family": "Where You Are From",
+   "form": "everyday",
+   "th": "พี่มาจากไหนครับ",
+   "en": "Where are you from?",
+   "bytes": 49824,
+   "voice": "niwat"
+  },
+  {
+   "id": "09-003",
+   "situation": "Light Chat",
+   "family": "Where You Are From",
+   "form": "polite",
+   "th": "เป็นคนอังกฤษเหรอครับ",
+   "en": "Oh, you're English?",
+   "bytes": 54144,
+   "voice": "niwat"
+  },
+  {
+   "id": "09-004",
+   "situation": "Light Chat",
+   "family": "Where You Are From",
+   "form": "polite",
+   "th": "มาจากเมืองอะไรครับ",
+   "en": "Which town are you from?",
+   "bytes": 53568,
+   "voice": "niwat"
+  },
+  {
+   "id": "09-005",
+   "situation": "Light Chat",
+   "family": "Where You Are From",
+   "form": "you",
+   "th": "ผมมาจากอังกฤษครับ",
+   "en": "I'm from England.",
+   "bytes": 52992,
+   "voice": "niwat"
+  },
+  {
+   "id": "09-006",
+   "situation": "Light Chat",
+   "family": "Where You Are From",
+   "form": "you",
+   "th": "คุณล่ะครับ เป็นคนที่ไหนครับ",
+   "en": "And you? Where are you from?",
+   "bytes": 72576,
+   "voice": "niwat"
+  },
+  {
+   "id": "10-001",
+   "situation": "Taxi",
+   "family": "Where To",
+   "form": "polite",
+   "th": "ไปไหนครับ",
+   "en": "Where to?",
+   "bytes": 41904,
+   "voice": "niwat"
+  },
+  {
+   "id": "10-002",
+   "situation": "Taxi",
+   "family": "Where To",
+   "form": "everyday",
+   "th": "ไปไหนพี่",
+   "en": "Where to?",
+   "bytes": 43776,
+   "voice": "niwat"
+  },
+  {
+   "id": "10-003",
+   "situation": "Taxi",
+   "family": "Where To",
+   "form": "polite",
+   "th": "ไปสีลมใช่ไหมครับ",
+   "en": "Silom, is that right?",
+   "bytes": 56016,
+   "voice": "niwat"
+  },
+  {
+   "id": "10-004",
+   "situation": "Taxi",
+   "family": "Where To",
+   "form": "polite",
+   "th": "ไปถนนอะไรครับ",
+   "en": "Which road are you going to?",
+   "bytes": 52272,
+   "voice": "niwat"
+  },
+  {
+   "id": "10-005",
+   "situation": "Taxi",
+   "family": "Where To",
+   "form": "you",
+   "th": "ไปสนามบินครับ",
+   "en": "To the airport, please.",
+   "bytes": 51696,
+   "voice": "niwat"
+  },
+  {
+   "id": "10-006",
+   "situation": "Taxi",
+   "family": "Where To",
+   "form": "you",
+   "th": "ไปสุขุมวิทซอยยี่สิบครับ",
+   "en": "Sukhumvit Soi 20, please.",
+   "bytes": 65664,
+   "voice": "niwat"
+  },
+  {
+   "id": "06-007",
+   "situation": "Ordering Food",
+   "family": "Waiting for a Table",
+   "form": "polite",
+   "th": "ตอนนี้โต๊ะเต็มครับ",
+   "en": "All the tables are full at the moment.",
+   "bytes": 56448,
+   "voice": "niwat"
+  },
+  {
+   "id": "06-008",
+   "situation": "Ordering Food",
+   "family": "Waiting for a Table",
+   "form": "polite",
+   "th": "รอประมาณสิบนาทีนะครับ",
+   "en": "It'll be about a ten-minute wait.",
+   "bytes": 62064,
+   "voice": "niwat"
+  },
+  {
+   "id": "06-009",
+   "situation": "Ordering Food",
+   "family": "Waiting for a Table",
+   "form": "everyday",
+   "th": "รอแป๊บนึงนะครับพี่",
+   "en": "Just a short wait.",
+   "bytes": 59328,
+   "voice": "niwat"
+  },
+  {
+   "id": "06-010",
+   "situation": "Ordering Food",
+   "family": "Waiting for a Table",
+   "form": "polite",
+   "th": "เชิญทางนี้ครับ",
+   "en": "This way, please.",
+   "bytes": 50976,
+   "voice": "niwat"
+  },
+  {
+   "id": "06-011",
+   "situation": "Ordering Food",
+   "family": "Waiting for a Table",
+   "form": "you",
+   "th": "รอได้ครับ",
+   "en": "I can wait.",
+   "bytes": 44352,
+   "voice": "niwat"
+  },
+  {
+   "id": "06-012",
+   "situation": "Ordering Food",
+   "family": "Waiting for a Table",
+   "form": "you",
+   "th": "มีโต๊ะข้างนอกไหมครับ",
+   "en": "Is there a table outside?",
+   "bytes": 56880,
+   "voice": "niwat"
+  },
+  {
+   "id": "07-007",
+   "situation": "Bar",
+   "family": "Bottle or Glass",
+   "form": "polite",
+   "th": "รับเป็นขวดหรือเป็นแก้วครับ",
+   "en": "By the bottle or by the glass?",
+   "bytes": 63648,
+   "voice": "niwat"
+  },
+  {
+   "id": "07-008",
+   "situation": "Bar",
+   "family": "Bottle or Glass",
+   "form": "everyday",
+   "th": "ขวดหรือแก้วดีครับ",
+   "en": "Bottle or glass?",
+   "bytes": 51264,
+   "voice": "niwat"
+  },
+  {
+   "id": "07-009",
+   "situation": "Bar",
+   "family": "Bottle or Glass",
+   "form": "polite",
+   "th": "ขวดเล็กหรือขวดใหญ่ครับ",
+   "en": "Small bottle or large?",
+   "bytes": 58176,
+   "voice": "niwat"
+  },
+  {
+   "id": "07-010",
+   "situation": "Bar",
+   "family": "Bottle or Glass",
+   "form": "polite",
+   "th": "ไวน์แดงหรือไวน์ขาวครับ",
+   "en": "Red wine or white?",
+   "bytes": 56736,
+   "voice": "niwat"
+  },
+  {
+   "id": "07-011",
+   "situation": "Bar",
+   "family": "Bottle or Glass",
+   "form": "you",
+   "th": "เป็นแก้วครับ",
+   "en": "By the glass, please.",
+   "bytes": 49536,
+   "voice": "niwat"
+  },
+  {
+   "id": "07-012",
+   "situation": "Bar",
+   "family": "Bottle or Glass",
+   "form": "you",
+   "th": "ไวน์แดงแก้วหนึ่งครับ",
+   "en": "A glass of red wine, please.",
+   "bytes": 58320,
+   "voice": "niwat"
+  },
+  {
+   "id": "08-007",
+   "situation": "Other Shops",
+   "family": "Your Size",
+   "form": "polite",
+   "th": "ใส่ไซซ์อะไรครับ",
+   "en": "What size do you wear?",
+   "bytes": 51840,
+   "voice": "niwat"
+  },
+  {
+   "id": "08-008",
+   "situation": "Other Shops",
+   "family": "Your Size",
+   "form": "everyday",
+   "th": "ไซซ์ไรครับพี่",
+   "en": "What size?",
+   "bytes": 50256,
+   "voice": "niwat"
+  },
+  {
+   "id": "08-009",
+   "situation": "Other Shops",
+   "family": "Your Size",
+   "form": "polite",
+   "th": "ไซซ์นี้หมดครับ",
+   "en": "We're out of this size.",
+   "bytes": 50832,
+   "voice": "niwat"
+  },
+  {
+   "id": "08-010",
+   "situation": "Other Shops",
+   "family": "Your Size",
+   "form": "polite",
+   "th": "มีไซซ์ใหญ่กว่านี้ครับ",
+   "en": "We have a larger size than this.",
+   "bytes": 58032,
+   "voice": "niwat"
+  },
+  {
+   "id": "08-011",
+   "situation": "Other Shops",
+   "family": "Your Size",
+   "form": "you",
+   "th": "มีไซซ์ใหญ่กว่านี้ไหมครับ",
+   "en": "Do you have a larger size than this?",
+   "bytes": 61488,
+   "voice": "niwat"
+  },
+  {
+   "id": "08-012",
+   "situation": "Other Shops",
+   "family": "Your Size",
+   "form": "you",
+   "th": "ตัวนี้เล็กไปครับ",
+   "en": "This one is too small.",
+   "bytes": 52416,
+   "voice": "niwat"
+  },
+  {
+   "id": "09-007",
+   "situation": "Light Chat",
+   "family": "How Long You Have Been Here",
+   "form": "polite",
+   "th": "อยู่เมืองไทยนานแค่ไหนแล้วครับ",
+   "en": "How long have you been in Thailand?",
+   "bytes": 64224,
+   "voice": "niwat"
+  },
+  {
+   "id": "09-008",
+   "situation": "Light Chat",
+   "family": "How Long You Have Been Here",
+   "form": "everyday",
+   "th": "อยู่ไทยกี่ปีแล้วพี่",
+   "en": "How many years in Thailand now?",
+   "bytes": 61200,
+   "voice": "niwat"
+  },
+  {
+   "id": "09-009",
+   "situation": "Light Chat",
+   "family": "How Long You Have Been Here",
+   "form": "polite",
+   "th": "มาเมืองไทยตั้งแต่เมื่อไหร่ครับ",
+   "en": "When did you come to Thailand?",
+   "bytes": 61344,
+   "voice": "niwat"
+  },
+  {
+   "id": "09-010",
+   "situation": "Light Chat",
+   "family": "How Long You Have Been Here",
+   "form": "polite",
+   "th": "จะอยู่อีกนานไหมครับ",
+   "en": "Will you stay much longer?",
+   "bytes": 54720,
+   "voice": "niwat"
+  },
+  {
+   "id": "09-011",
+   "situation": "Light Chat",
+   "family": "How Long You Have Been Here",
+   "form": "you",
+   "th": "อยู่มาหลายปีแล้วครับ",
+   "en": "I've been here several years.",
+   "bytes": 57600,
+   "voice": "niwat"
+  },
+  {
+   "id": "09-012",
+   "situation": "Light Chat",
+   "family": "How Long You Have Been Here",
+   "form": "you",
+   "th": "ผมอยู่กรุงเทพฯครับ",
+   "en": "I live in Bangkok.",
+   "bytes": 52704,
+   "voice": "niwat"
+  },
+  {
+   "id": "10-007",
+   "situation": "Taxi",
+   "family": "When He Won't Go",
+   "form": "polite",
+   "th": "ไม่ไปครับ รถติดมาก",
+   "en": "I'm not going there. The traffic's too bad.",
+   "bytes": 75024,
+   "voice": "niwat"
+  },
+  {
+   "id": "10-008",
+   "situation": "Taxi",
+   "family": "When He Won't Go",
+   "form": "everyday",
+   "th": "ไม่ไปอะพี่ ไกล",
+   "en": "Not going. It's far.",
+   "bytes": 67680,
+   "voice": "niwat"
+  },
+  {
+   "id": "10-009",
+   "situation": "Taxi",
+   "family": "When He Won't Go",
+   "form": "polite",
+   "th": "ต้องไปส่งรถครับ",
+   "en": "I have to hand the car back.",
+   "bytes": 52848,
+   "voice": "niwat"
+  },
+  {
+   "id": "10-010",
+   "situation": "Taxi",
+   "family": "When He Won't Go",
+   "form": "polite",
+   "th": "ไปทางนั้นไม่ได้ครับ",
+   "en": "I can't go that way.",
+   "bytes": 54288,
+   "voice": "niwat"
+  },
+  {
+   "id": "10-011",
+   "situation": "Taxi",
+   "family": "When He Won't Go",
+   "form": "you",
+   "th": "ไม่เป็นไรครับ",
+   "en": "Never mind.",
+   "bytes": 46800,
+   "voice": "niwat"
+  },
+  {
+   "id": "10-012",
+   "situation": "Taxi",
+   "family": "When He Won't Go",
+   "form": "you",
+   "th": "ทำไมไม่ไปครับ",
+   "en": "Why won't you go?",
+   "bytes": 50112,
+   "voice": "niwat"
+  },
+  {
+   "id": "06-013",
+   "situation": "Ordering Food",
+   "family": "Ready to Order",
+   "form": "polite",
+   "th": "รับอะไรดีครับ",
+   "en": "What would you like?",
+   "bytes": 49536,
+   "voice": "niwat"
+  },
+  {
+   "id": "06-014",
+   "situation": "Ordering Food",
+   "family": "Ready to Order",
+   "form": "everyday",
+   "th": "เอาอะไรดีครับพี่",
+   "en": "What'll it be?",
+   "bytes": 51696,
+   "voice": "niwat"
+  },
+  {
+   "id": "06-015",
+   "situation": "Ordering Food",
+   "family": "Ready to Order",
+   "form": "polite",
+   "th": "สั่งอาหารเลยไหมครับ",
+   "en": "Would you like to order now?",
+   "bytes": 55440,
+   "voice": "niwat"
+  },
+  {
+   "id": "06-016",
+   "situation": "Ordering Food",
+   "family": "Ready to Order",
+   "form": "polite",
+   "th": "รับน้ำอะไรก่อนไหมครับ",
+   "en": "Would you like something to drink first?",
+   "bytes": 62352,
+   "voice": "niwat"
+  },
+  {
+   "id": "06-017",
+   "situation": "Ordering Food",
+   "family": "Ready to Order",
+   "form": "you",
+   "th": "ขอดูเมนูก่อนครับ",
+   "en": "Let me see the menu first.",
+   "bytes": 56880,
+   "voice": "niwat"
+  },
+  {
+   "id": "06-018",
+   "situation": "Ordering Food",
+   "family": "Ready to Order",
+   "form": "you",
+   "th": "ขอผัดไทยกุ้งจานหนึ่งครับ",
+   "en": "One prawn pad thai, please.",
+   "bytes": 65232,
+   "voice": "niwat"
+  },
+  {
+   "id": "07-013",
+   "situation": "Bar",
+   "family": "Offers",
+   "form": "polite",
+   "th": "ตอนนี้ซื้อหนึ่งแถมหนึ่งครับ",
+   "en": "It's buy one, get one free at the moment.",
+   "bytes": 67824,
+   "voice": "niwat"
+  },
+  {
+   "id": "07-014",
+   "situation": "Bar",
+   "family": "Offers",
+   "form": "polite",
+   "th": "ถึงสองทุ่มลดครึ่งราคาครับ",
+   "en": "It's half price until eight o'clock.",
+   "bytes": 65520,
+   "voice": "niwat"
+  },
+  {
+   "id": "07-015",
+   "situation": "Bar",
+   "family": "Offers",
+   "form": "everyday",
+   "th": "สามขวดสองร้อยพี่",
+   "en": "Three bottles for two hundred.",
+   "bytes": 61056,
+   "voice": "niwat"
+  },
+  {
+   "id": "07-016",
+   "situation": "Bar",
+   "family": "Offers",
+   "form": "polite",
+   "th": "เบียร์ห้าขวดถูกกว่านะครับ",
+   "en": "Five bottles of beer works out cheaper.",
+   "bytes": 63648,
+   "voice": "niwat"
+  },
+  {
+   "id": "07-017",
+   "situation": "Bar",
+   "family": "Offers",
+   "form": "you",
+   "th": "งั้นเอาสามขวดครับ",
+   "en": "Then I'll take three bottles.",
+   "bytes": 56448,
+   "voice": "niwat"
+  },
+  {
+   "id": "07-018",
+   "situation": "Bar",
+   "family": "Offers",
+   "form": "you",
+   "th": "ลดถึงกี่โมงครับ",
+   "en": "Until what time is the discount?",
+   "bytes": 56448,
+   "voice": "niwat"
+  },
+  {
+   "id": "08-013",
+   "situation": "Other Shops",
+   "family": "Colours",
+   "form": "polite",
+   "th": "มีสีดำกับสีขาวครับ",
+   "en": "It comes in black and white.",
+   "bytes": 59760,
+   "voice": "niwat"
+  },
+  {
+   "id": "08-014",
+   "situation": "Other Shops",
+   "family": "Colours",
+   "form": "polite",
+   "th": "สีน้ำเงินหมดแล้วครับ",
+   "en": "The blue has sold out.",
+   "bytes": 57312,
+   "voice": "niwat"
+  },
+  {
+   "id": "08-015",
+   "situation": "Other Shops",
+   "family": "Colours",
+   "form": "everyday",
+   "th": "สีนี้สวยนะพี่",
+   "en": "This colour looks good.",
+   "bytes": 55728,
+   "voice": "niwat"
+  },
+  {
+   "id": "08-016",
+   "situation": "Other Shops",
+   "family": "Colours",
+   "form": "polite",
+   "th": "รับสีไหนดีครับ",
+   "en": "Which colour would you like?",
+   "bytes": 52560,
+   "voice": "niwat"
+  },
+  {
+   "id": "08-017",
+   "situation": "Other Shops",
+   "family": "Colours",
+   "form": "you",
+   "th": "มีสีอื่นไหมครับ",
+   "en": "Do you have other colours?",
+   "bytes": 52848,
+   "voice": "niwat"
+  },
+  {
+   "id": "08-018",
+   "situation": "Other Shops",
+   "family": "Colours",
+   "form": "you",
+   "th": "เอาสีดำครับ",
+   "en": "I'll take the black.",
+   "bytes": 48384,
+   "voice": "niwat"
+  },
+  {
+   "id": "09-013",
+   "situation": "Light Chat",
+   "family": "Your Thai",
+   "form": "polite",
+   "th": "พูดไทยเก่งจังครับ",
+   "en": "Your Thai is really good.",
+   "bytes": 55584,
+   "voice": "niwat"
+  },
+  {
+   "id": "09-014",
+   "situation": "Light Chat",
+   "family": "Your Thai",
+   "form": "everyday",
+   "th": "พูดไทยชัดนะพี่",
+   "en": "You speak Thai clearly.",
+   "bytes": 56592,
+   "voice": "niwat"
+  },
+  {
+   "id": "09-015",
+   "situation": "Light Chat",
+   "family": "Your Thai",
+   "form": "polite",
+   "th": "เรียนภาษาไทยที่ไหนครับ",
+   "en": "Where did you learn Thai?",
+   "bytes": 58752,
+   "voice": "niwat"
+  },
+  {
+   "id": "09-016",
+   "situation": "Light Chat",
+   "family": "Your Thai",
+   "form": "polite",
+   "th": "อ่านภาษาไทยได้ไหมครับ",
+   "en": "Can you read Thai?",
+   "bytes": 55872,
+   "voice": "niwat"
+  },
+  {
+   "id": "09-017",
+   "situation": "Light Chat",
+   "family": "Your Thai",
+   "form": "you",
+   "th": "พูดได้นิดหน่อยครับ",
+   "en": "I speak a little.",
+   "bytes": 51120,
+   "voice": "niwat"
+  },
+  {
+   "id": "09-018",
+   "situation": "Light Chat",
+   "family": "Your Thai",
+   "form": "you",
+   "th": "ผมยังเรียนอยู่ครับ",
+   "en": "I'm still learning.",
+   "bytes": 50544,
+   "voice": "niwat"
+  },
+  {
+   "id": "10-013",
+   "situation": "Taxi",
+   "family": "Which Way",
+   "form": "polite",
+   "th": "ไปทางไหนดีครับ",
+   "en": "Which way would you like to go?",
+   "bytes": 52272,
+   "voice": "niwat"
+  },
+  {
+   "id": "10-014",
+   "situation": "Taxi",
+   "family": "Which Way",
+   "form": "everyday",
+   "th": "ไปทางไหนพี่",
+   "en": "Which way?",
+   "bytes": 47232,
+   "voice": "niwat"
+  },
+  {
+   "id": "10-015",
+   "situation": "Taxi",
+   "family": "Which Way",
+   "form": "polite",
+   "th": "ไปทางสาทรไหมครับ",
+   "en": "Shall I go via Sathorn?",
+   "bytes": 57456,
+   "voice": "niwat"
+  },
+  {
+   "id": "10-016",
+   "situation": "Taxi",
+   "family": "Which Way",
+   "form": "polite",
+   "th": "ทางนี้รถติดน้อยกว่าครับ",
+   "en": "There's less traffic this way.",
+   "bytes": 60768,
+   "voice": "niwat"
+  },
+  {
+   "id": "10-017",
+   "situation": "Taxi",
+   "family": "Which Way",
+   "form": "you",
+   "th": "ไปทางไหนก็ได้ครับ",
+   "en": "Any way is fine.",
+   "bytes": 53856,
+   "voice": "niwat"
+  },
+  {
+   "id": "10-018",
+   "situation": "Taxi",
+   "family": "Which Way",
+   "form": "you",
+   "th": "ไปทางที่เร็วที่สุดครับ",
+   "en": "The fastest way, please.",
+   "bytes": 59616,
+   "voice": "niwat"
+  },
+  {
+   "id": "06-019",
+   "situation": "Ordering Food",
+   "family": "How Spicy",
+   "form": "polite",
+   "th": "รับเผ็ดไหมครับ",
+   "en": "Would you like it spicy?",
+   "bytes": 51696,
+   "voice": "niwat"
+  },
+  {
+   "id": "06-020",
+   "situation": "Ordering Food",
+   "family": "How Spicy",
+   "form": "everyday",
+   "th": "กินเผ็ดได้มั้ยครับ",
+   "en": "Can you eat spicy food?",
+   "bytes": 53856,
+   "voice": "niwat"
+  },
+  {
+   "id": "06-021",
+   "situation": "Ordering Food",
+   "family": "How Spicy",
+   "form": "polite",
+   "th": "เผ็ดมากหรือเผ็ดน้อยครับ",
+   "en": "Very spicy or a little spicy?",
+   "bytes": 62784,
+   "voice": "niwat"
+  },
+  {
+   "id": "06-022",
+   "situation": "Ordering Food",
+   "family": "How Spicy",
+   "form": "polite",
+   "th": "ใส่พริกไหมครับ",
+   "en": "Chilli in it?",
+   "bytes": 49536,
+   "voice": "niwat"
+  },
+  {
+   "id": "06-023",
+   "situation": "Ordering Food",
+   "family": "How Spicy",
+   "form": "you",
+   "th": "ไม่เผ็ดครับ",
+   "en": "Not spicy, please.",
+   "bytes": 48816,
+   "voice": "niwat"
+  },
+  {
+   "id": "06-024",
+   "situation": "Ordering Food",
+   "family": "How Spicy",
+   "form": "you",
+   "th": "เผ็ดนิดหน่อยครับ",
+   "en": "A little spicy, please.",
+   "bytes": 53136,
+   "voice": "niwat"
+  },
+  {
+   "id": "07-019",
+   "situation": "Bar",
+   "family": "Ice and Glasses",
+   "form": "polite",
+   "th": "ใส่น้ำแข็งไหมครับ",
+   "en": "Ice in it?",
+   "bytes": 50400,
+   "voice": "niwat"
+  },
+  {
+   "id": "07-020",
+   "situation": "Bar",
+   "family": "Ice and Glasses",
+   "form": "everyday",
+   "th": "เอาน้ำแข็งมั้ยพี่",
+   "en": "Want ice?",
+   "bytes": 50400,
+   "voice": "niwat"
+  },
+  {
+   "id": "07-021",
+   "situation": "Bar",
+   "family": "Ice and Glasses",
+   "form": "polite",
+   "th": "รับน้ำเปล่าด้วยไหมครับ",
+   "en": "Would you like water as well?",
+   "bytes": 58896,
+   "voice": "niwat"
+  },
+  {
+   "id": "07-022",
+   "situation": "Bar",
+   "family": "Ice and Glasses",
+   "form": "polite",
+   "th": "รับแก้วกี่ใบครับ",
+   "en": "How many glasses would you like?",
+   "bytes": 56592,
+   "voice": "niwat"
+  },
+  {
+   "id": "07-023",
+   "situation": "Bar",
+   "family": "Ice and Glasses",
+   "form": "you",
+   "th": "ไม่ใส่น้ำแข็งครับ",
+   "en": "No ice, please.",
+   "bytes": 53712,
+   "voice": "niwat"
+  },
+  {
+   "id": "07-024",
+   "situation": "Bar",
+   "family": "Ice and Glasses",
+   "form": "you",
+   "th": "ขอแก้วสองใบครับ",
+   "en": "Two glasses, please.",
+   "bytes": 55584,
+   "voice": "niwat"
+  },
+  {
+   "id": "08-019",
+   "situation": "Other Shops",
+   "family": "Trying It On",
+   "form": "polite",
+   "th": "ลองได้นะครับ",
+   "en": "You can try it on.",
+   "bytes": 48096,
+   "voice": "niwat"
+  },
+  {
+   "id": "08-020",
+   "situation": "Other Shops",
+   "family": "Trying It On",
+   "form": "everyday",
+   "th": "ลองก่อนได้เลยพี่",
+   "en": "Go ahead and try it first.",
+   "bytes": 55872,
+   "voice": "niwat"
+  },
+  {
+   "id": "08-021",
+   "situation": "Other Shops",
+   "family": "Trying It On",
+   "form": "polite",
+   "th": "ห้องลองอยู่ทางนั้นครับ",
+   "en": "The fitting room is that way.",
+   "bytes": 58176,
+   "voice": "niwat"
+  },
+  {
+   "id": "08-022",
+   "situation": "Other Shops",
+   "family": "Trying It On",
+   "form": "polite",
+   "th": "ใส่พอดีไหมครับ",
+   "en": "Does it fit?",
+   "bytes": 48816,
+   "voice": "niwat"
+  },
+  {
+   "id": "08-023",
+   "situation": "Other Shops",
+   "family": "Trying It On",
+   "form": "you",
+   "th": "ลองได้ไหมครับ",
+   "en": "Can I try it on?",
+   "bytes": 48528,
+   "voice": "niwat"
+  },
+  {
+   "id": "08-024",
+   "situation": "Other Shops",
+   "family": "Trying It On",
+   "form": "you",
+   "th": "พอดีครับ",
+   "en": "It fits.",
+   "bytes": 42336,
+   "voice": "niwat"
+  },
+  {
+   "id": "09-019",
+   "situation": "Light Chat",
+   "family": "Food",
+   "form": "polite",
+   "th": "กินเผ็ดได้ไหมครับ",
+   "en": "Can you eat spicy food?",
+   "bytes": 54000,
+   "voice": "niwat"
+  },
+  {
+   "id": "09-020",
+   "situation": "Light Chat",
+   "family": "Food",
+   "form": "everyday",
+   "th": "ชอบอาหารไทยมั้ยพี่",
+   "en": "Do you like Thai food?",
+   "bytes": 57168,
+   "voice": "niwat"
+  },
+  {
+   "id": "09-021",
+   "situation": "Light Chat",
+   "family": "Food",
+   "form": "polite",
+   "th": "ชอบกินอะไรที่สุดครับ",
+   "en": "What do you like to eat most?",
+   "bytes": 57888,
+   "voice": "niwat"
+  },
+  {
+   "id": "09-022",
+   "situation": "Light Chat",
+   "family": "Food",
+   "form": "polite",
+   "th": "เคยกินส้มตำไหมครับ",
+   "en": "Have you ever had som tam?",
+   "bytes": 58752,
+   "voice": "niwat"
+  },
+  {
+   "id": "09-023",
+   "situation": "Light Chat",
+   "family": "Food",
+   "form": "you",
+   "th": "กินเผ็ดได้นิดหน่อยครับ",
+   "en": "I can eat it a little spicy.",
+   "bytes": 58032,
+   "voice": "niwat"
+  },
+  {
+   "id": "09-024",
+   "situation": "Light Chat",
+   "family": "Food",
+   "form": "you",
+   "th": "ผมชอบต้มยำครับ",
+   "en": "I like tom yum.",
+   "bytes": 54432,
+   "voice": "niwat"
+  },
+  {
+   "id": "10-019",
+   "situation": "Taxi",
+   "family": "The Tollway",
+   "form": "polite",
+   "th": "ขึ้นทางด่วนไหมครับ",
+   "en": "Shall I take the tollway?",
+   "bytes": 54288,
+   "voice": "niwat"
+  },
+  {
+   "id": "10-020",
+   "situation": "Taxi",
+   "family": "The Tollway",
+   "form": "everyday",
+   "th": "ขึ้นทางด่วนมั้ยพี่",
+   "en": "Tollway?",
+   "bytes": 50688,
+   "voice": "niwat"
+  },
+  {
+   "id": "10-021",
+   "situation": "Taxi",
+   "family": "The Tollway",
+   "form": "polite",
+   "th": "ค่าทางด่วนห้าสิบบาทนะครับ",
+   "en": "The toll is fifty baht.",
+   "bytes": 63072,
+   "voice": "niwat"
+  },
+  {
+   "id": "10-022",
+   "situation": "Taxi",
+   "family": "The Tollway",
+   "form": "polite",
+   "th": "ทางด่วนเร็วกว่ายี่สิบนาทีครับ",
+   "en": "The tollway is twenty minutes faster.",
+   "bytes": 68976,
+   "voice": "niwat"
+  },
+  {
+   "id": "10-023",
+   "situation": "Taxi",
+   "family": "The Tollway",
+   "form": "you",
+   "th": "ขึ้นทางด่วนครับ",
+   "en": "Take the tollway, please.",
+   "bytes": 53280,
+   "voice": "niwat"
+  },
+  {
+   "id": "10-024",
+   "situation": "Taxi",
+   "family": "The Tollway",
+   "form": "you",
+   "th": "ไม่ขึ้นทางด่วนครับ",
+   "en": "Not the tollway, please.",
+   "bytes": 54288,
+   "voice": "niwat"
+  },
+  {
+   "id": "06-025",
+   "situation": "Ordering Food",
+   "family": "Which Meat",
+   "form": "polite",
+   "th": "รับหมูหรือไก่ครับ",
+   "en": "Pork or chicken?",
+   "bytes": 51984,
+   "voice": "niwat"
+  },
+  {
+   "id": "06-026",
+   "situation": "Ordering Food",
+   "family": "Which Meat",
+   "form": "polite",
+   "th": "รับกุ้งหรือปลาครับ",
+   "en": "Prawn or fish?",
+   "bytes": 53424,
+   "voice": "niwat"
+  },
+  {
+   "id": "06-027",
+   "situation": "Ordering Food",
+   "family": "Which Meat",
+   "form": "everyday",
+   "th": "หมูหรือไก่ดีครับ",
+   "en": "Pork or chicken?",
+   "bytes": 50832,
+   "voice": "niwat"
+  },
+  {
+   "id": "06-028",
+   "situation": "Ordering Food",
+   "family": "Which Meat",
+   "form": "polite",
+   "th": "ใส่ไข่ดาวไหมครับ",
+   "en": "A fried egg on it?",
+   "bytes": 52704,
+   "voice": "niwat"
+  },
+  {
+   "id": "06-029",
+   "situation": "Ordering Food",
+   "family": "Which Meat",
+   "form": "you",
+   "th": "เอาไก่ครับ",
+   "en": "Chicken, please.",
+   "bytes": 46944,
+   "voice": "niwat"
+  },
+  {
+   "id": "06-030",
+   "situation": "Ordering Food",
+   "family": "Which Meat",
+   "form": "you",
+   "th": "ใส่ไข่ดาวด้วยครับ",
+   "en": "With a fried egg, please.",
+   "bytes": 55584,
+   "voice": "niwat"
+  },
+  {
+   "id": "07-025",
+   "situation": "Bar",
+   "family": "Another Round",
+   "form": "polite",
+   "th": "รับอีกขวดไหมครับ",
+   "en": "Would you like another bottle?",
+   "bytes": 54720,
+   "voice": "niwat"
+  },
+  {
+   "id": "07-026",
+   "situation": "Bar",
+   "family": "Another Round",
+   "form": "everyday",
+   "th": "เอาอีกมั้ยพี่",
+   "en": "Another one?",
+   "bytes": 47664,
+   "voice": "niwat"
+  },
+  {
+   "id": "07-027",
+   "situation": "Bar",
+   "family": "Another Round",
+   "form": "polite",
+   "th": "เหมือนเดิมไหมครับ",
+   "en": "The same again?",
+   "bytes": 48960,
+   "voice": "niwat"
+  },
+  {
+   "id": "07-028",
+   "situation": "Bar",
+   "family": "Another Round",
+   "form": "polite",
+   "th": "แก้วนี้เก็บได้ไหมครับ",
+   "en": "May I take this glass?",
+   "bytes": 55872,
+   "voice": "niwat"
+  },
+  {
+   "id": "07-029",
+   "situation": "Bar",
+   "family": "Another Round",
+   "form": "you",
+   "th": "ขออีกขวดหนึ่งครับ",
+   "en": "One more bottle, please.",
+   "bytes": 55584,
+   "voice": "niwat"
+  },
+  {
+   "id": "07-030",
+   "situation": "Bar",
+   "family": "Another Round",
+   "form": "you",
+   "th": "พอแล้วครับ",
+   "en": "That's enough, thanks.",
+   "bytes": 48960,
+   "voice": "niwat"
+  },
+  {
+   "id": "08-025",
+   "situation": "Other Shops",
+   "family": "Stock",
+   "form": "polite",
+   "th": "เดี๋ยวดูให้นะครับ",
+   "en": "I'll check for you.",
+   "bytes": 51264,
+   "voice": "niwat"
+  },
+  {
+   "id": "08-026",
+   "situation": "Other Shops",
+   "family": "Stock",
+   "form": "polite",
+   "th": "ของหมดครับ อาทิตย์หน้าของเข้าครับ",
+   "en": "It's sold out. More comes in next week.",
+   "bytes": 84096,
+   "voice": "niwat"
+  },
+  {
+   "id": "08-027",
+   "situation": "Other Shops",
+   "family": "Stock",
+   "form": "everyday",
+   "th": "มีตัวเดียวแล้วพี่",
+   "en": "There's only one now.",
+   "bytes": 54000,
+   "voice": "niwat"
+  },
+  {
+   "id": "08-028",
+   "situation": "Other Shops",
+   "family": "Stock",
+   "form": "polite",
+   "th": "ที่ร้านนี้ไม่มีครับ",
+   "en": "We don't have it at this shop.",
+   "bytes": 56592,
+   "voice": "niwat"
+  },
+  {
+   "id": "08-029",
+   "situation": "Other Shops",
+   "family": "Stock",
+   "form": "you",
+   "th": "มีตัวใหม่ไหมครับ",
+   "en": "Do you have a new one?",
+   "bytes": 52992,
+   "voice": "niwat"
+  },
+  {
+   "id": "08-030",
+   "situation": "Other Shops",
+   "family": "Stock",
+   "form": "you",
+   "th": "ของเข้าเมื่อไหร่ครับ",
+   "en": "When does it come in?",
+   "bytes": 51120,
+   "voice": "niwat"
+  },
+  {
+   "id": "09-025",
+   "situation": "Light Chat",
+   "family": "Whether You Like It Here",
+   "form": "polite",
+   "th": "ชอบเมืองไทยไหมครับ",
+   "en": "Do you like Thailand?",
+   "bytes": 53424,
+   "voice": "niwat"
+  },
+  {
+   "id": "09-026",
+   "situation": "Light Chat",
+   "family": "Whether You Like It Here",
+   "form": "everyday",
+   "th": "ชอบที่นี่มั้ยพี่",
+   "en": "Do you like it here?",
+   "bytes": 53856,
+   "voice": "niwat"
+  },
+  {
+   "id": "09-027",
+   "situation": "Light Chat",
+   "family": "Whether You Like It Here",
+   "form": "polite",
+   "th": "ทำไมถึงมาอยู่เมืองไทยครับ",
+   "en": "What brought you to live in Thailand?",
+   "bytes": 62640,
+   "voice": "niwat"
+  },
+  {
+   "id": "09-028",
+   "situation": "Light Chat",
+   "family": "Whether You Like It Here",
+   "form": "polite",
+   "th": "อากาศร้อนไปไหมครับ",
+   "en": "Is the weather too hot for you?",
+   "bytes": 56880,
+   "voice": "niwat"
+  },
+  {
+   "id": "09-029",
+   "situation": "Light Chat",
+   "family": "Whether You Like It Here",
+   "form": "you",
+   "th": "ชอบมากครับ",
+   "en": "I like it very much.",
+   "bytes": 50400,
+   "voice": "niwat"
+  },
+  {
+   "id": "09-030",
+   "situation": "Light Chat",
+   "family": "Whether You Like It Here",
+   "form": "you",
+   "th": "ร้อนครับ แต่ผมชอบ",
+   "en": "It's hot, but I like it.",
+   "bytes": 65520,
+   "voice": "niwat"
+  },
+  {
+   "id": "10-025",
+   "situation": "Taxi",
+   "family": "Traffic",
+   "form": "polite",
+   "th": "วันนี้รถติดมากครับ",
+   "en": "The traffic is very bad today.",
+   "bytes": 59616,
+   "voice": "niwat"
+  },
+  {
+   "id": "10-026",
+   "situation": "Taxi",
+   "family": "Traffic",
+   "form": "everyday",
+   "th": "รถติดจังเลยพี่",
+   "en": "The traffic's terrible.",
+   "bytes": 54576,
+   "voice": "niwat"
+  },
+  {
+   "id": "10-027",
+   "situation": "Taxi",
+   "family": "Traffic",
+   "form": "polite",
+   "th": "ฝนตก รถเลยติดครับ",
+   "en": "It's raining, so the traffic is jammed.",
+   "bytes": 69264,
+   "voice": "niwat"
+  },
+  {
+   "id": "10-028",
+   "situation": "Taxi",
+   "family": "Traffic",
+   "form": "polite",
+   "th": "อีกประมาณครึ่งชั่วโมงถึงครับ",
+   "en": "We'll be there in about half an hour.",
+   "bytes": 63792,
+   "voice": "niwat"
+  },
+  {
+   "id": "10-029",
+   "situation": "Taxi",
+   "family": "Traffic",
+   "form": "you",
+   "th": "อีกนานไหมครับ",
+   "en": "Is it much longer?",
+   "bytes": 49104,
+   "voice": "niwat"
+  },
+  {
+   "id": "10-030",
+   "situation": "Taxi",
+   "family": "Traffic",
+   "form": "you",
+   "th": "ไม่รีบครับ",
+   "en": "I'm not in a hurry.",
+   "bytes": 45648,
+   "voice": "niwat"
+  },
+  {
+   "id": "06-031",
+   "situation": "Ordering Food",
+   "family": "A Dish Has Run Out",
+   "form": "polite",
+   "th": "ปลาหมดแล้วครับ",
+   "en": "The fish has run out.",
+   "bytes": 50832,
+   "voice": "niwat"
+  },
+  {
+   "id": "06-032",
+   "situation": "Ordering Food",
+   "family": "A Dish Has Run Out",
+   "form": "everyday",
+   "th": "วันนี้กุ้งหมดอะพี่",
+   "en": "We're out of prawns today.",
+   "bytes": 57024,
+   "voice": "niwat"
+  },
+  {
+   "id": "06-033",
+   "situation": "Ordering Food",
+   "family": "A Dish Has Run Out",
+   "form": "polite",
+   "th": "เปลี่ยนเป็นไก่ได้ไหมครับ",
+   "en": "Can I change it to chicken?",
+   "bytes": 55296,
+   "voice": "niwat"
+  },
+  {
+   "id": "06-034",
+   "situation": "Ordering Food",
+   "family": "A Dish Has Run Out",
+   "form": "polite",
+   "th": "อันนี้วันนี้ไม่มีครับ",
+   "en": "We don't have this one today.",
+   "bytes": 59328,
+   "voice": "niwat"
+  },
+  {
+   "id": "06-035",
+   "situation": "Ordering Food",
+   "family": "A Dish Has Run Out",
+   "form": "you",
+   "th": "งั้นเอาหมูแทนครับ",
+   "en": "Then I'll have pork instead.",
+   "bytes": 55296,
+   "voice": "niwat"
+  },
+  {
+   "id": "06-036",
+   "situation": "Ordering Food",
+   "family": "A Dish Has Run Out",
+   "form": "you",
+   "th": "มีอะไรแนะนำไหมครับ",
+   "en": "Is there anything you'd recommend?",
+   "bytes": 57744,
+   "voice": "niwat"
+  },
+  {
+   "id": "07-031",
+   "situation": "Bar",
+   "family": "The Tab",
+   "form": "polite",
+   "th": "จ่ายเลยหรือจ่ายทีหลังครับ",
+   "en": "Will you pay now or later?",
+   "bytes": 59616,
+   "voice": "niwat"
+  },
+  {
+   "id": "07-032",
+   "situation": "Bar",
+   "family": "The Tab",
+   "form": "everyday",
+   "th": "จ่ายทีหลังก็ได้พี่",
+   "en": "You can pay later.",
+   "bytes": 55296,
+   "voice": "niwat"
+  },
+  {
+   "id": "07-033",
+   "situation": "Bar",
+   "family": "The Tab",
+   "form": "polite",
+   "th": "ขอบัตรเครดิตไว้ก่อนได้ไหมครับ",
+   "en": "Could I hold a credit card for the tab?",
+   "bytes": 67104,
+   "voice": "niwat"
+  },
+  {
+   "id": "07-034",
+   "situation": "Bar",
+   "family": "The Tab",
+   "form": "polite",
+   "th": "โต๊ะเบอร์สิบสองนะครับ",
+   "en": "You're table twelve.",
+   "bytes": 53136,
+   "voice": "niwat"
+  },
+  {
+   "id": "07-035",
+   "situation": "Bar",
+   "family": "The Tab",
+   "form": "you",
+   "th": "จ่ายทีหลังได้ไหมครับ",
+   "en": "Can I pay later?",
+   "bytes": 53280,
+   "voice": "niwat"
+  },
+  {
+   "id": "07-036",
+   "situation": "Bar",
+   "family": "The Tab",
+   "form": "you",
+   "th": "จ่ายเลยครับ",
+   "en": "I'll pay now.",
+   "bytes": 45072,
+   "voice": "niwat"
+  },
+  {
+   "id": "08-031",
+   "situation": "Other Shops",
+   "family": "Price and Discounts",
+   "form": "polite",
+   "th": "ตัวนี้ห้าร้อยเก้าสิบบาทครับ",
+   "en": "This one is 590 baht.",
+   "bytes": 66816,
+   "voice": "niwat"
+  },
+  {
+   "id": "08-032",
+   "situation": "Other Shops",
+   "family": "Price and Discounts",
+   "form": "polite",
+   "th": "ตัวนี้ลดสามสิบเปอร์เซ็นต์ครับ",
+   "en": "This one is thirty per cent off.",
+   "bytes": 62640,
+   "voice": "niwat"
+  },
+  {
+   "id": "08-033",
+   "situation": "Other Shops",
+   "family": "Price and Discounts",
+   "form": "everyday",
+   "th": "สองตัวพันเดียวพี่",
+   "en": "Two for just a thousand.",
+   "bytes": 57024,
+   "voice": "niwat"
+  },
+  {
+   "id": "08-034",
+   "situation": "Other Shops",
+   "family": "Price and Discounts",
+   "form": "polite",
+   "th": "ซื้อสองตัวลดเพิ่มอีกครับ",
+   "en": "Buy two and there's a further discount.",
+   "bytes": 63216,
+   "voice": "niwat"
+  },
+  {
+   "id": "08-035",
+   "situation": "Other Shops",
+   "family": "Price and Discounts",
+   "form": "you",
+   "th": "ลดได้อีกไหมครับ",
+   "en": "Can you take a bit more off?",
+   "bytes": 52704,
+   "voice": "niwat"
+  },
+  {
+   "id": "08-036",
+   "situation": "Other Shops",
+   "family": "Price and Discounts",
+   "form": "you",
+   "th": "แพงไปหน่อยครับ",
+   "en": "It's a bit too expensive.",
+   "bytes": 51120,
+   "voice": "niwat"
+  },
+  {
+   "id": "09-031",
+   "situation": "Light Chat",
+   "family": "Work",
+   "form": "polite",
+   "th": "ทำงานอะไรครับ",
+   "en": "What work do you do?",
+   "bytes": 50832,
+   "voice": "niwat"
+  },
+  {
+   "id": "09-032",
+   "situation": "Light Chat",
+   "family": "Work",
+   "form": "everyday",
+   "th": "พี่ทำงานไรครับ",
+   "en": "What do you do?",
+   "bytes": 48816,
+   "voice": "niwat"
+  },
+  {
+   "id": "09-033",
+   "situation": "Light Chat",
+   "family": "Work",
+   "form": "polite",
+   "th": "ทำงานที่กรุงเทพฯเหรอครับ",
+   "en": "Do you work in Bangkok?",
+   "bytes": 59616,
+   "voice": "niwat"
+  },
+  {
+   "id": "09-034",
+   "situation": "Light Chat",
+   "family": "Work",
+   "form": "polite",
+   "th": "มาทำงานหรือมาเที่ยวครับ",
+   "en": "Are you here for work or on holiday?",
+   "bytes": 62064,
+   "voice": "niwat"
+  },
+  {
+   "id": "09-035",
+   "situation": "Light Chat",
+   "family": "Work",
+   "form": "you",
+   "th": "ผมเกษียณแล้วครับ",
+   "en": "I'm retired.",
+   "bytes": 49104,
+   "voice": "niwat"
+  },
+  {
+   "id": "09-036",
+   "situation": "Light Chat",
+   "family": "Work",
+   "form": "you",
+   "th": "ไม่ได้ทำงานแล้วครับ",
+   "en": "I don't work any more.",
+   "bytes": 54000,
+   "voice": "niwat"
+  },
+  {
+   "id": "10-031",
+   "situation": "Taxi",
+   "family": "Turns",
+   "form": "you",
+   "th": "เลี้ยวซ้ายข้างหน้าครับ",
+   "en": "Turn left up ahead.",
+   "bytes": 53856,
+   "voice": "niwat"
+  },
+  {
+   "id": "10-032",
+   "situation": "Taxi",
+   "family": "Turns",
+   "form": "you",
+   "th": "เลี้ยวขวาที่สี่แยกครับ",
+   "en": "Turn right at the junction.",
+   "bytes": 57888,
+   "voice": "niwat"
+  },
+  {
+   "id": "10-033",
+   "situation": "Taxi",
+   "family": "Turns",
+   "form": "you",
+   "th": "ตรงไปอีกหน่อยครับ",
+   "en": "Straight on a little further.",
+   "bytes": 54432,
+   "voice": "niwat"
+  },
+  {
+   "id": "10-034",
+   "situation": "Taxi",
+   "family": "Turns",
+   "form": "polite",
+   "th": "เลี้ยวซ้ายตรงนี้ใช่ไหมครับ",
+   "en": "Left here, is that right?",
+   "bytes": 61056,
+   "voice": "niwat"
+  },
+  {
+   "id": "10-035",
+   "situation": "Taxi",
+   "family": "Turns",
+   "form": "everyday",
+   "th": "เลี้ยวตรงนี้ป่ะพี่",
+   "en": "Turn here?",
+   "bytes": 50688,
+   "voice": "niwat"
+  },
+  {
+   "id": "10-036",
+   "situation": "Taxi",
+   "family": "Turns",
+   "form": "polite",
+   "th": "ต้องกลับรถข้างหน้าครับ",
+   "en": "I have to make a U-turn up ahead.",
+   "bytes": 58752,
+   "voice": "niwat"
+  },
+  {
+   "id": "06-037",
+   "situation": "Ordering Food",
+   "family": "Drinks with the Meal",
+   "form": "polite",
+   "th": "รับน้ำอะไรดีครับ",
+   "en": "What would you like to drink?",
+   "bytes": 54720,
+   "voice": "niwat"
+  },
+  {
+   "id": "06-038",
+   "situation": "Ordering Food",
+   "family": "Drinks with the Meal",
+   "form": "everyday",
+   "th": "น้ำอะไรดีพี่",
+   "en": "What to drink?",
+   "bytes": 49968,
+   "voice": "niwat"
+  },
+  {
+   "id": "06-039",
+   "situation": "Ordering Food",
+   "family": "Drinks with the Meal",
+   "form": "polite",
+   "th": "รับน้ำแข็งไหมครับ",
+   "en": "Would you like ice?",
+   "bytes": 53136,
+   "voice": "niwat"
+  },
+  {
+   "id": "06-040",
+   "situation": "Ordering Food",
+   "family": "Drinks with the Meal",
+   "form": "polite",
+   "th": "เบียร์ขวดเล็กหรือขวดใหญ่ครับ",
+   "en": "A small or a large bottle of beer?",
+   "bytes": 64944,
+   "voice": "niwat"
+  },
+  {
+   "id": "06-041",
+   "situation": "Ordering Food",
+   "family": "Drinks with the Meal",
+   "form": "you",
+   "th": "ขอเบียร์ขวดใหญ่ครับ",
+   "en": "A large bottle of beer, please.",
+   "bytes": 57312,
+   "voice": "niwat"
+  },
+  {
+   "id": "06-042",
+   "situation": "Ordering Food",
+   "family": "Drinks with the Meal",
+   "form": "you",
+   "th": "ขอน้ำแข็งแก้วหนึ่งครับ",
+   "en": "A glass of ice, please.",
+   "bytes": 58896,
+   "voice": "niwat"
+  },
+  {
+   "id": "07-037",
+   "situation": "Bar",
+   "family": "Last Orders",
+   "form": "polite",
+   "th": "อีกครึ่งชั่วโมงร้านปิดนะครับ",
+   "en": "We close in half an hour.",
+   "bytes": 62208,
+   "voice": "niwat"
+  },
+  {
+   "id": "07-038",
+   "situation": "Bar",
+   "family": "Last Orders",
+   "form": "polite",
+   "th": "สั่งได้อีกครั้งเดียวนะครับ",
+   "en": "You can order once more.",
+   "bytes": 58176,
+   "voice": "niwat"
+  },
+  {
+   "id": "07-039",
+   "situation": "Bar",
+   "family": "Last Orders",
+   "form": "everyday",
+   "th": "ร้านปิดเที่ยงคืนนะพี่",
+   "en": "We close at midnight.",
+   "bytes": 58608,
+   "voice": "niwat"
+  },
+  {
+   "id": "07-040",
+   "situation": "Bar",
+   "family": "Last Orders",
+   "form": "polite",
+   "th": "ครัวปิดแล้วครับ",
+   "en": "The kitchen has closed.",
+   "bytes": 51552,
+   "voice": "niwat"
+  },
+  {
+   "id": "07-041",
+   "situation": "Bar",
+   "family": "Last Orders",
+   "form": "you",
+   "th": "ร้านปิดกี่โมงครับ",
+   "en": "What time do you close?",
+   "bytes": 54288,
+   "voice": "niwat"
+  },
+  {
+   "id": "07-042",
+   "situation": "Bar",
+   "family": "Last Orders",
+   "form": "you",
+   "th": "ขอสั่งอีกครั้งหนึ่งครับ",
+   "en": "I'd like to order once more.",
+   "bytes": 57600,
+   "voice": "niwat"
+  },
+  {
+   "id": "08-037",
+   "situation": "Other Shops",
+   "family": "The Shop's Member Card",
+   "form": "polite",
+   "th": "มีบัตรสมาชิกของร้านไหมครับ",
+   "en": "Do you have the shop's member card?",
+   "bytes": 63360,
+   "voice": "niwat"
+  },
+  {
+   "id": "08-038",
+   "situation": "Other Shops",
+   "family": "The Shop's Member Card",
+   "form": "everyday",
+   "th": "เป็นเมมเบอร์มั้ยครับ",
+   "en": "Are you a member?",
+   "bytes": 49968,
+   "voice": "niwat"
+  },
+  {
+   "id": "08-039",
+   "situation": "Other Shops",
+   "family": "The Shop's Member Card",
+   "form": "polite",
+   "th": "สมัครสมาชิกไหมครับ ลดสิบเปอร์เซ็นต์ครับ",
+   "en": "Would you like to join? You get ten per cent off.",
+   "bytes": 92304,
+   "voice": "niwat"
+  },
+  {
+   "id": "08-040",
+   "situation": "Other Shops",
+   "family": "The Shop's Member Card",
+   "form": "polite",
+   "th": "ไม่มีค่าสมัครครับ",
+   "en": "There's no joining fee.",
+   "bytes": 54288,
+   "voice": "niwat"
+  },
+  {
+   "id": "08-041",
+   "situation": "Other Shops",
+   "family": "The Shop's Member Card",
+   "form": "you",
+   "th": "ไม่สมัครครับ ขอบคุณครับ",
+   "en": "I won't join, thank you.",
+   "bytes": 67536,
+   "voice": "niwat"
+  },
+  {
+   "id": "08-042",
+   "situation": "Other Shops",
+   "family": "The Shop's Member Card",
+   "form": "you",
+   "th": "สมัครยังไงครับ",
+   "en": "How do I join?",
+   "bytes": 49824,
+   "voice": "niwat"
+  },
+  {
+   "id": "09-037",
+   "situation": "Light Chat",
+   "family": "Where You Live",
+   "form": "polite",
+   "th": "พักอยู่แถวไหนครับ",
+   "en": "Whereabouts are you staying?",
+   "bytes": 55152,
+   "voice": "niwat"
+  },
+  {
+   "id": "09-038",
+   "situation": "Light Chat",
+   "family": "Where You Live",
+   "form": "everyday",
+   "th": "บ้านอยู่ไหนพี่",
+   "en": "Where's home?",
+   "bytes": 48096,
+   "voice": "niwat"
+  },
+  {
+   "id": "09-039",
+   "situation": "Light Chat",
+   "family": "Where You Live",
+   "form": "polite",
+   "th": "อยู่คอนโดหรืออยู่บ้านครับ",
+   "en": "Do you live in a condo or a house?",
+   "bytes": 62496,
+   "voice": "niwat"
+  },
+  {
+   "id": "09-040",
+   "situation": "Light Chat",
+   "family": "Where You Live",
+   "form": "polite",
+   "th": "อยู่ใกล้รถไฟฟ้าไหมครับ",
+   "en": "Are you near the Skytrain?",
+   "bytes": 58896,
+   "voice": "niwat"
+  },
+  {
+   "id": "09-041",
+   "situation": "Light Chat",
+   "family": "Where You Live",
+   "form": "you",
+   "th": "อยู่คอนโดครับ",
+   "en": "I live in a condo.",
+   "bytes": 48960,
+   "voice": "niwat"
+  },
+  {
+   "id": "09-042",
+   "situation": "Light Chat",
+   "family": "Where You Live",
+   "form": "you",
+   "th": "อยู่ไม่ไกลจากที่นี่ครับ",
+   "en": "Not far from here.",
+   "bytes": 57456,
+   "voice": "niwat"
+  },
+  {
+   "id": "10-037",
+   "situation": "Taxi",
+   "family": "Where to Stop",
+   "form": "polite",
+   "th": "จอดตรงไหนครับ",
+   "en": "Where shall I stop?",
+   "bytes": 48240,
+   "voice": "niwat"
+  },
+  {
+   "id": "10-038",
+   "situation": "Taxi",
+   "family": "Where to Stop",
+   "form": "everyday",
+   "th": "จอดไหนดีพี่",
+   "en": "Where shall I stop?",
+   "bytes": 49824,
+   "voice": "niwat"
+  },
+  {
+   "id": "10-039",
+   "situation": "Taxi",
+   "family": "Where to Stop",
+   "form": "polite",
+   "th": "จอดหน้าเซเว่นได้ไหมครับ",
+   "en": "Can I stop outside the 7-Eleven?",
+   "bytes": 61920,
+   "voice": "niwat"
+  },
+  {
+   "id": "10-040",
+   "situation": "Taxi",
+   "family": "Where to Stop",
+   "form": "polite",
+   "th": "ตรงนี้จอดไม่ได้ครับ",
+   "en": "I can't stop here.",
+   "bytes": 54720,
+   "voice": "niwat"
+  },
+  {
+   "id": "10-041",
+   "situation": "Taxi",
+   "family": "Where to Stop",
+   "form": "you",
+   "th": "จอดตรงนี้ครับ",
+   "en": "Stop here, please.",
+   "bytes": 51264,
+   "voice": "niwat"
+  },
+  {
+   "id": "10-042",
+   "situation": "Taxi",
+   "family": "Where to Stop",
+   "form": "you",
+   "th": "จอดหน้าคอนโดครับ",
+   "en": "Stop outside the condo, please.",
+   "bytes": 58032,
+   "voice": "niwat"
+  },
+  {
+   "id": "06-043",
+   "situation": "Ordering Food",
+   "family": "A Second Server Asks Again",
+   "form": "polite",
+   "th": "ทั้งหมดสามรายการนะครับ",
+   "en": "That's three items in all.",
+   "bytes": 59904,
+   "voice": "niwat"
+  },
+  {
+   "id": "06-044",
+   "situation": "Ordering Food",
+   "family": "A Second Server Asks Again",
+   "form": "polite",
+   "th": "ผัดไทยหนึ่ง ข้าวผัดหนึ่ง น้ำเปล่าสองครับ",
+   "en": "One pad thai, one fried rice, two waters.",
+   "bytes": 105552,
+   "voice": "niwat"
+  },
+  {
+   "id": "06-045",
+   "situation": "Ordering Food",
+   "family": "A Second Server Asks Again",
+   "form": "everyday",
+   "th": "สั่งอาหารยังครับพี่",
+   "en": "Have you ordered yet?",
+   "bytes": 56736,
+   "voice": "niwat"
+  },
+  {
+   "id": "06-046",
+   "situation": "Ordering Food",
+   "family": "A Second Server Asks Again",
+   "form": "polite",
+   "th": "ได้อาหารทุกอย่างแล้วใช่ไหมครับ",
+   "en": "You have all your food now, is that right?",
+   "bytes": 72576,
+   "voice": "niwat"
+  },
+  {
+   "id": "06-047",
+   "situation": "Ordering Food",
+   "family": "A Second Server Asks Again",
+   "form": "you",
+   "th": "สั่งแล้วครับ",
+   "en": "I've already ordered.",
+   "bytes": 47664,
+   "voice": "niwat"
+  },
+  {
+   "id": "06-048",
+   "situation": "Ordering Food",
+   "family": "A Second Server Asks Again",
+   "form": "you",
+   "th": "ยังไม่ได้ข้าวผัดครับ",
+   "en": "The fried rice hasn't come yet.",
+   "bytes": 56592,
+   "voice": "niwat"
+  },
+  {
+   "id": "07-043",
+   "situation": "Bar",
+   "family": "Somewhere to Sit",
+   "form": "polite",
+   "th": "นั่งตรงนี้ได้เลยครับ",
+   "en": "You can sit right here.",
+   "bytes": 55152,
+   "voice": "niwat"
+  },
+  {
+   "id": "07-044",
+   "situation": "Bar",
+   "family": "Somewhere to Sit",
+   "form": "everyday",
+   "th": "นั่งไหนก็ได้พี่",
+   "en": "Sit anywhere.",
+   "bytes": 51984,
+   "voice": "niwat"
+  },
+  {
+   "id": "07-045",
+   "situation": "Bar",
+   "family": "Somewhere to Sit",
+   "form": "polite",
+   "th": "เพื่อนมาอีกกี่คนครับ",
+   "en": "How many more friends are coming?",
+   "bytes": 57744,
+   "voice": "niwat"
+  },
+  {
+   "id": "07-046",
+   "situation": "Bar",
+   "family": "Somewhere to Sit",
+   "form": "polite",
+   "th": "โต๊ะนี้มีคนจองแล้วครับ",
+   "en": "This table is reserved.",
+   "bytes": 57456,
+   "voice": "niwat"
+  },
+  {
+   "id": "07-047",
+   "situation": "Bar",
+   "family": "Somewhere to Sit",
+   "form": "you",
+   "th": "ตรงนี้ว่างไหมครับ",
+   "en": "Is this seat free?",
+   "bytes": 51696,
+   "voice": "niwat"
+  },
+  {
+   "id": "07-048",
+   "situation": "Bar",
+   "family": "Somewhere to Sit",
+   "form": "you",
+   "th": "เพื่อนมาอีกสองคนครับ",
+   "en": "Two more friends are coming.",
+   "bytes": 56880,
+   "voice": "niwat"
+  },
+  {
+   "id": "08-043",
+   "situation": "Other Shops",
+   "family": "Exchanges and Refunds",
+   "form": "polite",
+   "th": "เปลี่ยนได้ในเจ็ดวันนะครับ",
+   "en": "You can exchange it within seven days.",
+   "bytes": 62352,
+   "voice": "niwat"
+  },
+  {
+   "id": "08-044",
+   "situation": "Other Shops",
+   "family": "Exchanges and Refunds",
+   "form": "polite",
+   "th": "เปลี่ยนได้ แต่คืนเงินไม่ได้ครับ",
+   "en": "You can exchange it, but we can't refund.",
+   "bytes": 75744,
+   "voice": "niwat"
+  },
+  {
+   "id": "08-045",
+   "situation": "Other Shops",
+   "family": "Exchanges and Refunds",
+   "form": "everyday",
+   "th": "ของลดราคาเปลี่ยนไม่ได้นะพี่",
+   "en": "Sale items can't be exchanged.",
+   "bytes": 67248,
+   "voice": "niwat"
+  },
+  {
+   "id": "08-046",
+   "situation": "Other Shops",
+   "family": "Exchanges and Refunds",
+   "form": "polite",
+   "th": "ต้องมีใบเสร็จนะครับ",
+   "en": "You need the receipt.",
+   "bytes": 52128,
+   "voice": "niwat"
+  },
+  {
+   "id": "08-047",
+   "situation": "Other Shops",
+   "family": "Exchanges and Refunds",
+   "form": "you",
+   "th": "เปลี่ยนได้ไหมครับ",
+   "en": "Can I exchange it?",
+   "bytes": 48528,
+   "voice": "niwat"
+  },
+  {
+   "id": "08-048",
+   "situation": "Other Shops",
+   "family": "Exchanges and Refunds",
+   "form": "you",
+   "th": "คืนเงินได้ไหมครับ",
+   "en": "Can I get a refund?",
+   "bytes": 51984,
+   "voice": "niwat"
+  },
+  {
+   "id": "09-043",
+   "situation": "Light Chat",
+   "family": "Family",
+   "form": "polite",
+   "th": "มีครอบครัวหรือยังครับ",
+   "en": "Do you have a family yet?",
+   "bytes": 56448,
+   "voice": "niwat"
+  },
+  {
+   "id": "09-044",
+   "situation": "Light Chat",
+   "family": "Family",
+   "form": "everyday",
+   "th": "มีแฟนยังพี่",
+   "en": "Got a partner yet?",
+   "bytes": 50832,
+   "voice": "niwat"
+  },
+  {
+   "id": "09-045",
+   "situation": "Light Chat",
+   "family": "Family",
+   "form": "polite",
+   "th": "มีลูกไหมครับ",
+   "en": "Do you have children?",
+   "bytes": 48384,
+   "voice": "niwat"
+  },
+  {
+   "id": "09-046",
+   "situation": "Light Chat",
+   "family": "Family",
+   "form": "polite",
+   "th": "ครอบครัวอยู่ที่อังกฤษเหรอครับ",
+   "en": "Is your family in England?",
+   "bytes": 62064,
+   "voice": "niwat"
+  },
+  {
+   "id": "09-047",
+   "situation": "Light Chat",
+   "family": "Family",
+   "form": "you",
+   "th": "คุณล่ะครับ มีลูกกี่คนครับ",
+   "en": "And you? How many children do you have?",
+   "bytes": 78192,
+   "voice": "niwat"
+  },
+  {
+   "id": "09-048",
+   "situation": "Light Chat",
+   "family": "Family",
+   "form": "you",
+   "th": "ครอบครัวคุณอยู่ที่ไหนครับ",
+   "en": "Where does your family live?",
+   "bytes": 58608,
+   "voice": "niwat"
+  },
+  {
+   "id": "10-043",
+   "situation": "Taxi",
+   "family": "Going into the Soi",
+   "form": "polite",
+   "th": "เข้าซอยไหมครับ",
+   "en": "Shall I go into the soi?",
+   "bytes": 51696,
+   "voice": "niwat"
+  },
+  {
+   "id": "10-044",
+   "situation": "Taxi",
+   "family": "Going into the Soi",
+   "form": "everyday",
+   "th": "เข้าซอยมั้ยพี่",
+   "en": "Into the soi?",
+   "bytes": 50400,
+   "voice": "niwat"
+  },
+  {
+   "id": "10-045",
+   "situation": "Taxi",
+   "family": "Going into the Soi",
+   "form": "polite",
+   "th": "ซอยนี้เข้าไม่ได้ครับ",
+   "en": "I can't go into this soi.",
+   "bytes": 56304,
+   "voice": "niwat"
+  },
+  {
+   "id": "10-046",
+   "situation": "Taxi",
+   "family": "Going into the Soi",
+   "form": "polite",
+   "th": "เข้าซอยไปไกลไหมครับ",
+   "en": "Is it far down the soi?",
+   "bytes": 57600,
+   "voice": "niwat"
+  },
+  {
+   "id": "10-047",
+   "situation": "Taxi",
+   "family": "Going into the Soi",
+   "form": "you",
+   "th": "เข้าซอยด้วยครับ",
+   "en": "Into the soi, please.",
+   "bytes": 51840,
+   "voice": "niwat"
+  },
+  {
+   "id": "10-048",
+   "situation": "Taxi",
+   "family": "Going into the Soi",
+   "form": "you",
+   "th": "ลงปากซอยก็ได้ครับ",
+   "en": "I can get out at the top of the soi.",
+   "bytes": 61488,
+   "voice": "niwat"
+  },
+  {
+   "id": "06-049",
+   "situation": "Ordering Food",
+   "family": "The Wrong Dish",
+   "form": "polite",
+   "th": "จานนี้ของโต๊ะนี้ใช่ไหมครับ",
+   "en": "Is this dish for this table?",
+   "bytes": 61488,
+   "voice": "niwat"
+  },
+  {
+   "id": "06-050",
+   "situation": "Ordering Food",
+   "family": "The Wrong Dish",
+   "form": "everyday",
+   "th": "ข้าวผัดของใครครับ",
+   "en": "Who's the fried rice for?",
+   "bytes": 55008,
+   "voice": "niwat"
+  },
+  {
+   "id": "06-051",
+   "situation": "Ordering Food",
+   "family": "The Wrong Dish",
+   "form": "polite",
+   "th": "ขอโทษครับ เดี๋ยวเปลี่ยนให้ครับ",
+   "en": "Sorry. I'll change it for you.",
+   "bytes": 75312,
+   "voice": "niwat"
+  },
+  {
+   "id": "06-052",
+   "situation": "Ordering Food",
+   "family": "The Wrong Dish",
+   "form": "polite",
+   "th": "รออีกห้านาทีนะครับ",
+   "en": "Five more minutes, please.",
+   "bytes": 59904,
+   "voice": "niwat"
+  },
+  {
+   "id": "06-053",
+   "situation": "Ordering Food",
+   "family": "The Wrong Dish",
+   "form": "you",
+   "th": "ผมไม่ได้สั่งจานนี้ครับ",
+   "en": "I didn't order this dish.",
+   "bytes": 58176,
+   "voice": "niwat"
+  },
+  {
+   "id": "06-054",
+   "situation": "Ordering Food",
+   "family": "The Wrong Dish",
+   "form": "you",
+   "th": "ผมสั่งไก่ครับ ไม่ใช่หมู",
+   "en": "I ordered chicken, not pork.",
+   "bytes": 71856,
+   "voice": "niwat"
+  },
+  {
+   "id": "07-049",
+   "situation": "Bar",
+   "family": "Music, and the Toilets",
+   "form": "polite",
+   "th": "วันนี้มีดนตรีสดนะครับ",
+   "en": "There's live music today.",
+   "bytes": 60336,
+   "voice": "niwat"
+  },
+  {
+   "id": "07-050",
+   "situation": "Bar",
+   "family": "Music, and the Toilets",
+   "form": "polite",
+   "th": "ดนตรีเริ่มสามทุ่มครับ",
+   "en": "The music starts at nine.",
+   "bytes": 59904,
+   "voice": "niwat"
+  },
+  {
+   "id": "07-051",
+   "situation": "Bar",
+   "family": "Music, and the Toilets",
+   "form": "everyday",
+   "th": "เสียงดังไปมั้ยพี่",
+   "en": "Is it too loud?",
+   "bytes": 54432,
+   "voice": "niwat"
+  },
+  {
+   "id": "07-052",
+   "situation": "Bar",
+   "family": "Music, and the Toilets",
+   "form": "polite",
+   "th": "ห้องน้ำอยู่ชั้นสองครับ",
+   "en": "The toilets are on floor two.",
+   "bytes": 58752,
+   "voice": "niwat"
+  },
+  {
+   "id": "07-053",
+   "situation": "Bar",
+   "family": "Music, and the Toilets",
+   "form": "you",
+   "th": "ห้องน้ำอยู่ที่ไหนครับ",
+   "en": "Where are the toilets?",
+   "bytes": 54000,
+   "voice": "niwat"
+  },
+  {
+   "id": "07-054",
+   "situation": "Bar",
+   "family": "Music, and the Toilets",
+   "form": "you",
+   "th": "ดนตรีเริ่มกี่โมงครับ",
+   "en": "What time does the music start?",
+   "bytes": 58608,
+   "voice": "niwat"
+  },
+  {
+   "id": "08-049",
+   "situation": "Other Shops",
+   "family": "Deciding",
+   "form": "polite",
+   "th": "รับตัวนี้ไหมครับ",
+   "en": "Will you take this one?",
+   "bytes": 52704,
+   "voice": "niwat"
+  },
+  {
+   "id": "08-050",
+   "situation": "Other Shops",
+   "family": "Deciding",
+   "form": "everyday",
+   "th": "เอาตัวไหนดีพี่",
+   "en": "Which one will you have?",
+   "bytes": 53280,
+   "voice": "niwat"
+  },
+  {
+   "id": "08-051",
+   "situation": "Other Shops",
+   "family": "Deciding",
+   "form": "polite",
+   "th": "รับกี่ตัวครับ",
+   "en": "How many would you like?",
+   "bytes": 49824,
+   "voice": "niwat"
+  },
+  {
+   "id": "08-052",
+   "situation": "Other Shops",
+   "family": "Deciding",
+   "form": "polite",
+   "th": "ใส่ถุงให้นะครับ",
+   "en": "I'll put it in a bag for you.",
+   "bytes": 53712,
+   "voice": "niwat"
+  },
+  {
+   "id": "08-053",
+   "situation": "Other Shops",
+   "family": "Deciding",
+   "form": "you",
+   "th": "เอาตัวนี้ครับ",
+   "en": "I'll take this one.",
+   "bytes": 48240,
+   "voice": "niwat"
+  },
+  {
+   "id": "08-054",
+   "situation": "Other Shops",
+   "family": "Deciding",
+   "form": "you",
+   "th": "ขอคิดก่อนนะครับ",
+   "en": "Let me think about it.",
+   "bytes": 52704,
+   "voice": "niwat"
+  },
+  {
+   "id": "09-049",
+   "situation": "Light Chat",
+   "family": "Travel in Thailand",
+   "form": "polite",
+   "th": "เคยไปเชียงใหม่ไหมครับ",
+   "en": "Have you been to Chiang Mai?",
+   "bytes": 55728,
+   "voice": "niwat"
+  },
+  {
+   "id": "09-050",
+   "situation": "Light Chat",
+   "family": "Travel in Thailand",
+   "form": "polite",
+   "th": "เคยไปภูเก็ตไหมครับ",
+   "en": "Have you been to Phuket?",
+   "bytes": 54288,
+   "voice": "niwat"
+  },
+  {
+   "id": "09-051",
+   "situation": "Light Chat",
+   "family": "Travel in Thailand",
+   "form": "everyday",
+   "th": "ไปเที่ยวไหนมาบ้างพี่",
+   "en": "Where have you travelled?",
+   "bytes": 55008,
+   "voice": "niwat"
+  },
+  {
+   "id": "09-052",
+   "situation": "Light Chat",
+   "family": "Travel in Thailand",
+   "form": "polite",
+   "th": "ชอบทะเลหรือภูเขาครับ",
+   "en": "Do you prefer the sea or the mountains?",
+   "bytes": 62640,
+   "voice": "niwat"
+  },
+  {
+   "id": "09-053",
+   "situation": "Light Chat",
+   "family": "Travel in Thailand",
+   "form": "you",
+   "th": "เคยไปแล้วครับ",
+   "en": "Yes, I've been.",
+   "bytes": 49824,
+   "voice": "niwat"
+  },
+  {
+   "id": "09-054",
+   "situation": "Light Chat",
+   "family": "Travel in Thailand",
+   "form": "you",
+   "th": "ยังไม่เคยไปครับ",
+   "en": "I've never been.",
+   "bytes": 49536,
+   "voice": "niwat"
+  },
+  {
+   "id": "10-049",
+   "situation": "Taxi",
+   "family": "The Fare",
+   "form": "polite",
+   "th": "ร้อยยี่สิบบาทครับ",
+   "en": "A hundred and twenty baht.",
+   "bytes": 55296,
+   "voice": "niwat"
+  },
+  {
+   "id": "10-050",
+   "situation": "Taxi",
+   "family": "The Fare",
+   "form": "polite",
+   "th": "สองร้อยสี่สิบห้าบาทครับ",
+   "en": "Two hundred and forty-five baht.",
+   "bytes": 63360,
+   "voice": "niwat"
+  },
+  {
+   "id": "10-051",
+   "situation": "Taxi",
+   "family": "The Fare",
+   "form": "everyday",
+   "th": "เจ็ดสิบเก้าบาทพี่",
+   "en": "Seventy-nine baht.",
+   "bytes": 54000,
+   "voice": "niwat"
+  },
+  {
+   "id": "10-052",
+   "situation": "Taxi",
+   "family": "The Fare",
+   "form": "polite",
+   "th": "รวมค่าทางด่วนแล้วนะครับ",
+   "en": "That includes the toll.",
+   "bytes": 59760,
+   "voice": "niwat"
+  },
+  {
+   "id": "10-053",
+   "situation": "Taxi",
+   "family": "The Fare",
+   "form": "you",
+   "th": "เท่าไหร่ครับ",
+   "en": "How much is it?",
+   "bytes": 45072,
+   "voice": "niwat"
+  },
+  {
+   "id": "10-054",
+   "situation": "Taxi",
+   "family": "The Fare",
+   "form": "you",
+   "th": "ไม่ต้องทอนครับ",
+   "en": "Keep the change.",
+   "bytes": 48528,
+   "voice": "niwat"
+  },
+  {
+   "id": "06-055",
+   "situation": "Ordering Food",
+   "family": "The Bill",
+   "form": "polite",
+   "th": "ทั้งหมดสี่ร้อยแปดสิบบาทครับ",
+   "en": "That's 480 baht altogether.",
+   "bytes": 69264,
+   "voice": "niwat"
+  },
+  {
+   "id": "06-056",
+   "situation": "Ordering Food",
+   "family": "The Bill",
+   "form": "everyday",
+   "th": "หกร้อยยี่สิบบาทครับพี่",
+   "en": "Six hundred and twenty baht.",
+   "bytes": 64080,
+   "voice": "niwat"
+  },
+  {
+   "id": "06-057",
+   "situation": "Ordering Food",
+   "family": "The Bill",
+   "form": "polite",
+   "th": "รวมบิลหรือแยกบิลครับ",
+   "en": "One bill or separate bills?",
+   "bytes": 59472,
+   "voice": "niwat"
+  },
+  {
+   "id": "06-058",
+   "situation": "Ordering Food",
+   "family": "The Bill",
+   "form": "polite",
+   "th": "อาหารอร่อยไหมครับ",
+   "en": "Did you enjoy the food?",
+   "bytes": 52704,
+   "voice": "niwat"
+  },
+  {
+   "id": "06-059",
+   "situation": "Ordering Food",
+   "family": "The Bill",
+   "form": "you",
+   "th": "เก็บเงินด้วยครับ",
+   "en": "The bill, please.",
+   "bytes": 49248,
+   "voice": "niwat"
+  },
+  {
+   "id": "06-060",
+   "situation": "Ordering Food",
+   "family": "The Bill",
+   "form": "you",
+   "th": "อร่อยมากครับ",
+   "en": "It was delicious.",
+   "bytes": 48528,
+   "voice": "niwat"
+  },
+  {
+   "id": "07-055",
+   "situation": "Bar",
+   "family": "Paying at the Bar",
+   "form": "polite",
+   "th": "ทั้งหมดเก้าร้อยห้าสิบบาทครับ",
+   "en": "That's 950 baht altogether.",
+   "bytes": 66096,
+   "voice": "niwat"
+  },
+  {
+   "id": "07-056",
+   "situation": "Bar",
+   "family": "Paying at the Bar",
+   "form": "everyday",
+   "th": "พันสองร้อยบาทครับพี่",
+   "en": "Twelve hundred baht.",
+   "bytes": 61056,
+   "voice": "niwat"
+  },
+  {
+   "id": "07-057",
+   "situation": "Bar",
+   "family": "Paying at the Bar",
+   "form": "polite",
+   "th": "รวมค่าบริการแล้วนะครับ",
+   "en": "Service is included.",
+   "bytes": 60192,
+   "voice": "niwat"
+  },
+  {
+   "id": "07-058",
+   "situation": "Bar",
+   "family": "Paying at the Bar",
+   "form": "polite",
+   "th": "เงินทอนสี่สิบบาทครับ",
+   "en": "Forty baht change.",
+   "bytes": 58464,
+   "voice": "niwat"
+  },
+  {
+   "id": "07-059",
+   "situation": "Bar",
+   "family": "Paying at the Bar",
+   "form": "you",
+   "th": "เช็คบิลด้วยครับ",
+   "en": "The bill, please.",
+   "bytes": 50400,
+   "voice": "niwat"
+  },
+  {
+   "id": "07-060",
+   "situation": "Bar",
+   "family": "Paying at the Bar",
+   "form": "you",
+   "th": "จ่ายบัตรเครดิตครับ",
+   "en": "I'll pay by credit card.",
+   "bytes": 54000,
+   "voice": "niwat"
+  },
+  {
+   "id": "08-055",
+   "situation": "Other Shops",
+   "family": "Where to Pay",
+   "form": "polite",
+   "th": "จ่ายที่เคาน์เตอร์นะครับ",
+   "en": "Please pay at the counter.",
+   "bytes": 53712,
+   "voice": "niwat"
+  },
+  {
+   "id": "08-056",
+   "situation": "Other Shops",
+   "family": "Where to Pay",
+   "form": "polite",
+   "th": "เชิญที่เคาน์เตอร์ครับ",
+   "en": "This way to the counter, please.",
+   "bytes": 55872,
+   "voice": "niwat"
+  },
+  {
+   "id": "08-057",
+   "situation": "Other Shops",
+   "family": "Where to Pay",
+   "form": "everyday",
+   "th": "จ่ายตรงนี้ได้เลยพี่",
+   "en": "You can pay right here.",
+   "bytes": 55296,
+   "voice": "niwat"
+  },
+  {
+   "id": "08-058",
+   "situation": "Other Shops",
+   "family": "Where to Pay",
+   "form": "polite",
+   "th": "รับบัตรเครดิตครับ",
+   "en": "We take credit cards.",
+   "bytes": 54864,
+   "voice": "niwat"
+  },
+  {
+   "id": "08-059",
+   "situation": "Other Shops",
+   "family": "Where to Pay",
+   "form": "you",
+   "th": "จ่ายที่ไหนครับ",
+   "en": "Where do I pay?",
+   "bytes": 47520,
+   "voice": "niwat"
+  },
+  {
+   "id": "08-060",
+   "situation": "Other Shops",
+   "family": "Where to Pay",
+   "form": "you",
+   "th": "รับบัตรเครดิตไหมครับ",
+   "en": "Do you take credit cards?",
+   "bytes": 57744,
+   "voice": "niwat"
+  },
+  {
+   "id": "09-055",
+   "situation": "Light Chat",
+   "family": "Free Time, and Goodbye",
+   "form": "polite",
+   "th": "เวลาว่างชอบทำอะไรครับ",
+   "en": "What do you like doing in your free time?",
+   "bytes": 63792,
+   "voice": "niwat"
+  },
+  {
+   "id": "09-056",
+   "situation": "Light Chat",
+   "family": "Free Time, and Goodbye",
+   "form": "everyday",
+   "th": "วันนี้ไปไหนมาพี่",
+   "en": "Where have you been today?",
+   "bytes": 56016,
+   "voice": "niwat"
+  },
+  {
+   "id": "09-057",
+   "situation": "Light Chat",
+   "family": "Free Time, and Goodbye",
+   "form": "polite",
+   "th": "กลับอังกฤษบ่อยไหมครับ",
+   "en": "Do you go back to England often?",
+   "bytes": 57888,
+   "voice": "niwat"
+  },
+  {
+   "id": "09-058",
+   "situation": "Light Chat",
+   "family": "Free Time, and Goodbye",
+   "form": "polite",
+   "th": "ยินดีที่ได้รู้จักครับ",
+   "en": "Nice to meet you.",
+   "bytes": 55584,
+   "voice": "niwat"
+  },
+  {
+   "id": "09-059",
+   "situation": "Light Chat",
+   "family": "Free Time, and Goodbye",
+   "form": "you",
+   "th": "ผมชอบออกกำลังกายครับ",
+   "en": "I like to exercise.",
+   "bytes": 57888,
+   "voice": "niwat"
+  },
+  {
+   "id": "09-060",
+   "situation": "Light Chat",
+   "family": "Free Time, and Goodbye",
+   "form": "you",
+   "th": "ยินดีที่ได้รู้จักเหมือนกันครับ",
+   "en": "Nice to meet you too.",
+   "bytes": 61632,
+   "voice": "niwat"
+  },
+  {
+   "id": "10-055",
+   "situation": "Taxi",
+   "family": "Change, and the Meter",
+   "form": "polite",
+   "th": "ไม่มีแบงค์ย่อยครับ",
+   "en": "I have no small notes.",
+   "bytes": 54432,
+   "voice": "niwat"
+  },
+  {
+   "id": "10-056",
+   "situation": "Taxi",
+   "family": "Change, and the Meter",
+   "form": "polite",
+   "th": "มีแบงค์ย่อยไหมครับ",
+   "en": "Do you have any small notes?",
+   "bytes": 55008,
+   "voice": "niwat"
+  },
+  {
+   "id": "10-057",
+   "situation": "Taxi",
+   "family": "Change, and the Meter",
+   "form": "everyday",
+   "th": "มีร้อยมั้ยพี่",
+   "en": "Got a hundred?",
+   "bytes": 49104,
+   "voice": "niwat"
+  },
+  {
+   "id": "10-058",
+   "situation": "Taxi",
+   "family": "Change, and the Meter",
+   "form": "polite",
+   "th": "พูดไทยได้ด้วยเหรอครับ",
+   "en": "Oh, you speak Thai as well?",
+   "bytes": 58176,
+   "voice": "niwat"
+  },
+  {
+   "id": "10-059",
+   "situation": "Taxi",
+   "family": "Change, and the Meter",
+   "form": "you",
+   "th": "เปิดมิเตอร์ด้วยนะครับ",
+   "en": "Put the meter on, please.",
+   "bytes": 56304,
+   "voice": "niwat"
+  },
+  {
+   "id": "10-060",
+   "situation": "Taxi",
+   "family": "Change, and the Meter",
+   "form": "you",
+   "th": "มีแต่แบงค์ห้าร้อยครับ",
+   "en": "I only have a five-hundred note.",
+   "bytes": 59184,
+   "voice": "niwat"
   }
  ]
 }
