@@ -20165,6 +20165,6936 @@
    "en": "Can we go straight away?",
    "bytes": 50976,
    "voice": "niwat"
+  },
+  {
+   "id": "31-001",
+   "situation": "BTS and MRT",
+   "family": "At the Ticket Office",
+   "form": "polite",
+   "th": "ไปสถานีไหนครับ",
+   "en": "Which station are you going to?",
+   "bytes": 53424,
+   "voice": "niwat"
+  },
+  {
+   "id": "31-002",
+   "situation": "BTS and MRT",
+   "family": "At the Ticket Office",
+   "form": "everyday",
+   "th": "ลงสถานีไหนพี่",
+   "en": "Which station are you getting off at?",
+   "bytes": 58752,
+   "voice": "niwat"
+  },
+  {
+   "id": "31-003",
+   "situation": "BTS and MRT",
+   "family": "At the Ticket Office",
+   "form": "polite",
+   "th": "ไปสถานีสีลมใช่ไหมครับ",
+   "en": "To Silom station, is that right?",
+   "bytes": 66096,
+   "voice": "niwat"
+  },
+  {
+   "id": "31-004",
+   "situation": "BTS and MRT",
+   "family": "At the Ticket Office",
+   "form": "polite",
+   "th": "กี่คนครับ",
+   "en": "How many people?",
+   "bytes": 45936,
+   "voice": "niwat"
+  },
+  {
+   "id": "31-005",
+   "situation": "BTS and MRT",
+   "family": "At the Ticket Office",
+   "form": "you",
+   "th": "ไปสยามครับ",
+   "en": "To Siam, please.",
+   "bytes": 49680,
+   "voice": "niwat"
+  },
+  {
+   "id": "31-006",
+   "situation": "BTS and MRT",
+   "family": "At the Ticket Office",
+   "form": "you",
+   "th": "ไปอโศกสองคนครับ",
+   "en": "Two to Asok, please.",
+   "bytes": 56880,
+   "voice": "niwat"
+  },
+  {
+   "id": "32-001",
+   "situation": "Asking Directions",
+   "family": "Asking the Way",
+   "form": "you",
+   "th": "ขอโทษครับ รถไฟฟ้าไปทางไหนครับ",
+   "en": "Excuse me, which way is the Skytrain?",
+   "bytes": 83088,
+   "voice": "niwat"
+  },
+  {
+   "id": "32-002",
+   "situation": "Asking Directions",
+   "family": "Asking the Way",
+   "form": "you",
+   "th": "ขอโทษครับ แถวนี้มีธนาคารไหมครับ",
+   "en": "Excuse me, is there a bank around here?",
+   "bytes": 85248,
+   "voice": "niwat"
+  },
+  {
+   "id": "32-003",
+   "situation": "Asking Directions",
+   "family": "Asking the Way",
+   "form": "polite",
+   "th": "ตรงไปครับ อยู่ทางซ้าย",
+   "en": "Straight on. It's on the left.",
+   "bytes": 73872,
+   "voice": "niwat"
+  },
+  {
+   "id": "32-004",
+   "situation": "Asking Directions",
+   "family": "Asking the Way",
+   "form": "everyday",
+   "th": "ตรงไปเลยพี่",
+   "en": "Just go straight.",
+   "bytes": 49680,
+   "voice": "niwat"
+  },
+  {
+   "id": "32-005",
+   "situation": "Asking Directions",
+   "family": "Asking the Way",
+   "form": "polite",
+   "th": "ไม่ไกลครับ เดินห้านาที",
+   "en": "It's not far. Five minutes' walk.",
+   "bytes": 79056,
+   "voice": "niwat"
+  },
+  {
+   "id": "32-006",
+   "situation": "Asking Directions",
+   "family": "Asking the Way",
+   "form": "polite",
+   "th": "ขอโทษครับ ผมไม่ใช่คนแถวนี้",
+   "en": "Sorry, I'm not from round here.",
+   "bytes": 77616,
+   "voice": "niwat"
+  },
+  {
+   "id": "33-001",
+   "situation": "Car Park and Gate",
+   "family": "At the Entrance",
+   "form": "polite",
+   "th": "มาติดต่ออะไรครับ",
+   "en": "What is your business here?",
+   "bytes": 54000,
+   "voice": "niwat"
+  },
+  {
+   "id": "33-002",
+   "situation": "Car Park and Gate",
+   "family": "At the Entrance",
+   "form": "everyday",
+   "th": "มาหาใครพี่",
+   "en": "Who are you here to see?",
+   "bytes": 52128,
+   "voice": "niwat"
+  },
+  {
+   "id": "33-003",
+   "situation": "Car Park and Gate",
+   "family": "At the Entrance",
+   "form": "polite",
+   "th": "มาร้านไหนครับ",
+   "en": "Which shop are you visiting?",
+   "bytes": 50976,
+   "voice": "niwat"
+  },
+  {
+   "id": "33-004",
+   "situation": "Car Park and Gate",
+   "family": "At the Entrance",
+   "form": "polite",
+   "th": "ขอแลกบัตรหน่อยครับ",
+   "en": "I need to hold an ID card, please.",
+   "nw": [
+    [
+     "แลก",
+     "to exchange"
+    ]
+   ],
+   "bytes": 60336,
+   "voice": "niwat"
+  },
+  {
+   "id": "33-005",
+   "situation": "Car Park and Gate",
+   "family": "At the Entrance",
+   "form": "you",
+   "th": "มาร้านอาหารครับ",
+   "en": "I'm going to the restaurant.",
+   "bytes": 52560,
+   "voice": "niwat"
+  },
+  {
+   "id": "33-006",
+   "situation": "Car Park and Gate",
+   "family": "At the Entrance",
+   "form": "you",
+   "th": "มาหาเพื่อนครับ",
+   "en": "I'm visiting a friend.",
+   "bytes": 50112,
+   "voice": "niwat"
+  },
+  {
+   "id": "34-001",
+   "situation": "Car Service and Car Wash",
+   "family": "Booking the Service",
+   "form": "polite",
+   "th": "ศูนย์บริการครับ สวัสดีครับ",
+   "en": "Service centre, hello.",
+   "bytes": 70992,
+   "voice": "niwat"
+  },
+  {
+   "id": "34-002",
+   "situation": "Car Service and Car Wash",
+   "family": "Booking the Service",
+   "form": "everyday",
+   "th": "เอารถเข้ามาวันไหนพี่",
+   "en": "Which day are you bringing the car in?",
+   "bytes": 61488,
+   "voice": "niwat"
+  },
+  {
+   "id": "34-003",
+   "situation": "Car Service and Car Wash",
+   "family": "Booking the Service",
+   "form": "polite",
+   "th": "นัดเข้าศูนย์วันไหนดีครับ",
+   "en": "Which day would you like to book in?",
+   "bytes": 60336,
+   "voice": "niwat"
+  },
+  {
+   "id": "34-004",
+   "situation": "Car Service and Car Wash",
+   "family": "Booking the Service",
+   "form": "polite",
+   "th": "วันพุธเก้าโมงเช้าว่างครับ",
+   "en": "Wednesday at nine in the morning is free.",
+   "bytes": 67104,
+   "voice": "niwat"
+  },
+  {
+   "id": "34-005",
+   "situation": "Car Service and Car Wash",
+   "family": "Booking the Service",
+   "form": "you",
+   "th": "ผมอยากนัดเช็ครถครับ",
+   "en": "I'd like to book a check for my car.",
+   "bytes": 60624,
+   "voice": "niwat"
+  },
+  {
+   "id": "34-006",
+   "situation": "Car Service and Car Wash",
+   "family": "Booking the Service",
+   "form": "you",
+   "th": "วันเสาร์มีคิวว่างไหมครับ",
+   "en": "Is there a slot free on Saturday?",
+   "bytes": 62496,
+   "voice": "niwat"
+  },
+  {
+   "id": "35-001",
+   "situation": "Airport",
+   "family": "Checking In",
+   "form": "polite",
+   "th": "วันนี้ไปที่ไหนครับ",
+   "en": "Where are you flying to today?",
+   "bytes": 55728,
+   "voice": "niwat"
+  },
+  {
+   "id": "35-002",
+   "situation": "Airport",
+   "family": "Checking In",
+   "form": "everyday",
+   "th": "ไปเชียงใหม่เหรอพี่",
+   "en": "Going to Chiang Mai?",
+   "bytes": 52848,
+   "voice": "niwat"
+  },
+  {
+   "id": "35-003",
+   "situation": "Airport",
+   "family": "Checking In",
+   "form": "polite",
+   "th": "ขอพาสปอร์ตด้วยครับ",
+   "en": "Your passport, please.",
+   "bytes": 55728,
+   "voice": "niwat"
+  },
+  {
+   "id": "35-004",
+   "situation": "Airport",
+   "family": "Checking In",
+   "form": "polite",
+   "th": "เช็คอินที่เคาน์เตอร์นี้ได้ครับ",
+   "en": "You can check in at this counter.",
+   "nw": [
+    [
+     "เช็คอิน",
+     "to check in"
+    ]
+   ],
+   "bytes": 61344,
+   "voice": "niwat"
+  },
+  {
+   "id": "35-005",
+   "situation": "Airport",
+   "family": "Checking In",
+   "form": "you",
+   "th": "ผมไปเชียงใหม่ครับ",
+   "en": "I'm going to Chiang Mai.",
+   "bytes": 52416,
+   "voice": "niwat"
+  },
+  {
+   "id": "35-006",
+   "situation": "Airport",
+   "family": "Checking In",
+   "form": "you",
+   "th": "เช็คอินที่ไหนครับ",
+   "en": "Where do I check in?",
+   "nw": [
+    [
+     "เช็คอิน",
+     "to check in"
+    ]
+   ],
+   "bytes": 52416,
+   "voice": "niwat"
+  },
+  {
+   "id": "31-007",
+   "situation": "BTS and MRT",
+   "family": "Fares",
+   "form": "polite",
+   "th": "สี่สิบสี่บาทครับ",
+   "en": "Forty-four baht.",
+   "bytes": 52560,
+   "voice": "niwat"
+  },
+  {
+   "id": "31-008",
+   "situation": "BTS and MRT",
+   "family": "Fares",
+   "form": "polite",
+   "th": "คนละสามสิบห้าบาทครับ",
+   "en": "Thirty-five baht each.",
+   "bytes": 57600,
+   "voice": "niwat"
+  },
+  {
+   "id": "31-009",
+   "situation": "BTS and MRT",
+   "family": "Fares",
+   "form": "everyday",
+   "th": "ห้าสิบเก้าบาทพี่",
+   "en": "Fifty-nine baht.",
+   "bytes": 54432,
+   "voice": "niwat"
+  },
+  {
+   "id": "31-010",
+   "situation": "BTS and MRT",
+   "family": "Fares",
+   "form": "polite",
+   "th": "ซื้อตั๋วที่ตู้ได้ครับ",
+   "en": "You can buy a ticket at the machine.",
+   "bytes": 57600,
+   "voice": "niwat"
+  },
+  {
+   "id": "31-011",
+   "situation": "BTS and MRT",
+   "family": "Fares",
+   "form": "you",
+   "th": "ตั๋วไปสยามเท่าไหร่ครับ",
+   "en": "How much is a ticket to Siam?",
+   "bytes": 59184,
+   "voice": "niwat"
+  },
+  {
+   "id": "31-012",
+   "situation": "BTS and MRT",
+   "family": "Fares",
+   "form": "you",
+   "th": "ซื้อตั๋วที่ไหนครับ",
+   "en": "Where do I buy a ticket?",
+   "bytes": 52848,
+   "voice": "niwat"
+  },
+  {
+   "id": "32-007",
+   "situation": "Asking Directions",
+   "family": "Left and Right",
+   "form": "polite",
+   "th": "เลี้ยวซ้ายที่สี่แยกครับ",
+   "en": "Turn left at the junction.",
+   "bytes": 58176,
+   "voice": "niwat"
+  },
+  {
+   "id": "32-008",
+   "situation": "Asking Directions",
+   "family": "Left and Right",
+   "form": "polite",
+   "th": "เลี้ยวขวาตรงเซเว่นครับ",
+   "en": "Turn right at the 7-Eleven.",
+   "bytes": 59472,
+   "voice": "niwat"
+  },
+  {
+   "id": "32-009",
+   "situation": "Asking Directions",
+   "family": "Left and Right",
+   "form": "everyday",
+   "th": "เลี้ยวซ้ายเลยพี่",
+   "en": "Just turn left.",
+   "bytes": 51840,
+   "voice": "niwat"
+  },
+  {
+   "id": "32-010",
+   "situation": "Asking Directions",
+   "family": "Left and Right",
+   "form": "polite",
+   "th": "ตรงไป แล้วเลี้ยวซ้ายซอยแรกครับ",
+   "en": "Straight on, then left at the first soi.",
+   "bytes": 83520,
+   "voice": "niwat"
+  },
+  {
+   "id": "32-011",
+   "situation": "Asking Directions",
+   "family": "Left and Right",
+   "form": "you",
+   "th": "เลี้ยวซ้ายหรือเลี้ยวขวาครับ",
+   "en": "Left or right?",
+   "bytes": 57024,
+   "voice": "niwat"
+  },
+  {
+   "id": "32-012",
+   "situation": "Asking Directions",
+   "family": "Left and Right",
+   "form": "you",
+   "th": "เลี้ยวที่ซอยไหนครับ",
+   "en": "Which soi do I turn at?",
+   "bytes": 55152,
+   "voice": "niwat"
+  },
+  {
+   "id": "33-007",
+   "situation": "Car Park and Gate",
+   "family": "The Parking Ticket",
+   "form": "polite",
+   "th": "รับบัตรจอดรถครับ",
+   "en": "Here's your parking ticket.",
+   "bytes": 55152,
+   "voice": "niwat"
+  },
+  {
+   "id": "33-008",
+   "situation": "Car Park and Gate",
+   "family": "The Parking Ticket",
+   "form": "everyday",
+   "th": "เอาบัตรไปพี่",
+   "en": "Take the ticket.",
+   "bytes": 48960,
+   "voice": "niwat"
+  },
+  {
+   "id": "33-009",
+   "situation": "Car Park and Gate",
+   "family": "The Parking Ticket",
+   "form": "polite",
+   "th": "เก็บบัตรไว้ดีๆ นะครับ",
+   "en": "Keep the ticket safe.",
+   "bytes": 57168,
+   "voice": "niwat"
+  },
+  {
+   "id": "33-010",
+   "situation": "Car Park and Gate",
+   "family": "The Parking Ticket",
+   "form": "polite",
+   "th": "บัตรหาย เสียสองร้อยบาทครับ",
+   "en": "A lost ticket costs two hundred baht.",
+   "bytes": 77760,
+   "voice": "niwat"
+  },
+  {
+   "id": "33-011",
+   "situation": "Car Park and Gate",
+   "family": "The Parking Ticket",
+   "form": "you",
+   "th": "รับบัตรจอดรถที่ไหนครับ",
+   "en": "Where do I get a parking ticket?",
+   "bytes": 61920,
+   "voice": "niwat"
+  },
+  {
+   "id": "33-012",
+   "situation": "Car Park and Gate",
+   "family": "The Parking Ticket",
+   "form": "you",
+   "th": "ผมทำบัตรจอดรถหายครับ",
+   "en": "I've lost my parking ticket.",
+   "bytes": 61920,
+   "voice": "niwat"
+  },
+  {
+   "id": "34-007",
+   "situation": "Car Service and Car Wash",
+   "family": "What Is Wrong with the Car",
+   "form": "polite",
+   "th": "รถเป็นอะไรครับ",
+   "en": "What's wrong with the car?",
+   "bytes": 51120,
+   "voice": "niwat"
+  },
+  {
+   "id": "34-008",
+   "situation": "Car Service and Car Wash",
+   "family": "What Is Wrong with the Car",
+   "form": "everyday",
+   "th": "รถเสียเหรอพี่",
+   "en": "Car trouble?",
+   "bytes": 50112,
+   "voice": "niwat"
+  },
+  {
+   "id": "34-009",
+   "situation": "Car Service and Car Wash",
+   "family": "What Is Wrong with the Car",
+   "form": "polite",
+   "th": "มีเสียงดังตรงไหนครับ",
+   "en": "Where is the noise coming from?",
+   "bytes": 58752,
+   "voice": "niwat"
+  },
+  {
+   "id": "34-010",
+   "situation": "Car Service and Car Wash",
+   "family": "What Is Wrong with the Car",
+   "form": "polite",
+   "th": "เป็นตอนไหนครับ ตอนขับหรือตอนจอด",
+   "en": "When does it happen: driving or parked?",
+   "bytes": 79344,
+   "voice": "niwat"
+  },
+  {
+   "id": "34-011",
+   "situation": "Car Service and Car Wash",
+   "family": "What Is Wrong with the Car",
+   "form": "you",
+   "th": "แอร์ไม่ค่อยเย็นครับ",
+   "en": "The air-con isn't very cold.",
+   "bytes": 55152,
+   "voice": "niwat"
+  },
+  {
+   "id": "34-012",
+   "situation": "Car Service and Car Wash",
+   "family": "What Is Wrong with the Car",
+   "form": "you",
+   "th": "มีเสียงดังตอนเบรกครับ",
+   "en": "There's a noise when I brake.",
+   "nw": [
+    [
+     "เบรก",
+     "brake"
+    ]
+   ],
+   "bytes": 58176,
+   "voice": "niwat"
+  },
+  {
+   "id": "35-007",
+   "situation": "Airport",
+   "family": "Your Bags",
+   "form": "polite",
+   "th": "มีกระเป๋ากี่ใบครับ",
+   "en": "How many bags do you have?",
+   "bytes": 55152,
+   "voice": "niwat"
+  },
+  {
+   "id": "35-008",
+   "situation": "Airport",
+   "family": "Your Bags",
+   "form": "everyday",
+   "th": "กระเป๋าใบเดียวเหรอพี่",
+   "en": "Just the one bag?",
+   "bytes": 55008,
+   "voice": "niwat"
+  },
+  {
+   "id": "35-009",
+   "situation": "Airport",
+   "family": "Your Bags",
+   "form": "polite",
+   "th": "กระเป๋าใบนี้ถือขึ้นเครื่องบินได้ครับ",
+   "en": "You can carry this bag onto the plane.",
+   "bytes": 69984,
+   "voice": "niwat"
+  },
+  {
+   "id": "35-010",
+   "situation": "Airport",
+   "family": "Your Bags",
+   "form": "polite",
+   "th": "วางกระเป๋าบนนี้ครับ",
+   "en": "Put the bag on here.",
+   "bytes": 53568,
+   "voice": "niwat"
+  },
+  {
+   "id": "35-011",
+   "situation": "Airport",
+   "family": "Your Bags",
+   "form": "you",
+   "th": "มีกระเป๋าสองใบครับ",
+   "en": "I have two bags.",
+   "bytes": 54288,
+   "voice": "niwat"
+  },
+  {
+   "id": "35-012",
+   "situation": "Airport",
+   "family": "Your Bags",
+   "form": "you",
+   "th": "ใบนี้ผมถือขึ้นเครื่องบินครับ",
+   "en": "I'm carrying this one onto the plane.",
+   "bytes": 66816,
+   "voice": "niwat"
+  },
+  {
+   "id": "31-013",
+   "situation": "BTS and MRT",
+   "family": "Topping Up",
+   "form": "polite",
+   "th": "เติมเงินเท่าไหร่ครับ",
+   "en": "How much would you like to top up?",
+   "nw": [
+    [
+     "เติมเงิน",
+     "to top up (a card)"
+    ]
+   ],
+   "bytes": 54000,
+   "voice": "niwat"
+  },
+  {
+   "id": "31-014",
+   "situation": "BTS and MRT",
+   "family": "Topping Up",
+   "form": "everyday",
+   "th": "เติมเท่าไหร่พี่",
+   "en": "Top up how much?",
+   "bytes": 50832,
+   "voice": "niwat"
+  },
+  {
+   "id": "31-015",
+   "situation": "BTS and MRT",
+   "family": "Topping Up",
+   "form": "polite",
+   "th": "เติมเงินร้อยบาทขึ้นไปครับ",
+   "en": "Top-ups start at a hundred baht.",
+   "nw": [
+    [
+     "เติมเงิน",
+     "to top up (a card)"
+    ]
+   ],
+   "bytes": 63504,
+   "voice": "niwat"
+  },
+  {
+   "id": "31-016",
+   "situation": "BTS and MRT",
+   "family": "Topping Up",
+   "form": "polite",
+   "th": "เงินในบัตรไม่พอครับ",
+   "en": "There isn't enough money on the card.",
+   "bytes": 58032,
+   "voice": "niwat"
+  },
+  {
+   "id": "31-017",
+   "situation": "BTS and MRT",
+   "family": "Topping Up",
+   "form": "you",
+   "th": "ขอเติมเงินสองร้อยบาทครับ",
+   "en": "I'd like to top up two hundred baht.",
+   "nw": [
+    [
+     "เติมเงิน",
+     "to top up (a card)"
+    ]
+   ],
+   "bytes": 65088,
+   "voice": "niwat"
+  },
+  {
+   "id": "31-018",
+   "situation": "BTS and MRT",
+   "family": "Topping Up",
+   "form": "you",
+   "th": "เงินในบัตรมีเท่าไหร่ครับ",
+   "en": "How much is on the card?",
+   "bytes": 56736,
+   "voice": "niwat"
+  },
+  {
+   "id": "32-013",
+   "situation": "Asking Directions",
+   "family": "How Far",
+   "form": "polite",
+   "th": "ประมาณสองร้อยเมตรครับ",
+   "en": "About two hundred metres.",
+   "bytes": 58464,
+   "voice": "niwat"
+  },
+  {
+   "id": "32-014",
+   "situation": "Asking Directions",
+   "family": "How Far",
+   "form": "polite",
+   "th": "เดินสิบนาทีถึงครับ",
+   "en": "Ten minutes on foot.",
+   "bytes": 54432,
+   "voice": "niwat"
+  },
+  {
+   "id": "32-015",
+   "situation": "Asking Directions",
+   "family": "How Far",
+   "form": "everyday",
+   "th": "ไกลอยู่นะพี่ นั่งรถดีกว่า",
+   "en": "It's quite far. Better take a ride.",
+   "bytes": 79920,
+   "voice": "niwat"
+  },
+  {
+   "id": "32-016",
+   "situation": "Asking Directions",
+   "family": "How Far",
+   "form": "polite",
+   "th": "เดินไปไม่ได้ครับ ไกลมาก",
+   "en": "You can't walk it. It's very far.",
+   "bytes": 75888,
+   "voice": "niwat"
+  },
+  {
+   "id": "32-017",
+   "situation": "Asking Directions",
+   "family": "How Far",
+   "form": "you",
+   "th": "ไกลไหมครับ",
+   "en": "Is it far?",
+   "bytes": 44064,
+   "voice": "niwat"
+  },
+  {
+   "id": "32-018",
+   "situation": "Asking Directions",
+   "family": "How Far",
+   "form": "you",
+   "th": "เดินไปได้ไหมครับ",
+   "en": "Can I walk there?",
+   "bytes": 49680,
+   "voice": "niwat"
+  },
+  {
+   "id": "33-013",
+   "situation": "Car Park and Gate",
+   "family": "Where to Park",
+   "form": "polite",
+   "th": "จอดชั้นสามครับ",
+   "en": "Park on level three.",
+   "bytes": 51840,
+   "voice": "niwat"
+  },
+  {
+   "id": "33-014",
+   "situation": "Car Park and Gate",
+   "family": "Where to Park",
+   "form": "polite",
+   "th": "ชั้นนี้เต็มครับ ขึ้นไปอีกชั้น",
+   "en": "This level is full. Go up one more.",
+   "bytes": 82224,
+   "voice": "niwat"
+  },
+  {
+   "id": "33-015",
+   "situation": "Car Park and Gate",
+   "family": "Where to Park",
+   "form": "everyday",
+   "th": "จอดตรงไหนก็ได้พี่",
+   "en": "Park anywhere.",
+   "bytes": 54432,
+   "voice": "niwat"
+  },
+  {
+   "id": "33-016",
+   "situation": "Car Park and Gate",
+   "family": "Where to Park",
+   "form": "polite",
+   "th": "ตรงนี้จอดได้ครับ",
+   "en": "You can park here.",
+   "bytes": 52272,
+   "voice": "niwat"
+  },
+  {
+   "id": "33-017",
+   "situation": "Car Park and Gate",
+   "family": "Where to Park",
+   "form": "you",
+   "th": "จอดได้ที่ไหนครับ",
+   "en": "Where can I park?",
+   "bytes": 50400,
+   "voice": "niwat"
+  },
+  {
+   "id": "33-018",
+   "situation": "Car Park and Gate",
+   "family": "Where to Park",
+   "form": "you",
+   "th": "ชั้นไหนว่างครับ",
+   "en": "Which level has space?",
+   "bytes": 51408,
+   "voice": "niwat"
+  },
+  {
+   "id": "34-013",
+   "situation": "Car Service and Car Wash",
+   "family": "Battery and Charging",
+   "form": "polite",
+   "th": "แบตเตอรี่ยังดีอยู่ครับ",
+   "en": "The battery is still good.",
+   "nw": [
+    [
+     "แบตเตอรี่",
+     "battery"
+    ]
+   ],
+   "bytes": 56304,
+   "voice": "niwat"
+  },
+  {
+   "id": "34-014",
+   "situation": "Car Service and Car Wash",
+   "family": "Battery and Charging",
+   "form": "polite",
+   "th": "ชาร์จที่บ้านหรือชาร์จข้างนอกครับ",
+   "en": "Do you charge at home or outside?",
+   "nw": [
+    [
+     "ชาร์จ",
+     "to charge"
+    ]
+   ],
+   "bytes": 67824,
+   "voice": "niwat"
+  },
+  {
+   "id": "34-015",
+   "situation": "Car Service and Car Wash",
+   "family": "Battery and Charging",
+   "form": "everyday",
+   "th": "ชาร์จเต็มแล้วพี่",
+   "en": "It's fully charged.",
+   "nw": [
+    [
+     "ชาร์จ",
+     "to charge"
+    ]
+   ],
+   "bytes": 52992,
+   "voice": "niwat"
+  },
+  {
+   "id": "34-016",
+   "situation": "Car Service and Car Wash",
+   "family": "Battery and Charging",
+   "form": "polite",
+   "th": "ชาร์จอีกครึ่งชั่วโมงเต็มครับ",
+   "en": "Another half hour and it's fully charged.",
+   "nw": [
+    [
+     "ชาร์จ",
+     "to charge"
+    ]
+   ],
+   "bytes": 63648,
+   "voice": "niwat"
+  },
+  {
+   "id": "34-017",
+   "situation": "Car Service and Car Wash",
+   "family": "Battery and Charging",
+   "form": "you",
+   "th": "ชาร์จที่นี่ได้ไหมครับ",
+   "en": "Can I charge here?",
+   "nw": [
+    [
+     "ชาร์จ",
+     "to charge"
+    ]
+   ],
+   "bytes": 53856,
+   "voice": "niwat"
+  },
+  {
+   "id": "34-018",
+   "situation": "Car Service and Car Wash",
+   "family": "Battery and Charging",
+   "form": "you",
+   "th": "ช่วยเช็คแบตเตอรี่ให้หน่อยครับ",
+   "en": "Could you check the battery for me?",
+   "nw": [
+    [
+     "แบตเตอรี่",
+     "battery"
+    ]
+   ],
+   "bytes": 61056,
+   "voice": "niwat"
+  },
+  {
+   "id": "35-013",
+   "situation": "Airport",
+   "family": "Overweight",
+   "form": "polite",
+   "th": "กระเป๋าหนักเกินสามกิโลครับ",
+   "en": "The bag is three kilos over.",
+   "nw": [
+    [
+     "กิโล",
+     "kilo"
+    ]
+   ],
+   "bytes": 65376,
+   "voice": "niwat"
+  },
+  {
+   "id": "35-014",
+   "situation": "Airport",
+   "family": "Overweight",
+   "form": "polite",
+   "th": "ต้องจ่ายเพิ่มหกร้อยบาทครับ",
+   "en": "There's six hundred baht extra to pay.",
+   "bytes": 64944,
+   "voice": "niwat"
+  },
+  {
+   "id": "35-015",
+   "situation": "Airport",
+   "family": "Overweight",
+   "form": "everyday",
+   "th": "หนักไปนะพี่",
+   "en": "It's too heavy.",
+   "bytes": 49680,
+   "voice": "niwat"
+  },
+  {
+   "id": "35-016",
+   "situation": "Airport",
+   "family": "Overweight",
+   "form": "polite",
+   "th": "เอาของออกได้ไหมครับ",
+   "en": "Can you take something out?",
+   "bytes": 55008,
+   "voice": "niwat"
+  },
+  {
+   "id": "35-017",
+   "situation": "Airport",
+   "family": "Overweight",
+   "form": "you",
+   "th": "หนักเกินเท่าไหร่ครับ",
+   "en": "How much over is it?",
+   "bytes": 51840,
+   "voice": "niwat"
+  },
+  {
+   "id": "35-018",
+   "situation": "Airport",
+   "family": "Overweight",
+   "form": "you",
+   "th": "เดี๋ยวผมเอาของออกครับ",
+   "en": "I'll take something out.",
+   "bytes": 55872,
+   "voice": "niwat"
+  },
+  {
+   "id": "31-019",
+   "situation": "BTS and MRT",
+   "family": "Card Trouble",
+   "form": "polite",
+   "th": "บัตรนี้ใช้ไม่ได้ครับ",
+   "en": "This card doesn't work.",
+   "bytes": 57312,
+   "voice": "niwat"
+  },
+  {
+   "id": "31-020",
+   "situation": "BTS and MRT",
+   "family": "Card Trouble",
+   "form": "everyday",
+   "th": "บัตรเสียแล้วพี่",
+   "en": "The card's broken.",
+   "bytes": 52128,
+   "voice": "niwat"
+  },
+  {
+   "id": "31-021",
+   "situation": "BTS and MRT",
+   "family": "Card Trouble",
+   "form": "polite",
+   "th": "แตะบัตรใหม่อีกทีครับ",
+   "en": "Tap the card once more.",
+   "bytes": 56160,
+   "voice": "niwat"
+  },
+  {
+   "id": "31-022",
+   "situation": "BTS and MRT",
+   "family": "Card Trouble",
+   "form": "polite",
+   "th": "ต้องทำบัตรใหม่ครับ",
+   "en": "You need a new card.",
+   "bytes": 51696,
+   "voice": "niwat"
+  },
+  {
+   "id": "31-023",
+   "situation": "BTS and MRT",
+   "family": "Card Trouble",
+   "form": "you",
+   "th": "บัตรผมใช้ไม่ได้ครับ",
+   "en": "My card doesn't work.",
+   "bytes": 57024,
+   "voice": "niwat"
+  },
+  {
+   "id": "31-024",
+   "situation": "BTS and MRT",
+   "family": "Card Trouble",
+   "form": "you",
+   "th": "ทำบัตรใหม่ที่ไหนครับ",
+   "en": "Where do I get a new card?",
+   "bytes": 57312,
+   "voice": "niwat"
+  },
+  {
+   "id": "32-019",
+   "situation": "Asking Directions",
+   "family": "Buildings",
+   "form": "polite",
+   "th": "อยู่ในตึกสีขาวครับ",
+   "en": "It's in the white building.",
+   "nw": [
+    [
+     "ตึก",
+     "building"
+    ]
+   ],
+   "bytes": 55584,
+   "voice": "niwat"
+  },
+  {
+   "id": "32-020",
+   "situation": "Asking Directions",
+   "family": "Buildings",
+   "form": "polite",
+   "th": "ตึกที่อยู่ข้างหน้าครับ",
+   "en": "The building up ahead.",
+   "nw": [
+    [
+     "ตึก",
+     "building"
+    ]
+   ],
+   "bytes": 54144,
+   "voice": "niwat"
+  },
+  {
+   "id": "32-021",
+   "situation": "Asking Directions",
+   "family": "Buildings",
+   "form": "everyday",
+   "th": "ตึกนั้นไงพี่",
+   "en": "That building there.",
+   "nw": [
+    [
+     "ตึก",
+     "building"
+    ]
+   ],
+   "bytes": 50544,
+   "voice": "niwat"
+  },
+  {
+   "id": "32-022",
+   "situation": "Asking Directions",
+   "family": "Buildings",
+   "form": "polite",
+   "th": "อยู่ชั้นสองของตึกนี้ครับ",
+   "en": "It's on floor two of this building.",
+   "nw": [
+    [
+     "ตึก",
+     "building"
+    ]
+   ],
+   "bytes": 63504,
+   "voice": "niwat"
+  },
+  {
+   "id": "32-023",
+   "situation": "Asking Directions",
+   "family": "Buildings",
+   "form": "you",
+   "th": "ตึกไหนครับ",
+   "en": "Which building?",
+   "nw": [
+    [
+     "ตึก",
+     "building"
+    ]
+   ],
+   "bytes": 44928,
+   "voice": "niwat"
+  },
+  {
+   "id": "32-024",
+   "situation": "Asking Directions",
+   "family": "Buildings",
+   "form": "you",
+   "th": "อยู่ชั้นไหนของตึกครับ",
+   "en": "Which floor of the building?",
+   "nw": [
+    [
+     "ตึก",
+     "building"
+    ]
+   ],
+   "bytes": 55296,
+   "voice": "niwat"
+  },
+  {
+   "id": "33-019",
+   "situation": "Car Park and Gate",
+   "family": "No Spaces",
+   "form": "polite",
+   "th": "ที่จอดรถเต็มหมดแล้วครับ",
+   "en": "The car park is completely full.",
+   "nw": [
+    [
+     "ที่จอดรถ",
+     "car park; parking space"
+    ]
+   ],
+   "bytes": 62064,
+   "voice": "niwat"
+  },
+  {
+   "id": "33-020",
+   "situation": "Car Park and Gate",
+   "family": "No Spaces",
+   "form": "everyday",
+   "th": "เต็มหมดเลยพี่",
+   "en": "Completely full.",
+   "bytes": 50688,
+   "voice": "niwat"
+  },
+  {
+   "id": "33-021",
+   "situation": "Car Park and Gate",
+   "family": "No Spaces",
+   "form": "polite",
+   "th": "รอสักครู่ครับ มีรถกำลังออก",
+   "en": "One moment. A car is just leaving.",
+   "bytes": 84240,
+   "voice": "niwat"
+  },
+  {
+   "id": "33-022",
+   "situation": "Car Park and Gate",
+   "family": "No Spaces",
+   "form": "polite",
+   "th": "จอดที่ตึกข้างๆ ได้ครับ",
+   "en": "You can park at the building next door.",
+   "nw": [
+    [
+     "ตึก",
+     "building"
+    ]
+   ],
+   "bytes": 62640,
+   "voice": "niwat"
+  },
+  {
+   "id": "33-023",
+   "situation": "Car Park and Gate",
+   "family": "No Spaces",
+   "form": "you",
+   "th": "ต้องรอนานแค่ไหนครับ",
+   "en": "How long is the wait?",
+   "bytes": 53856,
+   "voice": "niwat"
+  },
+  {
+   "id": "33-024",
+   "situation": "Car Park and Gate",
+   "family": "No Spaces",
+   "form": "you",
+   "th": "แถวนี้มีที่จอดรถอื่นไหมครับ",
+   "en": "Is there another car park around here?",
+   "nw": [
+    [
+     "ที่จอดรถ",
+     "car park; parking space"
+    ]
+   ],
+   "bytes": 67680,
+   "voice": "niwat"
+  },
+  {
+   "id": "34-019",
+   "situation": "Car Service and Car Wash",
+   "family": "Tyres and Brakes on the Car",
+   "form": "polite",
+   "th": "ยางต้องเปลี่ยนสองเส้นครับ",
+   "en": "Two tyres need replacing.",
+   "nw": [
+    [
+     "ยาง",
+     "tyre (he knows it in eraser)"
+    ]
+   ],
+   "bytes": 59904,
+   "voice": "niwat"
+  },
+  {
+   "id": "34-020",
+   "situation": "Car Service and Car Wash",
+   "family": "Tyres and Brakes on the Car",
+   "form": "polite",
+   "th": "เบรกยังใช้ได้อีกนานครับ",
+   "en": "The brakes have plenty of life left.",
+   "nw": [
+    [
+     "เบรก",
+     "brake"
+    ]
+   ],
+   "bytes": 63072,
+   "voice": "niwat"
+  },
+  {
+   "id": "34-021",
+   "situation": "Car Service and Car Wash",
+   "family": "Tyres and Brakes on the Car",
+   "form": "everyday",
+   "th": "ลมยางอ่อนนะพี่",
+   "en": "Your tyres are soft.",
+   "nw": [
+    [
+     "ยาง",
+     "tyre (he knows it in eraser)"
+    ]
+   ],
+   "bytes": 54288,
+   "voice": "niwat"
+  },
+  {
+   "id": "34-022",
+   "situation": "Car Service and Car Wash",
+   "family": "Tyres and Brakes on the Car",
+   "form": "polite",
+   "th": "ยางหลังเก่าแล้วครับ ควรเปลี่ยน",
+   "en": "The back tyres are old and should be replaced.",
+   "nw": [
+    [
+     "ยาง",
+     "tyre (he knows it in eraser)"
+    ]
+   ],
+   "bytes": 75168,
+   "voice": "niwat"
+  },
+  {
+   "id": "34-023",
+   "situation": "Car Service and Car Wash",
+   "family": "Tyres and Brakes on the Car",
+   "form": "you",
+   "th": "ยางยังใช้ได้ไหมครับ",
+   "en": "Are the tyres still all right?",
+   "nw": [
+    [
+     "ยาง",
+     "tyre (he knows it in eraser)"
+    ]
+   ],
+   "bytes": 56736,
+   "voice": "niwat"
+  },
+  {
+   "id": "34-024",
+   "situation": "Car Service and Car Wash",
+   "family": "Tyres and Brakes on the Car",
+   "form": "you",
+   "th": "เปลี่ยนยางสี่เส้นเท่าไหร่ครับ",
+   "en": "How much to replace all four tyres?",
+   "nw": [
+    [
+     "ยาง",
+     "tyre (he knows it in eraser)"
+    ]
+   ],
+   "bytes": 63504,
+   "voice": "niwat"
+  },
+  {
+   "id": "35-019",
+   "situation": "Airport",
+   "family": "Your Seat",
+   "form": "polite",
+   "th": "ที่นั่งริมหน้าต่างหรือริมทางเดินครับ",
+   "en": "A window seat or an aisle seat?",
+   "nw": [
+    [
+     "ที่นั่ง",
+     "seat"
+    ],
+    [
+     "ริม",
+     "beside, at the edge of"
+    ]
+   ],
+   "bytes": 70416,
+   "voice": "niwat"
+  },
+  {
+   "id": "35-020",
+   "situation": "Airport",
+   "family": "Your Seat",
+   "form": "everyday",
+   "th": "เอาที่นั่งตรงไหนพี่",
+   "en": "Where do you want to sit?",
+   "nw": [
+    [
+     "ที่นั่ง",
+     "seat"
+    ]
+   ],
+   "bytes": 55872,
+   "voice": "niwat"
+  },
+  {
+   "id": "35-021",
+   "situation": "Airport",
+   "family": "Your Seat",
+   "form": "polite",
+   "th": "ที่นั่งริมหน้าต่างเต็มแล้วครับ",
+   "en": "The window seats are all taken.",
+   "nw": [
+    [
+     "ที่นั่ง",
+     "seat"
+    ],
+    [
+     "ริม",
+     "beside, at the edge of"
+    ]
+   ],
+   "bytes": 65088,
+   "voice": "niwat"
+  },
+  {
+   "id": "35-022",
+   "situation": "Airport",
+   "family": "Your Seat",
+   "form": "polite",
+   "th": "ที่นั่งของคุณอยู่แถวสิบสองครับ",
+   "en": "Your seat is in row twelve.",
+   "nw": [
+    [
+     "ที่นั่ง",
+     "seat"
+    ]
+   ],
+   "bytes": 65808,
+   "voice": "niwat"
+  },
+  {
+   "id": "35-023",
+   "situation": "Airport",
+   "family": "Your Seat",
+   "form": "you",
+   "th": "ขอที่นั่งริมหน้าต่างครับ",
+   "en": "A window seat, please.",
+   "nw": [
+    [
+     "ที่นั่ง",
+     "seat"
+    ],
+    [
+     "ริม",
+     "beside, at the edge of"
+    ]
+   ],
+   "bytes": 59760,
+   "voice": "niwat"
+  },
+  {
+   "id": "35-024",
+   "situation": "Airport",
+   "family": "Your Seat",
+   "form": "you",
+   "th": "ขอที่นั่งข้างหน้าได้ไหมครับ",
+   "en": "Could I have a seat near the front?",
+   "nw": [
+    [
+     "ที่นั่ง",
+     "seat"
+    ]
+   ],
+   "bytes": 61920,
+   "voice": "niwat"
+  },
+  {
+   "id": "31-025",
+   "situation": "BTS and MRT",
+   "family": "Which Platform",
+   "form": "polite",
+   "th": "ชานชาลาหนึ่งครับ",
+   "en": "Platform one.",
+   "nw": [
+    [
+     "ชานชาลา",
+     "platform"
+    ]
+   ],
+   "bytes": 49968,
+   "voice": "niwat"
+  },
+  {
+   "id": "31-026",
+   "situation": "BTS and MRT",
+   "family": "Which Platform",
+   "form": "polite",
+   "th": "ไปสยาม ขึ้นที่ชานชาลาสองครับ",
+   "en": "For Siam, board at platform two.",
+   "nw": [
+    [
+     "ชานชาลา",
+     "platform"
+    ]
+   ],
+   "bytes": 83664,
+   "voice": "niwat"
+  },
+  {
+   "id": "31-027",
+   "situation": "BTS and MRT",
+   "family": "Which Platform",
+   "form": "everyday",
+   "th": "ชานชาลาฝั่งนั้นพี่",
+   "en": "The platform on that side.",
+   "nw": [
+    [
+     "ชานชาลา",
+     "platform"
+    ]
+   ],
+   "bytes": 57888,
+   "voice": "niwat"
+  },
+  {
+   "id": "31-028",
+   "situation": "BTS and MRT",
+   "family": "Which Platform",
+   "form": "polite",
+   "th": "ชานชาลาอยู่ชั้นบนครับ",
+   "en": "The platform is upstairs.",
+   "nw": [
+    [
+     "ชานชาลา",
+     "platform"
+    ]
+   ],
+   "bytes": 59904,
+   "voice": "niwat"
+  },
+  {
+   "id": "31-029",
+   "situation": "BTS and MRT",
+   "family": "Which Platform",
+   "form": "you",
+   "th": "ไปอโศกชานชาลาไหนครับ",
+   "en": "Which platform for Asok?",
+   "nw": [
+    [
+     "ชานชาลา",
+     "platform"
+    ]
+   ],
+   "bytes": 58896,
+   "voice": "niwat"
+  },
+  {
+   "id": "31-030",
+   "situation": "BTS and MRT",
+   "family": "Which Platform",
+   "form": "you",
+   "th": "ชานชาลานี้ไปสยามไหมครับ",
+   "en": "Does this platform go to Siam?",
+   "nw": [
+    [
+     "ชานชาลา",
+     "platform"
+    ]
+   ],
+   "bytes": 65376,
+   "voice": "niwat"
+  },
+  {
+   "id": "32-025",
+   "situation": "Asking Directions",
+   "family": "Opposite, Beside, Behind",
+   "form": "polite",
+   "th": "อยู่ตรงข้ามเซเว่นครับ",
+   "en": "It's opposite the 7-Eleven.",
+   "bytes": 59184,
+   "voice": "niwat"
+  },
+  {
+   "id": "32-026",
+   "situation": "Asking Directions",
+   "family": "Opposite, Beside, Behind",
+   "form": "polite",
+   "th": "อยู่ข้างๆ โรงแรมครับ",
+   "en": "It's next to the hotel.",
+   "bytes": 58032,
+   "voice": "niwat"
+  },
+  {
+   "id": "32-027",
+   "situation": "Asking Directions",
+   "family": "Opposite, Beside, Behind",
+   "form": "everyday",
+   "th": "อยู่หลังตลาดพี่",
+   "en": "It's behind the market.",
+   "bytes": 53136,
+   "voice": "niwat"
+  },
+  {
+   "id": "32-028",
+   "situation": "Asking Directions",
+   "family": "Opposite, Beside, Behind",
+   "form": "polite",
+   "th": "อยู่ฝั่งนั้นครับ ต้องข้ามถนน",
+   "en": "It's on that side. You have to cross the road.",
+   "bytes": 81360,
+   "voice": "niwat"
+  },
+  {
+   "id": "32-029",
+   "situation": "Asking Directions",
+   "family": "Opposite, Beside, Behind",
+   "form": "you",
+   "th": "อยู่ฝั่งไหนของถนนครับ",
+   "en": "Which side of the road is it on?",
+   "bytes": 60192,
+   "voice": "niwat"
+  },
+  {
+   "id": "32-030",
+   "situation": "Asking Directions",
+   "family": "Opposite, Beside, Behind",
+   "form": "you",
+   "th": "ต้องข้ามถนนไหมครับ",
+   "en": "Do I have to cross the road?",
+   "bytes": 55440,
+   "voice": "niwat"
+  },
+  {
+   "id": "33-025",
+   "situation": "Car Park and Gate",
+   "family": "Being Guided In",
+   "form": "polite",
+   "th": "ถอยได้ครับ",
+   "en": "You can reverse.",
+   "nw": [
+    [
+     "ถอย",
+     "to reverse, to back up"
+    ]
+   ],
+   "bytes": 44928,
+   "voice": "niwat"
+  },
+  {
+   "id": "33-026",
+   "situation": "Car Park and Gate",
+   "family": "Being Guided In",
+   "form": "polite",
+   "th": "ถอยอีกนิดครับ",
+   "en": "Back a little more.",
+   "nw": [
+    [
+     "ถอย",
+     "to reverse, to back up"
+    ]
+   ],
+   "bytes": 50544,
+   "voice": "niwat"
+  },
+  {
+   "id": "33-027",
+   "situation": "Car Park and Gate",
+   "family": "Being Guided In",
+   "form": "everyday",
+   "th": "ถอยมาเลยพี่",
+   "en": "Come on back.",
+   "nw": [
+    [
+     "ถอย",
+     "to reverse, to back up"
+    ]
+   ],
+   "bytes": 48816,
+   "voice": "niwat"
+  },
+  {
+   "id": "33-028",
+   "situation": "Car Park and Gate",
+   "family": "Being Guided In",
+   "form": "polite",
+   "th": "พอครับ หยุด",
+   "en": "That's enough. Stop.",
+   "bytes": 59904,
+   "voice": "niwat"
+  },
+  {
+   "id": "33-029",
+   "situation": "Car Park and Gate",
+   "family": "Being Guided In",
+   "form": "polite",
+   "th": "เลี้ยวซ้ายหน่อยครับ ตรงได้เลย",
+   "en": "Left a little. Now straight.",
+   "bytes": 75312,
+   "voice": "niwat"
+  },
+  {
+   "id": "33-030",
+   "situation": "Car Park and Gate",
+   "family": "Being Guided In",
+   "form": "you",
+   "th": "ถอยได้อีกไหมครับ",
+   "en": "Can I back up any more?",
+   "nw": [
+    [
+     "ถอย",
+     "to reverse, to back up"
+    ]
+   ],
+   "bytes": 52416,
+   "voice": "niwat"
+  },
+  {
+   "id": "34-025",
+   "situation": "Car Service and Car Wash",
+   "family": "The Call with the Diagnosis",
+   "form": "polite",
+   "th": "โทรจากศูนย์บริการครับ เรื่องรถของคุณ",
+   "en": "This is the service centre, about your car.",
+   "bytes": 88416,
+   "voice": "niwat"
+  },
+  {
+   "id": "34-026",
+   "situation": "Car Service and Car Wash",
+   "family": "The Call with the Diagnosis",
+   "form": "polite",
+   "th": "เช็คแล้วครับ แอร์เสีย",
+   "en": "We've checked it. The air-con is faulty.",
+   "bytes": 75312,
+   "voice": "niwat"
+  },
+  {
+   "id": "34-027",
+   "situation": "Car Service and Car Wash",
+   "family": "The Call with the Diagnosis",
+   "form": "everyday",
+   "th": "เจอแล้วพี่ ต้องเปลี่ยนอะไหล่",
+   "en": "Found it. A part needs replacing.",
+   "bytes": 75456,
+   "voice": "niwat"
+  },
+  {
+   "id": "34-028",
+   "situation": "Car Service and Car Wash",
+   "family": "The Call with the Diagnosis",
+   "form": "polite",
+   "th": "ต้องสั่งอะไหล่สามวันครับ",
+   "en": "The part takes three days to order.",
+   "bytes": 62352,
+   "voice": "niwat"
+  },
+  {
+   "id": "34-029",
+   "situation": "Car Service and Car Wash",
+   "family": "The Call with the Diagnosis",
+   "form": "you",
+   "th": "รถเสียตรงไหนครับ",
+   "en": "What's wrong with the car?",
+   "bytes": 53424,
+   "voice": "niwat"
+  },
+  {
+   "id": "34-030",
+   "situation": "Car Service and Car Wash",
+   "family": "The Call with the Diagnosis",
+   "form": "you",
+   "th": "ซ่อมได้ไหมครับ",
+   "en": "Can it be repaired?",
+   "bytes": 49104,
+   "voice": "niwat"
+  },
+  {
+   "id": "35-025",
+   "situation": "Airport",
+   "family": "The Gate",
+   "form": "polite",
+   "th": "ประตูขึ้นเครื่องบินเบอร์ยี่สิบครับ",
+   "en": "The boarding gate is number twenty.",
+   "bytes": 66528,
+   "voice": "niwat"
+  },
+  {
+   "id": "35-026",
+   "situation": "Airport",
+   "family": "The Gate",
+   "form": "polite",
+   "th": "ขึ้นเครื่องบินเก้าโมงครึ่งครับ",
+   "en": "Boarding is at half past nine.",
+   "bytes": 64368,
+   "voice": "niwat"
+  },
+  {
+   "id": "35-027",
+   "situation": "Airport",
+   "family": "The Gate",
+   "form": "everyday",
+   "th": "ประตูสิบห้าพี่",
+   "en": "Gate fifteen.",
+   "bytes": 51840,
+   "voice": "niwat"
+  },
+  {
+   "id": "35-028",
+   "situation": "Airport",
+   "family": "The Gate",
+   "form": "polite",
+   "th": "ประตูอยู่ไกลนะครับ เดินสิบห้านาที",
+   "en": "The gate is a long way: fifteen minutes' walk.",
+   "bytes": 89424,
+   "voice": "niwat"
+  },
+  {
+   "id": "35-029",
+   "situation": "Airport",
+   "family": "The Gate",
+   "form": "you",
+   "th": "ประตูเบอร์อะไรครับ",
+   "en": "Which gate number?",
+   "bytes": 50256,
+   "voice": "niwat"
+  },
+  {
+   "id": "35-030",
+   "situation": "Airport",
+   "family": "The Gate",
+   "form": "you",
+   "th": "ขึ้นเครื่องบินกี่โมงครับ",
+   "en": "What time is boarding?",
+   "bytes": 57456,
+   "voice": "niwat"
+  },
+  {
+   "id": "31-031",
+   "situation": "BTS and MRT",
+   "family": "Changing Trains",
+   "form": "polite",
+   "th": "ต้องเปลี่ยนรถที่สยามครับ",
+   "en": "You have to change at Siam.",
+   "bytes": 59472,
+   "voice": "niwat"
+  },
+  {
+   "id": "31-032",
+   "situation": "BTS and MRT",
+   "family": "Changing Trains",
+   "form": "polite",
+   "th": "ลงที่อโศก แล้วต่อเอ็มอาร์ทีครับ",
+   "en": "Get off at Asok, then take the MRT.",
+   "bytes": 78624,
+   "voice": "niwat"
+  },
+  {
+   "id": "31-033",
+   "situation": "BTS and MRT",
+   "family": "Changing Trains",
+   "form": "everyday",
+   "th": "เปลี่ยนสายที่สยามพี่",
+   "en": "Change lines at Siam.",
+   "bytes": 58896,
+   "voice": "niwat"
+  },
+  {
+   "id": "31-034",
+   "situation": "BTS and MRT",
+   "family": "Changing Trains",
+   "form": "polite",
+   "th": "ไม่ต้องเปลี่ยนรถครับ",
+   "en": "You don't have to change.",
+   "bytes": 52128,
+   "voice": "niwat"
+  },
+  {
+   "id": "31-035",
+   "situation": "BTS and MRT",
+   "family": "Changing Trains",
+   "form": "you",
+   "th": "ต้องเปลี่ยนรถที่ไหนครับ",
+   "en": "Where do I change?",
+   "bytes": 53424,
+   "voice": "niwat"
+  },
+  {
+   "id": "31-036",
+   "situation": "BTS and MRT",
+   "family": "Changing Trains",
+   "form": "you",
+   "th": "ต้องเปลี่ยนรถไหมครับ",
+   "en": "Do I have to change?",
+   "bytes": 51696,
+   "voice": "niwat"
+  },
+  {
+   "id": "32-031",
+   "situation": "Asking Directions",
+   "family": "Lost",
+   "form": "you",
+   "th": "ผมหลงทางครับ",
+   "en": "I'm lost.",
+   "nw": [
+    [
+     "หลง",
+     "lost (หลงทาง, to lose your way)"
+    ]
+   ],
+   "bytes": 47232,
+   "voice": "niwat"
+  },
+  {
+   "id": "32-032",
+   "situation": "Asking Directions",
+   "family": "Lost",
+   "form": "you",
+   "th": "ผมคิดว่าผมหลงแล้วครับ",
+   "en": "I think I'm lost.",
+   "nw": [
+    [
+     "หลง",
+     "lost (หลงทาง, to lose your way)"
+    ]
+   ],
+   "bytes": 57744,
+   "voice": "niwat"
+  },
+  {
+   "id": "32-033",
+   "situation": "Asking Directions",
+   "family": "Lost",
+   "form": "polite",
+   "th": "หลงทางเหรอครับ จะไปไหนครับ",
+   "en": "Lost? Where are you trying to go?",
+   "nw": [
+    [
+     "หลง",
+     "lost (หลงทาง, to lose your way)"
+    ]
+   ],
+   "bytes": 75744,
+   "voice": "niwat"
+  },
+  {
+   "id": "32-034",
+   "situation": "Asking Directions",
+   "family": "Lost",
+   "form": "everyday",
+   "th": "หลงเหรอพี่",
+   "en": "Lost?",
+   "nw": [
+    [
+     "หลง",
+     "lost (หลงทาง, to lose your way)"
+    ]
+   ],
+   "bytes": 44784,
+   "voice": "niwat"
+  },
+  {
+   "id": "32-035",
+   "situation": "Asking Directions",
+   "family": "Lost",
+   "form": "polite",
+   "th": "มาผิดทางแล้วครับ ต้องกลับไป",
+   "en": "You've come the wrong way. You have to go back.",
+   "bytes": 82224,
+   "voice": "niwat"
+  },
+  {
+   "id": "32-036",
+   "situation": "Asking Directions",
+   "family": "Lost",
+   "form": "polite",
+   "th": "ไม่หลงครับ มาถูกทางแล้ว",
+   "en": "You're not lost. This is the right way.",
+   "nw": [
+    [
+     "หลง",
+     "lost (หลงทาง, to lose your way)"
+    ]
+   ],
+   "bytes": 78192,
+   "voice": "niwat"
+  },
+  {
+   "id": "33-031",
+   "situation": "Car Park and Gate",
+   "family": "Getting the Ticket Stamped",
+   "form": "polite",
+   "th": "ประทับตราบัตรจอดรถหรือยังครับ",
+   "en": "Has your parking ticket been stamped?",
+   "nw": [
+    [
+     "ประทับตรา",
+     "to stamp (a ticket)"
+    ]
+   ],
+   "bytes": 66816,
+   "voice": "niwat"
+  },
+  {
+   "id": "33-032",
+   "situation": "Car Park and Gate",
+   "family": "Getting the Ticket Stamped",
+   "form": "polite",
+   "th": "ประทับตราที่เคาน์เตอร์ชั้นหนึ่งครับ",
+   "en": "Get it stamped at the counter on floor one.",
+   "nw": [
+    [
+     "ประทับตรา",
+     "to stamp (a ticket)"
+    ]
+   ],
+   "bytes": 67536,
+   "voice": "niwat"
+  },
+  {
+   "id": "33-033",
+   "situation": "Car Park and Gate",
+   "family": "Getting the Ticket Stamped",
+   "form": "everyday",
+   "th": "ลืมประทับตราเหรอพี่",
+   "en": "Forgot to get it stamped?",
+   "nw": [
+    [
+     "ประทับตรา",
+     "to stamp (a ticket)"
+    ]
+   ],
+   "bytes": 57168,
+   "voice": "niwat"
+  },
+  {
+   "id": "33-034",
+   "situation": "Car Park and Gate",
+   "family": "Getting the Ticket Stamped",
+   "form": "polite",
+   "th": "ซื้อครบห้าร้อย จอดฟรีสามชั่วโมงครับ",
+   "en": "Spend five hundred and you park free for three hours.",
+   "nw": [
+    [
+     "ครบ",
+     "complete, all there"
+    ],
+    [
+     "ฟรี",
+     "free (no charge)"
+    ]
+   ],
+   "bytes": 95328,
+   "voice": "niwat"
+  },
+  {
+   "id": "33-035",
+   "situation": "Car Park and Gate",
+   "family": "Getting the Ticket Stamped",
+   "form": "you",
+   "th": "ประทับตราบัตรได้ที่ไหนครับ",
+   "en": "Where can I get the ticket stamped?",
+   "nw": [
+    [
+     "ประทับตรา",
+     "to stamp (a ticket)"
+    ]
+   ],
+   "bytes": 61056,
+   "voice": "niwat"
+  },
+  {
+   "id": "33-036",
+   "situation": "Car Park and Gate",
+   "family": "Getting the Ticket Stamped",
+   "form": "you",
+   "th": "ช่วยประทับตราบัตรให้หน่อยครับ",
+   "en": "Could you stamp my ticket?",
+   "nw": [
+    [
+     "ประทับตรา",
+     "to stamp (a ticket)"
+    ]
+   ],
+   "bytes": 60336,
+   "voice": "niwat"
+  },
+  {
+   "id": "34-031",
+   "situation": "Car Service and Car Wash",
+   "family": "The Cost, and Your Go-Ahead",
+   "form": "polite",
+   "th": "ค่าซ่อมทั้งหมดแปดพันบาทครับ",
+   "en": "The repair comes to eight thousand baht.",
+   "bytes": 68544,
+   "voice": "niwat"
+  },
+  {
+   "id": "34-032",
+   "situation": "Car Service and Car Wash",
+   "family": "The Cost, and Your Go-Ahead",
+   "form": "polite",
+   "th": "ค่าอะไหล่ห้าพัน ค่าซ่อมสามพันครับ",
+   "en": "Five thousand for parts and three thousand for the work.",
+   "bytes": 90144,
+   "voice": "niwat"
+  },
+  {
+   "id": "34-033",
+   "situation": "Car Service and Car Wash",
+   "family": "The Cost, and Your Go-Ahead",
+   "form": "everyday",
+   "th": "ประมาณหมื่นหนึ่งพี่",
+   "en": "About ten thousand.",
+   "bytes": 53856,
+   "voice": "niwat"
+  },
+  {
+   "id": "34-034",
+   "situation": "Car Service and Car Wash",
+   "family": "The Cost, and Your Go-Ahead",
+   "form": "polite",
+   "th": "ให้ซ่อมเลยไหมครับ",
+   "en": "Shall we go ahead with the repair?",
+   "bytes": 54864,
+   "voice": "niwat"
+  },
+  {
+   "id": "34-035",
+   "situation": "Car Service and Car Wash",
+   "family": "The Cost, and Your Go-Ahead",
+   "form": "you",
+   "th": "ซ่อมเลยครับ",
+   "en": "Go ahead.",
+   "bytes": 44928,
+   "voice": "niwat"
+  },
+  {
+   "id": "34-036",
+   "situation": "Car Service and Car Wash",
+   "family": "The Cost, and Your Go-Ahead",
+   "form": "you",
+   "th": "ขอคิดก่อนครับ เดี๋ยวผมโทรกลับ",
+   "en": "Let me think. I'll call you back.",
+   "bytes": 81072,
+   "voice": "niwat"
+  },
+  {
+   "id": "35-031",
+   "situation": "Airport",
+   "family": "Security",
+   "form": "polite",
+   "th": "เอาคอมพิวเตอร์ออกจากกระเป๋าครับ",
+   "en": "Take your computer out of the bag.",
+   "bytes": 64224,
+   "voice": "niwat"
+  },
+  {
+   "id": "35-032",
+   "situation": "Airport",
+   "family": "Security",
+   "form": "polite",
+   "th": "ถอดรองเท้าด้วยครับ",
+   "en": "Shoes off as well, please.",
+   "bytes": 57168,
+   "voice": "niwat"
+  },
+  {
+   "id": "35-033",
+   "situation": "Airport",
+   "family": "Security",
+   "form": "everyday",
+   "th": "ถอดเข็มขัดด้วยพี่",
+   "en": "Belt off too.",
+   "bytes": 53568,
+   "voice": "niwat"
+  },
+  {
+   "id": "35-034",
+   "situation": "Airport",
+   "family": "Security",
+   "form": "polite",
+   "th": "น้ำขวดนี้เอาเข้าไม่ได้ครับ",
+   "en": "You can't take this bottle of water through.",
+   "bytes": 66672,
+   "voice": "niwat"
+  },
+  {
+   "id": "35-035",
+   "situation": "Airport",
+   "family": "Security",
+   "form": "you",
+   "th": "ต้องถอดรองเท้าไหมครับ",
+   "en": "Do I have to take my shoes off?",
+   "bytes": 59040,
+   "voice": "niwat"
+  },
+  {
+   "id": "35-036",
+   "situation": "Airport",
+   "family": "Security",
+   "form": "you",
+   "th": "ในกระเป๋าไม่มีน้ำครับ",
+   "en": "There's no water in the bag.",
+   "bytes": 58176,
+   "voice": "niwat"
+  },
+  {
+   "id": "31-037",
+   "situation": "BTS and MRT",
+   "family": "How Many Stops",
+   "form": "polite",
+   "th": "อีกสามสถานีครับ",
+   "en": "Three more stations.",
+   "bytes": 54432,
+   "voice": "niwat"
+  },
+  {
+   "id": "31-038",
+   "situation": "BTS and MRT",
+   "family": "How Many Stops",
+   "form": "polite",
+   "th": "สถานีหน้าครับ",
+   "en": "The next station.",
+   "bytes": 49824,
+   "voice": "niwat"
+  },
+  {
+   "id": "31-039",
+   "situation": "BTS and MRT",
+   "family": "How Many Stops",
+   "form": "everyday",
+   "th": "อีกสถานีเดียวพี่",
+   "en": "One more station.",
+   "bytes": 53568,
+   "voice": "niwat"
+  },
+  {
+   "id": "31-040",
+   "situation": "BTS and MRT",
+   "family": "How Many Stops",
+   "form": "polite",
+   "th": "ประมาณสิบนาทีถึงครับ",
+   "en": "About ten minutes.",
+   "bytes": 55584,
+   "voice": "niwat"
+  },
+  {
+   "id": "31-041",
+   "situation": "BTS and MRT",
+   "family": "How Many Stops",
+   "form": "you",
+   "th": "อีกกี่สถานีครับ",
+   "en": "How many more stations?",
+   "bytes": 54000,
+   "voice": "niwat"
+  },
+  {
+   "id": "31-042",
+   "situation": "BTS and MRT",
+   "family": "How Many Stops",
+   "form": "you",
+   "th": "สถานีหน้าสถานีอะไรครับ",
+   "en": "What is the next station?",
+   "bytes": 60912,
+   "voice": "niwat"
+  },
+  {
+   "id": "32-037",
+   "situation": "Asking Directions",
+   "family": "The Map",
+   "form": "polite",
+   "th": "มีแผนที่ไหมครับ",
+   "en": "Do you have a map?",
+   "nw": [
+    [
+     "แผนที่",
+     "map"
+    ]
+   ],
+   "bytes": 50544,
+   "voice": "niwat"
+  },
+  {
+   "id": "32-038",
+   "situation": "Asking Directions",
+   "family": "The Map",
+   "form": "everyday",
+   "th": "ดูแผนที่ในมือถือได้พี่",
+   "en": "You can look at the map on your phone.",
+   "nw": [
+    [
+     "แผนที่",
+     "map"
+    ]
+   ],
+   "bytes": 63792,
+   "voice": "niwat"
+  },
+  {
+   "id": "32-039",
+   "situation": "Asking Directions",
+   "family": "The Map",
+   "form": "polite",
+   "th": "ขอดูแผนที่หน่อยครับ",
+   "en": "Let me see the map.",
+   "nw": [
+    [
+     "แผนที่",
+     "map"
+    ]
+   ],
+   "bytes": 54288,
+   "voice": "niwat"
+  },
+  {
+   "id": "32-040",
+   "situation": "Asking Directions",
+   "family": "The Map",
+   "form": "polite",
+   "th": "ในแผนที่ เราอยู่ตรงนี้ครับ",
+   "en": "On the map, we're here.",
+   "nw": [
+    [
+     "แผนที่",
+     "map"
+    ]
+   ],
+   "bytes": 72000,
+   "voice": "niwat"
+  },
+  {
+   "id": "32-041",
+   "situation": "Asking Directions",
+   "family": "The Map",
+   "form": "you",
+   "th": "ช่วยดูแผนที่ให้หน่อยครับ",
+   "en": "Could you look at the map for me?",
+   "nw": [
+    [
+     "แผนที่",
+     "map"
+    ]
+   ],
+   "bytes": 58464,
+   "voice": "niwat"
+  },
+  {
+   "id": "32-042",
+   "situation": "Asking Directions",
+   "family": "The Map",
+   "form": "you",
+   "th": "แผนที่บอกว่าอยู่แถวนี้ครับ",
+   "en": "The map says it's around here.",
+   "nw": [
+    [
+     "แผนที่",
+     "map"
+    ]
+   ],
+   "bytes": 63648,
+   "voice": "niwat"
+  },
+  {
+   "id": "33-037",
+   "situation": "Car Park and Gate",
+   "family": "The Parking Fee",
+   "form": "polite",
+   "th": "ค่าจอดสี่สิบบาทครับ",
+   "en": "The parking fee is forty baht.",
+   "nw": [
+    [
+     "ค่าจอด",
+     "parking fee"
+    ]
+   ],
+   "bytes": 61344,
+   "voice": "niwat"
+  },
+  {
+   "id": "33-038",
+   "situation": "Car Park and Gate",
+   "family": "The Parking Fee",
+   "form": "polite",
+   "th": "ค่าจอดชั่วโมงละยี่สิบบาทครับ",
+   "en": "Parking is twenty baht an hour.",
+   "nw": [
+    [
+     "ค่าจอด",
+     "parking fee"
+    ]
+   ],
+   "bytes": 67248,
+   "voice": "niwat"
+  },
+  {
+   "id": "33-039",
+   "situation": "Car Park and Gate",
+   "family": "The Parking Fee",
+   "form": "everyday",
+   "th": "ค่าจอดหกสิบพี่",
+   "en": "Sixty for parking.",
+   "nw": [
+    [
+     "ค่าจอด",
+     "parking fee"
+    ]
+   ],
+   "bytes": 54576,
+   "voice": "niwat"
+  },
+  {
+   "id": "33-040",
+   "situation": "Car Park and Gate",
+   "family": "The Parking Fee",
+   "form": "polite",
+   "th": "ชั่วโมงแรกจอดฟรีครับ",
+   "en": "The first hour is free.",
+   "nw": [
+    [
+     "ฟรี",
+     "free (no charge)"
+    ]
+   ],
+   "bytes": 57888,
+   "voice": "niwat"
+  },
+  {
+   "id": "33-041",
+   "situation": "Car Park and Gate",
+   "family": "The Parking Fee",
+   "form": "you",
+   "th": "ค่าจอดเท่าไหร่ครับ",
+   "en": "How much is the parking?",
+   "nw": [
+    [
+     "ค่าจอด",
+     "parking fee"
+    ]
+   ],
+   "bytes": 52704,
+   "voice": "niwat"
+  },
+  {
+   "id": "33-042",
+   "situation": "Car Park and Gate",
+   "family": "The Parking Fee",
+   "form": "you",
+   "th": "จอดฟรีกี่ชั่วโมงครับ",
+   "en": "How many hours are free?",
+   "nw": [
+    [
+     "ฟรี",
+     "free (no charge)"
+    ]
+   ],
+   "bytes": 56880,
+   "voice": "niwat"
+  },
+  {
+   "id": "34-037",
+   "situation": "Car Service and Car Wash",
+   "family": "When the Car Is Ready",
+   "form": "polite",
+   "th": "รถเสร็จพรุ่งนี้ตอนบ่ายครับ",
+   "en": "The car will be ready tomorrow afternoon.",
+   "bytes": 64656,
+   "voice": "niwat"
+  },
+  {
+   "id": "34-038",
+   "situation": "Car Service and Car Wash",
+   "family": "When the Car Is Ready",
+   "form": "polite",
+   "th": "รถเสร็จแล้วครับ มารับได้เลย",
+   "en": "The car is ready. You can collect it.",
+   "bytes": 81072,
+   "voice": "niwat"
+  },
+  {
+   "id": "34-039",
+   "situation": "Car Service and Car Wash",
+   "family": "When the Car Is Ready",
+   "form": "everyday",
+   "th": "วันศุกร์เสร็จพี่",
+   "en": "Ready on Friday.",
+   "bytes": 52272,
+   "voice": "niwat"
+  },
+  {
+   "id": "34-040",
+   "situation": "Car Service and Car Wash",
+   "family": "When the Car Is Ready",
+   "form": "polite",
+   "th": "จะรอรับรถหรือกลับบ้านก่อนครับ",
+   "en": "Will you wait for the car or go home first?",
+   "bytes": 70272,
+   "voice": "niwat"
+  },
+  {
+   "id": "34-041",
+   "situation": "Car Service and Car Wash",
+   "family": "When the Car Is Ready",
+   "form": "you",
+   "th": "รถเสร็จกี่โมงครับ",
+   "en": "What time will the car be ready?",
+   "bytes": 56016,
+   "voice": "niwat"
+  },
+  {
+   "id": "34-042",
+   "situation": "Car Service and Car Wash",
+   "family": "When the Car Is Ready",
+   "form": "you",
+   "th": "ผมรอรับรถที่นี่ครับ",
+   "en": "I'll wait for the car here.",
+   "bytes": 58320,
+   "voice": "niwat"
+  },
+  {
+   "id": "35-037",
+   "situation": "Airport",
+   "family": "Delays",
+   "form": "polite",
+   "th": "เที่ยวบินไปเชียงใหม่ล่าช้าหนึ่งชั่วโมงครับ",
+   "en": "The flight to Chiang Mai is delayed by an hour.",
+   "nw": [
+    [
+     "ล่าช้า",
+     "delayed"
+    ]
+   ],
+   "bytes": 77328,
+   "voice": "niwat"
+  },
+  {
+   "id": "35-038",
+   "situation": "Airport",
+   "family": "Delays",
+   "form": "polite",
+   "th": "เที่ยวบินนี้ล่าช้า ขอโทษด้วยครับ",
+   "en": "This flight is delayed. We apologise.",
+   "nw": [
+    [
+     "ล่าช้า",
+     "delayed"
+    ]
+   ],
+   "bytes": 86544,
+   "voice": "niwat"
+  },
+  {
+   "id": "35-039",
+   "situation": "Airport",
+   "family": "Delays",
+   "form": "everyday",
+   "th": "เครื่องบินล่าช้าอะพี่",
+   "en": "The plane's delayed.",
+   "nw": [
+    [
+     "ล่าช้า",
+     "delayed"
+    ]
+   ],
+   "bytes": 55728,
+   "voice": "niwat"
+  },
+  {
+   "id": "35-040",
+   "situation": "Airport",
+   "family": "Delays",
+   "form": "polite",
+   "th": "เที่ยวบินนี้ยกเลิกแล้วครับ",
+   "en": "This flight has been cancelled.",
+   "bytes": 60480,
+   "voice": "niwat"
+  },
+  {
+   "id": "35-041",
+   "situation": "Airport",
+   "family": "Delays",
+   "form": "you",
+   "th": "ล่าช้ากี่ชั่วโมงครับ",
+   "en": "How many hours is the delay?",
+   "nw": [
+    [
+     "ล่าช้า",
+     "delayed"
+    ]
+   ],
+   "bytes": 58464,
+   "voice": "niwat"
+  },
+  {
+   "id": "35-042",
+   "situation": "Airport",
+   "family": "Delays",
+   "form": "you",
+   "th": "เที่ยวบินต่อไปกี่โมงครับ",
+   "en": "What time is the next flight?",
+   "bytes": 60336,
+   "voice": "niwat"
+  },
+  {
+   "id": "31-043",
+   "situation": "BTS and MRT",
+   "family": "Announcements",
+   "form": "polite",
+   "th": "สถานีต่อไป สยาม",
+   "en": "Next station, Siam.",
+   "bytes": 68832,
+   "voice": "niwat"
+  },
+  {
+   "id": "31-044",
+   "situation": "BTS and MRT",
+   "family": "Announcements",
+   "form": "polite",
+   "th": "ผู้โดยสารที่จะไปสีลม เปลี่ยนรถที่สถานีนี้ครับ",
+   "en": "Passengers for Silom, change here.",
+   "nw": [
+    [
+     "ผู้โดยสาร",
+     "passenger"
+    ]
+   ],
+   "bytes": 100944,
+   "voice": "niwat"
+  },
+  {
+   "id": "31-045",
+   "situation": "BTS and MRT",
+   "family": "Announcements",
+   "form": "polite",
+   "th": "ประตูกำลังจะปิดครับ",
+   "en": "The doors are closing.",
+   "bytes": 55584,
+   "voice": "niwat"
+  },
+  {
+   "id": "31-046",
+   "situation": "BTS and MRT",
+   "family": "Announcements",
+   "form": "everyday",
+   "th": "ผู้โดยสารเยอะมากพี่ รอรถคันหน้าดีกว่า",
+   "en": "It's packed. Better wait for the next train.",
+   "nw": [
+    [
+     "ผู้โดยสาร",
+     "passenger"
+    ]
+   ],
+   "bytes": 100080,
+   "voice": "niwat"
+  },
+  {
+   "id": "31-047",
+   "situation": "BTS and MRT",
+   "family": "Announcements",
+   "form": "you",
+   "th": "ผมลงสถานีนี้ครับ",
+   "en": "I'm getting off at this station.",
+   "bytes": 58176,
+   "voice": "niwat"
+  },
+  {
+   "id": "31-048",
+   "situation": "BTS and MRT",
+   "family": "Announcements",
+   "form": "you",
+   "th": "ขอโทษครับ ขอทางหน่อยครับ",
+   "en": "Excuse me, may I get past?",
+   "bytes": 70848,
+   "voice": "niwat"
+  },
+  {
+   "id": "32-043",
+   "situation": "Asking Directions",
+   "family": "When a Thai Asks You",
+   "form": "polite",
+   "th": "ขอโทษครับ รู้จักซอยสามไหมครับ",
+   "en": "Excuse me, do you know Soi 3?",
+   "bytes": 81648,
+   "voice": "niwat"
+  },
+  {
+   "id": "32-044",
+   "situation": "Asking Directions",
+   "family": "When a Thai Asks You",
+   "form": "everyday",
+   "th": "พี่ครับ ตลาดไปทางไหนครับ",
+   "en": "Excuse me, which way is the market?",
+   "bytes": 71568,
+   "voice": "niwat"
+  },
+  {
+   "id": "32-045",
+   "situation": "Asking Directions",
+   "family": "When a Thai Asks You",
+   "form": "polite",
+   "th": "ห้องน้ำอยู่แถวไหนครับ",
+   "en": "Whereabouts are the toilets?",
+   "bytes": 57312,
+   "voice": "niwat"
+  },
+  {
+   "id": "32-046",
+   "situation": "Asking Directions",
+   "family": "When a Thai Asks You",
+   "form": "polite",
+   "th": "รถไฟฟ้าอยู่ไกลไหมครับ",
+   "en": "Is the Skytrain far?",
+   "bytes": 58176,
+   "voice": "niwat"
+  },
+  {
+   "id": "32-047",
+   "situation": "Asking Directions",
+   "family": "When a Thai Asks You",
+   "form": "you",
+   "th": "ขอโทษครับ ผมไม่รู้จักแถวนี้",
+   "en": "Sorry, I don't know this area.",
+   "bytes": 77616,
+   "voice": "niwat"
+  },
+  {
+   "id": "32-048",
+   "situation": "Asking Directions",
+   "family": "When a Thai Asks You",
+   "form": "you",
+   "th": "ตรงไปครับ อยู่ทางขวา",
+   "en": "Straight on. It's on the right.",
+   "bytes": 73440,
+   "voice": "niwat"
+  },
+  {
+   "id": "33-043",
+   "situation": "Car Park and Gate",
+   "family": "Leaving the Car Park",
+   "form": "polite",
+   "th": "ขอบัตรจอดรถด้วยครับ",
+   "en": "Your parking ticket, please.",
+   "bytes": 59040,
+   "voice": "niwat"
+  },
+  {
+   "id": "33-044",
+   "situation": "Car Park and Gate",
+   "family": "Leaving the Car Park",
+   "form": "everyday",
+   "th": "จ่ายที่ตู้ก่อนนะพี่",
+   "en": "Pay at the machine first.",
+   "bytes": 58032,
+   "voice": "niwat"
+  },
+  {
+   "id": "33-045",
+   "situation": "Car Park and Gate",
+   "family": "Leaving the Car Park",
+   "form": "polite",
+   "th": "จ่ายค่าจอดก่อนออกนะครับ",
+   "en": "Pay for parking before you leave.",
+   "nw": [
+    [
+     "ค่าจอด",
+     "parking fee"
+    ]
+   ],
+   "bytes": 62640,
+   "voice": "niwat"
+  },
+  {
+   "id": "33-046",
+   "situation": "Car Park and Gate",
+   "family": "Leaving the Car Park",
+   "form": "polite",
+   "th": "ทางออกอยู่ทางซ้ายครับ",
+   "en": "The exit is on the left.",
+   "bytes": 57312,
+   "voice": "niwat"
+  },
+  {
+   "id": "33-047",
+   "situation": "Car Park and Gate",
+   "family": "Leaving the Car Park",
+   "form": "you",
+   "th": "จ่ายค่าจอดที่ไหนครับ",
+   "en": "Where do I pay for parking?",
+   "nw": [
+    [
+     "ค่าจอด",
+     "parking fee"
+    ]
+   ],
+   "bytes": 56736,
+   "voice": "niwat"
+  },
+  {
+   "id": "33-048",
+   "situation": "Car Park and Gate",
+   "family": "Leaving the Car Park",
+   "form": "you",
+   "th": "ทางออกไปทางไหนครับ",
+   "en": "Which way is the exit?",
+   "bytes": 54864,
+   "voice": "niwat"
+  },
+  {
+   "id": "34-043",
+   "situation": "Car Service and Car Wash",
+   "family": "The Warranty",
+   "form": "polite",
+   "th": "ยังอยู่ในประกันครับ ไม่ต้องจ่าย",
+   "en": "It's still under warranty. Nothing to pay.",
+   "bytes": 82224,
+   "voice": "niwat"
+  },
+  {
+   "id": "34-044",
+   "situation": "Car Service and Car Wash",
+   "family": "The Warranty",
+   "form": "everyday",
+   "th": "ประกันหมดแล้วพี่",
+   "en": "The warranty has run out.",
+   "bytes": 55728,
+   "voice": "niwat"
+  },
+  {
+   "id": "34-045",
+   "situation": "Car Service and Car Wash",
+   "family": "The Warranty",
+   "form": "polite",
+   "th": "ประกันไม่รวมยางนะครับ",
+   "en": "The warranty doesn't cover tyres.",
+   "nw": [
+    [
+     "ยาง",
+     "tyre (he knows it in eraser)"
+    ]
+   ],
+   "bytes": 59760,
+   "voice": "niwat"
+  },
+  {
+   "id": "34-046",
+   "situation": "Car Service and Car Wash",
+   "family": "The Warranty",
+   "form": "polite",
+   "th": "ขอกุญแจรถด้วยครับ",
+   "en": "The car key, please.",
+   "bytes": 54000,
+   "voice": "niwat"
+  },
+  {
+   "id": "34-047",
+   "situation": "Car Service and Car Wash",
+   "family": "The Warranty",
+   "form": "you",
+   "th": "อยู่ในประกันไหมครับ",
+   "en": "Is it under warranty?",
+   "bytes": 53712,
+   "voice": "niwat"
+  },
+  {
+   "id": "34-048",
+   "situation": "Car Service and Car Wash",
+   "family": "The Warranty",
+   "form": "you",
+   "th": "นี่กุญแจรถครับ",
+   "en": "Here's the car key.",
+   "bytes": 51264,
+   "voice": "niwat"
+  },
+  {
+   "id": "35-043",
+   "situation": "Airport",
+   "family": "Boarding",
+   "form": "polite",
+   "th": "ผู้โดยสารไปภูเก็ต เชิญที่ประตูห้าครับ",
+   "en": "Passengers for Phuket, please go to gate five.",
+   "nw": [
+    [
+     "ผู้โดยสาร",
+     "passenger"
+    ]
+   ],
+   "bytes": 88416,
+   "voice": "niwat"
+  },
+  {
+   "id": "35-044",
+   "situation": "Airport",
+   "family": "Boarding",
+   "form": "polite",
+   "th": "เปลี่ยนประตูเป็นเบอร์แปดครับ",
+   "en": "The gate has changed to number eight.",
+   "bytes": 61056,
+   "voice": "niwat"
+  },
+  {
+   "id": "35-045",
+   "situation": "Airport",
+   "family": "Boarding",
+   "form": "everyday",
+   "th": "ขึ้นเครื่องบินได้แล้วพี่",
+   "en": "You can board now.",
+   "bytes": 57456,
+   "voice": "niwat"
+  },
+  {
+   "id": "35-046",
+   "situation": "Airport",
+   "family": "Boarding",
+   "form": "polite",
+   "th": "ขอดูตั๋วกับพาสปอร์ตครับ",
+   "en": "Ticket and passport, please.",
+   "bytes": 62064,
+   "voice": "niwat"
+  },
+  {
+   "id": "35-047",
+   "situation": "Airport",
+   "family": "Boarding",
+   "form": "you",
+   "th": "ขึ้นเครื่องบินได้หรือยังครับ",
+   "en": "Can we board yet?",
+   "bytes": 56448,
+   "voice": "niwat"
+  },
+  {
+   "id": "35-048",
+   "situation": "Airport",
+   "family": "Boarding",
+   "form": "you",
+   "th": "ประตูเปลี่ยนเหรอครับ",
+   "en": "Has the gate changed?",
+   "bytes": 52128,
+   "voice": "niwat"
+  },
+  {
+   "id": "31-049",
+   "situation": "BTS and MRT",
+   "family": "Exits",
+   "form": "polite",
+   "th": "ทางออกสามครับ",
+   "en": "Exit three.",
+   "bytes": 48384,
+   "voice": "niwat"
+  },
+  {
+   "id": "31-050",
+   "situation": "BTS and MRT",
+   "family": "Exits",
+   "form": "polite",
+   "th": "ทางออกอยู่ทางขวาครับ",
+   "en": "The exit is on the right.",
+   "bytes": 58176,
+   "voice": "niwat"
+  },
+  {
+   "id": "31-051",
+   "situation": "BTS and MRT",
+   "family": "Exits",
+   "form": "everyday",
+   "th": "ออกทางนี้ได้พี่",
+   "en": "You can go out this way.",
+   "bytes": 54144,
+   "voice": "niwat"
+  },
+  {
+   "id": "31-052",
+   "situation": "BTS and MRT",
+   "family": "Exits",
+   "form": "polite",
+   "th": "ลิฟต์อยู่ข้างหลังครับ",
+   "en": "The lift is at the back.",
+   "bytes": 54000,
+   "voice": "niwat"
+  },
+  {
+   "id": "31-053",
+   "situation": "BTS and MRT",
+   "family": "Exits",
+   "form": "you",
+   "th": "ไปทางออกไหนดีครับ",
+   "en": "Which exit should I take?",
+   "bytes": 55584,
+   "voice": "niwat"
+  },
+  {
+   "id": "31-054",
+   "situation": "BTS and MRT",
+   "family": "Exits",
+   "form": "you",
+   "th": "ทางออกหนึ่งอยู่ทางไหนครับ",
+   "en": "Which way is exit one?",
+   "bytes": 59328,
+   "voice": "niwat"
+  },
+  {
+   "id": "32-049",
+   "situation": "Asking Directions",
+   "family": "Checking You Understood",
+   "form": "you",
+   "th": "ตรงไป แล้วเลี้ยวซ้ายใช่ไหมครับ",
+   "en": "Straight on, then left, is that right?",
+   "bytes": 84384,
+   "voice": "niwat"
+  },
+  {
+   "id": "32-050",
+   "situation": "Asking Directions",
+   "family": "Checking You Understood",
+   "form": "you",
+   "th": "ทางนี้ใช่ไหมครับ",
+   "en": "This way, is that right?",
+   "bytes": 54576,
+   "voice": "niwat"
+  },
+  {
+   "id": "32-051",
+   "situation": "Asking Directions",
+   "family": "Checking You Understood",
+   "form": "polite",
+   "th": "ใช่ครับ ทางนี้เลย",
+   "en": "Yes, right this way.",
+   "bytes": 64224,
+   "voice": "niwat"
+  },
+  {
+   "id": "32-052",
+   "situation": "Asking Directions",
+   "family": "Checking You Understood",
+   "form": "everyday",
+   "th": "ไม่ใช่พี่ อีกทาง",
+   "en": "No, the other way.",
+   "bytes": 65088,
+   "voice": "niwat"
+  },
+  {
+   "id": "32-053",
+   "situation": "Asking Directions",
+   "family": "Checking You Understood",
+   "form": "polite",
+   "th": "ถ้าไม่เจอ ถามยามได้ครับ",
+   "en": "If you can't find it, ask a guard.",
+   "bytes": 71856,
+   "voice": "niwat"
+  },
+  {
+   "id": "32-054",
+   "situation": "Asking Directions",
+   "family": "Checking You Understood",
+   "form": "polite",
+   "th": "เดินตรงไปอีกครับ เดี๋ยวก็เจอ",
+   "en": "Keep walking straight. You'll come to it.",
+   "bytes": 79632,
+   "voice": "niwat"
+  },
+  {
+   "id": "33-049",
+   "situation": "Car Park and Gate",
+   "family": "The Security Check",
+   "form": "polite",
+   "th": "ขอเปิดท้ายรถหน่อยครับ",
+   "en": "Open the boot, please.",
+   "bytes": 56736,
+   "voice": "niwat"
+  },
+  {
+   "id": "33-050",
+   "situation": "Car Park and Gate",
+   "family": "The Security Check",
+   "form": "everyday",
+   "th": "เปิดท้ายรถหน่อยพี่",
+   "en": "Pop the boot.",
+   "bytes": 51840,
+   "voice": "niwat"
+  },
+  {
+   "id": "33-051",
+   "situation": "Car Park and Gate",
+   "family": "The Security Check",
+   "form": "polite",
+   "th": "ขอดูในรถหน่อยครับ",
+   "en": "Let me look inside the car.",
+   "bytes": 57456,
+   "voice": "niwat"
+  },
+  {
+   "id": "33-052",
+   "situation": "Car Park and Gate",
+   "family": "The Security Check",
+   "form": "polite",
+   "th": "เรียบร้อยครับ เชิญครับ",
+   "en": "All clear. Go ahead.",
+   "bytes": 66960,
+   "voice": "niwat"
+  },
+  {
+   "id": "33-053",
+   "situation": "Car Park and Gate",
+   "family": "The Security Check",
+   "form": "you",
+   "th": "ได้ครับ เปิดแล้วครับ",
+   "en": "Sure. It's open.",
+   "bytes": 66096,
+   "voice": "niwat"
+  },
+  {
+   "id": "33-054",
+   "situation": "Car Park and Gate",
+   "family": "The Security Check",
+   "form": "you",
+   "th": "เข้าได้เลยใช่ไหมครับ",
+   "en": "I can go straight in, is that right?",
+   "bytes": 58896,
+   "voice": "niwat"
+  },
+  {
+   "id": "34-049",
+   "situation": "Car Service and Car Wash",
+   "family": "The Car Wash",
+   "form": "polite",
+   "th": "ล้างอย่างเดียวหรือดูดฝุ่นด้วยครับ",
+   "en": "A wash only, or a vacuum as well?",
+   "nw": [
+    [
+     "ดูดฝุ่น",
+     "to vacuum"
+    ]
+   ],
+   "bytes": 69696,
+   "voice": "niwat"
+  },
+  {
+   "id": "34-050",
+   "situation": "Car Service and Car Wash",
+   "family": "The Car Wash",
+   "form": "everyday",
+   "th": "ดูดฝุ่นมั้ยพี่",
+   "en": "Vacuum?",
+   "nw": [
+    [
+     "ดูดฝุ่น",
+     "to vacuum"
+    ]
+   ],
+   "bytes": 47376,
+   "voice": "niwat"
+  },
+  {
+   "id": "34-051",
+   "situation": "Car Service and Car Wash",
+   "family": "The Car Wash",
+   "form": "polite",
+   "th": "ล้างกับดูดฝุ่นสองร้อยห้าสิบบาทครับ",
+   "en": "Wash and vacuum is two hundred and fifty baht.",
+   "nw": [
+    [
+     "ดูดฝุ่น",
+     "to vacuum"
+    ]
+   ],
+   "bytes": 79200,
+   "voice": "niwat"
+  },
+  {
+   "id": "34-052",
+   "situation": "Car Service and Car Wash",
+   "family": "The Car Wash",
+   "form": "polite",
+   "th": "รอประมาณสี่สิบนาทีครับ",
+   "en": "It takes about forty minutes.",
+   "bytes": 62928,
+   "voice": "niwat"
+  },
+  {
+   "id": "34-053",
+   "situation": "Car Service and Car Wash",
+   "family": "The Car Wash",
+   "form": "you",
+   "th": "ล้างกับดูดฝุ่นครับ",
+   "en": "Wash and vacuum, please.",
+   "nw": [
+    [
+     "ดูดฝุ่น",
+     "to vacuum"
+    ]
+   ],
+   "bytes": 56736,
+   "voice": "niwat"
+  },
+  {
+   "id": "34-054",
+   "situation": "Car Service and Car Wash",
+   "family": "The Car Wash",
+   "form": "you",
+   "th": "ล้างข้างนอกอย่างเดียวครับ",
+   "en": "Outside only, please.",
+   "bytes": 59472,
+   "voice": "niwat"
+  },
+  {
+   "id": "35-049",
+   "situation": "Airport",
+   "family": "Arriving Back",
+   "form": "polite",
+   "th": "มาเมืองไทยทำอะไรครับ",
+   "en": "What brings you to Thailand?",
+   "bytes": 57888,
+   "voice": "niwat"
+  },
+  {
+   "id": "35-050",
+   "situation": "Airport",
+   "family": "Arriving Back",
+   "form": "polite",
+   "th": "อยู่เมืองไทยกี่วันครับ",
+   "en": "How many days are you staying in Thailand?",
+   "bytes": 62208,
+   "voice": "niwat"
+  },
+  {
+   "id": "35-051",
+   "situation": "Airport",
+   "family": "Arriving Back",
+   "form": "everyday",
+   "th": "มองกล้องหน่อยพี่",
+   "en": "Look at the camera.",
+   "bytes": 51264,
+   "voice": "niwat"
+  },
+  {
+   "id": "35-052",
+   "situation": "Airport",
+   "family": "Arriving Back",
+   "form": "polite",
+   "th": "พักที่ไหนครับ",
+   "en": "Where are you staying?",
+   "bytes": 48528,
+   "voice": "niwat"
+  },
+  {
+   "id": "35-053",
+   "situation": "Airport",
+   "family": "Arriving Back",
+   "form": "you",
+   "th": "ผมพักที่กรุงเทพฯครับ",
+   "en": "I'm staying in Bangkok.",
+   "bytes": 56448,
+   "voice": "niwat"
+  },
+  {
+   "id": "35-054",
+   "situation": "Airport",
+   "family": "Arriving Back",
+   "form": "you",
+   "th": "ผมกลับมาจากอังกฤษครับ",
+   "en": "I've come back from England.",
+   "bytes": 59040,
+   "voice": "niwat"
+  },
+  {
+   "id": "31-055",
+   "situation": "BTS and MRT",
+   "family": "Crowds and Rules",
+   "form": "polite",
+   "th": "ผู้โดยสารยืนรอข้างหลังนะครับ",
+   "en": "Passengers, please wait at the back.",
+   "nw": [
+    [
+     "ผู้โดยสาร",
+     "passenger"
+    ]
+   ],
+   "bytes": 68688,
+   "voice": "niwat"
+  },
+  {
+   "id": "31-056",
+   "situation": "BTS and MRT",
+   "family": "Crowds and Rules",
+   "form": "polite",
+   "th": "ห้ามกินในสถานีนะครับ",
+   "en": "No eating in the station.",
+   "bytes": 58032,
+   "voice": "niwat"
+  },
+  {
+   "id": "31-057",
+   "situation": "BTS and MRT",
+   "family": "Crowds and Rules",
+   "form": "everyday",
+   "th": "รถเต็มแล้วพี่ รอคันหน้า",
+   "en": "The train's full. Wait for the next one.",
+   "bytes": 81936,
+   "voice": "niwat"
+  },
+  {
+   "id": "31-058",
+   "situation": "BTS and MRT",
+   "family": "Crowds and Rules",
+   "form": "polite",
+   "th": "รถจะมาอีกสามนาทีครับ",
+   "en": "The train will come in three minutes.",
+   "bytes": 63360,
+   "voice": "niwat"
+  },
+  {
+   "id": "31-059",
+   "situation": "BTS and MRT",
+   "family": "Crowds and Rules",
+   "form": "you",
+   "th": "รถมาอีกกี่นาทีครับ",
+   "en": "How many minutes until the train?",
+   "bytes": 61200,
+   "voice": "niwat"
+  },
+  {
+   "id": "31-060",
+   "situation": "BTS and MRT",
+   "family": "Crowds and Rules",
+   "form": "you",
+   "th": "รถคันสุดท้ายกี่โมงครับ",
+   "en": "What time is the last train?",
+   "bytes": 61488,
+   "voice": "niwat"
+  },
+  {
+   "id": "32-055",
+   "situation": "Asking Directions",
+   "family": "How to Get There",
+   "form": "polite",
+   "th": "นั่งวินไปดีกว่าครับ",
+   "en": "Better take a motorbike taxi.",
+   "bytes": 58320,
+   "voice": "niwat"
+  },
+  {
+   "id": "32-056",
+   "situation": "Asking Directions",
+   "family": "How to Get There",
+   "form": "everyday",
+   "th": "นั่งรถไฟฟ้าไปเร็วกว่าพี่",
+   "en": "The Skytrain is quicker.",
+   "bytes": 64224,
+   "voice": "niwat"
+  },
+  {
+   "id": "32-057",
+   "situation": "Asking Directions",
+   "family": "How to Get There",
+   "form": "polite",
+   "th": "ขึ้นรถที่ปากซอยได้ครับ",
+   "en": "You can get a ride at the top of the soi.",
+   "bytes": 64512,
+   "voice": "niwat"
+  },
+  {
+   "id": "32-058",
+   "situation": "Asking Directions",
+   "family": "How to Get There",
+   "form": "polite",
+   "th": "ไปสองสถานี แล้วเดินต่อครับ",
+   "en": "Go two stations, then walk on.",
+   "bytes": 77472,
+   "voice": "niwat"
+  },
+  {
+   "id": "32-059",
+   "situation": "Asking Directions",
+   "family": "How to Get There",
+   "form": "you",
+   "th": "นั่งรถอะไรไปดีครับ",
+   "en": "What's the best way to get there?",
+   "bytes": 58464,
+   "voice": "niwat"
+  },
+  {
+   "id": "32-060",
+   "situation": "Asking Directions",
+   "family": "How to Get There",
+   "form": "you",
+   "th": "ขอบคุณมากครับ ช่วยได้เยอะเลย",
+   "en": "Thank you very much. That's a great help.",
+   "bytes": 82656,
+   "voice": "niwat"
+  },
+  {
+   "id": "33-055",
+   "situation": "Car Park and Gate",
+   "family": "Visitors' Parking",
+   "form": "polite",
+   "th": "จอดได้ไม่เกินสองชั่วโมงนะครับ",
+   "en": "You can park for no more than two hours.",
+   "bytes": 68544,
+   "voice": "niwat"
+  },
+  {
+   "id": "33-056",
+   "situation": "Car Park and Gate",
+   "family": "Visitors' Parking",
+   "form": "everyday",
+   "th": "จอดนานมั้ยพี่",
+   "en": "Parking long?",
+   "bytes": 49536,
+   "voice": "niwat"
+  },
+  {
+   "id": "33-057",
+   "situation": "Car Park and Gate",
+   "family": "Visitors' Parking",
+   "form": "polite",
+   "th": "ตรงนี้เป็นที่จอดรถของเจ้าของห้องครับ",
+   "en": "This space belongs to an owner.",
+   "nw": [
+    [
+     "ที่จอดรถ",
+     "car park; parking space"
+    ]
+   ],
+   "bytes": 72288,
+   "voice": "niwat"
+  },
+  {
+   "id": "33-058",
+   "situation": "Car Park and Gate",
+   "family": "Visitors' Parking",
+   "form": "polite",
+   "th": "ช่วยย้ายรถหน่อยครับ",
+   "en": "Please move your car.",
+   "bytes": 52704,
+   "voice": "niwat"
+  },
+  {
+   "id": "33-059",
+   "situation": "Car Park and Gate",
+   "family": "Visitors' Parking",
+   "form": "you",
+   "th": "ผมจอดไม่นานครับ",
+   "en": "I won't be parked long.",
+   "bytes": 54288,
+   "voice": "niwat"
+  },
+  {
+   "id": "33-060",
+   "situation": "Car Park and Gate",
+   "family": "Visitors' Parking",
+   "form": "you",
+   "th": "ขอโทษครับ เดี๋ยวผมย้ายรถให้",
+   "en": "Sorry. I'll move the car.",
+   "bytes": 82656,
+   "voice": "niwat"
+  },
+  {
+   "id": "34-055",
+   "situation": "Car Service and Car Wash",
+   "family": "When the Wash Is Done",
+   "form": "polite",
+   "th": "ล้างเสร็จแล้วครับ",
+   "en": "The wash is done.",
+   "bytes": 50832,
+   "voice": "niwat"
+  },
+  {
+   "id": "34-056",
+   "situation": "Car Service and Car Wash",
+   "family": "When the Wash Is Done",
+   "form": "everyday",
+   "th": "เสร็จแล้วพี่ ดูก่อนได้",
+   "en": "All done. Have a look.",
+   "bytes": 73008,
+   "voice": "niwat"
+  },
+  {
+   "id": "34-057",
+   "situation": "Car Service and Car Wash",
+   "family": "When the Wash Is Done",
+   "form": "polite",
+   "th": "มีของในรถไหมครับ เอาออกก่อนนะครับ",
+   "en": "Is there anything in the car? Please take it out first.",
+   "bytes": 91872,
+   "voice": "niwat"
+  },
+  {
+   "id": "34-058",
+   "situation": "Car Service and Car Wash",
+   "family": "When the Wash Is Done",
+   "form": "polite",
+   "th": "นั่งรอในห้องแอร์ได้ครับ",
+   "en": "You can wait in the air-conditioned room.",
+   "bytes": 61488,
+   "voice": "niwat"
+  },
+  {
+   "id": "34-059",
+   "situation": "Car Service and Car Wash",
+   "family": "When the Wash Is Done",
+   "form": "you",
+   "th": "นั่งรอได้ที่ไหนครับ",
+   "en": "Where can I wait?",
+   "bytes": 53280,
+   "voice": "niwat"
+  },
+  {
+   "id": "34-060",
+   "situation": "Car Service and Car Wash",
+   "family": "When the Wash Is Done",
+   "form": "you",
+   "th": "ตรงนี้ยังไม่สะอาดครับ",
+   "en": "This bit still isn't clean.",
+   "bytes": 57600,
+   "voice": "niwat"
+  },
+  {
+   "id": "35-055",
+   "situation": "Airport",
+   "family": "Bags and the Way Out",
+   "form": "polite",
+   "th": "รับกระเป๋าที่เบอร์สี่ครับ",
+   "en": "Collect your bags at number four.",
+   "bytes": 60912,
+   "voice": "niwat"
+  },
+  {
+   "id": "35-056",
+   "situation": "Airport",
+   "family": "Bags and the Way Out",
+   "form": "everyday",
+   "th": "กระเป๋ายังไม่มาพี่",
+   "en": "The bags haven't come yet.",
+   "bytes": 57168,
+   "voice": "niwat"
+  },
+  {
+   "id": "35-057",
+   "situation": "Airport",
+   "family": "Bags and the Way Out",
+   "form": "polite",
+   "th": "กระเป๋าหายเหรอครับ ขอดูตั๋วหน่อย",
+   "en": "Is your bag lost? Let me see your ticket.",
+   "bytes": 82800,
+   "voice": "niwat"
+  },
+  {
+   "id": "35-058",
+   "situation": "Airport",
+   "family": "Bags and the Way Out",
+   "form": "polite",
+   "th": "รถไปในเมือง ขึ้นที่ชั้นหนึ่งครับ",
+   "en": "For transport into town, go to floor one.",
+   "bytes": 80064,
+   "voice": "niwat"
+  },
+  {
+   "id": "35-059",
+   "situation": "Airport",
+   "family": "Bags and the Way Out",
+   "form": "you",
+   "th": "กระเป๋าผมยังไม่มาครับ",
+   "en": "My bag hasn't come yet.",
+   "bytes": 58608,
+   "voice": "niwat"
+  },
+  {
+   "id": "35-060",
+   "situation": "Airport",
+   "family": "Bags and the Way Out",
+   "form": "you",
+   "th": "รับกระเป๋าที่ไหนครับ",
+   "en": "Where do I collect my bag?",
+   "bytes": 57312,
+   "voice": "niwat"
+  },
+  {
+   "id": "36-001",
+   "situation": "Hotel",
+   "family": "Checking In at the Hotel",
+   "form": "polite",
+   "th": "สวัสดีครับ เช็คอินใช่ไหมครับ",
+   "en": "Hello. Checking in?",
+   "nw": [
+    [
+     "เช็คอิน",
+     "to check in"
+    ]
+   ],
+   "bytes": 75456,
+   "voice": "niwat"
+  },
+  {
+   "id": "36-002",
+   "situation": "Hotel",
+   "family": "Checking In at the Hotel",
+   "form": "everyday",
+   "th": "เช็คอินเหรอพี่",
+   "en": "Checking in?",
+   "nw": [
+    [
+     "เช็คอิน",
+     "to check in"
+    ]
+   ],
+   "bytes": 50112,
+   "voice": "niwat"
+  },
+  {
+   "id": "36-003",
+   "situation": "Hotel",
+   "family": "Checking In at the Hotel",
+   "form": "polite",
+   "th": "จองไว้ในชื่ออะไรครับ",
+   "en": "What name is the booking under?",
+   "bytes": 58752,
+   "voice": "niwat"
+  },
+  {
+   "id": "36-004",
+   "situation": "Hotel",
+   "family": "Checking In at the Hotel",
+   "form": "polite",
+   "th": "จองไว้กี่คืนครับ",
+   "en": "How many nights have you booked?",
+   "bytes": 55152,
+   "voice": "niwat"
+  },
+  {
+   "id": "36-005",
+   "situation": "Hotel",
+   "family": "Checking In at the Hotel",
+   "form": "you",
+   "th": "ผมจองห้องไว้ครับ",
+   "en": "I have a room booked.",
+   "bytes": 52416,
+   "voice": "niwat"
+  },
+  {
+   "id": "36-006",
+   "situation": "Hotel",
+   "family": "Checking In at the Hotel",
+   "form": "you",
+   "th": "จองไว้สองคืนครับ",
+   "en": "I've booked two nights.",
+   "bytes": 54000,
+   "voice": "niwat"
+  },
+  {
+   "id": "37-001",
+   "situation": "Cinema",
+   "family": "What Is On",
+   "form": "polite",
+   "th": "ดูหนังเรื่องอะไรครับ",
+   "en": "Which film would you like to see?",
+   "bytes": 56160,
+   "voice": "niwat"
+  },
+  {
+   "id": "37-002",
+   "situation": "Cinema",
+   "family": "What Is On",
+   "form": "everyday",
+   "th": "ดูเรื่องไหนพี่",
+   "en": "Which film?",
+   "bytes": 47952,
+   "voice": "niwat"
+  },
+  {
+   "id": "37-003",
+   "situation": "Cinema",
+   "family": "What Is On",
+   "form": "polite",
+   "th": "วันนี้มีหนังใหม่สองเรื่องครับ",
+   "en": "There are two new films today.",
+   "bytes": 63792,
+   "voice": "niwat"
+  },
+  {
+   "id": "37-004",
+   "situation": "Cinema",
+   "family": "What Is On",
+   "form": "polite",
+   "th": "เรื่องนี้เข้าวันนี้วันแรกครับ",
+   "en": "This one opens today.",
+   "bytes": 61920,
+   "voice": "niwat"
+  },
+  {
+   "id": "37-005",
+   "situation": "Cinema",
+   "family": "What Is On",
+   "form": "you",
+   "th": "วันนี้มีหนังอะไรบ้างครับ",
+   "en": "What films are on today?",
+   "bytes": 59040,
+   "voice": "niwat"
+  },
+  {
+   "id": "37-006",
+   "situation": "Cinema",
+   "family": "What Is On",
+   "form": "you",
+   "th": "ขอตั๋วหนังเรื่องนี้ครับ",
+   "en": "Tickets for this film, please.",
+   "bytes": 59040,
+   "voice": "niwat"
+  },
+  {
+   "id": "38-001",
+   "situation": "Tickets and Attractions",
+   "family": "How Many Tickets",
+   "form": "polite",
+   "th": "กี่ใบครับ",
+   "en": "How many tickets?",
+   "bytes": 45936,
+   "voice": "niwat"
+  },
+  {
+   "id": "38-002",
+   "situation": "Tickets and Attractions",
+   "family": "How Many Tickets",
+   "form": "everyday",
+   "th": "เอากี่ใบพี่",
+   "en": "How many?",
+   "bytes": 47664,
+   "voice": "niwat"
+  },
+  {
+   "id": "38-003",
+   "situation": "Tickets and Attractions",
+   "family": "How Many Tickets",
+   "form": "polite",
+   "th": "ผู้ใหญ่กี่คนครับ",
+   "en": "How many adults?",
+   "nw": [
+    [
+     "ผู้ใหญ่",
+     "adult"
+    ]
+   ],
+   "bytes": 50976,
+   "voice": "niwat"
+  },
+  {
+   "id": "38-004",
+   "situation": "Tickets and Attractions",
+   "family": "How Many Tickets",
+   "form": "polite",
+   "th": "มีเด็กไหมครับ",
+   "en": "Any children?",
+   "bytes": 47664,
+   "voice": "niwat"
+  },
+  {
+   "id": "38-005",
+   "situation": "Tickets and Attractions",
+   "family": "How Many Tickets",
+   "form": "you",
+   "th": "ผู้ใหญ่สองคนครับ",
+   "en": "Two adults.",
+   "nw": [
+    [
+     "ผู้ใหญ่",
+     "adult"
+    ]
+   ],
+   "bytes": 51120,
+   "voice": "niwat"
+  },
+  {
+   "id": "38-006",
+   "situation": "Tickets and Attractions",
+   "family": "How Many Tickets",
+   "form": "you",
+   "th": "ขอตั๋วสองใบครับ",
+   "en": "Two tickets, please.",
+   "bytes": 54432,
+   "voice": "niwat"
+  },
+  {
+   "id": "39-001",
+   "situation": "Hospital Registration",
+   "family": "Registering",
+   "form": "polite",
+   "th": "เคยมาที่นี่ไหมครับ",
+   "en": "Have you been here before?",
+   "bytes": 52992,
+   "voice": "niwat"
+  },
+  {
+   "id": "39-002",
+   "situation": "Hospital Registration",
+   "family": "Registering",
+   "form": "everyday",
+   "th": "มาครั้งแรกเหรอพี่",
+   "en": "First time here?",
+   "bytes": 53568,
+   "voice": "niwat"
+  },
+  {
+   "id": "39-003",
+   "situation": "Hospital Registration",
+   "family": "Registering",
+   "form": "polite",
+   "th": "ขอพาสปอร์ตหรือบัตรโรงพยาบาลครับ",
+   "en": "Your passport or hospital card, please.",
+   "bytes": 73728,
+   "voice": "niwat"
+  },
+  {
+   "id": "39-004",
+   "situation": "Hospital Registration",
+   "family": "Registering",
+   "form": "polite",
+   "th": "มีนัดไหมครับ",
+   "en": "Do you have an appointment?",
+   "bytes": 49392,
+   "voice": "niwat"
+  },
+  {
+   "id": "39-005",
+   "situation": "Hospital Registration",
+   "family": "Registering",
+   "form": "you",
+   "th": "ผมมาครั้งแรกครับ",
+   "en": "It's my first time here.",
+   "bytes": 54432,
+   "voice": "niwat"
+  },
+  {
+   "id": "39-006",
+   "situation": "Hospital Registration",
+   "family": "Registering",
+   "form": "you",
+   "th": "ผมมีนัดกับหมอสิบโมงครับ",
+   "en": "I have an appointment with the doctor at ten.",
+   "bytes": 66384,
+   "voice": "niwat"
+  },
+  {
+   "id": "40-001",
+   "situation": "Doctor",
+   "family": "What Is the Matter",
+   "form": "polite",
+   "th": "วันนี้มีอาการอะไรครับ",
+   "en": "What symptoms do you have today?",
+   "bytes": 59328,
+   "voice": "niwat"
+  },
+  {
+   "id": "40-002",
+   "situation": "Doctor",
+   "family": "What Is the Matter",
+   "form": "everyday",
+   "th": "เป็นไงบ้างพี่",
+   "en": "How are you feeling?",
+   "bytes": 50400,
+   "voice": "niwat"
+  },
+  {
+   "id": "40-003",
+   "situation": "Doctor",
+   "family": "What Is the Matter",
+   "form": "polite",
+   "th": "บอกอาการหน่อยครับ",
+   "en": "Tell me your symptoms.",
+   "bytes": 53712,
+   "voice": "niwat"
+  },
+  {
+   "id": "40-004",
+   "situation": "Doctor",
+   "family": "What Is the Matter",
+   "form": "polite",
+   "th": "มีอาการมากี่วันแล้วครับ",
+   "en": "How many days have you had the symptoms?",
+   "bytes": 64368,
+   "voice": "niwat"
+  },
+  {
+   "id": "40-005",
+   "situation": "Doctor",
+   "family": "What Is the Matter",
+   "form": "you",
+   "th": "ผมไอกับเจ็บคอครับ",
+   "en": "I have a cough and a sore throat.",
+   "bytes": 57600,
+   "voice": "niwat"
+  },
+  {
+   "id": "40-006",
+   "situation": "Doctor",
+   "family": "What Is the Matter",
+   "form": "you",
+   "th": "ผมปวดท้องมาสองวันครับ",
+   "en": "I've had a stomach ache for two days.",
+   "bytes": 64800,
+   "voice": "niwat"
+  },
+  {
+   "id": "36-007",
+   "situation": "Hotel",
+   "family": "Passport and Deposit",
+   "form": "polite",
+   "th": "ขอพาสปอร์ตหน่อยครับ",
+   "en": "May I have your passport?",
+   "bytes": 54288,
+   "voice": "niwat"
+  },
+  {
+   "id": "36-008",
+   "situation": "Hotel",
+   "family": "Passport and Deposit",
+   "form": "polite",
+   "th": "ขอบัตรเครดิตไว้เป็นมัดจำครับ",
+   "en": "A credit card for the deposit, please.",
+   "bytes": 69840,
+   "voice": "niwat"
+  },
+  {
+   "id": "36-009",
+   "situation": "Hotel",
+   "family": "Passport and Deposit",
+   "form": "everyday",
+   "th": "มัดจำพันหนึ่งพี่",
+   "en": "The deposit is a thousand.",
+   "bytes": 55296,
+   "voice": "niwat"
+  },
+  {
+   "id": "36-010",
+   "situation": "Hotel",
+   "family": "Passport and Deposit",
+   "form": "polite",
+   "th": "เซ็นชื่อตรงนี้ด้วยครับ",
+   "en": "Sign here as well, please.",
+   "bytes": 59616,
+   "voice": "niwat"
+  },
+  {
+   "id": "36-011",
+   "situation": "Hotel",
+   "family": "Passport and Deposit",
+   "form": "you",
+   "th": "มัดจำเท่าไหร่ครับ",
+   "en": "How much is the deposit?",
+   "bytes": 52704,
+   "voice": "niwat"
+  },
+  {
+   "id": "36-012",
+   "situation": "Hotel",
+   "family": "Passport and Deposit",
+   "form": "you",
+   "th": "จ่ายมัดจำเป็นเงินสดได้ไหมครับ",
+   "en": "Can I pay the deposit in cash?",
+   "bytes": 65520,
+   "voice": "niwat"
+  },
+  {
+   "id": "37-007",
+   "situation": "Cinema",
+   "family": "Show Times",
+   "form": "polite",
+   "th": "รอบกี่โมงครับ",
+   "en": "Which showing?",
+   "bytes": 47952,
+   "voice": "niwat"
+  },
+  {
+   "id": "37-008",
+   "situation": "Cinema",
+   "family": "Show Times",
+   "form": "everyday",
+   "th": "เอารอบไหนพี่",
+   "en": "Which showing do you want?",
+   "bytes": 52272,
+   "voice": "niwat"
+  },
+  {
+   "id": "37-009",
+   "situation": "Cinema",
+   "family": "Show Times",
+   "form": "polite",
+   "th": "มีรอบบ่ายสองกับรอบห้าโมงครับ",
+   "en": "There are showings at two and at five.",
+   "bytes": 70272,
+   "voice": "niwat"
+  },
+  {
+   "id": "37-010",
+   "situation": "Cinema",
+   "family": "Show Times",
+   "form": "polite",
+   "th": "รอบหนึ่งทุ่มเต็มแล้วครับ",
+   "en": "The seven o'clock showing is full.",
+   "bytes": 61632,
+   "voice": "niwat"
+  },
+  {
+   "id": "37-011",
+   "situation": "Cinema",
+   "family": "Show Times",
+   "form": "you",
+   "th": "รอบต่อไปกี่โมงครับ",
+   "en": "What time is the next showing?",
+   "bytes": 58752,
+   "voice": "niwat"
+  },
+  {
+   "id": "37-012",
+   "situation": "Cinema",
+   "family": "Show Times",
+   "form": "you",
+   "th": "ขอรอบห้าโมงครับ",
+   "en": "The five o'clock showing, please.",
+   "bytes": 57168,
+   "voice": "niwat"
+  },
+  {
+   "id": "38-007",
+   "situation": "Tickets and Attractions",
+   "family": "Thai and Foreign Prices",
+   "form": "polite",
+   "th": "ผู้ใหญ่ร้อยบาท เด็กห้าสิบบาทครับ",
+   "en": "Adults a hundred baht, children fifty.",
+   "nw": [
+    [
+     "ผู้ใหญ่",
+     "adult"
+    ]
+   ],
+   "bytes": 82080,
+   "voice": "niwat"
+  },
+  {
+   "id": "38-008",
+   "situation": "Tickets and Attractions",
+   "family": "Thai and Foreign Prices",
+   "form": "polite",
+   "th": "คนไทยสี่สิบบาท ต่างชาติสองร้อยบาทครับ",
+   "en": "Thais forty baht, foreigners two hundred.",
+   "bytes": 96048,
+   "voice": "niwat"
+  },
+  {
+   "id": "38-009",
+   "situation": "Tickets and Attractions",
+   "family": "Thai and Foreign Prices",
+   "form": "everyday",
+   "th": "ต่างชาติสองร้อยพี่",
+   "en": "Foreigners two hundred.",
+   "bytes": 57168,
+   "voice": "niwat"
+  },
+  {
+   "id": "38-010",
+   "situation": "Tickets and Attractions",
+   "family": "Thai and Foreign Prices",
+   "form": "polite",
+   "th": "มีใบขับขี่ไทย จ่ายราคาคนไทยได้ครับ",
+   "en": "With a Thai driving licence you can pay the Thai price.",
+   "bytes": 94032,
+   "voice": "niwat"
+  },
+  {
+   "id": "38-011",
+   "situation": "Tickets and Attractions",
+   "family": "Thai and Foreign Prices",
+   "form": "you",
+   "th": "ผมมีใบขับขี่ไทยครับ",
+   "en": "I have a Thai driving licence.",
+   "bytes": 60048,
+   "voice": "niwat"
+  },
+  {
+   "id": "38-012",
+   "situation": "Tickets and Attractions",
+   "family": "Thai and Foreign Prices",
+   "form": "you",
+   "th": "ราคาคนไทยได้ไหมครับ ผมอยู่ที่นี่",
+   "en": "Can I have the Thai price? I live here.",
+   "bytes": 91008,
+   "voice": "niwat"
+  },
+  {
+   "id": "39-007",
+   "situation": "Hospital Registration",
+   "family": "Your Record",
+   "form": "polite",
+   "th": "กรอกประวัติตรงนี้ครับ",
+   "en": "Fill in your details here.",
+   "nw": [
+    [
+     "ประวัติ",
+     "record, history"
+    ]
+   ],
+   "bytes": 55872,
+   "voice": "niwat"
+  },
+  {
+   "id": "39-008",
+   "situation": "Hospital Registration",
+   "family": "Your Record",
+   "form": "polite",
+   "th": "มีประวัติที่นี่แล้วครับ",
+   "en": "We already have your record here.",
+   "nw": [
+    [
+     "ประวัติ",
+     "record, history"
+    ]
+   ],
+   "bytes": 60048,
+   "voice": "niwat"
+  },
+  {
+   "id": "39-009",
+   "situation": "Hospital Registration",
+   "family": "Your Record",
+   "form": "everyday",
+   "th": "กรอกประวัติก่อนนะพี่",
+   "en": "Fill in your details first.",
+   "nw": [
+    [
+     "ประวัติ",
+     "record, history"
+    ]
+   ],
+   "bytes": 58464,
+   "voice": "niwat"
+  },
+  {
+   "id": "39-010",
+   "situation": "Hospital Registration",
+   "family": "Your Record",
+   "form": "polite",
+   "th": "ประวัติแพ้ยามีไหมครับ",
+   "en": "Any history of drug allergies?",
+   "nw": [
+    [
+     "ประวัติ",
+     "record, history"
+    ]
+   ],
+   "bytes": 60048,
+   "voice": "niwat"
+  },
+  {
+   "id": "39-011",
+   "situation": "Hospital Registration",
+   "family": "Your Record",
+   "form": "you",
+   "th": "ผมเคยมีประวัติที่นี่ครับ",
+   "en": "I have a record here.",
+   "nw": [
+    [
+     "ประวัติ",
+     "record, history"
+    ]
+   ],
+   "bytes": 58464,
+   "voice": "niwat"
+  },
+  {
+   "id": "39-012",
+   "situation": "Hospital Registration",
+   "family": "Your Record",
+   "form": "you",
+   "th": "ต้องกรอกประวัติใหม่ไหมครับ",
+   "en": "Do I have to fill in my details again?",
+   "nw": [
+    [
+     "ประวัติ",
+     "record, history"
+    ]
+   ],
+   "bytes": 62640,
+   "voice": "niwat"
+  },
+  {
+   "id": "40-007",
+   "situation": "Doctor",
+   "family": "Where It Hurts",
+   "form": "polite",
+   "th": "เจ็บตรงไหนครับ",
+   "en": "Where does it hurt?",
+   "bytes": 49104,
+   "voice": "niwat"
+  },
+  {
+   "id": "40-008",
+   "situation": "Doctor",
+   "family": "Where It Hurts",
+   "form": "everyday",
+   "th": "กดตรงนี้เจ็บมั้ยพี่",
+   "en": "Does it hurt when I press here?",
+   "bytes": 58176,
+   "voice": "niwat"
+  },
+  {
+   "id": "40-009",
+   "situation": "Doctor",
+   "family": "Where It Hurts",
+   "form": "polite",
+   "th": "เจ็บมากไหมครับ",
+   "en": "Does it hurt a lot?",
+   "bytes": 50688,
+   "voice": "niwat"
+  },
+  {
+   "id": "40-010",
+   "situation": "Doctor",
+   "family": "Where It Hurts",
+   "form": "polite",
+   "th": "เจ็บตอนไหนครับ ตอนเดินหรือตอนนั่ง",
+   "en": "When does it hurt: walking or sitting?",
+   "bytes": 81504,
+   "voice": "niwat"
+  },
+  {
+   "id": "40-011",
+   "situation": "Doctor",
+   "family": "Where It Hurts",
+   "form": "you",
+   "th": "เจ็บตรงนี้ครับ",
+   "en": "It hurts here.",
+   "bytes": 48240,
+   "voice": "niwat"
+  },
+  {
+   "id": "40-012",
+   "situation": "Doctor",
+   "family": "Where It Hurts",
+   "form": "you",
+   "th": "เจ็บตอนเดินครับ",
+   "en": "It hurts when I walk.",
+   "bytes": 51264,
+   "voice": "niwat"
+  },
+  {
+   "id": "36-013",
+   "situation": "Hotel",
+   "family": "The Room",
+   "form": "polite",
+   "th": "ห้องอยู่ชั้นแปดครับ",
+   "en": "The room is on floor eight.",
+   "bytes": 55872,
+   "voice": "niwat"
+  },
+  {
+   "id": "36-014",
+   "situation": "Hotel",
+   "family": "The Room",
+   "form": "polite",
+   "th": "ห้องเบอร์แปดร้อยสิบสองครับ",
+   "en": "Room number 812.",
+   "bytes": 62352,
+   "voice": "niwat"
+  },
+  {
+   "id": "36-015",
+   "situation": "Hotel",
+   "family": "The Room",
+   "form": "everyday",
+   "th": "ห้องยังไม่เสร็จพี่ รอครึ่งชั่วโมง",
+   "en": "The room isn't ready. Half an hour's wait.",
+   "bytes": 89856,
+   "voice": "niwat"
+  },
+  {
+   "id": "36-016",
+   "situation": "Hotel",
+   "family": "The Room",
+   "form": "polite",
+   "th": "เตียงใหญ่หรือสองเตียงครับ",
+   "en": "A double bed or two beds?",
+   "bytes": 59472,
+   "voice": "niwat"
+  },
+  {
+   "id": "36-017",
+   "situation": "Hotel",
+   "family": "The Room",
+   "form": "you",
+   "th": "ขอเตียงใหญ่ครับ",
+   "en": "A double bed, please.",
+   "bytes": 51840,
+   "voice": "niwat"
+  },
+  {
+   "id": "36-018",
+   "situation": "Hotel",
+   "family": "The Room",
+   "form": "you",
+   "th": "ขอห้องชั้นบนได้ไหมครับ",
+   "en": "Could I have a room on a high floor?",
+   "bytes": 60768,
+   "voice": "niwat"
+  },
+  {
+   "id": "37-013",
+   "situation": "Cinema",
+   "family": "Dubbed or Subtitled",
+   "form": "polite",
+   "th": "พากย์ไทยหรือซับไทยครับ",
+   "en": "Dubbed in Thai or with Thai subtitles?",
+   "nw": [
+    [
+     "พากย์",
+     "dubbed"
+    ],
+    [
+     "ซับ",
+     "subtitles"
+    ]
+   ],
+   "bytes": 62352,
+   "voice": "niwat"
+  },
+  {
+   "id": "37-014",
+   "situation": "Cinema",
+   "family": "Dubbed or Subtitled",
+   "form": "polite",
+   "th": "รอบนี้พากย์ไทยครับ",
+   "en": "This showing is dubbed in Thai.",
+   "nw": [
+    [
+     "พากย์",
+     "dubbed"
+    ]
+   ],
+   "bytes": 56448,
+   "voice": "niwat"
+  },
+  {
+   "id": "37-015",
+   "situation": "Cinema",
+   "family": "Dubbed or Subtitled",
+   "form": "everyday",
+   "th": "มีแต่พากย์ไทยพี่",
+   "en": "There's only the Thai-dubbed one.",
+   "nw": [
+    [
+     "พากย์",
+     "dubbed"
+    ]
+   ],
+   "bytes": 57312,
+   "voice": "niwat"
+  },
+  {
+   "id": "37-016",
+   "situation": "Cinema",
+   "family": "Dubbed or Subtitled",
+   "form": "polite",
+   "th": "เสียงอังกฤษ ซับไทยครับ",
+   "en": "English sound with Thai subtitles.",
+   "nw": [
+    [
+     "ซับ",
+     "subtitles"
+    ]
+   ],
+   "bytes": 69984,
+   "voice": "niwat"
+  },
+  {
+   "id": "37-017",
+   "situation": "Cinema",
+   "family": "Dubbed or Subtitled",
+   "form": "you",
+   "th": "มีซับอังกฤษไหมครับ",
+   "en": "Are there English subtitles?",
+   "nw": [
+    [
+     "ซับ",
+     "subtitles"
+    ]
+   ],
+   "bytes": 56880,
+   "voice": "niwat"
+  },
+  {
+   "id": "37-018",
+   "situation": "Cinema",
+   "family": "Dubbed or Subtitled",
+   "form": "you",
+   "th": "ผมขอเสียงอังกฤษครับ",
+   "en": "I'd like the English soundtrack.",
+   "bytes": 58464,
+   "voice": "niwat"
+  },
+  {
+   "id": "38-013",
+   "situation": "Tickets and Attractions",
+   "family": "The Entrance Fee",
+   "form": "polite",
+   "th": "ค่าเข้าห้าร้อยบาทครับ",
+   "en": "The entrance fee is five hundred baht.",
+   "nw": [
+    [
+     "ค่าเข้า",
+     "entrance fee"
+    ]
+   ],
+   "bytes": 62784,
+   "voice": "niwat"
+  },
+  {
+   "id": "38-014",
+   "situation": "Tickets and Attractions",
+   "family": "The Entrance Fee",
+   "form": "polite",
+   "th": "วันนี้ไม่มีค่าเข้าครับ",
+   "en": "There's no entrance fee today.",
+   "nw": [
+    [
+     "ค่าเข้า",
+     "entrance fee"
+    ]
+   ],
+   "bytes": 61056,
+   "voice": "niwat"
+  },
+  {
+   "id": "38-015",
+   "situation": "Tickets and Attractions",
+   "family": "The Entrance Fee",
+   "form": "everyday",
+   "th": "ค่าเข้าร้อยเดียวพี่",
+   "en": "Entry is just a hundred.",
+   "nw": [
+    [
+     "ค่าเข้า",
+     "entrance fee"
+    ]
+   ],
+   "bytes": 56448,
+   "voice": "niwat"
+  },
+  {
+   "id": "38-016",
+   "situation": "Tickets and Attractions",
+   "family": "The Entrance Fee",
+   "form": "polite",
+   "th": "ค่าเข้ารวมน้ำหนึ่งขวดครับ",
+   "en": "The entrance fee includes a bottle of water.",
+   "nw": [
+    [
+     "ค่าเข้า",
+     "entrance fee"
+    ]
+   ],
+   "bytes": 64800,
+   "voice": "niwat"
+  },
+  {
+   "id": "38-017",
+   "situation": "Tickets and Attractions",
+   "family": "The Entrance Fee",
+   "form": "you",
+   "th": "ค่าเข้าเท่าไหร่ครับ",
+   "en": "How much is the entrance fee?",
+   "nw": [
+    [
+     "ค่าเข้า",
+     "entrance fee"
+    ]
+   ],
+   "bytes": 53712,
+   "voice": "niwat"
+  },
+  {
+   "id": "38-018",
+   "situation": "Tickets and Attractions",
+   "family": "The Entrance Fee",
+   "form": "you",
+   "th": "ค่าเข้ารวมอะไรบ้างครับ",
+   "en": "What does the entrance fee include?",
+   "nw": [
+    [
+     "ค่าเข้า",
+     "entrance fee"
+    ]
+   ],
+   "bytes": 59472,
+   "voice": "niwat"
+  },
+  {
+   "id": "39-013",
+   "situation": "Hospital Registration",
+   "family": "Which Department",
+   "form": "polite",
+   "th": "วันนี้เป็นอะไรมาครับ",
+   "en": "What brings you in today?",
+   "bytes": 56448,
+   "voice": "niwat"
+  },
+  {
+   "id": "39-014",
+   "situation": "Hospital Registration",
+   "family": "Which Department",
+   "form": "everyday",
+   "th": "มาหาหมอเรื่องอะไรพี่",
+   "en": "What are you seeing the doctor about?",
+   "bytes": 61344,
+   "voice": "niwat"
+  },
+  {
+   "id": "39-015",
+   "situation": "Hospital Registration",
+   "family": "Which Department",
+   "form": "polite",
+   "th": "ไปแผนกไหนครับ",
+   "en": "Which department are you going to?",
+   "bytes": 53424,
+   "voice": "niwat"
+  },
+  {
+   "id": "39-016",
+   "situation": "Hospital Registration",
+   "family": "Which Department",
+   "form": "polite",
+   "th": "แผนกนี้อยู่ชั้นสามครับ",
+   "en": "That department is on floor three.",
+   "bytes": 62928,
+   "voice": "niwat"
+  },
+  {
+   "id": "39-017",
+   "situation": "Hospital Registration",
+   "family": "Which Department",
+   "form": "you",
+   "th": "ผมมาหาหมอครับ ไอมาสามวัน",
+   "en": "I've come to see a doctor. I've had a cough for three days.",
+   "bytes": 89424,
+   "voice": "niwat"
+  },
+  {
+   "id": "39-018",
+   "situation": "Hospital Registration",
+   "family": "Which Department",
+   "form": "you",
+   "th": "แผนกนี้ไปทางไหนครับ",
+   "en": "Which way is this department?",
+   "bytes": 57168,
+   "voice": "niwat"
+  },
+  {
+   "id": "40-013",
+   "situation": "Doctor",
+   "family": "Other Symptoms the Doctor Asks About",
+   "form": "polite",
+   "th": "ไอมากตอนกลางคืนไหมครับ",
+   "en": "Do you cough a lot at night?",
+   "bytes": 61920,
+   "voice": "niwat"
+  },
+  {
+   "id": "40-014",
+   "situation": "Doctor",
+   "family": "Other Symptoms the Doctor Asks About",
+   "form": "everyday",
+   "th": "เหนื่อยง่ายมั้ยพี่",
+   "en": "Do you tire easily?",
+   "bytes": 50256,
+   "voice": "niwat"
+  },
+  {
+   "id": "40-015",
+   "situation": "Doctor",
+   "family": "Other Symptoms the Doctor Asks About",
+   "form": "polite",
+   "th": "นอนหลับไหมครับ",
+   "en": "Are you sleeping?",
+   "bytes": 49536,
+   "voice": "niwat"
+  },
+  {
+   "id": "40-016",
+   "situation": "Doctor",
+   "family": "Other Symptoms the Doctor Asks About",
+   "form": "polite",
+   "th": "กินข้าวได้ไหมครับ",
+   "en": "Are you able to eat?",
+   "bytes": 52272,
+   "voice": "niwat"
+  },
+  {
+   "id": "40-017",
+   "situation": "Doctor",
+   "family": "Other Symptoms the Doctor Asks About",
+   "form": "you",
+   "th": "ผมนอนไม่ค่อยหลับครับ",
+   "en": "I'm not sleeping well.",
+   "bytes": 54864,
+   "voice": "niwat"
+  },
+  {
+   "id": "40-018",
+   "situation": "Doctor",
+   "family": "Other Symptoms the Doctor Asks About",
+   "form": "you",
+   "th": "กินได้นิดหน่อยครับ",
+   "en": "I can eat a little.",
+   "bytes": 51408,
+   "voice": "niwat"
+  },
+  {
+   "id": "36-019",
+   "situation": "Hotel",
+   "family": "Breakfast",
+   "form": "polite",
+   "th": "อาหารเช้าเริ่มหกโมงครึ่งครับ",
+   "en": "Breakfast starts at half past six.",
+   "bytes": 71568,
+   "voice": "niwat"
+  },
+  {
+   "id": "36-020",
+   "situation": "Hotel",
+   "family": "Breakfast",
+   "form": "polite",
+   "th": "อาหารเช้าอยู่ชั้นสองครับ",
+   "en": "Breakfast is on floor two.",
+   "bytes": 61776,
+   "voice": "niwat"
+  },
+  {
+   "id": "36-021",
+   "situation": "Hotel",
+   "family": "Breakfast",
+   "form": "everyday",
+   "th": "อาหารเช้าถึงสิบโมงพี่",
+   "en": "Breakfast runs until ten.",
+   "bytes": 62640,
+   "voice": "niwat"
+  },
+  {
+   "id": "36-022",
+   "situation": "Hotel",
+   "family": "Breakfast",
+   "form": "polite",
+   "th": "ราคานี้รวมอาหารเช้าแล้วครับ",
+   "en": "This price includes breakfast.",
+   "bytes": 67824,
+   "voice": "niwat"
+  },
+  {
+   "id": "36-023",
+   "situation": "Hotel",
+   "family": "Breakfast",
+   "form": "you",
+   "th": "อาหารเช้ากี่โมงครับ",
+   "en": "What time is breakfast?",
+   "bytes": 56592,
+   "voice": "niwat"
+  },
+  {
+   "id": "36-024",
+   "situation": "Hotel",
+   "family": "Breakfast",
+   "form": "you",
+   "th": "รวมอาหารเช้าไหมครับ",
+   "en": "Is breakfast included?",
+   "bytes": 56736,
+   "voice": "niwat"
+  },
+  {
+   "id": "37-019",
+   "situation": "Cinema",
+   "family": "Choosing Seats",
+   "form": "polite",
+   "th": "เลือกที่นั่งได้เลยครับ",
+   "en": "Go ahead and choose your seats.",
+   "nw": [
+    [
+     "ที่นั่ง",
+     "seat"
+    ]
+   ],
+   "bytes": 56592,
+   "voice": "niwat"
+  },
+  {
+   "id": "37-020",
+   "situation": "Cinema",
+   "family": "Choosing Seats",
+   "form": "everyday",
+   "th": "นั่งตรงไหนดีพี่",
+   "en": "Where do you want to sit?",
+   "bytes": 54288,
+   "voice": "niwat"
+  },
+  {
+   "id": "37-021",
+   "situation": "Cinema",
+   "family": "Choosing Seats",
+   "form": "polite",
+   "th": "ที่นั่งแถวหลังหรือแถวกลางครับ",
+   "en": "Seats in the back row or the middle?",
+   "nw": [
+    [
+     "ที่นั่ง",
+     "seat"
+    ]
+   ],
+   "bytes": 68688,
+   "voice": "niwat"
+  },
+  {
+   "id": "37-022",
+   "situation": "Cinema",
+   "family": "Choosing Seats",
+   "form": "polite",
+   "th": "แถวหลังเต็มแล้วครับ",
+   "en": "The back row is full.",
+   "bytes": 54144,
+   "voice": "niwat"
+  },
+  {
+   "id": "37-023",
+   "situation": "Cinema",
+   "family": "Choosing Seats",
+   "form": "you",
+   "th": "ขอที่นั่งแถวกลางครับ",
+   "en": "Seats in the middle, please.",
+   "nw": [
+    [
+     "ที่นั่ง",
+     "seat"
+    ]
+   ],
+   "bytes": 59616,
+   "voice": "niwat"
+  },
+  {
+   "id": "37-024",
+   "situation": "Cinema",
+   "family": "Choosing Seats",
+   "form": "you",
+   "th": "ขอสองที่นั่งติดกันครับ",
+   "en": "Two seats together, please.",
+   "nw": [
+    [
+     "ที่นั่ง",
+     "seat"
+    ]
+   ],
+   "bytes": 62064,
+   "voice": "niwat"
+  },
+  {
+   "id": "38-019",
+   "situation": "Tickets and Attractions",
+   "family": "Opening Times",
+   "form": "polite",
+   "th": "เปิดแปดโมงครึ่งถึงห้าโมงเย็นครับ",
+   "en": "Open from half past eight until five.",
+   "bytes": 72720,
+   "voice": "niwat"
+  },
+  {
+   "id": "38-020",
+   "situation": "Tickets and Attractions",
+   "family": "Opening Times",
+   "form": "polite",
+   "th": "วันจันทร์ปิดครับ",
+   "en": "Closed on Mondays.",
+   "bytes": 51552,
+   "voice": "niwat"
+  },
+  {
+   "id": "38-021",
+   "situation": "Tickets and Attractions",
+   "family": "Opening Times",
+   "form": "everyday",
+   "th": "ปิดแล้วพี่ พรุ่งนี้มาใหม่",
+   "en": "We're closed. Come back tomorrow.",
+   "bytes": 76176,
+   "voice": "niwat"
+  },
+  {
+   "id": "38-022",
+   "situation": "Tickets and Attractions",
+   "family": "Opening Times",
+   "form": "polite",
+   "th": "ขายตั๋วถึงสี่โมงเย็นครับ",
+   "en": "Tickets are sold until four.",
+   "bytes": 61632,
+   "voice": "niwat"
+  },
+  {
+   "id": "38-023",
+   "situation": "Tickets and Attractions",
+   "family": "Opening Times",
+   "form": "you",
+   "th": "เปิดถึงกี่โมงครับ",
+   "en": "What time are you open until?",
+   "bytes": 55584,
+   "voice": "niwat"
+  },
+  {
+   "id": "38-024",
+   "situation": "Tickets and Attractions",
+   "family": "Opening Times",
+   "form": "you",
+   "th": "พรุ่งนี้เปิดไหมครับ",
+   "en": "Are you open tomorrow?",
+   "bytes": 54000,
+   "voice": "niwat"
+  },
+  {
+   "id": "39-019",
+   "situation": "Hospital Registration",
+   "family": "Insurance",
+   "form": "polite",
+   "th": "ใช้ประกันหรือจ่ายเองครับ",
+   "en": "Are you using insurance or paying yourself?",
+   "bytes": 64656,
+   "voice": "niwat"
+  },
+  {
+   "id": "39-020",
+   "situation": "Hospital Registration",
+   "family": "Insurance",
+   "form": "everyday",
+   "th": "ใช้ประกันมั้ยพี่",
+   "en": "Using insurance?",
+   "bytes": 52848,
+   "voice": "niwat"
+  },
+  {
+   "id": "39-021",
+   "situation": "Hospital Registration",
+   "family": "Insurance",
+   "form": "polite",
+   "th": "ขอบัตรประกันด้วยครับ",
+   "en": "Your insurance card, please.",
+   "bytes": 57600,
+   "voice": "niwat"
+  },
+  {
+   "id": "39-022",
+   "situation": "Hospital Registration",
+   "family": "Insurance",
+   "form": "polite",
+   "th": "ประกันนี้ใช้ที่นี่ไม่ได้ครับ",
+   "en": "This insurance can't be used here.",
+   "bytes": 66240,
+   "voice": "niwat"
+  },
+  {
+   "id": "39-023",
+   "situation": "Hospital Registration",
+   "family": "Insurance",
+   "form": "you",
+   "th": "ผมใช้ประกันครับ",
+   "en": "I'm using insurance.",
+   "bytes": 53136,
+   "voice": "niwat"
+  },
+  {
+   "id": "39-024",
+   "situation": "Hospital Registration",
+   "family": "Insurance",
+   "form": "you",
+   "th": "ผมจ่ายเองครับ",
+   "en": "I'm paying myself.",
+   "bytes": 49968,
+   "voice": "niwat"
+  },
+  {
+   "id": "40-019",
+   "situation": "Doctor",
+   "family": "Your History",
+   "form": "polite",
+   "th": "เคยเป็นแบบนี้ไหมครับ",
+   "en": "Have you had this before?",
+   "bytes": 54432,
+   "voice": "niwat"
+  },
+  {
+   "id": "40-020",
+   "situation": "Doctor",
+   "family": "Your History",
+   "form": "everyday",
+   "th": "เป็นบ่อยมั้ยพี่",
+   "en": "Do you get it often?",
+   "bytes": 50544,
+   "voice": "niwat"
+  },
+  {
+   "id": "40-021",
+   "situation": "Doctor",
+   "family": "Your History",
+   "form": "polite",
+   "th": "สูบบุหรี่ไหมครับ",
+   "en": "Do you smoke?",
+   "bytes": 50256,
+   "voice": "niwat"
+  },
+  {
+   "id": "40-022",
+   "situation": "Doctor",
+   "family": "Your History",
+   "form": "polite",
+   "th": "ดื่มเหล้าไหมครับ",
+   "en": "Do you drink alcohol?",
+   "bytes": 50544,
+   "voice": "niwat"
+  },
+  {
+   "id": "40-023",
+   "situation": "Doctor",
+   "family": "Your History",
+   "form": "you",
+   "th": "ไม่เคยเป็นครับ",
+   "en": "I've never had it.",
+   "bytes": 47952,
+   "voice": "niwat"
+  },
+  {
+   "id": "40-024",
+   "situation": "Doctor",
+   "family": "Your History",
+   "form": "you",
+   "th": "เคยเป็นครั้งหนึ่งครับ",
+   "en": "I've had it once before.",
+   "bytes": 52416,
+   "voice": "niwat"
+  },
+  {
+   "id": "36-025",
+   "situation": "Hotel",
+   "family": "The Wi-Fi",
+   "form": "polite",
+   "th": "รหัสไวไฟอยู่ในห้องครับ",
+   "en": "The Wi-Fi password is in the room.",
+   "nw": [
+    [
+     "รหัส",
+     "password, code"
+    ],
+    [
+     "ไวไฟ",
+     "Wi-Fi"
+    ]
+   ],
+   "bytes": 63072,
+   "voice": "niwat"
+  },
+  {
+   "id": "36-026",
+   "situation": "Hotel",
+   "family": "The Wi-Fi",
+   "form": "polite",
+   "th": "ไวไฟฟรีครับ",
+   "en": "The Wi-Fi is free.",
+   "nw": [
+    [
+     "ไวไฟ",
+     "Wi-Fi"
+    ],
+    [
+     "ฟรี",
+     "free (no charge)"
+    ]
+   ],
+   "bytes": 50544,
+   "voice": "niwat"
+  },
+  {
+   "id": "36-027",
+   "situation": "Hotel",
+   "family": "The Wi-Fi",
+   "form": "everyday",
+   "th": "รหัสอยู่หลังคีย์การ์ดพี่",
+   "en": "The password is on the back of the key card.",
+   "nw": [
+    [
+     "รหัส",
+     "password, code"
+    ],
+    [
+     "คีย์การ์ด",
+     "key card"
+    ]
+   ],
+   "bytes": 66384,
+   "voice": "niwat"
+  },
+  {
+   "id": "36-028",
+   "situation": "Hotel",
+   "family": "The Wi-Fi",
+   "form": "polite",
+   "th": "รหัสคือเบอร์ห้องครับ",
+   "en": "The password is your room number.",
+   "nw": [
+    [
+     "รหัส",
+     "password, code"
+    ]
+   ],
+   "bytes": 59184,
+   "voice": "niwat"
+  },
+  {
+   "id": "36-029",
+   "situation": "Hotel",
+   "family": "The Wi-Fi",
+   "form": "you",
+   "th": "รหัสไวไฟอะไรครับ",
+   "en": "What is the Wi-Fi password?",
+   "nw": [
+    [
+     "รหัส",
+     "password, code"
+    ],
+    [
+     "ไวไฟ",
+     "Wi-Fi"
+    ]
+   ],
+   "bytes": 57312,
+   "voice": "niwat"
+  },
+  {
+   "id": "36-030",
+   "situation": "Hotel",
+   "family": "The Wi-Fi",
+   "form": "you",
+   "th": "ไวไฟใช้ไม่ได้ครับ",
+   "en": "The Wi-Fi isn't working.",
+   "nw": [
+    [
+     "ไวไฟ",
+     "Wi-Fi"
+    ]
+   ],
+   "bytes": 57168,
+   "voice": "niwat"
+  },
+  {
+   "id": "37-025",
+   "situation": "Cinema",
+   "family": "How Many and Which Kind",
+   "form": "polite",
+   "th": "กี่ที่นั่งครับ",
+   "en": "How many seats?",
+   "nw": [
+    [
+     "ที่นั่ง",
+     "seat"
+    ]
+   ],
+   "bytes": 48096,
+   "voice": "niwat"
+  },
+  {
+   "id": "37-026",
+   "situation": "Cinema",
+   "family": "How Many and Which Kind",
+   "form": "everyday",
+   "th": "สองที่เหรอพี่",
+   "en": "Two seats?",
+   "bytes": 49536,
+   "voice": "niwat"
+  },
+  {
+   "id": "37-027",
+   "situation": "Cinema",
+   "family": "How Many and Which Kind",
+   "form": "polite",
+   "th": "ที่นั่งธรรมดาหรือที่นั่งพิเศษครับ",
+   "en": "Standard seats or premium?",
+   "nw": [
+    [
+     "ที่นั่ง",
+     "seat"
+    ]
+   ],
+   "bytes": 67968,
+   "voice": "niwat"
+  },
+  {
+   "id": "37-028",
+   "situation": "Cinema",
+   "family": "How Many and Which Kind",
+   "form": "polite",
+   "th": "ที่นั่งพิเศษเพิ่มร้อยบาทครับ",
+   "en": "Premium seats are a hundred baht more.",
+   "nw": [
+    [
+     "ที่นั่ง",
+     "seat"
+    ]
+   ],
+   "bytes": 67248,
+   "voice": "niwat"
+  },
+  {
+   "id": "37-029",
+   "situation": "Cinema",
+   "family": "How Many and Which Kind",
+   "form": "you",
+   "th": "สองที่นั่งครับ",
+   "en": "Two seats, please.",
+   "nw": [
+    [
+     "ที่นั่ง",
+     "seat"
+    ]
+   ],
+   "bytes": 52848,
+   "voice": "niwat"
+  },
+  {
+   "id": "37-030",
+   "situation": "Cinema",
+   "family": "How Many and Which Kind",
+   "form": "you",
+   "th": "ที่นั่งธรรมดาครับ",
+   "en": "Standard seats, please.",
+   "nw": [
+    [
+     "ที่นั่ง",
+     "seat"
+    ]
+   ],
+   "bytes": 57024,
+   "voice": "niwat"
+  },
+  {
+   "id": "38-025",
+   "situation": "Tickets and Attractions",
+   "family": "Dress Rules",
+   "form": "polite",
+   "th": "ใส่กางเกงขาสั้นเข้าไม่ได้ครับ",
+   "en": "You can't go in wearing shorts.",
+   "bytes": 68112,
+   "voice": "niwat"
+  },
+  {
+   "id": "38-026",
+   "situation": "Tickets and Attractions",
+   "family": "Dress Rules",
+   "form": "polite",
+   "th": "ต้องถอดรองเท้าก่อนเข้าครับ",
+   "en": "Shoes off before you go in.",
+   "bytes": 61920,
+   "voice": "niwat"
+  },
+  {
+   "id": "38-027",
+   "situation": "Tickets and Attractions",
+   "family": "Dress Rules",
+   "form": "everyday",
+   "th": "ถอดหมวกด้วยนะพี่",
+   "en": "Hat off as well.",
+   "bytes": 52992,
+   "voice": "niwat"
+  },
+  {
+   "id": "38-028",
+   "situation": "Tickets and Attractions",
+   "family": "Dress Rules",
+   "form": "polite",
+   "th": "มีกางเกงขายาวให้ใช้ที่ทางเข้าครับ",
+   "en": "There are long trousers to borrow at the entrance.",
+   "bytes": 77040,
+   "voice": "niwat"
+  },
+  {
+   "id": "38-029",
+   "situation": "Tickets and Attractions",
+   "family": "Dress Rules",
+   "form": "you",
+   "th": "ใส่กางเกงขาสั้นเข้าได้ไหมครับ",
+   "en": "Can I go in wearing shorts?",
+   "bytes": 66816,
+   "voice": "niwat"
+  },
+  {
+   "id": "38-030",
+   "situation": "Tickets and Attractions",
+   "family": "Dress Rules",
+   "form": "you",
+   "th": "ถอดรองเท้าตรงไหนครับ",
+   "en": "Where do I take my shoes off?",
+   "bytes": 58752,
+   "voice": "niwat"
+  },
+  {
+   "id": "39-025",
+   "situation": "Hospital Registration",
+   "family": "Your Queue Number",
+   "form": "polite",
+   "th": "คิวเบอร์สี่สิบสองครับ",
+   "en": "Queue number forty-two.",
+   "bytes": 56016,
+   "voice": "niwat"
+  },
+  {
+   "id": "39-026",
+   "situation": "Hospital Registration",
+   "family": "Your Queue Number",
+   "form": "polite",
+   "th": "รอเรียกชื่อนะครับ",
+   "en": "Wait for your name to be called.",
+   "bytes": 54576,
+   "voice": "niwat"
+  },
+  {
+   "id": "39-027",
+   "situation": "Hospital Registration",
+   "family": "Your Queue Number",
+   "form": "everyday",
+   "th": "รออีกห้าคิวพี่",
+   "en": "Five more ahead of you.",
+   "bytes": 55008,
+   "voice": "niwat"
+  },
+  {
+   "id": "39-028",
+   "situation": "Hospital Registration",
+   "family": "Your Queue Number",
+   "form": "polite",
+   "th": "นั่งรอหน้าห้องเบอร์สามครับ",
+   "en": "Sit and wait outside room three.",
+   "bytes": 63360,
+   "voice": "niwat"
+  },
+  {
+   "id": "39-029",
+   "situation": "Hospital Registration",
+   "family": "Your Queue Number",
+   "form": "you",
+   "th": "ต้องรอกี่คิวครับ",
+   "en": "How many are ahead of me?",
+   "bytes": 52992,
+   "voice": "niwat"
+  },
+  {
+   "id": "39-030",
+   "situation": "Hospital Registration",
+   "family": "Your Queue Number",
+   "form": "you",
+   "th": "นั่งรอตรงไหนครับ",
+   "en": "Where do I sit and wait?",
+   "bytes": 53856,
+   "voice": "niwat"
+  },
+  {
+   "id": "40-025",
+   "situation": "Doctor",
+   "family": "The Examination",
+   "form": "polite",
+   "th": "หายใจเข้าช้าๆ ครับ",
+   "en": "Breathe in slowly.",
+   "bytes": 54576,
+   "voice": "niwat"
+  },
+  {
+   "id": "40-026",
+   "situation": "Doctor",
+   "family": "The Examination",
+   "form": "polite",
+   "th": "เปิดปากหน่อยครับ",
+   "en": "Open your mouth, please.",
+   "bytes": 53280,
+   "voice": "niwat"
+  },
+  {
+   "id": "40-027",
+   "situation": "Doctor",
+   "family": "The Examination",
+   "form": "everyday",
+   "th": "นอนลงก่อนพี่",
+   "en": "Lie down first.",
+   "bytes": 51984,
+   "voice": "niwat"
+  },
+  {
+   "id": "40-028",
+   "situation": "Doctor",
+   "family": "The Examination",
+   "form": "polite",
+   "th": "ยกเสื้อขึ้นหน่อยครับ",
+   "en": "Lift your shirt a little.",
+   "bytes": 54288,
+   "voice": "niwat"
+  },
+  {
+   "id": "40-029",
+   "situation": "Doctor",
+   "family": "The Examination",
+   "form": "you",
+   "th": "นอนตรงนี้ใช่ไหมครับ",
+   "en": "Lie here, is that right?",
+   "bytes": 57312,
+   "voice": "niwat"
+  },
+  {
+   "id": "40-030",
+   "situation": "Doctor",
+   "family": "The Examination",
+   "form": "you",
+   "th": "หายใจแบบนี้ใช่ไหมครับ",
+   "en": "Breathe like this, is that right?",
+   "bytes": 61344,
+   "voice": "niwat"
+  },
+  {
+   "id": "36-031",
+   "situation": "Hotel",
+   "family": "Checking Out",
+   "form": "polite",
+   "th": "เช็คเอาท์ก่อนเที่ยงนะครับ",
+   "en": "Check-out is before noon.",
+   "nw": [
+    [
+     "เช็คเอาท์",
+     "to check out"
+    ]
+   ],
+   "bytes": 56880,
+   "voice": "niwat"
+  },
+  {
+   "id": "36-032",
+   "situation": "Hotel",
+   "family": "Checking Out",
+   "form": "polite",
+   "th": "เช็คเอาท์ช้าได้ถึงบ่ายสองครับ",
+   "en": "Late check-out is possible until two.",
+   "nw": [
+    [
+     "เช็คเอาท์",
+     "to check out"
+    ]
+   ],
+   "bytes": 66528,
+   "voice": "niwat"
+  },
+  {
+   "id": "36-033",
+   "situation": "Hotel",
+   "family": "Checking Out",
+   "form": "everyday",
+   "th": "เช็คเอาท์วันไหนพี่",
+   "en": "Which day are you checking out?",
+   "nw": [
+    [
+     "เช็คเอาท์",
+     "to check out"
+    ]
+   ],
+   "bytes": 56592,
+   "voice": "niwat"
+  },
+  {
+   "id": "36-034",
+   "situation": "Hotel",
+   "family": "Checking Out",
+   "form": "polite",
+   "th": "เช็คเอาท์แล้วฝากกระเป๋าได้ครับ",
+   "en": "You can leave your bags after checking out.",
+   "nw": [
+    [
+     "เช็คเอาท์",
+     "to check out"
+    ]
+   ],
+   "bytes": 67536,
+   "voice": "niwat"
+  },
+  {
+   "id": "36-035",
+   "situation": "Hotel",
+   "family": "Checking Out",
+   "form": "you",
+   "th": "เช็คเอาท์กี่โมงครับ",
+   "en": "What time is check-out?",
+   "nw": [
+    [
+     "เช็คเอาท์",
+     "to check out"
+    ]
+   ],
+   "bytes": 54144,
+   "voice": "niwat"
+  },
+  {
+   "id": "36-036",
+   "situation": "Hotel",
+   "family": "Checking Out",
+   "form": "you",
+   "th": "ขอเช็คเอาท์ช้าหน่อยได้ไหมครับ",
+   "en": "Could I check out a little late?",
+   "nw": [
+    [
+     "เช็คเอาท์",
+     "to check out"
+    ]
+   ],
+   "bytes": 62352,
+   "voice": "niwat"
+  },
+  {
+   "id": "37-031",
+   "situation": "Cinema",
+   "family": "Ticket Prices",
+   "form": "polite",
+   "th": "ที่นั่งละสองร้อยยี่สิบบาทครับ",
+   "en": "Two hundred and twenty baht a seat.",
+   "nw": [
+    [
+     "ที่นั่ง",
+     "seat"
+    ]
+   ],
+   "bytes": 68832,
+   "voice": "niwat"
+  },
+  {
+   "id": "37-032",
+   "situation": "Cinema",
+   "family": "Ticket Prices",
+   "form": "polite",
+   "th": "ทั้งหมดสี่ร้อยสี่สิบบาทครับ",
+   "en": "That's 440 baht altogether.",
+   "bytes": 69552,
+   "voice": "niwat"
+  },
+  {
+   "id": "37-033",
+   "situation": "Cinema",
+   "family": "Ticket Prices",
+   "form": "everyday",
+   "th": "วันพุธร้อยเดียวพี่",
+   "en": "Wednesdays are just a hundred.",
+   "bytes": 58176,
+   "voice": "niwat"
+  },
+  {
+   "id": "37-034",
+   "situation": "Cinema",
+   "family": "Ticket Prices",
+   "form": "polite",
+   "th": "สมาชิกลดยี่สิบบาทครับ",
+   "en": "Members get twenty baht off.",
+   "bytes": 63936,
+   "voice": "niwat"
+  },
+  {
+   "id": "37-035",
+   "situation": "Cinema",
+   "family": "Ticket Prices",
+   "form": "you",
+   "th": "ตั๋วใบละเท่าไหร่ครับ",
+   "en": "How much is a ticket?",
+   "bytes": 52992,
+   "voice": "niwat"
+  },
+  {
+   "id": "37-036",
+   "situation": "Cinema",
+   "family": "Ticket Prices",
+   "form": "you",
+   "th": "วันนี้มีลดราคาไหมครับ",
+   "en": "Is there a discount today?",
+   "bytes": 59472,
+   "voice": "niwat"
+  },
+  {
+   "id": "38-031",
+   "situation": "Tickets and Attractions",
+   "family": "Where to Queue",
+   "form": "polite",
+   "th": "ต่อคิวทางนี้ครับ",
+   "en": "Queue this way, please.",
+   "bytes": 55296,
+   "voice": "niwat"
+  },
+  {
+   "id": "38-032",
+   "situation": "Tickets and Attractions",
+   "family": "Where to Queue",
+   "form": "polite",
+   "th": "คิวนี้ของคนที่มีตั๋วแล้วครับ",
+   "en": "This queue is for people who already have tickets.",
+   "bytes": 69696,
+   "voice": "niwat"
+  },
+  {
+   "id": "38-033",
+   "situation": "Tickets and Attractions",
+   "family": "Where to Queue",
+   "form": "everyday",
+   "th": "ซื้อตั๋วฝั่งนั้นพี่",
+   "en": "Buy tickets on that side.",
+   "bytes": 56304,
+   "voice": "niwat"
+  },
+  {
+   "id": "38-034",
+   "situation": "Tickets and Attractions",
+   "family": "Where to Queue",
+   "form": "polite",
+   "th": "คิวยาวหน่อยนะครับ รอประมาณยี่สิบนาที",
+   "en": "The queue is a bit long: about twenty minutes.",
+   "bytes": 92160,
+   "voice": "niwat"
+  },
+  {
+   "id": "38-035",
+   "situation": "Tickets and Attractions",
+   "family": "Where to Queue",
+   "form": "you",
+   "th": "ต้องต่อคิวตรงไหนครับ",
+   "en": "Where do I queue?",
+   "bytes": 54576,
+   "voice": "niwat"
+  },
+  {
+   "id": "38-036",
+   "situation": "Tickets and Attractions",
+   "family": "Where to Queue",
+   "form": "you",
+   "th": "คิวนี้ซื้อตั๋วใช่ไหมครับ",
+   "en": "Is this the queue for tickets?",
+   "bytes": 59328,
+   "voice": "niwat"
+  },
+  {
+   "id": "39-031",
+   "situation": "Hospital Registration",
+   "family": "Weight and Height",
+   "form": "polite",
+   "th": "ชั่งน้ำหนักก่อนนะครับ",
+   "en": "Let's weigh you first.",
+   "nw": [
+    [
+     "ชั่ง",
+     "to weigh"
+    ]
+   ],
+   "bytes": 54864,
+   "voice": "niwat"
+  },
+  {
+   "id": "39-032",
+   "situation": "Hospital Registration",
+   "family": "Weight and Height",
+   "form": "polite",
+   "th": "วัดส่วนสูงด้วยครับ",
+   "en": "And measure your height.",
+   "nw": [
+    [
+     "ส่วนสูง",
+     "height"
+    ]
+   ],
+   "bytes": 54864,
+   "voice": "niwat"
+  },
+  {
+   "id": "39-033",
+   "situation": "Hospital Registration",
+   "family": "Weight and Height",
+   "form": "everyday",
+   "th": "ขึ้นชั่งเลยพี่",
+   "en": "Step on the scales.",
+   "nw": [
+    [
+     "ชั่ง",
+     "to weigh"
+    ]
+   ],
+   "bytes": 52128,
+   "voice": "niwat"
+  },
+  {
+   "id": "39-034",
+   "situation": "Hospital Registration",
+   "family": "Weight and Height",
+   "form": "polite",
+   "th": "ส่วนสูงเท่าไหร่ครับ",
+   "en": "What is your height?",
+   "nw": [
+    [
+     "ส่วนสูง",
+     "height"
+    ]
+   ],
+   "bytes": 51984,
+   "voice": "niwat"
+  },
+  {
+   "id": "39-035",
+   "situation": "Hospital Registration",
+   "family": "Weight and Height",
+   "form": "you",
+   "th": "ถอดรองเท้าก่อนชั่งไหมครับ",
+   "en": "Shoes off before weighing?",
+   "nw": [
+    [
+     "ชั่ง",
+     "to weigh"
+    ]
+   ],
+   "bytes": 61056,
+   "voice": "niwat"
+  },
+  {
+   "id": "39-036",
+   "situation": "Hospital Registration",
+   "family": "Weight and Height",
+   "form": "you",
+   "th": "วัดส่วนสูงตรงนี้ใช่ไหมครับ",
+   "en": "Height is measured here, is that right?",
+   "nw": [
+    [
+     "ส่วนสูง",
+     "height"
+    ]
+   ],
+   "bytes": 68400,
+   "voice": "niwat"
+  },
+  {
+   "id": "40-031",
+   "situation": "Doctor",
+   "family": "What the Doctor Found",
+   "form": "polite",
+   "th": "คออักเสบครับ",
+   "en": "Your throat is inflamed.",
+   "nw": [
+    [
+     "อักเสบ",
+     "inflamed"
+    ]
+   ],
+   "bytes": 50112,
+   "voice": "niwat"
+  },
+  {
+   "id": "40-032",
+   "situation": "Doctor",
+   "family": "What the Doctor Found",
+   "form": "polite",
+   "th": "ไม่เป็นอะไรมากครับ",
+   "en": "It's nothing serious.",
+   "bytes": 54144,
+   "voice": "niwat"
+  },
+  {
+   "id": "40-033",
+   "situation": "Doctor",
+   "family": "What the Doctor Found",
+   "form": "everyday",
+   "th": "ติดเชื้อนิดหน่อยพี่",
+   "en": "A slight infection.",
+   "nw": [
+    [
+     "ติดเชื้อ",
+     "infected; an infection"
+    ]
+   ],
+   "bytes": 54432,
+   "voice": "niwat"
+  },
+  {
+   "id": "40-034",
+   "situation": "Doctor",
+   "family": "What the Doctor Found",
+   "form": "polite",
+   "th": "ท้องอักเสบนิดหน่อยครับ",
+   "en": "Your stomach is a little inflamed.",
+   "nw": [
+    [
+     "อักเสบ",
+     "inflamed"
+    ]
+   ],
+   "bytes": 59760,
+   "voice": "niwat"
+  },
+  {
+   "id": "40-035",
+   "situation": "Doctor",
+   "family": "What the Doctor Found",
+   "form": "you",
+   "th": "ผมเป็นอะไรครับ",
+   "en": "What's wrong with me?",
+   "bytes": 49536,
+   "voice": "niwat"
+  },
+  {
+   "id": "40-036",
+   "situation": "Doctor",
+   "family": "What the Doctor Found",
+   "form": "you",
+   "th": "ติดเชื้อไหมครับ",
+   "en": "Is it an infection?",
+   "nw": [
+    [
+     "ติดเชื้อ",
+     "infected; an infection"
+    ]
+   ],
+   "bytes": 49824,
+   "voice": "niwat"
+  },
+  {
+   "id": "36-037",
+   "situation": "Hotel",
+   "family": "Asking for Things",
+   "form": "you",
+   "th": "ขอผ้าเช็ดตัวเพิ่มได้ไหมครับ",
+   "en": "Could I have more towels?",
+   "bytes": 60912,
+   "voice": "niwat"
+  },
+  {
+   "id": "36-038",
+   "situation": "Hotel",
+   "family": "Asking for Things",
+   "form": "you",
+   "th": "ขอน้ำดื่มสองขวดครับ",
+   "en": "Two bottles of drinking water, please.",
+   "bytes": 65808,
+   "voice": "niwat"
+  },
+  {
+   "id": "36-039",
+   "situation": "Hotel",
+   "family": "Asking for Things",
+   "form": "polite",
+   "th": "ได้ครับ เดี๋ยวส่งขึ้นไปให้ครับ",
+   "en": "Certainly. We'll send them up.",
+   "bytes": 76608,
+   "voice": "niwat"
+  },
+  {
+   "id": "36-040",
+   "situation": "Hotel",
+   "family": "Asking for Things",
+   "form": "everyday",
+   "th": "เดี๋ยวเอาไปให้พี่",
+   "en": "I'll bring them up.",
+   "bytes": 52848,
+   "voice": "niwat"
+  },
+  {
+   "id": "36-041",
+   "situation": "Hotel",
+   "family": "Asking for Things",
+   "form": "polite",
+   "th": "ต้องการอะไรเพิ่มไหมครับ",
+   "en": "Do you need anything else?",
+   "bytes": 57600,
+   "voice": "niwat"
+  },
+  {
+   "id": "36-042",
+   "situation": "Hotel",
+   "family": "Asking for Things",
+   "form": "polite",
+   "th": "คุณอยู่ห้องเบอร์อะไรครับ",
+   "en": "Which room number are you in?",
+   "bytes": 56880,
+   "voice": "niwat"
+  },
+  {
+   "id": "37-037",
+   "situation": "Cinema",
+   "family": "Snacks",
+   "form": "polite",
+   "th": "รับขนมหรือน้ำไหมครับ",
+   "en": "Would you like snacks or a drink?",
+   "bytes": 59040,
+   "voice": "niwat"
+  },
+  {
+   "id": "37-038",
+   "situation": "Cinema",
+   "family": "Snacks",
+   "form": "everyday",
+   "th": "เอาน้ำมั้ยพี่",
+   "en": "Want a drink?",
+   "bytes": 47808,
+   "voice": "niwat"
+  },
+  {
+   "id": "37-039",
+   "situation": "Cinema",
+   "family": "Snacks",
+   "form": "polite",
+   "th": "น้ำแก้วเล็กหรือแก้วใหญ่ครับ",
+   "en": "A small drink or a large one?",
+   "bytes": 64656,
+   "voice": "niwat"
+  },
+  {
+   "id": "37-040",
+   "situation": "Cinema",
+   "family": "Snacks",
+   "form": "polite",
+   "th": "ชุดนี้ร้อยห้าสิบบาทครับ",
+   "en": "This set is a hundred and fifty baht.",
+   "bytes": 64512,
+   "voice": "niwat"
+  },
+  {
+   "id": "37-041",
+   "situation": "Cinema",
+   "family": "Snacks",
+   "form": "you",
+   "th": "ขอน้ำแก้วใหญ่ครับ",
+   "en": "A large drink, please.",
+   "bytes": 55296,
+   "voice": "niwat"
+  },
+  {
+   "id": "37-042",
+   "situation": "Cinema",
+   "family": "Snacks",
+   "form": "you",
+   "th": "ไม่เอาขนมครับ",
+   "en": "No snacks, thanks.",
+   "bytes": 52704,
+   "voice": "niwat"
+  },
+  {
+   "id": "38-037",
+   "situation": "Tickets and Attractions",
+   "family": "Photographs and Rules",
+   "form": "polite",
+   "th": "ถ่ายรูปได้ครับ",
+   "en": "You can take photographs.",
+   "bytes": 51840,
+   "voice": "niwat"
+  },
+  {
+   "id": "38-038",
+   "situation": "Tickets and Attractions",
+   "family": "Photographs and Rules",
+   "form": "polite",
+   "th": "ข้างในห้ามถ่ายรูปครับ",
+   "en": "No photographs inside.",
+   "bytes": 58320,
+   "voice": "niwat"
+  },
+  {
+   "id": "38-039",
+   "situation": "Tickets and Attractions",
+   "family": "Photographs and Rules",
+   "form": "everyday",
+   "th": "ถ่ายรูปไม่ได้นะพี่",
+   "en": "No photos.",
+   "bytes": 53856,
+   "voice": "niwat"
+  },
+  {
+   "id": "38-040",
+   "situation": "Tickets and Attractions",
+   "family": "Photographs and Rules",
+   "form": "polite",
+   "th": "ห้ามเอาอาหารเข้าไปครับ",
+   "en": "No food to be taken in.",
+   "bytes": 58752,
+   "voice": "niwat"
+  },
+  {
+   "id": "38-041",
+   "situation": "Tickets and Attractions",
+   "family": "Photographs and Rules",
+   "form": "you",
+   "th": "ถ่ายรูปได้ไหมครับ",
+   "en": "Can I take photographs?",
+   "bytes": 53856,
+   "voice": "niwat"
+  },
+  {
+   "id": "38-042",
+   "situation": "Tickets and Attractions",
+   "family": "Photographs and Rules",
+   "form": "you",
+   "th": "เอาน้ำเข้าไปได้ไหมครับ",
+   "en": "Can I take water in?",
+   "bytes": 55152,
+   "voice": "niwat"
+  },
+  {
+   "id": "39-037",
+   "situation": "Hospital Registration",
+   "family": "Blood Pressure",
+   "form": "polite",
+   "th": "วัดความดันนะครับ",
+   "en": "I'll take your blood pressure.",
+   "nw": [
+    [
+     "ความดัน",
+     "blood pressure"
+    ]
+   ],
+   "bytes": 54144,
+   "voice": "niwat"
+  },
+  {
+   "id": "39-038",
+   "situation": "Hospital Registration",
+   "family": "Blood Pressure",
+   "form": "polite",
+   "th": "ความดันปกติครับ",
+   "en": "Your blood pressure is normal.",
+   "nw": [
+    [
+     "ความดัน",
+     "blood pressure"
+    ]
+   ],
+   "bytes": 55584,
+   "voice": "niwat"
+  },
+  {
+   "id": "39-039",
+   "situation": "Hospital Registration",
+   "family": "Blood Pressure",
+   "form": "everyday",
+   "th": "ความดันสูงนิดหน่อยพี่",
+   "en": "Your blood pressure's a little high.",
+   "nw": [
+    [
+     "ความดัน",
+     "blood pressure"
+    ]
+   ],
+   "bytes": 61056,
+   "voice": "niwat"
+  },
+  {
+   "id": "39-040",
+   "situation": "Hospital Registration",
+   "family": "Blood Pressure",
+   "form": "polite",
+   "th": "นั่งพักห้านาที แล้ววัดความดันใหม่ครับ",
+   "en": "Sit and rest for five minutes, then I'll take it again.",
+   "nw": [
+    [
+     "ความดัน",
+     "blood pressure"
+    ]
+   ],
+   "bytes": 96768,
+   "voice": "niwat"
+  },
+  {
+   "id": "39-041",
+   "situation": "Hospital Registration",
+   "family": "Blood Pressure",
+   "form": "you",
+   "th": "ความดันเท่าไหร่ครับ",
+   "en": "What is my blood pressure?",
+   "nw": [
+    [
+     "ความดัน",
+     "blood pressure"
+    ]
+   ],
+   "bytes": 52848,
+   "voice": "niwat"
+  },
+  {
+   "id": "39-042",
+   "situation": "Hospital Registration",
+   "family": "Blood Pressure",
+   "form": "you",
+   "th": "ความดันสูงไหมครับ",
+   "en": "Is my blood pressure high?",
+   "nw": [
+    [
+     "ความดัน",
+     "blood pressure"
+    ]
+   ],
+   "bytes": 54144,
+   "voice": "niwat"
+  },
+  {
+   "id": "40-037",
+   "situation": "Doctor",
+   "family": "The Treatment",
+   "form": "polite",
+   "th": "หมอจะให้ยาไปกินครับ",
+   "en": "I'll give you some medicine to take.",
+   "bytes": 59904,
+   "voice": "niwat"
+  },
+  {
+   "id": "40-038",
+   "situation": "Doctor",
+   "family": "The Treatment",
+   "form": "polite",
+   "th": "ต้องฉีดยาวันนี้ครับ",
+   "en": "You need an injection today.",
+   "nw": [
+    [
+     "ฉีดยา",
+     "to give an injection"
+    ]
+   ],
+   "bytes": 56448,
+   "voice": "niwat"
+  },
+  {
+   "id": "40-039",
+   "situation": "Doctor",
+   "family": "The Treatment",
+   "form": "everyday",
+   "th": "ไม่ต้องฉีดยาพี่ กินยาพอ",
+   "en": "No injection needed. Tablets will do.",
+   "nw": [
+    [
+     "ฉีดยา",
+     "to give an injection"
+    ]
+   ],
+   "bytes": 85680,
+   "voice": "niwat"
+  },
+  {
+   "id": "40-040",
+   "situation": "Doctor",
+   "family": "The Treatment",
+   "form": "polite",
+   "th": "กินยาให้หมดนะครับ",
+   "en": "Finish all the medicine.",
+   "bytes": 54864,
+   "voice": "niwat"
+  },
+  {
+   "id": "40-041",
+   "situation": "Doctor",
+   "family": "The Treatment",
+   "form": "you",
+   "th": "ต้องฉีดยาไหมครับ",
+   "en": "Do I need an injection?",
+   "nw": [
+    [
+     "ฉีดยา",
+     "to give an injection"
+    ]
+   ],
+   "bytes": 54000,
+   "voice": "niwat"
+  },
+  {
+   "id": "40-042",
+   "situation": "Doctor",
+   "family": "The Treatment",
+   "form": "you",
+   "th": "ต้องกินยากี่วันครับ",
+   "en": "How many days do I take the medicine?",
+   "bytes": 60624,
+   "voice": "niwat"
+  },
+  {
+   "id": "36-043",
+   "situation": "Hotel",
+   "family": "A Problem with the Room",
+   "form": "you",
+   "th": "แอร์ในห้องเสียครับ",
+   "en": "The air-con in my room is broken.",
+   "bytes": 56160,
+   "voice": "niwat"
+  },
+  {
+   "id": "36-044",
+   "situation": "Hotel",
+   "family": "A Problem with the Room",
+   "form": "you",
+   "th": "น้ำร้อนไม่มีครับ",
+   "en": "There's no hot water.",
+   "bytes": 54144,
+   "voice": "niwat"
+  },
+  {
+   "id": "36-045",
+   "situation": "Hotel",
+   "family": "A Problem with the Room",
+   "form": "polite",
+   "th": "ขอโทษครับ เดี๋ยวส่งช่างขึ้นไปครับ",
+   "en": "I'm sorry. I'll send a technician up.",
+   "bytes": 84240,
+   "voice": "niwat"
+  },
+  {
+   "id": "36-046",
+   "situation": "Hotel",
+   "family": "A Problem with the Room",
+   "form": "everyday",
+   "th": "เดี๋ยวช่างขึ้นไปดูพี่",
+   "en": "A technician will come up and look.",
+   "bytes": 61632,
+   "voice": "niwat"
+  },
+  {
+   "id": "36-047",
+   "situation": "Hotel",
+   "family": "A Problem with the Room",
+   "form": "polite",
+   "th": "เปลี่ยนห้องให้ได้ครับ",
+   "en": "We can move you to another room.",
+   "bytes": 55008,
+   "voice": "niwat"
+  },
+  {
+   "id": "36-048",
+   "situation": "Hotel",
+   "family": "A Problem with the Room",
+   "form": "polite",
+   "th": "ช่างจะไปถึงในสิบนาทีครับ",
+   "en": "The technician will be there in ten minutes.",
+   "bytes": 66816,
+   "voice": "niwat"
+  },
+  {
+   "id": "37-043",
+   "situation": "Cinema",
+   "family": "Finding the Screen",
+   "form": "polite",
+   "th": "โรงสามครับ ทางซ้าย",
+   "en": "Screen three, on the left.",
+   "bytes": 68544,
+   "voice": "niwat"
+  },
+  {
+   "id": "37-044",
+   "situation": "Cinema",
+   "family": "Finding the Screen",
+   "form": "everyday",
+   "th": "โรงห้าอยู่ชั้นบนพี่",
+   "en": "Screen five is upstairs.",
+   "bytes": 61200,
+   "voice": "niwat"
+  },
+  {
+   "id": "37-045",
+   "situation": "Cinema",
+   "family": "Finding the Screen",
+   "form": "polite",
+   "th": "เข้าได้ก่อนหนังเริ่มสิบนาทีครับ",
+   "en": "You can go in ten minutes before the film starts.",
+   "bytes": 72864,
+   "voice": "niwat"
+  },
+  {
+   "id": "37-046",
+   "situation": "Cinema",
+   "family": "Finding the Screen",
+   "form": "polite",
+   "th": "ขอดูตั๋วหน่อยครับ",
+   "en": "May I see your tickets?",
+   "bytes": 52416,
+   "voice": "niwat"
+  },
+  {
+   "id": "37-047",
+   "situation": "Cinema",
+   "family": "Finding the Screen",
+   "form": "you",
+   "th": "โรงสามอยู่ทางไหนครับ",
+   "en": "Which way is screen three?",
+   "bytes": 58032,
+   "voice": "niwat"
+  },
+  {
+   "id": "37-048",
+   "situation": "Cinema",
+   "family": "Finding the Screen",
+   "form": "you",
+   "th": "เข้าได้หรือยังครับ",
+   "en": "Can we go in yet?",
+   "bytes": 50256,
+   "voice": "niwat"
+  },
+  {
+   "id": "38-043",
+   "situation": "Tickets and Attractions",
+   "family": "Leaving Your Bag",
+   "form": "polite",
+   "th": "ฝากกระเป๋าที่ทางเข้าครับ",
+   "en": "Leave your bag at the entrance.",
+   "bytes": 60480,
+   "voice": "niwat"
+  },
+  {
+   "id": "38-044",
+   "situation": "Tickets and Attractions",
+   "family": "Leaving Your Bag",
+   "form": "polite",
+   "th": "กระเป๋าใหญ่เอาเข้าไม่ได้ครับ",
+   "en": "Large bags can't be taken in.",
+   "bytes": 61920,
+   "voice": "niwat"
+  },
+  {
+   "id": "38-045",
+   "situation": "Tickets and Attractions",
+   "family": "Leaving Your Bag",
+   "form": "everyday",
+   "th": "ฝากของตรงนี้ได้พี่",
+   "en": "You can leave your things here.",
+   "bytes": 58464,
+   "voice": "niwat"
+  },
+  {
+   "id": "38-046",
+   "situation": "Tickets and Attractions",
+   "family": "Leaving Your Bag",
+   "form": "polite",
+   "th": "ฝากของฟรีครับ",
+   "en": "Leaving things is free.",
+   "nw": [
+    [
+     "ฟรี",
+     "free (no charge)"
+    ]
+   ],
+   "bytes": 51408,
+   "voice": "niwat"
+  },
+  {
+   "id": "38-047",
+   "situation": "Tickets and Attractions",
+   "family": "Leaving Your Bag",
+   "form": "you",
+   "th": "ฝากกระเป๋าได้ที่ไหนครับ",
+   "en": "Where can I leave my bag?",
+   "bytes": 56880,
+   "voice": "niwat"
+  },
+  {
+   "id": "38-048",
+   "situation": "Tickets and Attractions",
+   "family": "Leaving Your Bag",
+   "form": "you",
+   "th": "ฝากของเท่าไหร่ครับ",
+   "en": "How much is it to leave things?",
+   "bytes": 54864,
+   "voice": "niwat"
+  },
+  {
+   "id": "39-043",
+   "situation": "Hospital Registration",
+   "family": "The Nurse's Questions",
+   "form": "polite",
+   "th": "วัดไข้ก่อนนะครับ",
+   "en": "I'll take your temperature first.",
+   "bytes": 54576,
+   "voice": "niwat"
+  },
+  {
+   "id": "39-044",
+   "situation": "Hospital Registration",
+   "family": "The Nurse's Questions",
+   "form": "everyday",
+   "th": "ไม่มีไข้พี่",
+   "en": "No fever.",
+   "bytes": 48672,
+   "voice": "niwat"
+  },
+  {
+   "id": "39-045",
+   "situation": "Hospital Registration",
+   "family": "The Nurse's Questions",
+   "form": "polite",
+   "th": "แพ้ยาหรืออาหารอะไรไหมครับ",
+   "en": "Are you allergic to any medicine or food?",
+   "bytes": 66240,
+   "voice": "niwat"
+  },
+  {
+   "id": "39-046",
+   "situation": "Hospital Registration",
+   "family": "The Nurse's Questions",
+   "form": "polite",
+   "th": "กินยาอะไรอยู่ไหมครับ",
+   "en": "Are you taking any medicine?",
+   "bytes": 57312,
+   "voice": "niwat"
+  },
+  {
+   "id": "39-047",
+   "situation": "Hospital Registration",
+   "family": "The Nurse's Questions",
+   "form": "you",
+   "th": "ไม่แพ้อะไรครับ",
+   "en": "I'm not allergic to anything.",
+   "bytes": 52704,
+   "voice": "niwat"
+  },
+  {
+   "id": "39-048",
+   "situation": "Hospital Registration",
+   "family": "The Nurse's Questions",
+   "form": "you",
+   "th": "ผมไม่มีไข้ครับ",
+   "en": "I don't have a fever.",
+   "bytes": 50688,
+   "voice": "niwat"
+  },
+  {
+   "id": "40-043",
+   "situation": "Doctor",
+   "family": "The Doctor's Advice",
+   "form": "polite",
+   "th": "นอนพักสองสามวันครับ",
+   "en": "Rest in bed for two or three days.",
+   "bytes": 63504,
+   "voice": "niwat"
+  },
+  {
+   "id": "40-044",
+   "situation": "Doctor",
+   "family": "The Doctor's Advice",
+   "form": "everyday",
+   "th": "ดื่มน้ำเยอะๆ นะพี่",
+   "en": "Drink plenty of water.",
+   "bytes": 56880,
+   "voice": "niwat"
+  },
+  {
+   "id": "40-045",
+   "situation": "Doctor",
+   "family": "The Doctor's Advice",
+   "form": "polite",
+   "th": "ห้ามกินอาหารเผ็ดสามวันครับ",
+   "en": "No spicy food for three days.",
+   "bytes": 67680,
+   "voice": "niwat"
+  },
+  {
+   "id": "40-046",
+   "situation": "Doctor",
+   "family": "The Doctor's Advice",
+   "form": "polite",
+   "th": "ถ้าไม่ดีขึ้น กลับมาหาหมอครับ",
+   "en": "If it doesn't improve, come back and see me.",
+   "bytes": 80928,
+   "voice": "niwat"
+  },
+  {
+   "id": "40-047",
+   "situation": "Doctor",
+   "family": "The Doctor's Advice",
+   "form": "you",
+   "th": "ออกกำลังกายได้ไหมครับ",
+   "en": "Can I exercise?",
+   "bytes": 54720,
+   "voice": "niwat"
+  },
+  {
+   "id": "40-048",
+   "situation": "Doctor",
+   "family": "The Doctor's Advice",
+   "form": "you",
+   "th": "กินอะไรไม่ได้บ้างครับ",
+   "en": "What shouldn't I eat?",
+   "bytes": 53856,
+   "voice": "niwat"
+  },
+  {
+   "id": "36-049",
+   "situation": "Hotel",
+   "family": "Cleaning and Facilities",
+   "form": "polite",
+   "th": "ให้ทำห้องตอนนี้เลยไหมครับ",
+   "en": "Shall we make up the room now?",
+   "bytes": 62208,
+   "voice": "niwat"
+  },
+  {
+   "id": "36-050",
+   "situation": "Hotel",
+   "family": "Cleaning and Facilities",
+   "form": "everyday",
+   "th": "ทำห้องมั้ยพี่",
+   "en": "Room made up?",
+   "bytes": 49680,
+   "voice": "niwat"
+  },
+  {
+   "id": "36-051",
+   "situation": "Hotel",
+   "family": "Cleaning and Facilities",
+   "form": "polite",
+   "th": "สระว่ายน้ำเปิดถึงสองทุ่มครับ",
+   "en": "The pool is open until eight.",
+   "bytes": 64944,
+   "voice": "niwat"
+  },
+  {
+   "id": "36-052",
+   "situation": "Hotel",
+   "family": "Cleaning and Facilities",
+   "form": "polite",
+   "th": "ห้องออกกำลังกายอยู่ชั้นห้าครับ",
+   "en": "The gym is on floor five.",
+   "bytes": 64944,
+   "voice": "niwat"
+  },
+  {
+   "id": "36-053",
+   "situation": "Hotel",
+   "family": "Cleaning and Facilities",
+   "form": "you",
+   "th": "ช่วยทำห้องตอนบ่ายได้ไหมครับ",
+   "en": "Could you make up the room in the afternoon?",
+   "bytes": 65664,
+   "voice": "niwat"
+  },
+  {
+   "id": "36-054",
+   "situation": "Hotel",
+   "family": "Cleaning and Facilities",
+   "form": "you",
+   "th": "สระว่ายน้ำอยู่ชั้นไหนครับ",
+   "en": "Which floor is the pool on?",
+   "bytes": 58896,
+   "voice": "niwat"
+  },
+  {
+   "id": "37-049",
+   "situation": "Cinema",
+   "family": "When It Starts and Ends",
+   "form": "polite",
+   "th": "หนังเริ่มบ่ายสองสิบห้าครับ",
+   "en": "The film starts at 2.15.",
+   "bytes": 67536,
+   "voice": "niwat"
+  },
+  {
+   "id": "37-050",
+   "situation": "Cinema",
+   "family": "When It Starts and Ends",
+   "form": "polite",
+   "th": "หนังยาวสองชั่วโมงครึ่งครับ",
+   "en": "The film is two and a half hours long.",
+   "bytes": 65520,
+   "voice": "niwat"
+  },
+  {
+   "id": "37-051",
+   "situation": "Cinema",
+   "family": "When It Starts and Ends",
+   "form": "everyday",
+   "th": "หนังเริ่มแล้วพี่",
+   "en": "The film's started.",
+   "bytes": 51984,
+   "voice": "niwat"
+  },
+  {
+   "id": "37-052",
+   "situation": "Cinema",
+   "family": "When It Starts and Ends",
+   "form": "polite",
+   "th": "หนังจบประมาณห้าโมงครับ",
+   "en": "The film ends at about five.",
+   "bytes": 60480,
+   "voice": "niwat"
+  },
+  {
+   "id": "37-053",
+   "situation": "Cinema",
+   "family": "When It Starts and Ends",
+   "form": "you",
+   "th": "หนังเริ่มกี่โมงครับ",
+   "en": "What time does the film start?",
+   "bytes": 56736,
+   "voice": "niwat"
+  },
+  {
+   "id": "37-054",
+   "situation": "Cinema",
+   "family": "When It Starts and Ends",
+   "form": "you",
+   "th": "หนังจบกี่โมงครับ",
+   "en": "What time does the film end?",
+   "bytes": 56016,
+   "voice": "niwat"
+  },
+  {
+   "id": "38-049",
+   "situation": "Tickets and Attractions",
+   "family": "Tour Times",
+   "form": "polite",
+   "th": "รอบต่อไปสิบโมงครับ",
+   "en": "The next tour is at ten.",
+   "bytes": 58752,
+   "voice": "niwat"
+  },
+  {
+   "id": "38-050",
+   "situation": "Tickets and Attractions",
+   "family": "Tour Times",
+   "form": "polite",
+   "th": "รอบนี้เต็มแล้วครับ",
+   "en": "This tour is full.",
+   "bytes": 52848,
+   "voice": "niwat"
+  },
+  {
+   "id": "38-051",
+   "situation": "Tickets and Attractions",
+   "family": "Tour Times",
+   "form": "everyday",
+   "th": "มีรอบบ่ายพี่",
+   "en": "There's an afternoon tour.",
+   "bytes": 52848,
+   "voice": "niwat"
+  },
+  {
+   "id": "38-052",
+   "situation": "Tickets and Attractions",
+   "family": "Tour Times",
+   "form": "polite",
+   "th": "ใช้เวลาประมาณหนึ่งชั่วโมงครับ",
+   "en": "It takes about an hour.",
+   "bytes": 62640,
+   "voice": "niwat"
+  },
+  {
+   "id": "38-053",
+   "situation": "Tickets and Attractions",
+   "family": "Tour Times",
+   "form": "you",
+   "th": "รอบภาษาอังกฤษมีไหมครับ",
+   "en": "Is there a tour in English?",
+   "bytes": 60912,
+   "voice": "niwat"
+  },
+  {
+   "id": "38-054",
+   "situation": "Tickets and Attractions",
+   "family": "Tour Times",
+   "form": "you",
+   "th": "ใช้เวลานานไหมครับ",
+   "en": "Does it take long?",
+   "bytes": 52848,
+   "voice": "niwat"
+  },
+  {
+   "id": "39-049",
+   "situation": "Hospital Registration",
+   "family": "Where to Go Next",
+   "form": "polite",
+   "th": "เชิญห้องตรวจเบอร์ห้าครับ",
+   "en": "Examination room five, please.",
+   "bytes": 63216,
+   "voice": "niwat"
+  },
+  {
+   "id": "39-050",
+   "situation": "Hospital Registration",
+   "family": "Where to Go Next",
+   "form": "polite",
+   "th": "หมอยังไม่มาครับ รอสักครู่",
+   "en": "The doctor isn't here yet. One moment.",
+   "bytes": 82224,
+   "voice": "niwat"
+  },
+  {
+   "id": "39-051",
+   "situation": "Hospital Registration",
+   "family": "Where to Go Next",
+   "form": "everyday",
+   "th": "เข้าห้องได้เลยพี่",
+   "en": "You can go straight in.",
+   "bytes": 53136,
+   "voice": "niwat"
+  },
+  {
+   "id": "39-052",
+   "situation": "Hospital Registration",
+   "family": "Where to Go Next",
+   "form": "polite",
+   "th": "ตรวจเสร็จแล้ว ไปจ่ายเงินที่ชั้นหนึ่งครับ",
+   "en": "When you've been seen, pay on floor one.",
+   "bytes": 82368,
+   "voice": "niwat"
+  },
+  {
+   "id": "39-053",
+   "situation": "Hospital Registration",
+   "family": "Where to Go Next",
+   "form": "you",
+   "th": "ห้องตรวจอยู่ที่ไหนครับ",
+   "en": "Where is the examination room?",
+   "bytes": 58032,
+   "voice": "niwat"
+  },
+  {
+   "id": "39-054",
+   "situation": "Hospital Registration",
+   "family": "Where to Go Next",
+   "form": "you",
+   "th": "ต้องรอหมอนานไหมครับ",
+   "en": "Is it a long wait for the doctor?",
+   "bytes": 56592,
+   "voice": "niwat"
+  },
+  {
+   "id": "40-049",
+   "situation": "Doctor",
+   "family": "Test Results",
+   "form": "polite",
+   "th": "ผลเลือดปกติครับ",
+   "en": "Your blood results are normal.",
+   "bytes": 55440,
+   "voice": "niwat"
+  },
+  {
+   "id": "40-050",
+   "situation": "Doctor",
+   "family": "Test Results",
+   "form": "polite",
+   "th": "ต้องตรวจเพิ่มครับ",
+   "en": "We need more tests.",
+   "bytes": 51552,
+   "voice": "niwat"
+  },
+  {
+   "id": "40-051",
+   "situation": "Doctor",
+   "family": "Test Results",
+   "form": "everyday",
+   "th": "ผลดีทุกอย่างพี่",
+   "en": "The results are all good.",
+   "bytes": 54720,
+   "voice": "niwat"
+  },
+  {
+   "id": "40-052",
+   "situation": "Doctor",
+   "family": "Test Results",
+   "form": "polite",
+   "th": "ผลออกแล้ว หมอจะโทรบอกครับ",
+   "en": "When the results are out, I'll call you.",
+   "bytes": 76032,
+   "voice": "niwat"
+  },
+  {
+   "id": "40-053",
+   "situation": "Doctor",
+   "family": "Test Results",
+   "form": "you",
+   "th": "ผลเลือดเป็นยังไงครับ",
+   "en": "How are the blood results?",
+   "bytes": 55152,
+   "voice": "niwat"
+  },
+  {
+   "id": "40-054",
+   "situation": "Doctor",
+   "family": "Test Results",
+   "form": "you",
+   "th": "ต้องตรวจอะไรเพิ่มครับ",
+   "en": "What other tests do I need?",
+   "bytes": 56880,
+   "voice": "niwat"
+  },
+  {
+   "id": "36-055",
+   "situation": "Hotel",
+   "family": "Leaving the Hotel",
+   "form": "polite",
+   "th": "ใช้อะไรในห้องไหมครับ",
+   "en": "Did you have anything from the room?",
+   "bytes": 57888,
+   "voice": "niwat"
+  },
+  {
+   "id": "36-056",
+   "situation": "Hotel",
+   "family": "Leaving the Hotel",
+   "form": "everyday",
+   "th": "เรียกรถให้มั้ยพี่",
+   "en": "Shall I call you a car?",
+   "bytes": 55152,
+   "voice": "niwat"
+  },
+  {
+   "id": "36-057",
+   "situation": "Hotel",
+   "family": "Leaving the Hotel",
+   "form": "polite",
+   "th": "ทั้งหมดสี่พันแปดร้อยบาทครับ",
+   "en": "That's 4,800 baht altogether.",
+   "bytes": 72000,
+   "voice": "niwat"
+  },
+  {
+   "id": "36-058",
+   "situation": "Hotel",
+   "family": "Leaving the Hotel",
+   "form": "polite",
+   "th": "คืนมัดจำให้แล้วนะครับ",
+   "en": "Your deposit has been returned.",
+   "bytes": 58896,
+   "voice": "niwat"
+  },
+  {
+   "id": "36-059",
+   "situation": "Hotel",
+   "family": "Leaving the Hotel",
+   "form": "you",
+   "th": "ช่วยเรียกรถไปสนามบินให้หน่อยครับ",
+   "en": "Could you call me a car to the airport?",
+   "bytes": 67536,
+   "voice": "niwat"
+  },
+  {
+   "id": "36-060",
+   "situation": "Hotel",
+   "family": "Leaving the Hotel",
+   "form": "you",
+   "th": "ขอฝากกระเป๋าถึงบ่ายสามครับ",
+   "en": "I'd like to leave my bags until three.",
+   "bytes": 68256,
+   "voice": "niwat"
+  },
+  {
+   "id": "37-055",
+   "situation": "Cinema",
+   "family": "Changes",
+   "form": "polite",
+   "th": "ตั๋วเปลี่ยนรอบไม่ได้ครับ",
+   "en": "Tickets can't be moved to another showing.",
+   "bytes": 61056,
+   "voice": "niwat"
+  },
+  {
+   "id": "37-056",
+   "situation": "Cinema",
+   "family": "Changes",
+   "form": "everyday",
+   "th": "คืนตั๋วไม่ได้นะพี่",
+   "en": "No refunds on tickets.",
+   "bytes": 57888,
+   "voice": "niwat"
+  },
+  {
+   "id": "37-057",
+   "situation": "Cinema",
+   "family": "Changes",
+   "form": "polite",
+   "th": "เปลี่ยนที่นั่งได้ครับ",
+   "en": "You can change seats.",
+   "nw": [
+    [
+     "ที่นั่ง",
+     "seat"
+    ]
+   ],
+   "bytes": 52416,
+   "voice": "niwat"
+  },
+  {
+   "id": "37-058",
+   "situation": "Cinema",
+   "family": "Changes",
+   "form": "polite",
+   "th": "เรื่องนี้เด็กดูไม่ได้ครับ",
+   "en": "Children can't see this one.",
+   "bytes": 60336,
+   "voice": "niwat"
+  },
+  {
+   "id": "37-059",
+   "situation": "Cinema",
+   "family": "Changes",
+   "form": "you",
+   "th": "เปลี่ยนรอบได้ไหมครับ",
+   "en": "Can I change to another showing?",
+   "bytes": 55296,
+   "voice": "niwat"
+  },
+  {
+   "id": "37-060",
+   "situation": "Cinema",
+   "family": "Changes",
+   "form": "you",
+   "th": "หนังเรื่องนี้ดีไหมครับ",
+   "en": "Is this film any good?",
+   "bytes": 55152,
+   "voice": "niwat"
+  },
+  {
+   "id": "38-055",
+   "situation": "Tickets and Attractions",
+   "family": "Paying and Going In",
+   "form": "polite",
+   "th": "จ่ายเงินสดอย่างเดียวครับ",
+   "en": "Cash only.",
+   "bytes": 52992,
+   "voice": "niwat"
+  },
+  {
+   "id": "38-056",
+   "situation": "Tickets and Attractions",
+   "family": "Paying and Going In",
+   "form": "everyday",
+   "th": "สแกนได้พี่",
+   "en": "You can scan.",
+   "bytes": 49536,
+   "voice": "niwat"
+  },
+  {
+   "id": "38-057",
+   "situation": "Tickets and Attractions",
+   "family": "Paying and Going In",
+   "form": "polite",
+   "th": "ตั๋วใช้ได้วันเดียวนะครับ",
+   "en": "The ticket is valid for one day only.",
+   "bytes": 62496,
+   "voice": "niwat"
+  },
+  {
+   "id": "38-058",
+   "situation": "Tickets and Attractions",
+   "family": "Paying and Going In",
+   "form": "polite",
+   "th": "ทางเข้าอยู่ทางขวาครับ",
+   "en": "The entrance is on the right.",
+   "bytes": 59040,
+   "voice": "niwat"
+  },
+  {
+   "id": "38-059",
+   "situation": "Tickets and Attractions",
+   "family": "Paying and Going In",
+   "form": "you",
+   "th": "ทางเข้าอยู่ที่ไหนครับ",
+   "en": "Where is the entrance?",
+   "bytes": 54576,
+   "voice": "niwat"
+  },
+  {
+   "id": "38-060",
+   "situation": "Tickets and Attractions",
+   "family": "Paying and Going In",
+   "form": "you",
+   "th": "ตั๋วนี้ใช้ได้ถึงวันไหนครับ",
+   "en": "Until which day is this ticket valid?",
+   "bytes": 62928,
+   "voice": "niwat"
+  },
+  {
+   "id": "39-055",
+   "situation": "Hospital Registration",
+   "family": "Blood Tests",
+   "form": "polite",
+   "th": "หมอให้ตรวจเลือดครับ",
+   "en": "The doctor wants a blood test.",
+   "bytes": 57168,
+   "voice": "niwat"
+  },
+  {
+   "id": "39-056",
+   "situation": "Hospital Registration",
+   "family": "Blood Tests",
+   "form": "polite",
+   "th": "ไปห้องตรวจเลือดที่ชั้นสองครับ",
+   "en": "Go to the blood test room on floor two.",
+   "bytes": 67248,
+   "voice": "niwat"
+  },
+  {
+   "id": "39-057",
+   "situation": "Hospital Registration",
+   "family": "Blood Tests",
+   "form": "everyday",
+   "th": "เจ็บนิดเดียวพี่",
+   "en": "It only hurts a little.",
+   "bytes": 54288,
+   "voice": "niwat"
+  },
+  {
+   "id": "39-058",
+   "situation": "Hospital Registration",
+   "family": "Blood Tests",
+   "form": "polite",
+   "th": "ผลออกในหนึ่งชั่วโมงครับ",
+   "en": "The results come out in an hour.",
+   "bytes": 60048,
+   "voice": "niwat"
+  },
+  {
+   "id": "39-059",
+   "situation": "Hospital Registration",
+   "family": "Blood Tests",
+   "form": "you",
+   "th": "ผลออกเมื่อไหร่ครับ",
+   "en": "When do the results come out?",
+   "bytes": 54432,
+   "voice": "niwat"
+  },
+  {
+   "id": "39-060",
+   "situation": "Hospital Registration",
+   "family": "Blood Tests",
+   "form": "you",
+   "th": "ต้องตรวจเลือดไหมครับ",
+   "en": "Do I need a blood test?",
+   "bytes": 54288,
+   "voice": "niwat"
+  },
+  {
+   "id": "40-055",
+   "situation": "Doctor",
+   "family": "Coming Back",
+   "form": "polite",
+   "th": "นัดอีกครั้งอาทิตย์หน้าครับ",
+   "en": "Another appointment next week.",
+   "bytes": 62208,
+   "voice": "niwat"
+  },
+  {
+   "id": "40-056",
+   "situation": "Doctor",
+   "family": "Coming Back",
+   "form": "polite",
+   "th": "อีกสองอาทิตย์มาตรวจใหม่ครับ",
+   "en": "Come for another check in two weeks.",
+   "bytes": 66384,
+   "voice": "niwat"
+  },
+  {
+   "id": "40-057",
+   "situation": "Doctor",
+   "family": "Coming Back",
+   "form": "everyday",
+   "th": "ไม่ต้องมาแล้วพี่ หายแล้ว",
+   "en": "No need to come again. You're better.",
+   "bytes": 77616,
+   "voice": "niwat"
+  },
+  {
+   "id": "40-058",
+   "situation": "Doctor",
+   "family": "Coming Back",
+   "form": "polite",
+   "th": "รับยาที่ชั้นหนึ่งครับ",
+   "en": "Collect your medicine on floor one.",
+   "bytes": 59616,
+   "voice": "niwat"
+  },
+  {
+   "id": "40-059",
+   "situation": "Doctor",
+   "family": "Coming Back",
+   "form": "you",
+   "th": "ต้องมาหาหมออีกไหมครับ",
+   "en": "Do I need to see you again?",
+   "bytes": 57168,
+   "voice": "niwat"
+  },
+  {
+   "id": "40-060",
+   "situation": "Doctor",
+   "family": "Coming Back",
+   "form": "you",
+   "th": "ขอบคุณครับคุณหมอ",
+   "en": "Thank you, doctor.",
+   "bytes": 55584,
+   "voice": "niwat"
   }
  ]
 }
