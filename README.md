@@ -3,8 +3,9 @@
 A phone web app for Thai listening practice: recorded sentences, repeated on a schedule, for as long as you want to listen.
 
 - `docs/` is the app, served by GitHub Pages.  Plain HTML, CSS and JavaScript; no build step.
-- `docs/data/sentences.json` is the sentence list and `docs/audio/` holds one MP3 for each sentence.
-- `tools/make_sentence_audio.py` makes both from the voice scripts of the Thai course.
+- `sentences/*.tsv` is where sentences are written: id, situation, family, form (polite, everyday or you), Thai, English.  Row order is the order in which the app brings them in.  An id is never reused or changed, because listening progress is kept against it.
+- `sentences/words.tsv` lists the names, and the words allowed for a stated reason, that `tools/check_sentences.py` accepts on top of the learner's own word lists.
+- `tools/make_sentence_audio.py` makes `docs/data/sentences.json` and one MP3 for each sentence in `docs/audio/` from those files.
 - `tests/`: `node --test tests/schedule.test.js` checks the schedule; `python3 tests/smoke.py` runs a whole session in Chrome.
 - Bump `docs/version.js` for every app change: phones fetch the new version in the background and use it from the next launch.
 
