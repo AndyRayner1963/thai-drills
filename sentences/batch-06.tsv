@@ -1,0 +1,301 @@
+id	situation	family	form	thai	english
+26-001	Massage	Which Massage	polite	นวด อะไร ดี ครับ	Which massage would you like?
+26-002	Massage	Which Massage	everyday	นวด ไร พี่	What massage?
+26-003	Massage	Which Massage	polite	นวด ไทย หรือ นวด น้ำมัน ครับ	Thai massage or oil massage?
+26-004	Massage	Which Massage	polite	นวด เท้า หรือ นวด ตัว ครับ	Foot massage or body massage?
+26-005	Massage	Which Massage	you	นวด ไทย ครับ	Thai massage, please.
+26-006	Massage	Which Massage	you	นวด ไหล่ กับ หลัง ครับ	Shoulders and back, please.
+27-001	Laundry	Dropping It Off	polite	ซัก หรือ ซัก แห้ง ครับ	Wash or dry-clean?
+27-002	Laundry	Dropping It Off	everyday	ซัก อย่าง เดียว หรือ รีด ด้วย พี่	Wash only, or iron as well?
+27-003	Laundry	Dropping It Off	polite	ซัก รีด ใช่ ไหม ครับ	Wash and iron, is that right?
+27-004	Laundry	Dropping It Off	polite	มี กี่ ชิ้น ครับ	How many items are there?
+27-005	Laundry	Dropping It Off	you	ซัก กับ รีด ครับ	Wash and iron, please.
+27-006	Laundry	Dropping It Off	you	ซัก แห้ง ครับ	Dry-clean, please.
+28-001	Tailor	What Needs Doing	polite	ตัด ใหม่ หรือ แก้ ครับ	Something new made, or an alteration?
+28-002	Tailor	What Needs Doing	everyday	แก้ ตรงไหน พี่	Where does it need altering?
+28-003	Tailor	What Needs Doing	polite	แก้ กางเกง ใช่ ไหม ครับ	Trousers to alter, is that right?
+28-004	Tailor	What Needs Doing	polite	ตัด เสื้อ ใหม่ ไหม ครับ	Would you like a new shirt made?
+28-005	Tailor	What Needs Doing	you	ผม อยาก แก้ กางเกง ครับ	I'd like these trousers altered.
+28-006	Tailor	What Needs Doing	you	ผม อยาก ตัด เสื้อ ใหม่ ครับ	I'd like a new shirt made.
+29-001	Bike Shop	What Is Wrong with It	polite	จักรยาน เป็น อะไร ครับ	What's wrong with the bike?
+29-002	Bike Shop	What Is Wrong with It	everyday	รถ เป็น ไร พี่	What's up with the bike?
+29-003	Bike Shop	What Is Wrong with It	polite	เสีย ตรงไหน ครับ	Where is it faulty?
+29-004	Bike Shop	What Is Wrong with It	polite	เป็น มา นาน หรือยัง ครับ	Has it been like this for long?
+29-005	Bike Shop	What Is Wrong with It	you	ยาง รั่ว ครับ	The tyre has a puncture.
+29-006	Bike Shop	What Is Wrong with It	you	เบรก ไม่ ค่อย ดี ครับ	The brakes aren't very good.
+30-001	Motorbike Taxi	Where You Are Going	polite	ไป ที่ไหน ครับ	Where are you going?
+30-002	Motorbike Taxi	Where You Are Going	everyday	ไป ไหน ดี พี่	Where to?
+30-003	Motorbike Taxi	Where You Are Going	polite	ไป ปากซอย ใช่ ไหม ครับ	To the top of the soi, is that right?
+30-004	Motorbike Taxi	Where You Are Going	polite	ไป รถไฟฟ้า ใช่ ไหม ครับ	To the Skytrain, is that right?
+30-005	Motorbike Taxi	Where You Are Going	you	ไป ปากซอย ครับ	To the top of the soi, please.
+30-006	Motorbike Taxi	Where You Are Going	you	ไป รถไฟฟ้า ครับ	To the Skytrain, please.
+26-007	Massage	How Long	polite	นวด กี่ ชั่วโมง ครับ	How many hours?
+26-008	Massage	How Long	everyday	ชั่วโมง เดียว หรือ สอง ชั่วโมง พี่	One hour or two?
+26-009	Massage	How Long	polite	หนึ่ง ชั่วโมง สาม ร้อย บาท ครับ	One hour is three hundred baht.
+26-010	Massage	How Long	polite	สอง ชั่วโมง ห้า ร้อย ห้า สิบ บาท ครับ	Two hours is five hundred and fifty baht.
+26-011	Massage	How Long	you	หนึ่ง ชั่วโมง ครับ	One hour, please.
+26-012	Massage	How Long	you	ชั่วโมง ครึ่ง ได้ ไหม ครับ	Can I have an hour and a half?
+27-007	Laundry	Counting the Items	polite	เสื้อ ห้า ตัว | กางเกง สอง ตัว นะ ครับ	Five shirts and two pairs of trousers.
+27-008	Laundry	Counting the Items	polite	ทั้งหมด เจ็ด ชิ้น ครับ	Seven items altogether.
+27-009	Laundry	Counting the Items	everyday	นับ แล้ว แปด ชิ้น พี่	I count eight items.
+27-010	Laundry	Counting the Items	polite	ขอ นับ ก่อน นะ ครับ	Let me count them first.
+27-011	Laundry	Counting the Items	you	มี เสื้อ สาม ตัว ครับ	There are three shirts.
+27-012	Laundry	Counting the Items	you	ทั้งหมด กี่ ชิ้น ครับ	How many items altogether?
+28-007	Tailor	How Much Shorter	polite	แก้ ให้ สั้น ลง เท่าไหร่ ครับ	How much shorter shall I make them?
+28-008	Tailor	How Much Shorter	everyday	สั้น ลง กี่ นิ้ว พี่	How many inches shorter?
+28-009	Tailor	How Much Shorter	polite	สั้น ลง สอง นิ้ว ใช่ ไหม ครับ	Two inches shorter, is that right?
+28-010	Tailor	How Much Shorter	polite	ขา ยาว ไป นิดหน่อย นะ ครับ	The legs are a little too long.
+28-011	Tailor	How Much Shorter	you	สั้น ลง หนึ่ง นิ้ว ครับ	One inch shorter, please.
+28-012	Tailor	How Much Shorter	you	ขา ยาว ไป ครับ	The legs are too long.
+29-007	Bike Shop	Tyres	polite	ยาง หน้า หรือ ยาง หลัง ครับ	Front tyre or back tyre?
+29-008	Bike Shop	Tyres	everyday	ยาง รั่ว เหรอ พี่	A puncture?
+29-009	Bike Shop	Tyres	polite	ต้อง เปลี่ยน ยาง ใหม่ ครับ	The tyre needs replacing.
+29-010	Bike Shop	Tyres	polite	ปะ ยาง ได้ ครับ | ไม่ ต้อง เปลี่ยน	I can patch the tyre.  No need to replace it.
+29-011	Bike Shop	Tyres	you	ยาง หลัง ครับ	The back tyre.
+29-012	Bike Shop	Tyres	you	ปะ ได้ ไหม ครับ	Can you patch it?
+30-007	Motorbike Taxi	The Fare by Motorbike	polite	ยี่สิบ บาท ครับ	Twenty baht.
+30-008	Motorbike Taxi	The Fare by Motorbike	polite	ไป ปากซอย สิบ ห้า บาท ครับ	Fifteen baht to the top of the soi.
+30-009	Motorbike Taxi	The Fare by Motorbike	everyday	สาม สิบ พี่	Thirty.
+30-010	Motorbike Taxi	The Fare by Motorbike	polite	ไกล หน่อย | สี่ สิบ บาท ครับ	It's a bit far: forty baht.
+30-011	Motorbike Taxi	The Fare by Motorbike	you	ไป ปากซอย เท่าไหร่ ครับ	How much to the top of the soi?
+30-012	Motorbike Taxi	The Fare by Motorbike	you	ยี่สิบ บาท ได้ ไหม ครับ	Would you take twenty baht?
+26-013	Massage	Getting Ready	polite	เปลี่ยน เสื้อผ้า ก่อน นะ ครับ	Please get changed first.
+26-014	Massage	Getting Ready	everyday	เปลี่ยน ชุด ก่อน พี่	Get changed first.
+26-015	Massage	Getting Ready	polite	ล้าง เท้า ก่อน นะ ครับ	We'll wash your feet first.
+26-016	Massage	Getting Ready	polite	เชิญ ห้อง นี้ ครับ	This room, please.
+26-017	Massage	Getting Ready	you	เปลี่ยน เสื้อผ้า ที่ไหน ครับ	Where do I get changed?
+26-018	Massage	Getting Ready	you	เก็บ ของ ไว้ ที่ไหน ครับ	Where do I leave my things?
+27-013	Laundry	By the Kilo or the Piece	polite	ซัก กิโล ละ ห้า สิบ บาท ครับ	Washing is fifty baht a kilo.
+27-014	Laundry	By the Kilo or the Piece	polite	รีด ชิ้น ละ สิบ ห้า บาท ครับ	Ironing is fifteen baht an item.
+27-015	Laundry	By the Kilo or the Piece	everyday	สาม กิโล ร้อย ห้า สิบ พี่	Three kilos, a hundred and fifty.
+27-016	Laundry	By the Kilo or the Piece	polite	ซัก แห้ง ตัว ละ ร้อย ยี่สิบ บาท ครับ	Dry-cleaning is a hundred and twenty baht an item.
+27-017	Laundry	By the Kilo or the Piece	you	กิโล ละ กี่ บาท ครับ	How many baht a kilo?
+27-018	Laundry	By the Kilo or the Piece	you	ซัก แห้ง ตัว ละ เท่าไหร่ ครับ	How much is dry-cleaning per item?
+28-013	Tailor	The Waist	polite	เอว หลวม ไป ใช่ ไหม ครับ	The waist is too loose, is that right?
+28-014	Tailor	The Waist	everyday	เอว คับ เหรอ พี่	Waist too tight?
+28-015	Tailor	The Waist	polite	แก้ เอว เข้า หนึ่ง นิ้ว นะ ครับ	I'll take the waist in an inch.
+28-016	Tailor	The Waist	polite	เอว แก้ ออก ได้ อีก นิ้ว เดียว ครับ	The waist can be let out by only one more inch.
+28-017	Tailor	The Waist	you	เอว หลวม ไป ครับ	The waist is too loose.
+28-018	Tailor	The Waist	you	แก้ เอว ออก ได้ ไหม ครับ	Can you let the waist out?
+29-013	Bike Shop	Brakes	polite	เบรก หน้า หรือ เบรก หลัง ครับ	Front brake or back brake?
+29-014	Bike Shop	Brakes	polite	เบรก ต้อง เปลี่ยน ครับ	The brakes need replacing.
+29-015	Bike Shop	Brakes	everyday	เบรก หมด แล้ว พี่	The brakes are worn out.
+29-016	Bike Shop	Brakes	polite	ตั้ง เบรก ให้ ใหม่ ได้ ครับ	I can adjust the brakes for you.
+29-017	Bike Shop	Brakes	you	เบรก หลัง ครับ	The back brake.
+29-018	Bike Shop	Brakes	you	ช่วย ดู เบรก ให้ หน่อย ครับ	Could you look at the brakes for me?
+30-013	Motorbike Taxi	The Helmet	polite	ใส่ หมวกกันน็อก ด้วย นะ ครับ	Put the helmet on, please.
+30-014	Motorbike Taxi	The Helmet	everyday	เอา หมวกกันน็อก มั้ย พี่	Want a helmet?
+30-015	Motorbike Taxi	The Helmet	polite	หมวกกันน็อก อยู่ ข้างหลัง ครับ	The helmet is at the back.
+30-016	Motorbike Taxi	The Helmet	polite	ไม่ ใส่ หมวกกันน็อก ไม่ ได้ นะ ครับ	You have to wear a helmet.
+30-017	Motorbike Taxi	The Helmet	you	ขอ หมวกกันน็อก ด้วย ครับ	A helmet, please.
+30-018	Motorbike Taxi	The Helmet	you	หมวกกันน็อก เล็ก ไป ครับ	The helmet is too small.
+26-019	Massage	Face Down, Face Up	polite	นอน คว่ำ นะ ครับ	Lie face down, please.
+26-020	Massage	Face Down, Face Up	polite	นอน หงาย นะ ครับ	Lie on your back, please.
+26-021	Massage	Face Down, Face Up	everyday	นอน คว่ำ ก่อน พี่	Face down first.
+26-022	Massage	Face Down, Face Up	polite	นอน หงาย แล้ว ครับ | สบาย ไหม ครับ	On your back now.  Comfortable?
+26-023	Massage	Face Down, Face Up	you	นอน คว่ำ ใช่ ไหม ครับ	Face down, is that right?
+26-024	Massage	Face Down, Face Up	you	นอน หงาย หรือ นอน คว่ำ ครับ	On my back or face down?
+27-019	Laundry	When It Is Ready	polite	ได้ พรุ่งนี้ ตอน เย็น ครับ	It'll be ready tomorrow evening.
+27-020	Laundry	When It Is Ready	polite	ซัก แห้ง รอ สาม วัน ครับ	Dry-cleaning takes three days.
+27-021	Laundry	When It Is Ready	everyday	วันศุกร์ ได้ พี่	Ready on Friday.
+27-022	Laundry	When It Is Ready	polite	รับ ได้ หลัง ห้า โมง เย็น ครับ	You can collect after five in the evening.
+27-023	Laundry	When It Is Ready	you	ได้ วัน ไหน ครับ	Which day will it be ready?
+27-024	Laundry	When It Is Ready	you	พรุ่งนี้ เช้า ได้ ไหม ครับ	Can it be ready tomorrow morning?
+28-019	Tailor	Measuring	polite	ขอ วัด ตัว ก่อน นะ ครับ	Let me measure you first.
+28-020	Tailor	Measuring	everyday	วัด เอว ก่อน พี่	Waist first.
+28-021	Tailor	Measuring	polite	ยืน ตรงๆ นะ ครับ	Stand up straight, please.
+28-022	Tailor	Measuring	polite	ยก แขน ขึ้น หน่อย ครับ	Lift your arms a little.
+28-023	Tailor	Measuring	you	วัด แขน ด้วย ไหม ครับ	Are you measuring the arms as well?
+28-024	Tailor	Measuring	you	ผม ต้อง ยืน ตรงไหน ครับ	Where should I stand?
+29-019	Bike Shop	Chain and Gears	polite	โซ่ ต้อง ล้าง ครับ	The chain needs cleaning.
+29-020	Bike Shop	Chain and Gears	polite	เกียร์ เปลี่ยน ยาก ใช่ ไหม ครับ	The gears are hard to change, is that right?
+29-021	Bike Shop	Chain and Gears	everyday	โซ่ เก่า แล้ว พี่	The chain's old.
+29-022	Bike Shop	Chain and Gears	polite	เปลี่ยน โซ่ ใหม่ ดี กว่า ครับ	Better to fit a new chain.
+29-023	Bike Shop	Chain and Gears	you	เกียร์ เปลี่ยน ไม่ ได้ ครับ	The gears won't change.
+29-024	Bike Shop	Chain and Gears	you	โซ่ มี เสียง ดัง ครับ	The chain is noisy.
+30-019	Motorbike Taxi	Getting On	polite	ขึ้น ได้ เลย ครับ	Get on.
+30-020	Motorbike Taxi	Getting On	everyday	ขึ้น เลย พี่	Hop on.
+30-021	Motorbike Taxi	Getting On	polite	นั่ง ดีๆ นะ ครับ	Sit tight.
+30-022	Motorbike Taxi	Getting On	polite	ถือ ของ ไหว ไหม ครับ	Can you manage your things?
+30-023	Motorbike Taxi	Getting On	you	ขับ ช้าๆ หน่อย นะ ครับ	Ride slowly, please.
+30-024	Motorbike Taxi	Getting On	you	รอ สักครู่ ครับ | ผม ยัง ไม่ พร้อม	One moment.  I'm not ready yet.
+26-025	Massage	Turning Over, Sitting Up	polite	พลิก ตัว นะ ครับ	Turn over, please.
+26-026	Massage	Turning Over, Sitting Up	everyday	พลิก ตัว หน่อย พี่	Turn over.
+26-027	Massage	Turning Over, Sitting Up	polite	ลุก ขึ้น นั่ง นะ ครับ	Sit up, please.
+26-028	Massage	Turning Over, Sitting Up	polite	นั่ง หลัง ตรง นะ ครับ	Sit with your back straight.
+26-029	Massage	Turning Over, Sitting Up	you	พลิก ตัว ทาง ไหน ครับ	Which way do I turn?
+26-030	Massage	Turning Over, Sitting Up	you	ผม ลุก ได้ แล้ว ใช่ ไหม ครับ	I can get up now, is that right?
+27-025	Laundry	Express Service	polite	ด่วน ไหม ครับ	Is it urgent?
+27-026	Laundry	Express Service	everyday	เอา ด่วน มั้ย พี่	Want it express?
+27-027	Laundry	Express Service	polite	ซัก ด่วน เพิ่ม ห้า สิบ บาท ครับ	Express washing is fifty baht extra.
+27-028	Laundry	Express Service	polite	ด่วน ได้ วันนี้ ตอน เย็น ครับ	Express will be ready this evening.
+27-029	Laundry	Express Service	you	ไม่ ด่วน ครับ	It's not urgent.
+27-030	Laundry	Express Service	you	ผม ต้อง ใช้ พรุ่งนี้ ครับ	I need it tomorrow.
+28-025	Tailor	Zips and Stitching	polite	ซิป เสีย ใช่ ไหม ครับ	The zip is broken, is that right?
+28-026	Tailor	Zips and Stitching	polite	เปลี่ยน ซิป ใหม่ ร้อย บาท ครับ	A new zip is a hundred baht.
+28-027	Tailor	Zips and Stitching	everyday	เย็บ ตรง นี้ นะ พี่	I'll stitch it here.
+28-028	Tailor	Zips and Stitching	polite	ตรง นี้ ขาด | เย็บ ให้ ได้ ครับ	It's torn here.  I can stitch it for you.
+28-029	Tailor	Zips and Stitching	you	ช่วย เปลี่ยน ซิป ให้ หน่อย ครับ	Could you replace the zip for me?
+28-030	Tailor	Zips and Stitching	you	เย็บ ตรง นี้ ได้ ไหม ครับ	Can you stitch it here?
+29-025	Bike Shop	Parts	polite	ต้อง สั่ง อะไหล่ ครับ	I have to order the part.
+29-026	Bike Shop	Parts	everyday	อะไหล่ ไม่ มี อะ พี่	I haven't got the part.
+29-027	Bike Shop	Parts	polite	อะไหล่ มา อาทิตย์ หน้า ครับ	The part comes next week.
+29-028	Bike Shop	Parts	polite	มี อะไหล่ ใน ร้าน ครับ | ทำ ได้ เลย	I have the part in the shop.  I can do it now.
+29-029	Bike Shop	Parts	you	มี อะไหล่ ไหม ครับ	Do you have the part?
+29-030	Bike Shop	Parts	you	อะไหล่ มา เมื่อไหร่ ครับ	When does the part come?
+30-025	Motorbike Taxi	Which Side to Stop	polite	จอด ฝั่ง ไหน ครับ	Which side shall I stop on?
+30-026	Motorbike Taxi	Which Side to Stop	everyday	ฝั่ง นี้ หรือ ฝั่ง นั้น พี่	This side or that side?
+30-027	Motorbike Taxi	Which Side to Stop	polite	จอด ฝั่ง ซ้าย ใช่ ไหม ครับ	Stop on the left side, is that right?
+30-028	Motorbike Taxi	Which Side to Stop	polite	ต้อง ข้าม ไป ฝั่ง นั้น ไหม ครับ	Do you need to cross to that side?
+30-029	Motorbike Taxi	Which Side to Stop	you	จอด ฝั่ง นี้ ครับ	Stop on this side, please.
+30-030	Motorbike Taxi	Which Side to Stop	you	ฝั่ง ตรงข้าม ครับ	The opposite side, please.
+26-031	Massage	The Pressure	polite	แรง ไป ไหม ครับ	Is it too hard?
+26-032	Massage	The Pressure	everyday	เบา ไป มั้ย พี่	Too soft?
+26-033	Massage	The Pressure	polite	เอา แรง แค่ไหน ครับ	How hard would you like it?
+26-034	Massage	The Pressure	polite	แรง ขึ้น อีก ไหม ครับ	Any harder?
+26-035	Massage	The Pressure	you	เบา หน่อย ครับ	A bit softer, please.
+26-036	Massage	The Pressure	you	แรง อีก หน่อย ได้ ครับ	A bit harder is fine.
+27-031	Laundry	Stains	polite	มี คราบ ตรงไหน ไหม ครับ	Are there any stains anywhere?
+27-032	Laundry	Stains	polite	คราบ นี้ ออก ยาก ครับ	This stain is hard to get out.
+27-033	Laundry	Stains	everyday	คราบ ไม่ ออก อะ พี่	The stain won't come out.
+27-034	Laundry	Stains	polite	คราบ กาแฟ หรือ คราบ ไวน์ ครับ	A coffee stain or a wine stain?
+27-035	Laundry	Stains	you	มี คราบ ตรง นี้ ครับ	There's a stain here.
+27-036	Laundry	Stains	you	คราบ นี้ ออก ไหม ครับ	Will this stain come out?
+28-031	Tailor	Choosing the Cloth	polite	เลือก ผ้า ก่อน นะ ครับ	Choose the cloth first.
+28-032	Tailor	Choosing the Cloth	everyday	ผ้า นี้ ดี นะ พี่	This cloth is good.
+28-033	Tailor	Choosing the Cloth	polite	ผ้า หนา หรือ ผ้า บาง ครับ	Thick cloth or thin?
+28-034	Tailor	Choosing the Cloth	polite	ผ้า นี้ เมตร ละ สี่ ร้อย บาท ครับ	This cloth is four hundred baht a metre.
+28-035	Tailor	Choosing the Cloth	you	ขอ ผ้า บาง ครับ	Thin cloth, please.
+28-036	Tailor	Choosing the Cloth	you	ผ้า นี้ ร้อน ไหม ครับ	Is this cloth hot to wear?
+29-031	Bike Shop	The Cost of the Repair	polite	ค่า อะไหล่ ห้า ร้อย บาท ครับ	The part is five hundred baht.
+29-032	Bike Shop	The Cost of the Repair	polite	ค่า ซ่อม สอง ร้อย บาท ครับ	The repair is two hundred baht.
+29-033	Bike Shop	The Cost of the Repair	everyday	ทั้งหมด เจ็ด ร้อย พี่	Seven hundred altogether.
+29-034	Bike Shop	The Cost of the Repair	polite	ปะ ยาง ห้า สิบ บาท ครับ	Patching a tyre is fifty baht.
+29-035	Bike Shop	The Cost of the Repair	you	ซ่อม ทั้งหมด เท่าไหร่ ครับ	How much is the whole repair?
+29-036	Bike Shop	The Cost of the Repair	you	แพง ไป ครับ | ซ่อม เบรก อย่าง เดียว ก่อน	That's too much.  Just the brakes for now.
+30-031	Motorbike Taxi	The Way There	polite	เข้า ซอย นี้ ใช่ ไหม ครับ	Into this soi, is that right?
+30-032	Motorbike Taxi	The Way There	everyday	ซอย ไหน พี่	Which soi?
+30-033	Motorbike Taxi	The Way There	polite	ไป ทาง นี้ เร็ว กว่า นะ ครับ	It's quicker this way.
+30-034	Motorbike Taxi	The Way There	polite	ซอย นี้ รถติด ครับ | ไป อีก ทาง นะ ครับ	This soi is jammed.  I'll go the other way.
+30-035	Motorbike Taxi	The Way There	you	เข้า ซอย หน้า ครับ	Into the next soi, please.
+30-036	Motorbike Taxi	The Way There	you	ตรง ไป อีก นิด ครับ	Straight on a little more.
+26-037	Massage	Where It Aches	polite	ปวด ตรงไหน บ้าง ครับ	Where do you ache?
+26-038	Massage	Where It Aches	everyday	ตรง นี้ เจ็บ มั้ย พี่	Does it hurt here?
+26-039	Massage	Where It Aches	polite	ไหล่ ตึง มาก นะ ครับ	Your shoulders are very tight.
+26-040	Massage	Where It Aches	polite	นั่ง ทำงาน เยอะ ใช่ ไหม ครับ	You sit at work a lot, is that right?
+26-041	Massage	Where It Aches	you	ปวด ไหล่ กับ คอ ครับ	My shoulders and neck ache.
+26-042	Massage	Where It Aches	you	ตรง นั้น เจ็บ ครับ	It hurts there.
+27-037	Laundry	Buttons and Tears	polite	กระดุม หาย หนึ่ง เม็ด ครับ	One button is missing.
+27-038	Laundry	Buttons and Tears	everyday	กระดุม หาย นะ พี่	There's a button missing.
+27-039	Laundry	Buttons and Tears	polite	เสื้อ ตัว นี้ ขาด ตรง นี้ ครับ	This shirt is torn here.
+27-040	Laundry	Buttons and Tears	polite	ซ่อม กระดุม ให้ ได้ ครับ	We can fix the button for you.
+27-041	Laundry	Buttons and Tears	you	ช่วย ซ่อม กระดุม ให้ หน่อย ครับ	Could you fix the button for me?
+27-042	Laundry	Buttons and Tears	you	เสื้อ ขาด ตรงไหน ครับ	Where is the shirt torn?
+28-037	Tailor	The Fitting Date	polite	มา ลอง วันศุกร์ นะ ครับ	Come for a fitting on Friday.
+28-038	Tailor	The Fitting Date	polite	ลอง ครั้ง แรก อาทิตย์ หน้า ครับ	The first fitting is next week.
+28-039	Tailor	The Fitting Date	everyday	มา ลอง ก่อน นะ พี่	Come and try it first.
+28-040	Tailor	The Fitting Date	polite	ต้อง ลอง สอง ครั้ง ครับ	You need two fittings.
+28-041	Tailor	The Fitting Date	you	มา ลอง วัน ไหน ครับ	Which day do I come for the fitting?
+28-042	Tailor	The Fitting Date	you	ต้อง ลอง กี่ ครั้ง ครับ	How many fittings do I need?
+29-037	Bike Shop	When It Will Be Ready	polite	เสร็จ วันนี้ ตอน เย็น ครับ	Ready this evening.
+29-038	Bike Shop	When It Will Be Ready	polite	รอ ได้ ไหม ครับ | ครึ่ง ชั่วโมง เสร็จ	Can you wait?  Half an hour and it's done.
+29-039	Bike Shop	When It Will Be Ready	everyday	พรุ่งนี้ มา รับ นะ พี่	Collect it tomorrow.
+29-040	Bike Shop	When It Will Be Ready	polite	ฝาก รถ ไว้ ได้ ครับ	You can leave the bike here.
+29-041	Bike Shop	When It Will Be Ready	you	ผม รอ ได้ ครับ	I can wait.
+29-042	Bike Shop	When It Will Be Ready	you	ผม มา รับ พรุ่งนี้ ครับ	I'll collect it tomorrow.
+30-037	Motorbike Taxi	Arriving	polite	ถึง แล้ว ครับ	Here we are.
+30-038	Motorbike Taxi	Arriving	everyday	ตรง นี้ ใช่ ป่ะ พี่	Is this the place?
+30-039	Motorbike Taxi	Arriving	polite	จอด หน้า ร้าน นี้ ได้ ไหม ครับ	Can I stop outside this shop?
+30-040	Motorbike Taxi	Arriving	polite	เลย ไป อีก ไหม ครับ	Shall I go on further?
+30-041	Motorbike Taxi	Arriving	you	ลง ตรง นี้ ครับ	I'll get off here.
+30-042	Motorbike Taxi	Arriving	you	เลย ไป อีก หน่อย ครับ	A little further on, please.
+26-043	Massage	During the Massage	polite	เจ็บ บอก นะ ครับ	Tell me if it hurts.
+26-044	Massage	During the Massage	everyday	หลับ ได้ เลย นะ พี่	Go ahead and sleep.
+26-045	Massage	During the Massage	polite	หนาว ไหม ครับ	Are you cold?
+26-046	Massage	During the Massage	polite	ปิด แอร์ ไหม ครับ	Shall I turn the air-con off?
+26-047	Massage	During the Massage	you	หนาว นิดหน่อย ครับ	I'm a little cold.
+26-048	Massage	During the Massage	you	ตรง นี้ นวด อีก หน่อย ครับ	A bit more massage here, please.
+27-043	Laundry	Hung or Folded	polite	แขวน หรือ พับ ครับ	On hangers or folded?
+27-044	Laundry	Hung or Folded	everyday	พับ มั้ย พี่	Folded?
+27-045	Laundry	Hung or Folded	polite	เสื้อ เชิ้ต แขวน ทุก ตัว นะ ครับ	All the shirts go on hangers.
+27-046	Laundry	Hung or Folded	polite	รีด กางเกง ด้วย ไหม ครับ	Shall we iron the trousers as well?
+27-047	Laundry	Hung or Folded	you	เสื้อ แขวน ครับ | กางเกง พับ	Shirts on hangers, trousers folded.
+27-048	Laundry	Hung or Folded	you	ไม่ ต้อง รีด กางเกง ครับ	No need to iron the trousers.
+28-043	Tailor	At the Fitting	polite	ใส่ แล้ว เป็น ยังไง ครับ	How does it feel on?
+28-044	Tailor	At the Fitting	everyday	คับ ไป มั้ย พี่	Too tight?
+28-045	Tailor	At the Fitting	polite	แขน ยาว พอดี ไหม ครับ	Are the sleeves the right length?
+28-046	Tailor	At the Fitting	polite	ตรง ไหล่ พอดี แล้ว ครับ	It fits at the shoulders now.
+28-047	Tailor	At the Fitting	you	แขน ยาว ไป นิดหน่อย ครับ	The sleeves are a little too long.
+28-048	Tailor	At the Fitting	you	ตรง เอว คับ ไป ครับ	It's too tight at the waist.
+29-043	Bike Shop	A Service	polite	ล้าง รถ ด้วย ไหม ครับ	Shall I wash the bike as well?
+29-044	Bike Shop	A Service	everyday	เช็ค ทั้ง คัน มั้ย พี่	Check the whole bike?
+29-045	Bike Shop	A Service	polite	ควร เช็ค ทุก หก เดือน ครับ	It should be checked every six months.
+29-046	Bike Shop	A Service	polite	ลม ยาง อ่อน ครับ | เดี๋ยว เติม ให้	The tyres are soft.  I'll pump them up.
+29-047	Bike Shop	A Service	you	ช่วย เช็ค ทั้ง คัน ครับ	Please check the whole bike.
+29-048	Bike Shop	A Service	you	ช่วย เติม ลม ให้ หน่อย ครับ	Could you pump the tyres up for me?
+30-043	Motorbike Taxi	Paying the Rider	polite	มี ยี่สิบ บาท ไหม ครับ	Do you have twenty baht?
+30-044	Motorbike Taxi	Paying the Rider	everyday	ไม่ มี ทอน อะ พี่	I've got no change.
+30-045	Motorbike Taxi	Paying the Rider	polite	สแกน จ่าย ได้ ครับ	You can scan to pay.
+30-046	Motorbike Taxi	Paying the Rider	polite	ทอน แปด สิบ บาท ครับ	Eighty baht change.
+30-047	Motorbike Taxi	Paying the Rider	you	มี แต่ แบงค์ ร้อย ครับ	I only have a hundred-baht note.
+30-048	Motorbike Taxi	Paying the Rider	you	เก็บ ไว้ เลย ครับ	Keep it.
+26-049	Massage	Finishing	polite	เสร็จ แล้ว ครับ	All finished.
+26-050	Massage	Finishing	everyday	เสร็จ แล้ว พี่ | ลุก ช้าๆ นะ	All done.  Get up slowly.
+26-051	Massage	Finishing	polite	ดื่ม ชา ร้อน ก่อน นะ ครับ	Have some hot tea first.
+26-052	Massage	Finishing	polite	รู้สึก ดี ขึ้น ไหม ครับ	Do you feel better?
+26-053	Massage	Finishing	you	สบาย มาก ครับ	That feels great.
+26-054	Massage	Finishing	you	ดี ขึ้น เยอะ ครับ	Much better.
+27-049	Laundry	Collecting It	polite	มา รับ ผ้า ใช่ ไหม ครับ	Here to collect your laundry?
+27-050	Laundry	Collecting It	everyday	รับ ผ้า เหรอ พี่	Collecting laundry?
+27-051	Laundry	Collecting It	polite	ขอ ใบ รับ ผ้า ด้วย ครับ	Your laundry ticket, please.
+27-052	Laundry	Collecting It	polite	ชื่อ อะไร ครับ | เบอร์ โทร อะไร	What name, and what phone number?
+27-053	Laundry	Collecting It	you	ผม มา รับ ผ้า ครับ	I've come to collect my laundry.
+27-054	Laundry	Collecting It	you	ผม ทำ ใบ รับ ผ้า หาย ครับ	I've lost my laundry ticket.
+28-049	Tailor	When and How Much	polite	แก้ กางเกง ร้อย ห้า สิบ บาท ครับ	Altering trousers is a hundred and fifty baht.
+28-050	Tailor	When and How Much	polite	เสร็จ พรุ่งนี้ ตอน บ่าย ครับ	Ready tomorrow afternoon.
+28-051	Tailor	When and How Much	everyday	รอ รับ ได้ เลย พี่ | ยี่สิบ นาที	You can wait for it.  Twenty minutes.
+28-052	Tailor	When and How Much	polite	ตัด เสื้อ รอ หนึ่ง อาทิตย์ ครับ	A shirt takes a week to make.
+28-053	Tailor	When and How Much	you	เสร็จ วัน ไหน ครับ	Which day will it be ready?
+28-054	Tailor	When and How Much	you	รอ รับ วันนี้ ได้ ไหม ครับ	Can I wait and take it today?
+29-049	Bike Shop	Collecting the Bike	polite	เสร็จ แล้ว ครับ | ลอง ขี่ ดู นะ ครับ	It's done.  Try riding it.
+29-050	Bike Shop	Collecting the Bike	everyday	ลอง เบรก ดู พี่	Try the brakes.
+29-051	Bike Shop	Collecting the Bike	polite	เปลี่ยน ยาง กับ โซ่ ให้ แล้ว ครับ	I've replaced the tyre and the chain.
+29-052	Bike Shop	Collecting the Bike	polite	เกียร์ ตั้ง ใหม่ แล้ว ครับ	The gears have been adjusted.
+29-053	Bike Shop	Collecting the Bike	you	ดี ขึ้น มาก ครับ	Much better.
+29-054	Bike Shop	Collecting the Bike	you	เบรก ดี แล้ว ครับ | ขอบคุณ ครับ	The brakes are good now.  Thank you.
+30-049	Motorbike Taxi	Waiting and Return Trips	polite	ให้ รอ ไหม ครับ	Shall I wait?
+30-050	Motorbike Taxi	Waiting and Return Trips	everyday	รอ มั้ย พี่	Want me to wait?
+30-051	Motorbike Taxi	Waiting and Return Trips	polite	ไป กลับ ห้า สิบ บาท ครับ	There and back is fifty baht.
+30-052	Motorbike Taxi	Waiting and Return Trips	polite	รอ ได้ ห้า นาที นะ ครับ	I can wait five minutes.
+30-053	Motorbike Taxi	Waiting and Return Trips	you	รอ ผม ห้า นาที ได้ ไหม ครับ	Could you wait five minutes for me?
+30-054	Motorbike Taxi	Waiting and Return Trips	you	ไม่ ต้อง รอ ครับ	No need to wait.
+26-055	Massage	Paying, and Next Time	polite	จ่าย เงิน ข้างล่าง นะ ครับ	Please pay downstairs.
+26-056	Massage	Paying, and Next Time	everyday	ครั้ง หน้า มา ใหม่ นะ พี่	Come again.
+26-057	Massage	Paying, and Next Time	polite	ครั้ง หน้า จอง ก่อน ได้ นะ ครับ	Next time you can book ahead.
+26-058	Massage	Paying, and Next Time	polite	ซื้อ สิบ ครั้ง แถม หนึ่ง ครั้ง ครับ	Buy ten sessions and get one free.
+26-059	Massage	Paying, and Next Time	you	ครั้ง หน้า ขอ คุณ นวด อีก ได้ ไหม ครับ	Can I ask for you again next time?
+26-060	Massage	Paying, and Next Time	you	พรุ่งนี้ มี คิว ว่าง ไหม ครับ	Do you have a slot free tomorrow?
+27-055	Laundry	Paying, and a Missing Item	polite	ทั้งหมด สอง ร้อย แปด สิบ บาท ครับ	That's 280 baht altogether.
+27-056	Laundry	Paying, and a Missing Item	everyday	สาม ร้อย ยี่สิบ ครับ พี่	Three hundred and twenty.
+27-057	Laundry	Paying, and a Missing Item	polite	จ่าย ตอน มา รับ ก็ ได้ ครับ	You can pay when you collect.
+27-058	Laundry	Paying, and a Missing Item	polite	ยัง ไม่ เสร็จ อีก หนึ่ง ตัว ครับ	One item isn't ready yet.
+27-059	Laundry	Paying, and a Missing Item	you	จ่าย ตอนนี้ เลย ครับ	I'll pay now.
+27-060	Laundry	Paying, and a Missing Item	you	เสื้อ ผม หาย ไป หนึ่ง ตัว ครับ	One of my shirts is missing.
+28-055	Tailor	The Deposit	polite	ขอ มัดจำ ครึ่ง หนึ่ง ก่อน ครับ	Half as a deposit first, please.
+28-056	Tailor	The Deposit	polite	มัดจำ ห้า ร้อย บาท ครับ	The deposit is five hundred baht.
+28-057	Tailor	The Deposit	everyday	ไม่ ต้อง มัดจำ พี่	No deposit needed.
+28-058	Tailor	The Deposit	polite	จ่าย อีก ครึ่ง ตอน มา รับ ครับ	Pay the other half when you collect.
+28-059	Tailor	The Deposit	you	ต้อง มัดจำ เท่าไหร่ ครับ	How much is the deposit?
+28-060	Tailor	The Deposit	you	ผม จ่าย มัดจำ แล้ว ครับ	I've paid the deposit.
+29-055	Bike Shop	Lights and Helmets	polite	ต้องการ หมวก ไหม ครับ	Do you need a helmet?
+29-056	Bike Shop	Lights and Helmets	everyday	เอา ไฟ หน้า มั้ย พี่	Want a front light?
+29-057	Bike Shop	Lights and Helmets	polite	ไฟ หลัง อัน ละ สอง ร้อย ครับ	Back lights are two hundred each.
+29-058	Bike Shop	Lights and Helmets	polite	หมวก ไซซ์ อะไร ครับ	What size helmet?
+29-059	Bike Shop	Lights and Helmets	you	ขอ ดู ไฟ หน้า หน่อย ครับ	Let me see the front lights.
+29-060	Bike Shop	Lights and Helmets	you	หมวก นี้ เท่าไหร่ ครับ	How much is this helmet?
+30-055	Motorbike Taxi	The Motorbike Stand	polite	วิน อยู่ ปากซอย ครับ	The motorbike stand is at the top of the soi.
+30-056	Motorbike Taxi	The Motorbike Stand	everyday	วันนี้ วิน คิว ยาว พี่	There's a long queue at the stand today.
+30-057	Motorbike Taxi	The Motorbike Stand	polite	ฝนตก | ไป ไม่ ได้ ครับ	It's raining.  I can't go.
+30-058	Motorbike Taxi	The Motorbike Stand	polite	รอ คิว ก่อน นะ ครับ	Wait your turn, please.
+30-059	Motorbike Taxi	The Motorbike Stand	you	วิน อยู่ ที่ไหน ครับ	Where is the motorbike stand?
+30-060	Motorbike Taxi	The Motorbike Stand	you	ไป ได้ เลย ไหม ครับ	Can we go straight away?
