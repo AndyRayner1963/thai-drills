@@ -12,6 +12,8 @@ clip, and makes a file's length exactly bytes / 6000 seconds.
 
 Input   sentences/*.tsv: id, situation, family, form, thai, english.  The Thai is written with a space
         between words and | between clauses.  Row order is the order in which the app brings sentences in.
+        sentences/words.tsv: a word of kind "new" there is one the learner does not know yet; each sentence
+        that uses it carries the word and its English in the index ("nw"), for the app to show.
 Output  <out>/audio/<id>.mp3 and <out>/data/sentences.json
 Run     python3 tools/make_sentence_audio.py <out folder> sentences/batch-01.tsv [more .tsv ...] [--budget 150]
 Needs   pip install edge-tts, and ffmpeg.
@@ -82,12 +84,16 @@ async def main():
     out, files = args[0], args[1:]
     os.makedirs(os.path.join(out, "audio"), exist_ok=True); os.makedirs(os.path.join(out, "data"), exist_ok=True)
     os.makedirs(CACHE, exist_ok=True)
+    here = os.path.dirname(os.path.abspath(__file__))
+    new = {r["word"]: r["note"] for r in csv.DictReader(open(os.path.join(here, "..", "sentences", "words.tsv"), encoding="utf-8-sig"), delimiter="\t") if r["kind"] == "new"}
     items = []
     for path in files:
         for r in csv.DictReader(open(path, encoding="utf-8-sig"), delimiter="\t"):
             cl = clauses(r["thai"])
             items.append(dict(id=r["id"], situation=r["situation"], family=r["family"], form=r["form"],
                               th=" ".join(cl), en=r["english"].replace("  ", " "), _cl=cl))
+            nw = [[w, new[w]] for w in dict.fromkeys(r["thai"].replace("|", " ").split()) if w in new]
+            if nw: items[-1]["nw"] = nw
     assert len({i["id"] for i in items}) == len(items), "an id is used twice"
 
     sem = asyncio.Semaphore(4); jobs = []

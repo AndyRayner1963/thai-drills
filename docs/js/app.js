@@ -280,7 +280,7 @@ function player() {
         h('button.play', { type: 'button', id: 'play', 'data-action': 'play', 'aria-label': 'Play or pause', onclick: togglePlay }, '▶'),
         h('progress', { id: 'bar', max: Math.max(1, Math.round(ses.total)), value: 0 }),
         h('p.time', { id: 'time' }, `0:00 / ${clock(ses.total)}`)),
-      h('div.card' + (show ? '' : '.hidden'), { id: 'textcard' }, h('p.thai', { id: 'th' }, ''), h('p.en', { id: 'en' }, '')),
+      h('div.card' + (show ? '' : '.hidden'), { id: 'textcard' }, h('p.thai', { id: 'th' }, ''), h('p.en', { id: 'en' }, ''), h('p.new', { id: 'nw' }, '')),
       h('button.btn.secondary', { type: 'button', 'data-action': 'text', onclick: () => { store.saveSettings({ showText: !state.settings.showText }); state.settings = store.settings(); render(); renderPlayerLive(); } }, show ? 'Hide the words' : 'Show the words'),
       h('div.btnrow',
         h('button.btn.secondary', { type: 'button', 'data-action': 'back', onclick: () => skip(-1) }, '◀ Sentence'),
@@ -316,8 +316,11 @@ function renderPlayerLive() {
   set('time', `${clock(t)} / ${clock(ses.total)}`);
   set('play', audio.paused ? '▶' : '❚❚');
   const bar = document.getElementById('bar'); if (bar) bar.value = Math.round(t);
-  if (s) { set('th', s.th); set('en', s.en); }
+  if (s) { set('th', s.th); set('en', s.en); set('nw', newWords(s)); }
 }
+
+// The words in a sentence that are new to the learner, with their English: "ครบ = complete · โอน = to transfer".
+function newWords(s) { return (s.nw || []).map(([th, en]) => `${th} = ${en}`).join('  ·  '); }
 
 function review() {
   const ses = state.session;
@@ -326,18 +329,20 @@ function review() {
   const rows = ids.map(id => {
     const s = state.byId.get(id); const mark = state.marks[id] || 'ok';
     return h('div.card.rev', { 'data-id': id },
-      h('p.thai', s.th), h('p.en', `${s.en}  ·  heard ${plays[id]}×`),
+      h('p.thai', s.th), h('p.en', `${s.en}  ·  heard ${plays[id]}×`), s.nw ? h('p.new', newWords(s)) : null,
       h('div.seg.small', [['more', 'More often'], ['ok', 'OK'], ['less', 'Less often'], ['drop', 'Drop']].map(([m, label]) =>
         h('button' + (m === mark ? '.on' : ''), { type: 'button', 'data-mark': m, onclick: () => { state.marks[id] = m; render(); } }, label))));
   });
+  const fresh = new Map();
+  ids.forEach(id => (state.byId.get(id).nw || []).forEach(([th, en]) => fresh.set(th, en)));
   return [
     h('header.head', h('div.titles', h('h1', 'Review'), h('p', `${ids.length} sentences · ${clock(Math.min(ses.pos, ses.total || ses.pos))} heard`))),
     h('main.main',
       ids.length ? h('p.hint', 'Leave a sentence on OK, or say how often you want it.  Drop removes it for good.') :
         h('div.banner', 'No sentence was heard to the end, so nothing will be recorded.'),
-      rows,
-      h('div.card.testinfo', h('p.section-title', 'Test information'),
-        h('p.en', `Sentences completed: ${complete} of ${ses.queue.length}.  Updates received while the screen was off or the app was in the background: ${ses.hiddenTicks || 0}.  Restarts: ${ses.resumed || 0}.`))),
+      fresh.size ? h('div.card.words', h('p.section-title', 'New words in this session'),
+        [...fresh].map(([th, en]) => h('p.word', h('span.thai', th), h('span.en', en)))) : null,
+      rows),
     h('footer.dock', h('button.big', { type: 'button', 'data-action': 'save-review', onclick: saveReview }, 'Save')),
   ];
 }

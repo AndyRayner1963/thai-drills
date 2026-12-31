@@ -1,0 +1,301 @@
+id	situation	family	form	thai	english
+15-001	Food Delivery Rider	The Food Has Arrived	polite	อาหาร มา ส่ง ครับ	Your food delivery is here.
+15-002	Food Delivery Rider	The Food Has Arrived	everyday	อาหาร มา แล้ว พี่	Your food's here.
+15-003	Food Delivery Rider	The Food Has Arrived	polite	ตอนนี้ อยู่ ข้างล่าง แล้ว ครับ	I'm downstairs now.
+15-004	Food Delivery Rider	The Food Has Arrived	everyday	อยู่ ข้างล่าง แล้ว นะ พี่	I'm downstairs.
+15-005	Food Delivery Rider	The Food Has Arrived	you	เดี๋ยว ผม ลง ไป ข้างล่าง ครับ	I'll come downstairs.
+15-006	Food Delivery Rider	The Food Has Arrived	you	ฝาก ไว้ ที่ ล็อบบี้ ได้ เลย ครับ	Just leave it in the lobby.
+16-001	Collecting a Parcel	Which Room	polite	มา รับ พัสดุ เหรอ ครับ	Here to collect a parcel?
+16-002	Collecting a Parcel	Which Room	everyday	มา รับ ของ เหรอ พี่	Here for a parcel?
+16-003	Collecting a Parcel	Which Room	polite	ห้อง ไหน ครับ	Which room?
+16-004	Collecting a Parcel	Which Room	polite	ห้อง เบอร์ อะไร นะ ครับ	What was the room number?
+16-005	Collecting a Parcel	Which Room	you	ผม มา รับ พัสดุ ครับ	I've come to collect a parcel.
+16-006	Collecting a Parcel	Which Room	you	มี พัสดุ ถึง ห้อง ผม ไหม ครับ	Is there a parcel for my room?
+17-001	Post Office	What and Where	polite	ส่ง อะไร ครับ	What are you sending?
+17-002	Post Office	What and Where	everyday	ส่ง ไป ไหน พี่	Where's it going?
+17-003	Post Office	What and Where	polite	ส่ง ใน ประเทศ หรือ ต่างประเทศ ครับ	Within Thailand or abroad?
+17-004	Post Office	What and Where	polite	ส่ง ไป ประเทศ อะไร ครับ	Which country is it going to?
+17-005	Post Office	What and Where	you	ผม จะ ส่ง กล่อง นี้ ไป อังกฤษ ครับ	I'd like to send this box to England.
+17-006	Post Office	What and Where	you	ส่ง ไป เชียงใหม่ ครับ	It's going to Chiang Mai.
+18-001	Returning a Purchase	Opening the Call	polite	สวัสดี ครับ | มี อะไร ให้ ช่วย ครับ	Hello.  How can I help?
+18-002	Returning a Purchase	Opening the Call	everyday	มี ไร ให้ ช่วย ครับ พี่	What can I do for you?
+18-003	Returning a Purchase	Opening the Call	polite	ต้องการ คืน สินค้า ใช่ ไหม ครับ	You'd like to return an item, is that right?
+18-004	Returning a Purchase	Opening the Call	polite	ซื้อ จาก ร้าน ไหน ครับ	Which shop did you buy it from?
+18-005	Returning a Purchase	Opening the Call	you	ผม ต้องการ คืน สินค้า ครับ	I'd like to return an item.
+18-006	Returning a Purchase	Opening the Call	you	ผม ซื้อ เมื่อ อาทิตย์ ที่แล้ว ครับ	I bought it last week.
+19-001	Supermarket	Where Things Are	polite	หา อะไร อยู่ ครับ	What are you looking for?
+19-002	Supermarket	Where Things Are	everyday	หา ไร อยู่ พี่	Looking for something?
+19-003	Supermarket	Where Things Are	polite	นม อยู่ ข้างใน สุดท้าย ครับ	The milk is right at the far end.
+19-004	Supermarket	Where Things Are	polite	ขนมปัง อยู่ ทางขวา ครับ	The bread is on the right.
+19-005	Supermarket	Where Things Are	you	ไข่ อยู่ ตรงไหน ครับ	Where are the eggs?
+19-006	Supermarket	Where Things Are	you	กาแฟ อยู่ ที่ไหน ครับ	Where is the coffee?
+15-007	Food Delivery Rider	Whose Order	polite	ออเดอร์ จาก ร้าน กาแฟ ครับ	It's the order from the coffee shop.
+15-008	Food Delivery Rider	Whose Order	polite	ออเดอร์ ของ คุณ แอนดี้ ใช่ ไหม ครับ	Is this Khun Andy's order?
+15-009	Food Delivery Rider	Whose Order	everyday	ออเดอร์ พี่ แอนดี้ ป่ะ ครับ	Andy's order?
+15-010	Food Delivery Rider	Whose Order	polite	สั่ง ข้าวผัด กับ ต้มยำ ใช่ ไหม ครับ	You ordered fried rice and tom yum, is that right?
+15-011	Food Delivery Rider	Whose Order	you	ใช่ ครับ | ออเดอร์ ของ ผม ครับ	Yes, that's my order.
+15-012	Food Delivery Rider	Whose Order	you	ผม สั่ง สอง อย่าง ครับ	I ordered two things.
+16-007	Collecting a Parcel	Whose Name	polite	ชื่อ ผู้รับ ชื่อ อะไร ครับ	What is the recipient's name?
+16-008	Collecting a Parcel	Whose Name	everyday	ชื่อ ใคร พี่	Whose name?
+16-009	Collecting a Parcel	Whose Name	polite	ชื่อ ไม่ ตรง กับ ห้อง ครับ	The name doesn't match the room.
+16-010	Collecting a Parcel	Whose Name	polite	เป็น ชื่อ ผู้หญิง นะ ครับ	It's a woman's name.
+16-011	Collecting a Parcel	Whose Name	you	ชื่อ แอนดี้ ครับ | ห้อง นี้ ครับ	The name is Andy, this room.
+16-012	Collecting a Parcel	Whose Name	you	ของ เพื่อน ผม ครับ | ผม รับ แทน ได้ ไหม ครับ	It's my friend's.  Can I take it for them?
+17-007	Post Office	What Is Inside	polite	ข้างใน มี อะไร ครับ	What's inside?
+17-008	Post Office	What Is Inside	everyday	ใน กล่อง มี ไร พี่	What's in the box?
+17-009	Post Office	What Is Inside	polite	เป็น เอกสาร หรือ ของ ครับ	Is it documents or goods?
+17-010	Post Office	What Is Inside	polite	มี ของ ที่ แตก ได้ ไหม ครับ	Is there anything breakable?
+17-011	Post Office	What Is Inside	you	ข้างใน เป็น เสื้อผ้า ครับ	It's clothes inside.
+17-012	Post Office	What Is Inside	you	เป็น เอกสาร ครับ	It's documents.
+18-007	Returning a Purchase	The Order Number	polite	ขอ หมายเลข คำสั่งซื้อ หน่อย ครับ	May I have the order number?
+18-008	Returning a Purchase	The Order Number	everyday	ขอ เลข คำสั่งซื้อ หน่อย พี่	The order number, please.
+18-009	Returning a Purchase	The Order Number	polite	หมายเลข คำสั่งซื้อ อยู่ ใน แอป ครับ	The order number is in the app.
+18-010	Returning a Purchase	The Order Number	polite	คำสั่งซื้อ วันที่ สิบ ใช่ ไหม ครับ	The order of the tenth, is that right?
+18-011	Returning a Purchase	The Order Number	you	หมายเลข คำสั่งซื้อ อยู่ ตรงไหน ครับ	Where do I find the order number?
+18-012	Returning a Purchase	The Order Number	you	รอ สักครู่ ครับ | ผม กำลัง หา	One moment.  I'm looking for it.
+19-007	Supermarket	Departments	polite	อยู่ ที่ แผนก ผัก ครับ	It's in the vegetable section.
+19-008	Supermarket	Departments	polite	แผนก เนื้อ อยู่ ทางซ้าย ครับ	The meat section is on the left.
+19-009	Supermarket	Departments	everyday	ตรง ไป | แล้ว เลี้ยวขวา พี่	Straight on, then turn right.
+19-010	Supermarket	Departments	polite	อยู่ ชั้น สอง ครับ | ขึ้น ไป ได้ เลย	It's on floor two.  Go straight up.
+19-011	Supermarket	Departments	you	แผนก ปลา อยู่ ที่ไหน ครับ	Where is the fish section?
+19-012	Supermarket	Departments	you	แผนก ผลไม้ อยู่ ชั้น ไหน ครับ	Which floor is the fruit section on?
+15-013	Food Delivery Rider	Finding the Way In	polite	หา ทางเข้า ไม่ เจอ ครับ	I can't find the way in.
+15-014	Food Delivery Rider	Finding the Way In	everyday	เข้า ทาง ไหน พี่	Which way do I come in?
+15-015	Food Delivery Rider	Finding the Way In	polite	ยาม ไม่ ให้ เข้า ครับ	The guard won't let me in.
+15-016	Food Delivery Rider	Finding the Way In	polite	รถ จอด หน้า คอนโด ได้ ไหม ครับ	Can I park outside the condo?
+15-017	Food Delivery Rider	Finding the Way In	you	ทางเข้า อยู่ ทางซ้าย ครับ	The way in is on the left.
+15-018	Food Delivery Rider	Finding the Way In	you	บอก ยาม ว่า มา ส่ง อาหาร ครับ	Tell the guard you're delivering food.
+16-013	Collecting a Parcel	Signing for It	polite	เซ็น ชื่อ ตรง นี้ ครับ	Sign your name here.
+16-014	Collecting a Parcel	Signing for It	everyday	เซ็น ตรง นี้ นะ พี่	Sign here.
+16-015	Collecting a Parcel	Signing for It	polite	เขียน เบอร์ ห้อง ด้วย นะ ครับ	Write the room number as well.
+16-016	Collecting a Parcel	Signing for It	polite	ขอ ดู คีย์การ์ด หน่อย ครับ	May I see your key card?
+16-017	Collecting a Parcel	Signing for It	you	เซ็น แล้ว ครับ	I've signed.
+16-018	Collecting a Parcel	Signing for It	you	เขียน วันที่ ด้วย ไหม ครับ	Shall I write the date as well?
+17-013	Post Office	On the Scales	polite	วาง บน นี้ ครับ | ขอ ชั่ง ก่อน	Put it on here.  Let me weigh it first.
+17-014	Post Office	On the Scales	everyday	ชั่ง ก่อน นะ พี่	Let's weigh it first.
+17-015	Post Office	On the Scales	polite	หนัก สอง กิโล ครับ	It weighs two kilos.
+17-016	Post Office	On the Scales	polite	หนัก ห้า ร้อย กรัม ครับ	It weighs five hundred grams.
+17-017	Post Office	On the Scales	you	หนัก เท่าไหร่ ครับ	How much does it weigh?
+17-018	Post Office	On the Scales	you	กิโล ละ เท่าไหร่ ครับ	How much per kilo?
+18-013	Returning a Purchase	The Reason	polite	คืน เพราะ อะไร ครับ	Why are you returning it?
+18-014	Returning a Purchase	The Reason	everyday	ของ เป็น ไร พี่	What's wrong with it?
+18-015	Returning a Purchase	The Reason	polite	สินค้า เสีย หรือ ไม่ตรงปก ครับ	Is the item faulty or not as shown?
+18-016	Returning a Purchase	The Reason	polite	ไซซ์ ผิด หรือ สี ผิด ครับ	Wrong size or wrong colour?
+18-017	Returning a Purchase	The Reason	you	สินค้า ไม่ตรงปก ครับ	The item isn't as shown.
+18-018	Returning a Purchase	The Reason	you	ไซซ์ เล็ก ไป ครับ	The size is too small.
+19-013	Supermarket	Trolleys and Baskets	polite	รถเข็น อยู่ หน้า ร้าน ครับ	The trolleys are at the front of the shop.
+19-014	Supermarket	Trolleys and Baskets	polite	ตะกร้า อยู่ ตรง นั้น ครับ	The baskets are over there.
+19-015	Supermarket	Trolleys and Baskets	everyday	เอา ตะกร้า มั้ย พี่	Want a basket?
+19-016	Supermarket	Trolleys and Baskets	polite	รถเข็น ต้อง ใช้ เหรียญ สิบ บาท ครับ	The trolleys take a ten-baht coin.
+19-017	Supermarket	Trolleys and Baskets	you	รถเข็น อยู่ ที่ไหน ครับ	Where are the trolleys?
+19-018	Supermarket	Trolleys and Baskets	you	ขอ ตะกร้า ใบ หนึ่ง ครับ	A basket, please.
+15-019	Food Delivery Rider	Something Is Unavailable	polite	ร้าน บอก ว่า ไก่ หมด ครับ	The restaurant says the chicken has run out.
+15-020	Food Delivery Rider	Something Is Unavailable	everyday	ร้าน บอก ว่า ของ หมด อะ พี่	The restaurant says it's run out.
+15-021	Food Delivery Rider	Something Is Unavailable	polite	เปลี่ยน เป็น อย่าง อื่น ได้ ไหม ครับ	Can they change it to something else?
+15-022	Food Delivery Rider	Something Is Unavailable	polite	ร้าน ปิด แล้ว ครับ | ต้อง ยกเลิก ออเดอร์ ครับ	The restaurant has closed.  The order has to be cancelled.
+15-023	Food Delivery Rider	Something Is Unavailable	you	เปลี่ยน เป็น หมู ได้ ครับ	They can change it to pork.
+15-024	Food Delivery Rider	Something Is Unavailable	you	งั้น ยกเลิก ครับ	Then cancel it.
+16-019	Collecting a Parcel	Nothing in the System	polite	ยัง ไม่ มี พัสดุ มา ครับ	No parcel has come yet.
+16-020	Collecting a Parcel	Nothing in the System	everyday	ยัง ไม่ มา อะ พี่	It hasn't come yet.
+16-021	Collecting a Parcel	Nothing in the System	polite	ใน ระบบ ไม่ มี ชื่อ นี้ ครับ	That name isn't in the system.
+16-022	Collecting a Parcel	Nothing in the System	polite	เดี๋ยว ดู ใน ระบบ ให้ นะ ครับ	I'll look in the system for you.
+16-023	Collecting a Parcel	Nothing in the System	you	ใน ระบบ บอก ว่า ส่ง แล้ว ครับ	The system says it's been delivered.
+16-024	Collecting a Parcel	Nothing in the System	you	ช่วย ดู อีก ที ได้ ไหม ครับ	Could you look again?
+17-019	Post Office	Ordinary or Express	polite	ส่ง ธรรมดา หรือ ส่ง ด่วน ครับ	Ordinary or express?
+17-020	Post Office	Ordinary or Express	everyday	ด่วน มั้ย พี่	Express?
+17-021	Post Office	Ordinary or Express	polite	ส่ง ลงทะเบียน ไหม ครับ	Do you want it registered?
+17-022	Post Office	Ordinary or Express	polite	ส่ง ด่วน ถึง พรุ่งนี้ ครับ	Express arrives tomorrow.
+17-023	Post Office	Ordinary or Express	you	ส่ง ด่วน ครับ	Express, please.
+17-024	Post Office	Ordinary or Express	you	ส่ง ธรรมดา ก็ ได้ ครับ	Ordinary is fine.
+18-019	Returning a Purchase	More Questions	polite	ใช้ แล้ว หรือยัง ครับ	Have you used it yet?
+18-020	Returning a Purchase	More Questions	everyday	เปิด กล่อง ยัง พี่	Opened the box yet?
+18-021	Returning a Purchase	More Questions	polite	สินค้า เสีย ตรงไหน ครับ	Where is the item faulty?
+18-022	Returning a Purchase	More Questions	polite	ได้ ของ ผิด ใช่ ไหม ครับ	You received the wrong thing, is that right?
+18-023	Returning a Purchase	More Questions	you	ยัง ไม่ ได้ ใช้ ครับ	I haven't used it yet.
+18-024	Returning a Purchase	More Questions	you	ใช้ ไม่ ได้ ครับ	It doesn't work.
+19-019	Supermarket	Weighing	polite	ผลไม้ ต้อง ชั่ง ก่อน นะ ครับ	Fruit has to be weighed first.
+19-020	Supermarket	Weighing	everyday	ชั่ง ตรง นั้น นะ พี่	Weigh it over there.
+19-021	Supermarket	Weighing	polite	กิโล ละ ร้อย ยี่สิบ บาท ครับ	A hundred and twenty baht a kilo.
+19-022	Supermarket	Weighing	polite	ขีด ละ สี่ สิบ บาท ครับ	Forty baht per hundred grams.
+19-023	Supermarket	Weighing	you	ชั่ง ที่ไหน ครับ	Where do I weigh it?
+19-024	Supermarket	Weighing	you	ขอ สาม ขีด ครับ	Three hundred grams, please.
+15-025	Food Delivery Rider	Running Late	polite	ร้าน ยัง ทำ ไม่ เสร็จ ครับ	The restaurant hasn't finished it yet.
+15-026	Food Delivery Rider	Running Late	everyday	รอ อาหาร อยู่ นะ พี่	I'm waiting for the food.
+15-027	Food Delivery Rider	Running Late	polite	อีก ประมาณ ยี่สิบ นาที ถึง ครับ	I'll be there in about twenty minutes.
+15-028	Food Delivery Rider	Running Late	polite	ขอโทษ ที่ มา ช้า ครับ | รถติด	Sorry I'm late.  The traffic was bad.
+15-029	Food Delivery Rider	Running Late	you	ไม่เป็นไร ครับ | ผม รอ ได้	No problem.  I can wait.
+15-030	Food Delivery Rider	Running Late	you	อีก กี่ นาที ถึง ครับ	How many more minutes?
+16-025	Collecting a Parcel	The Notification	polite	ได้ รับ แจ้งเตือน ไหม ครับ	Did you get a notification?
+16-026	Collecting a Parcel	The Notification	everyday	มี แจ้งเตือน มั้ย พี่	Got a notification?
+16-027	Collecting a Parcel	The Notification	polite	เรา ส่ง แจ้งเตือน ทาง แอป ครับ	We send the notification through the app.
+16-028	Collecting a Parcel	The Notification	polite	ขอ ดู แจ้งเตือน หน่อย ครับ	May I see the notification?
+16-029	Collecting a Parcel	The Notification	you	ผม ได้ รับ แจ้งเตือน ตอน เช้า ครับ	I got the notification this morning.
+16-030	Collecting a Parcel	The Notification	you	ผม ไม่ ได้ รับ แจ้งเตือน ครับ	I didn't get a notification.
+17-025	Post Office	What It Costs	polite	ส่ง ธรรมดา สี่ สิบ บาท ครับ	Ordinary post is forty baht.
+17-026	Post Office	What It Costs	polite	ส่ง ด่วน แปด สิบ ห้า บาท ครับ	Express is eighty-five baht.
+17-027	Post Office	What It Costs	everyday	ต่างประเทศ พัน สอง ร้อย พี่	Abroad is twelve hundred.
+17-028	Post Office	What It Costs	polite	ส่ง ต่างประเทศ แพง กว่า นะ ครับ	Sending abroad costs more.
+17-029	Post Office	What It Costs	you	ส่ง ธรรมดา เท่าไหร่ ครับ	How much is ordinary post?
+17-030	Post Office	What It Costs	you	ส่ง ต่างประเทศ เท่าไหร่ ครับ	How much is it to send abroad?
+18-025	Returning a Purchase	Photographs	polite	ช่วย ถ่ายรูป สินค้า ส่ง มา ได้ ไหม ครับ	Could you photograph the item and send it?
+18-026	Returning a Purchase	Photographs	everyday	ส่ง รูป มา หน่อย พี่	Send me a photo.
+18-027	Returning a Purchase	Photographs	polite	ส่ง รูป ทาง แอป ได้ เลย ครับ	You can send the photo through the app.
+18-028	Returning a Purchase	Photographs	polite	ได้ รับ รูป แล้ว ครับ	I've received the photo.
+18-029	Returning a Purchase	Photographs	you	ผม ส่ง รูป แล้ว ครับ	I've sent the photo.
+18-030	Returning a Purchase	Photographs	you	ส่ง รูป ทาง ไหน ครับ	How do I send the photo?
+19-025	Supermarket	At the Counter	polite	เอา กี่ กรัม ครับ	How many grams would you like?
+19-026	Supermarket	At the Counter	everyday	เอา กี่ ขีด พี่	How many hundred grams?
+19-027	Supermarket	At the Counter	polite	ครึ่ง กิโล พอ ไหม ครับ	Is half a kilo enough?
+19-028	Supermarket	At the Counter	polite	หั่น ไหม ครับ	Shall I slice it?
+19-029	Supermarket	At the Counter	you	ขอ ครึ่ง กิโล ครับ	Half a kilo, please.
+19-030	Supermarket	At the Counter	you	หั่น ด้วย ครับ	Sliced, please.
+15-031	Food Delivery Rider	What There Is to Pay	polite	ทั้งหมด สอง ร้อย สาม สิบ บาท ครับ	That's 230 baht altogether.
+15-032	Food Delivery Rider	What There Is to Pay	polite	ค่า อาหาร สอง ร้อย | ค่าส่ง สาม สิบ บาท ครับ	Two hundred for the food and thirty for delivery.
+15-033	Food Delivery Rider	What There Is to Pay	everyday	จ่าย เงินสด หรือ โอน พี่	Cash or transfer?
+15-034	Food Delivery Rider	What There Is to Pay	polite	จ่าย ใน แอป แล้ว ใช่ ไหม ครับ	You've already paid in the app, is that right?
+15-035	Food Delivery Rider	What There Is to Pay	you	โอน ได้ ไหม ครับ	Can I pay by transfer?
+15-036	Food Delivery Rider	What There Is to Pay	you	ผม จ่าย ใน แอป แล้ว ครับ	I've already paid in the app.
+16-031	Collecting a Parcel	Envelopes and Documents	polite	มี ซอง เอกสาร หนึ่ง ซอง ครับ	There's one envelope of documents.
+16-032	Collecting a Parcel	Envelopes and Documents	polite	มี จดหมาย กับ ซอง เล็ก ครับ	There's a letter and a small envelope.
+16-033	Collecting a Parcel	Envelopes and Documents	everyday	มี ซอง เดียว พี่	Just one envelope.
+16-034	Collecting a Parcel	Envelopes and Documents	polite	เอกสาร ต้อง เซ็น รับ เอง ครับ	You have to sign for documents yourself.
+16-035	Collecting a Parcel	Envelopes and Documents	you	มี เอกสาร ถึง ผม ไหม ครับ	Are there any documents for me?
+16-036	Collecting a Parcel	Envelopes and Documents	you	ผม รอ ซอง เอกสาร อยู่ ครับ	I'm expecting an envelope of documents.
+17-031	Post Office	The Form	polite	กรอก แบบฟอร์ม นี้ ก่อน นะ ครับ	Fill in this form first.
+17-032	Post Office	The Form	everyday	กรอก แบบฟอร์ม ด้วย นะ พี่	Fill in the form as well.
+17-033	Post Office	The Form	polite	เขียน เป็น ภาษาอังกฤษ ได้ ครับ	You can write in English.
+17-034	Post Office	The Form	polite	เซ็น ชื่อ ข้างล่าง นะ ครับ	Sign your name at the bottom.
+17-035	Post Office	The Form	you	แบบฟอร์ม อยู่ ที่ไหน ครับ	Where are the forms?
+17-036	Post Office	The Form	you	เขียน ตรงไหน ครับ	Where do I write?
+18-031	Returning a Purchase	Packing It Up	polite	ช่วย แพ็ค ใส่ กล่อง ด้วย นะ ครับ	Please pack it in a box.
+18-032	Returning a Purchase	Packing It Up	everyday	แพ็ค ไว้ เลย นะ พี่	Go ahead and pack it.
+18-033	Returning a Purchase	Packing It Up	polite	ใส่ ใบเสร็จ ใน กล่อง ด้วย นะ ครับ	Put the receipt in the box as well.
+18-034	Returning a Purchase	Packing It Up	polite	แพ็ค เสร็จ แล้ว | บอก ผม นะ ครับ	Tell me when it's packed.
+18-035	Returning a Purchase	Packing It Up	you	ผม แพ็ค แล้ว ครับ	I've packed it.
+18-036	Returning a Purchase	Packing It Up	you	ผม ไม่ มี กล่อง แล้ว ครับ	I no longer have the box.
+19-031	Supermarket	Fresh and Frozen	polite	ของ แช่แข็ง อยู่ ข้างใน ครับ	The frozen food is further in.
+19-032	Supermarket	Fresh and Frozen	polite	ปลา สด หรือ ปลา แช่แข็ง ครับ	Fresh fish or frozen?
+19-033	Supermarket	Fresh and Frozen	everyday	กุ้ง แช่แข็ง หมด อะ พี่	We're out of frozen prawns.
+19-034	Supermarket	Fresh and Frozen	polite	ของ สด มา ทุก เช้า ครับ	Fresh produce comes in every morning.
+19-035	Supermarket	Fresh and Frozen	you	มี กุ้ง แช่แข็ง ไหม ครับ	Do you have frozen prawns?
+19-036	Supermarket	Fresh and Frozen	you	ปลา นี้ สด ไหม ครับ	Is this fish fresh?
+15-037	Food Delivery Rider	Paying by Transfer	polite	โอน มา ที่ เบอร์ นี้ ได้ เลย ครับ	You can transfer to this number.
+15-038	Food Delivery Rider	Paying by Transfer	everyday	โอน แล้ว ขอ ดู หน่อย นะ พี่	Show me once you've transferred.
+15-039	Food Delivery Rider	Paying by Transfer	polite	ได้ รับ เงิน แล้ว ครับ	I've received the money.
+15-040	Food Delivery Rider	Paying by Transfer	polite	ไม่ มี เงินทอน ครับ | โอน ได้ ไหม ครับ	I have no change.  Can you transfer?
+15-041	Food Delivery Rider	Paying by Transfer	you	โอน แล้ว นะ ครับ	I've transferred it.
+15-042	Food Delivery Rider	Paying by Transfer	you	รอ สักครู่ ครับ | ผม กำลัง โอน	One moment.  I'm transferring now.
+16-037	Collecting a Parcel	Who Sent It	polite	ผู้ส่ง ชื่อ อะไร ครับ	What is the sender's name?
+16-038	Collecting a Parcel	Who Sent It	everyday	ใคร ส่ง มา พี่	Who sent it?
+16-039	Collecting a Parcel	Who Sent It	polite	ผู้ส่ง คือ ลาซาด้า ครับ	The sender is Lazada.
+16-040	Collecting a Parcel	Who Sent It	polite	กล่อง นี้ ไม่ มี ชื่อ ผู้ส่ง ครับ	This box has no sender's name.
+16-041	Collecting a Parcel	Who Sent It	you	ผู้ส่ง คือ ธนาคาร ครับ	The sender is the bank.
+16-042	Collecting a Parcel	Who Sent It	you	ผม ไม่ ทราบ ชื่อ ผู้ส่ง ครับ	I don't know the sender's name.
+17-037	Post Office	Address and Postcode	polite	เขียน ที่อยู่ ผู้รับ ตรง นี้ ครับ	Write the recipient's address here.
+17-038	Post Office	Address and Postcode	polite	ขอ รหัสไปรษณีย์ ด้วย ครับ	The postcode as well, please.
+17-039	Post Office	Address and Postcode	everyday	รหัสไปรษณีย์ อะไร พี่	What's the postcode?
+17-040	Post Office	Address and Postcode	polite	ที่อยู่ ผู้ส่ง เขียน ข้างหลัง ครับ	The sender's address goes on the back.
+17-041	Post Office	Address and Postcode	you	ผม ไม่ ทราบ รหัสไปรษณีย์ ครับ	I don't know the postcode.
+17-042	Post Office	Address and Postcode	you	เขียน ที่อยู่ ผู้ส่ง ด้วย ไหม ครับ	Do I write the sender's address as well?
+18-037	Returning a Purchase	The Pick-Up	polite	จะ มี คน ไป รับ ที่ บ้าน ครับ	Someone will collect it from your home.
+18-038	Returning a Purchase	The Pick-Up	polite	สะดวก ให้ ไป รับ วัน ไหน ครับ	Which day suits you for collection?
+18-039	Returning a Purchase	The Pick-Up	everyday	พรุ่งนี้ ไป รับ ได้ มั้ย พี่	Can we collect tomorrow?
+18-040	Returning a Purchase	The Pick-Up	polite	ไป รับ ก่อน เที่ยง นะ ครับ	We'll collect before noon.
+18-041	Returning a Purchase	The Pick-Up	you	พรุ่งนี้ ตอน บ่าย สะดวก ครับ	Tomorrow afternoon suits me.
+18-042	Returning a Purchase	The Pick-Up	you	ผม ไป ส่ง เอง ได้ ไหม ครับ	Can I drop it off myself?
+19-037	Supermarket	Free Offers	polite	ซื้อ สอง แถม หนึ่ง ฟรี ครับ	Buy two, get one free.
+19-038	Supermarket	Free Offers	polite	สมัคร สมาชิก ฟรี ครับ	Membership is free.
+19-039	Supermarket	Free Offers	everyday	อัน นี้ แถม ฟรี นะ พี่	This one comes free.
+19-040	Supermarket	Free Offers	polite	ถุง ไม่ ฟรี นะ ครับ | ใบ ละ สอง บาท	Bags aren't free: two baht each.
+19-041	Supermarket	Free Offers	you	อัน นี้ ฟรี เหรอ ครับ	Is this one free?
+19-042	Supermarket	Free Offers	you	ผม ไม่ ได้ เป็น สมาชิก ครับ	I'm not a member.
+15-043	Food Delivery Rider	Is It All There	polite	อาหาร ครบ ไหม ครับ	Is all the food there?
+15-044	Food Delivery Rider	Is It All There	everyday	ครบ มั้ย พี่	All there?
+15-045	Food Delivery Rider	Is It All There	polite	มี สาม ถุง นะ ครับ	There are three bags.
+15-046	Food Delivery Rider	Is It All There	polite	น้ำ อยู่ ใน ถุง เล็ก ครับ	The drinks are in the small bag.
+15-047	Food Delivery Rider	Is It All There	you	ครบ ครับ | ขอบคุณ ครับ	It's all there, thank you.
+15-048	Food Delivery Rider	Is It All There	you	ไม่ ครบ ครับ | ไม่ มี ข้าวผัด	It's not all there.  There's no fried rice.
+16-043	Collecting a Parcel	A Big Box	polite	กล่อง ใหญ่ อยู่ ข้างใน ครับ	The big box is inside.
+16-044	Collecting a Parcel	A Big Box	everyday	กล่อง ใหญ่ มาก เลย พี่	It's a really big box.
+16-045	Collecting a Parcel	A Big Box	polite	ถือ ไหว ไหม ครับ	Can you manage to carry it?
+16-046	Collecting a Parcel	A Big Box	polite	ให้ ช่วย ถือ ขึ้น ไป ไหม ครับ	Shall I help you carry it up?
+16-047	Collecting a Parcel	A Big Box	you	ผม ถือ เอง ได้ ครับ	I can carry it myself.
+16-048	Collecting a Parcel	A Big Box	you	ช่วย ถือ หน่อย ได้ ไหม ครับ	Could you help me carry it?
+17-043	Post Office	When It Arrives	polite	ถึง ใน สาม วัน ครับ	It arrives within three days.
+17-044	Post Office	When It Arrives	polite	ต่างประเทศ ประมาณ สอง อาทิตย์ ครับ	Abroad takes about two weeks.
+17-045	Post Office	When It Arrives	everyday	พรุ่งนี้ ถึง พี่	It'll arrive tomorrow.
+17-046	Post Office	When It Arrives	polite	วันเสาร์ อาทิตย์ ไม่ ส่ง นะ ครับ	There's no delivery at weekends.
+17-047	Post Office	When It Arrives	you	กี่ วัน ถึง ครับ	How many days does it take?
+17-048	Post Office	When It Arrives	you	ถึง วัน ไหน ครับ	Which day does it arrive?
+18-043	Returning a Purchase	How the Refund Is Paid	polite	คืน เงิน เข้า บัตรเครดิต ครับ	The refund goes to your credit card.
+18-044	Returning a Purchase	How the Refund Is Paid	polite	คืน เงิน เข้า บัญชี ธนาคาร ครับ	The refund goes to your bank account.
+18-045	Returning a Purchase	How the Refund Is Paid	everyday	คืน เงิน ใน แอป นะ พี่	The refund goes into the app.
+18-046	Returning a Purchase	How the Refund Is Paid	polite	จะ ได้ เงิน คืน ภายใน เจ็ด วันทำการ ครับ	You'll get the refund within seven working days.
+18-047	Returning a Purchase	How the Refund Is Paid	you	ได้ เงิน คืน เมื่อไหร่ ครับ	When do I get the refund?
+18-048	Returning a Purchase	How the Refund Is Paid	you	คืน เงิน ทาง ไหน ครับ	How is the refund paid?
+19-043	Supermarket	Home Delivery	polite	ซื้อ ครบ พัน บาท ส่ง ฟรี ครับ	Spend a thousand baht and delivery is free.
+19-044	Supermarket	Home Delivery	polite	ส่ง ถึง บ้าน ได้ นะ ครับ	We can deliver to your home.
+19-045	Supermarket	Home Delivery	everyday	ให้ ส่ง ที่ บ้าน มั้ย พี่	Want it delivered?
+19-046	Supermarket	Home Delivery	polite	ส่ง ได้ ภายใน วันนี้ ครับ	We can deliver today.
+19-047	Supermarket	Home Delivery	you	ค่าส่ง ถึง บ้าน เท่าไหร่ ครับ	How much is the charge for home delivery?
+19-048	Supermarket	Home Delivery	you	ไม่ ต้อง ส่ง ครับ | ผม ถือ กลับ เอง	No delivery needed.  I'll carry it home.
+15-049	Food Delivery Rider	Handing It Over	polite	รับ ที่ ประตู นะ ครับ	Please collect it at the gate.
+15-050	Food Delivery Rider	Handing It Over	everyday	วาง ไว้ หน้า ห้อง นะ พี่	I'll leave it outside your door.
+15-051	Food Delivery Rider	Handing It Over	polite	ขอ ถ่ายรูป อาหาร หน้า ห้อง นะ ครับ	Let me photograph the food outside your door.
+15-052	Food Delivery Rider	Handing It Over	polite	ขึ้น ไป ส่ง ไม่ ได้ ครับ | ต้อง ลง มา รับ ข้างล่าง ครับ	I can't bring it up.  You have to come downstairs for it.
+15-053	Food Delivery Rider	Handing It Over	you	วาง ไว้ หน้า ประตู ได้ เลย ครับ	Just leave it outside the door.
+15-054	Food Delivery Rider	Handing It Over	you	ขึ้น มา ส่ง ได้ ไหม ครับ	Can you bring it up?
+16-049	Collecting a Parcel	Office Hours	polite	นิติ ปิด ห้า โมง เย็น ครับ	The juristic office closes at five.
+16-050	Collecting a Parcel	Office Hours	everyday	วันนี้ ปิด เร็ว นะ พี่	We're closing early today.
+16-051	Collecting a Parcel	Office Hours	polite	วันอาทิตย์ นิติ ปิด ครับ	The juristic office is closed on Sundays.
+16-052	Collecting a Parcel	Office Hours	polite	หลัง ห้า โมง | รับ ที่ ป้อมยาม ได้ ครับ	After five you can collect at the guard post.
+16-053	Collecting a Parcel	Office Hours	you	นิติ เปิด กี่ โมง ครับ	What time does the juristic office open?
+16-054	Collecting a Parcel	Office Hours	you	พรุ่งนี้ ผม มา รับ ได้ ไหม ครับ	Can I collect it tomorrow?
+17-049	Post Office	Boxes and Envelopes	polite	ต้อง ใส่ กล่อง ก่อน นะ ครับ	It has to go in a box first.
+17-050	Post Office	Boxes and Envelopes	everyday	เอา กล่อง มั้ย พี่	Want a box?
+17-051	Post Office	Boxes and Envelopes	polite	กล่อง เล็ก สิบ บาท ครับ	A small box is ten baht.
+17-052	Post Office	Boxes and Envelopes	polite	ใส่ ซอง ได้ ครับ | ซอง ละ ห้า บาท	It can go in an envelope, five baht each.
+17-053	Post Office	Boxes and Envelopes	you	ขอ กล่อง ใบ หนึ่ง ครับ	One box, please.
+17-054	Post Office	Boxes and Envelopes	you	มี ซอง ใหญ่ ไหม ครับ	Do you have a large envelope?
+18-049	Returning a Purchase	Time Limits, and Exchanges	polite	ภายใน สาม วันทำการ ครับ	Within three working days.
+18-050	Returning a Purchase	Time Limits, and Exchanges	polite	คืน ได้ ภายใน สิบ ห้า วัน ครับ	You can return it within fifteen days.
+18-051	Returning a Purchase	Time Limits, and Exchanges	everyday	เปลี่ยน เป็น ไซซ์ ใหญ่ มั้ย พี่	Swap it for a bigger size?
+18-052	Returning a Purchase	Time Limits, and Exchanges	polite	จะ เปลี่ยน สินค้า หรือ คืน เงิน ครับ	Would you like an exchange or a refund?
+18-053	Returning a Purchase	Time Limits, and Exchanges	you	ขอ คืน เงิน ครับ	A refund, please.
+18-054	Returning a Purchase	Time Limits, and Exchanges	you	ขอ เปลี่ยน เป็น ไซซ์ ใหญ่ ครับ	I'd like to exchange it for a bigger size.
+19-049	Supermarket	Bags at the Till	polite	มี ถุง มา ไหม ครับ	Have you brought a bag?
+19-050	Supermarket	Bags at the Till	everyday	เอา ถุง ใหญ่ มั้ย พี่	Want a big bag?
+19-051	Supermarket	Bags at the Till	polite	ใส่ ถุง เดียว ได้ ไหม ครับ	Can it all go in one bag?
+19-052	Supermarket	Bags at the Till	polite	ของ แช่แข็ง ใส่ ถุง แยก นะ ครับ	The frozen things go in a separate bag.
+19-053	Supermarket	Bags at the Till	you	ผม มี ถุง มา เอง ครับ	I've brought my own bag.
+19-054	Supermarket	Bags at the Till	you	ขอ ถุง ใหญ่ สอง ใบ ครับ	Two big bags, please.
+15-055	Food Delivery Rider	Thanks and Stars	polite	ขอบคุณ ครับ | ทาน ให้ อร่อย นะ ครับ	Thank you.  Enjoy your meal.
+15-056	Food Delivery Rider	Thanks and Stars	everyday	ขอบคุณ ครับ พี่ | ให้ ห้า ดาว ด้วย นะ	Thanks.  Five stars, please.
+15-057	Food Delivery Rider	Thanks and Stars	polite	ช่วย ให้ ห้า ดาว หน่อย นะ ครับ	Please give me five stars.
+15-058	Food Delivery Rider	Thanks and Stars	polite	ฝนตก หนัก มาก ครับ | เลย มา ช้า	It's raining very hard, so I'm late.
+15-059	Food Delivery Rider	Thanks and Stars	you	ขอบคุณ มาก ครับ | ขับรถ ดีๆ นะ ครับ	Thank you very much.  Ride safely.
+15-060	Food Delivery Rider	Thanks and Stars	you	ได้ ครับ | ให้ ห้า ดาว ครับ	Sure.  Five stars.
+16-055	Collecting a Parcel	More Than One	polite	มี ทั้งหมด สาม ชิ้น ครับ	There are three items in all.
+16-056	Collecting a Parcel	More Than One	everyday	มี อีก กล่อง นะ พี่	There's another box.
+16-057	Collecting a Parcel	More Than One	polite	ของ มา เมื่อวาน ครับ	It came yesterday.
+16-058	Collecting a Parcel	More Than One	polite	อีก ชิ้น ยัง ไม่ มา ครับ	The other item hasn't come yet.
+16-059	Collecting a Parcel	More Than One	you	มี แค่ นี้ ใช่ ไหม ครับ	Is this everything?
+16-060	Collecting a Parcel	More Than One	you	อีก ชิ้น มา เมื่อไหร่ ครับ	When does the other item come?
+17-055	Post Office	Receipt and Queue	polite	ใบเสร็จ ครับ | เก็บ ไว้ นะ ครับ	Here's your receipt.  Keep it.
+17-056	Post Office	Receipt and Queue	everyday	เก็บ ใบเสร็จ ไว้ นะ พี่	Hang on to the receipt.
+17-057	Post Office	Receipt and Queue	polite	เชิญ คิว ต่อ ไป ครับ	Next in the queue, please.
+17-058	Post Office	Receipt and Queue	polite	รับ บัตร คิว ก่อน นะ ครับ	Take a queue ticket first.
+17-059	Post Office	Receipt and Queue	you	ขอ ใบเสร็จ ครับ	The receipt, please.
+17-060	Post Office	Receipt and Queue	you	รับ บัตร คิว ที่ไหน ครับ	Where do I get a queue ticket?
+18-055	Returning a Purchase	Ending the Call	polite	เรียบร้อย ครับ | มี อะไร ให้ ช่วย อีก ไหม ครับ	That's done.  Is there anything else I can help with?
+18-056	Returning a Purchase	Ending the Call	everyday	เรียบร้อย นะ พี่	All done.
+18-057	Returning a Purchase	Ending the Call	polite	จะ ส่ง แจ้งเตือน ไป ทาง แอป ครับ	We'll send a notification through the app.
+18-058	Returning a Purchase	Ending the Call	polite	ขอโทษ ด้วย นะ ครับ	I do apologise.
+18-059	Returning a Purchase	Ending the Call	you	ไม่ มี แล้ว ครับ | ขอบคุณ ครับ	Nothing else, thank you.
+18-060	Returning a Purchase	Ending the Call	you	ขอบคุณ ที่ ช่วย ครับ	Thank you for your help.
+19-055	Supermarket	Paying and Parking	polite	ทั้งหมด พัน สอง ร้อย ห้า สิบ บาท ครับ	That's 1,250 baht altogether.
+19-056	Supermarket	Paying and Parking	polite	ทั้งหมด แปด ร้อย เก้า สิบ เก้า บาท ครับ	That's 899 baht altogether.
+19-057	Supermarket	Paying and Parking	everyday	เจ็ด ร้อย สี่ สิบ ครับ พี่	Seven hundred and forty.
+19-058	Supermarket	Paying and Parking	polite	จอด รถ มา ไหม ครับ | ขอ บัตร จอด รถ ด้วย ครับ	Did you park here?  Your parking ticket, please.
+19-059	Supermarket	Paying and Parking	you	ผม จอด รถ มา ครับ | นี่ บัตร ครับ	I parked here.  Here's the ticket.
+19-060	Supermarket	Paying and Parking	you	ไม่ ได้ จอด รถ ครับ	I didn't park.

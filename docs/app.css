@@ -83,7 +83,12 @@ progress::-moz-progress-bar { background: var(--go); }
 .en { font-size: 14px; color: var(--muted); line-height: 1.45; margin-top: 4px; }
 .rev .thai { font-size: 21px; }
 .rev .seg { margin-top: 10px; }
-.testinfo .section-title { margin: 0 0 4px; }
+.new { font-family: var(--thai); font-size: 15px; color: var(--go); line-height: 1.5; margin-top: 6px; }
+.new:empty { display: none; }
+.words .section-title { margin: 0 0 6px; }
+.word { display: flex; align-items: baseline; gap: 12px; padding: 3px 0; }
+.word .thai { font-size: 20px; color: var(--go); min-width: 34%; }
+.word .en { margin-top: 0; }
 
 .stepper { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
 .stepper b { font-size: 30px; font-weight: 700; font-variant-numeric: tabular-nums; }
