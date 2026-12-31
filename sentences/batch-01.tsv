@@ -1,0 +1,301 @@
+id	situation	family	form	thai	english
+u001	Unknown Caller	Who Is Calling	polite	สวัสดี ครับ | ใช่ เบอร์ ของ คุณ แอนดี้ ไหม ครับ	Hello, is this Khun Andy's number?
+u002	Unknown Caller	Who Is Calling	everyday	ฮัลโหล | เบอร์ คุณ แอนดี้ ใช่ ป่ะ ครับ	Hello, this is Andy's number, right?
+u003	Unknown Caller	Who Is Calling	polite	ผม โทร จาก ธนาคาร ครับ	I'm calling from the bank.
+u004	Unknown Caller	Who Is Calling	everyday	โทร จาก ธนาคาร นะ ครับ พี่	I'm calling from the bank.
+u005	Unknown Caller	Who Is Calling	you	ใช่ ครับ | ใคร โทร มา ครับ	Yes.  Who's calling?
+u006	Unknown Caller	Who Is Calling	you	โทร จาก ไหน ครับ	Where are you calling from?
+d001	Delivery Rider	Who the Parcel Is From	polite	มี พัสดุ จาก ลาซาด้า ครับ	There's a parcel from Lazada.
+d002	Delivery Rider	Who the Parcel Is From	polite	มี พัสดุ จาก ช้อปปี้ ครับ	There's a parcel from Shopee.
+d003	Delivery Rider	Who the Parcel Is From	everyday	ของ จาก ช้อปปี้ ครับ พี่	Something from Shopee for you.
+d004	Delivery Rider	Who the Parcel Is From	polite	โทร จาก เคอรี่ ครับ | มี พัสดุ มา ส่ง ครับ	This is Kerry.  I have a parcel for you.
+d005	Delivery Rider	Who the Parcel Is From	everyday	แฟลช ครับ พี่ | มี ของ มา ส่ง	Flash here.  I've got something for you.
+d006	Delivery Rider	Who the Parcel Is From	you	พัสดุ จาก ไหน ครับ	Where is the parcel from?
+c001	Coffee Shop	Hot or Iced	polite	รับ ร้อน หรือ เย็น ครับ	Hot or iced?
+c002	Coffee Shop	Hot or Iced	everyday	ร้อน หรือ เย็น ครับ พี่	Hot or iced?
+c003	Coffee Shop	Hot or Iced	polite	ลาเต้ ร้อน นะ ครับ	A hot latte, yes?
+c004	Coffee Shop	Hot or Iced	polite	คาปูชิโน เย็น นะ ครับ	An iced cappuccino, yes?
+c005	Coffee Shop	Hot or Iced	you	ขอ ลาเต้ ร้อน แก้ว หนึ่ง ครับ	One hot latte, please.
+c006	Coffee Shop	Hot or Iced	you	ขอ คาปูชิโน เย็น ครับ	An iced cappuccino, please.
+s001	Convenience Store	A Bag	polite	รับ ถุง ไหม ครับ	Would you like a bag?
+s002	Convenience Store	A Bag	everyday	เอา ถุง มั้ย ครับ	Want a bag?
+s003	Convenience Store	A Bag	polite	ใส่ ถุง ไหม ครับ	Shall I put it in a bag?
+s004	Convenience Store	A Bag	everyday	ใส่ ถุง ป่ะ พี่	In a bag?
+s005	Convenience Store	A Bag	you	ไม่ รับ ถุง ครับ	No bag, thanks.
+s006	Convenience Store	A Bag	you	ใส่ ถุง ด้วย ครับ	In a bag, please.
+p001	Drugstore	What Is Wrong	polite	เป็น อะไร มา ครับ	What seems to be the trouble?
+p002	Drugstore	What Is Wrong	everyday	เป็น ไร มา ครับ พี่	What's the problem?
+p003	Drugstore	What Is Wrong	polite	มี อาการ อะไร บ้าง ครับ	What symptoms do you have?
+p004	Drugstore	What Is Wrong	you	ผม ปวดหัว ครับ	I have a headache.
+p005	Drugstore	What Is Wrong	you	ผม เจ็บคอ ครับ	I have a sore throat.
+p006	Drugstore	What Is Wrong	you	ผม ท้องเสีย ครับ	I have diarrhoea.
+u007	Unknown Caller	Which Company	polite	ผม โทร จาก บริษัท ประกัน ครับ	I'm calling from the insurance company.
+u008	Unknown Caller	Which Company	polite	ผม โทร จาก บริษัท บัตรเครดิต ครับ	I'm calling from the credit card company.
+u009	Unknown Caller	Which Company	polite	โทร จาก โรงพยาบาล ครับ	I'm calling from the hospital.
+u010	Unknown Caller	Which Company	everyday	โทร จาก ร้าน ซ่อม รถ ครับ พี่	I'm calling from the car repair shop.
+u011	Unknown Caller	Which Company	polite	โทร จาก ร้าน แว่นตา ครับ	I'm calling from the optician's.
+u012	Unknown Caller	Which Company	you	บริษัท อะไร นะ ครับ	Which company was that?
+d007	Delivery Rider	How Long Until He Arrives	polite	อีก ประมาณ ห้า นาที ถึง ครับ	I'll be there in about five minutes.
+d008	Delivery Rider	How Long Until He Arrives	polite	อีก ประมาณ สิบ ห้า นาที ถึง ครับ	I'll be there in about fifteen minutes.
+d009	Delivery Rider	How Long Until He Arrives	everyday	อีก ยี่สิบ นาที ถึง นะ พี่	I'll be there in twenty minutes.
+d010	Delivery Rider	How Long Until He Arrives	polite	อีก ครึ่ง ชั่วโมง ถึง ครับ	I'll be there in half an hour.
+d011	Delivery Rider	How Long Until He Arrives	everyday	ใกล้ ถึง แล้ว ครับ พี่	I'm nearly there.
+d012	Delivery Rider	How Long Until He Arrives	you	ได้ ครับ | ผม รอ อยู่ ครับ	All right.  I'm waiting.
+c007	Coffee Shop	Which Size	polite	รับ ไซซ์ ไหน ครับ	Which size would you like?
+c008	Coffee Shop	Which Size	everyday	ไซซ์ ไหน ครับ พี่	Which size?
+c009	Coffee Shop	Which Size	polite	แก้ว เล็ก หรือ แก้ว ใหญ่ ครับ	Small or large?
+c010	Coffee Shop	Which Size	polite	แก้ว ใหญ่ เพิ่ม สิบ บาท ครับ	A large is ten baht more.
+c011	Coffee Shop	Which Size	you	แก้ว เล็ก ครับ	Small, please.
+c012	Coffee Shop	Which Size	you	แก้ว ใหญ่ ครับ	Large, please.
+s007	Convenience Store	Heating It Up	polite	อุ่น ไหม ครับ	Shall I heat it?
+s008	Convenience Store	Heating It Up	everyday	อุ่น มั้ย พี่	Heat it?
+s009	Convenience Store	Heating It Up	polite	อุ่น ข้าว ไหม ครับ	Shall I heat the rice?
+s010	Convenience Store	Heating It Up	polite	รอ อุ่น สอง นาที นะ ครับ	It'll take two minutes to heat.
+s011	Convenience Store	Heating It Up	you	อุ่น ด้วย ครับ	Yes, heat it, please.
+s012	Convenience Store	Heating It Up	you	ไม่ ต้อง อุ่น ครับ	No need to heat it.
+p007	Drugstore	How Long	polite	เป็น มา กี่ วัน แล้ว ครับ	How many days have you had it?
+p008	Drugstore	How Long	everyday	เป็น มา กี่ วัน แล้ว พี่	How many days now?
+p009	Drugstore	How Long	polite	เป็น ตั้งแต่ เมื่อไหร่ ครับ	Since when have you had it?
+p010	Drugstore	How Long	you	เป็น มา สอง วัน แล้ว ครับ	I've had it for two days.
+p011	Drugstore	How Long	you	เป็น ตั้งแต่ เมื่อวาน ครับ	Since yesterday.
+p012	Drugstore	How Long	you	เป็น มา อาทิตย์ หนึ่ง แล้ว ครับ	I've had it for a week.
+u013	Unknown Caller	Is Now a Good Time	polite	ตอนนี้ สะดวก คุย ไหม ครับ	Is now a good time to talk?
+u014	Unknown Caller	Is Now a Good Time	everyday	สะดวก คุย ป่ะ ครับ พี่	OK to talk now?
+u015	Unknown Caller	Is Now a Good Time	polite	ขอ เวลา สอง นาที ได้ ไหม ครับ	Could I have two minutes?
+u016	Unknown Caller	Is Now a Good Time	everyday	ขอ เวลา แป๊บนึง นะ ครับ พี่	Just a moment of your time.
+u017	Unknown Caller	Is Now a Good Time	you	ตอนนี้ ไม่ สะดวก ครับ	Now isn't a good time.
+u018	Unknown Caller	Is Now a Good Time	you	ได้ ครับ | มี เรื่อง อะไร ครับ	All right.  What is it about?
+d013	Delivery Rider	Where the Rider Is	polite	ตอนนี้ อยู่ หน้า คอนโด แล้ว ครับ	I'm outside the condo now.
+d014	Delivery Rider	Where the Rider Is	polite	ตอนนี้ อยู่ ที่ ป้อมยาม ครับ	I'm at the guard post now.
+d015	Delivery Rider	Where the Rider Is	everyday	อยู่ ล็อบบี้ แล้ว พี่	I'm in the lobby.
+d016	Delivery Rider	Where the Rider Is	polite	ตอนนี้ อยู่ ปากซอย ครับ	I'm at the top of the soi now.
+d017	Delivery Rider	Where the Rider Is	everyday	ถึง หน้า ประตู แล้ว พี่	I'm at the gate.
+d018	Delivery Rider	Where the Rider Is	you	รอ สักครู่ นะ ครับ | เดี๋ยว ผม ลง ไป รับ ครับ	One moment.  I'll come down for it.
+c013	Coffee Shop	How Sweet	polite	หวาน ระดับ ไหน ครับ	How sweet would you like it?
+c014	Coffee Shop	How Sweet	everyday	หวาน ปกติ มั้ย ครับ	Normal sweetness?
+c015	Coffee Shop	How Sweet	polite	รับ หวาน น้อย ไหม ครับ	Would you like it less sweet?
+c016	Coffee Shop	How Sweet	polite	ใส่ น้ำเชื่อม ไหม ครับ	Would you like syrup in it?
+c017	Coffee Shop	How Sweet	you	ไม่ หวาน ครับ	No sugar, please.
+c018	Coffee Shop	How Sweet	you	หวาน น้อย ครับ	A little sweet, please.
+s013	Convenience Store	Member Number	polite	เป็น สมาชิก ไหม ครับ	Are you a member?
+s014	Convenience Store	Member Number	everyday	มี สมาชิก มั้ย ครับ	Got membership?
+s015	Convenience Store	Member Number	polite	บอก เบอร์ โทร ได้ เลย ครับ	Go ahead and tell me your phone number.
+s016	Convenience Store	Member Number	polite	สะสม แต้ม ด้วย ไหม ครับ	Would you like the points as well?
+s017	Convenience Store	Member Number	you	ไม่ เป็น สมาชิก ครับ	I'm not a member.
+s018	Convenience Store	Member Number	you	ไม่ สะสม แต้ม ครับ	I don't collect points.
+p013	Drugstore	Other Symptoms	polite	มี ไข้ ไหม ครับ	Do you have a fever?
+p014	Drugstore	Other Symptoms	everyday	มี ไข้ มั้ย พี่	Any fever?
+p015	Drugstore	Other Symptoms	polite	ไอ ด้วย ไหม ครับ	Are you coughing as well?
+p016	Drugstore	Other Symptoms	polite	มี น้ำมูก ไหม ครับ	Do you have a runny nose?
+p017	Drugstore	Other Symptoms	you	ไม่ มี ไข้ ครับ	I have no fever.
+p018	Drugstore	Other Symptoms	you	ไอ นิดหน่อย ครับ	I'm coughing a little.
+u019	Unknown Caller	What the Call Is About	polite	โทร มา เรื่อง บัตรเครดิต ครับ	I'm calling about your credit card.
+u020	Unknown Caller	What the Call Is About	polite	โทร มา เรื่อง ประกัน รถ ครับ	I'm calling about car insurance.
+u021	Unknown Caller	What the Call Is About	polite	โทร มา เรื่อง ค่า โทรศัพท์ ครับ	I'm calling about your phone bill.
+u022	Unknown Caller	What the Call Is About	everyday	เรื่อง ค่าไฟ ครับ พี่	It's about the electricity bill.
+u023	Unknown Caller	What the Call Is About	polite	โทร มา เรื่อง นัด หมอ ครับ	I'm calling about your doctor's appointment.
+u024	Unknown Caller	What the Call Is About	you	เรื่อง อะไร ครับ	What is it about?
+d019	Delivery Rider	Leaving It with the Guard	you	ฝาก ไว้ กับ ยาม ได้ เลย ครับ	Just leave it with the guard.
+d020	Delivery Rider	Leaving It with the Guard	polite	ได้ ครับ | ฝาก ไว้ ที่ ป้อมยาม นะ ครับ	OK, I'll leave it at the guard post.
+d021	Delivery Rider	Leaving It with the Guard	everyday	ได้ ครับ พี่ | ฝาก ยาม ไว้ นะ	OK, I'll leave it with the guard.
+d022	Delivery Rider	Leaving It with the Guard	polite	ฝาก ไม่ ได้ ครับ | ต้อง เซ็น รับ เอง ครับ	I can't leave it.  You have to sign for it yourself.
+d023	Delivery Rider	Leaving It with the Guard	everyday	ยาม ไม่ รับ ฝาก อะ พี่	The guard won't take it.
+d024	Delivery Rider	Leaving It with the Guard	polite	ยาม ไม่ อยู่ ครับ | ฝาก ไว้ ที่ นิติ ได้ ไหม ครับ	The guard isn't here.  Can I leave it at the juristic office?
+c019	Coffee Shop	Which Milk	polite	รับ นมสด หรือ นมโอ๊ต ครับ	Fresh milk or oat milk?
+c020	Coffee Shop	Which Milk	everyday	นมโอ๊ต มั้ย ครับ	Oat milk?
+c021	Coffee Shop	Which Milk	polite	นมโอ๊ต เพิ่ม ยี่สิบ บาท ครับ	Oat milk is twenty baht more.
+c022	Coffee Shop	Which Milk	polite	นมโอ๊ต หมด แล้ว ครับ	We've run out of oat milk.
+c023	Coffee Shop	Which Milk	you	นมสด ครับ	Fresh milk, please.
+c024	Coffee Shop	Which Milk	you	ไม่เป็นไร ครับ | เอา นมสด ครับ	Never mind.  I'll have fresh milk.
+s019	Convenience Store	Offers at the Till	polite	ซื้อ สอง ลด สิบ บาท ครับ	Buy two and get ten baht off.
+s020	Convenience Store	Offers at the Till	polite	ซื้อ สอง แถม หนึ่ง ครับ	Buy two, get one free.
+s021	Convenience Store	Offers at the Till	everyday	เอา สอง ขวด ถูก กว่า นะ พี่	Two bottles works out cheaper.
+s022	Convenience Store	Offers at the Till	polite	เพิ่ม อีก ขวด หนึ่ง ไหม ครับ | ลด ห้า บาท ครับ	Would you like one more bottle?  It's five baht off.
+s023	Convenience Store	Offers at the Till	you	เอา ขวด เดียว ครับ	Just one bottle, thanks.
+s024	Convenience Store	Offers at the Till	you	งั้น เอา สอง ขวด ครับ	Then I'll take two bottles.
+p019	Drugstore	Allergies and Other Medicines	polite	แพ้ ยา อะไร ไหม ครับ	Are you allergic to any medicine?
+p020	Drugstore	Allergies and Other Medicines	everyday	แพ้ ยา ไร มั้ย ครับ	Allergic to any medicine?
+p021	Drugstore	Allergies and Other Medicines	polite	กิน ยา อื่น อยู่ ไหม ครับ	Are you taking any other medicine?
+p022	Drugstore	Allergies and Other Medicines	polite	เคย กิน ยา ตัว นี้ ไหม ครับ	Have you taken this medicine before?
+p023	Drugstore	Allergies and Other Medicines	you	ไม่ แพ้ ยา ครับ	I'm not allergic to any medicine.
+p024	Drugstore	Allergies and Other Medicines	you	ไม่ เคย กิน ครับ	I've never taken it.
+u025	Unknown Caller	An Offer	polite	เรา มี ราคา พิเศษ ให้ ลูกค้า ครับ	We have a special price for customers.
+u026	Unknown Caller	An Offer	polite	เดือน นี้ ลด ยี่สิบ เปอร์เซ็นต์ ครับ	This month there's twenty per cent off.
+u027	Unknown Caller	An Offer	everyday	เดือน นี้ ลด เยอะ เลย พี่	There's a big discount this month.
+u028	Unknown Caller	An Offer	polite	ไม่ ต้อง จ่าย เพิ่ม ครับ	There's nothing extra to pay.
+u029	Unknown Caller	An Offer	polite	สนใจ ไหม ครับ	Are you interested?
+u030	Unknown Caller	An Offer	you	ไม่ สนใจ ครับ | ขอบคุณ ครับ	I'm not interested, thank you.
+d025	Delivery Rider	Coming Down for It	polite	ลง มา รับ ได้ ไหม ครับ	Can you come down for it?
+d026	Delivery Rider	Coming Down for It	everyday	พี่ ลง มา รับ ได้ ป่ะ ครับ	Can you come down and get it?
+d027	Delivery Rider	Coming Down for It	polite	ห้อง เบอร์ อะไร ครับ	What's the room number?
+d028	Delivery Rider	Coming Down for It	everyday	พี่ อยู่ ชั้น ไหน ครับ	Which floor are you on?
+d029	Delivery Rider	Coming Down for It	you	เดี๋ยว ผม ลง ไป ครับ | รอ สอง นาที นะ ครับ	I'll come down.  Give me two minutes.
+d030	Delivery Rider	Coming Down for It	you	ฝาก ไว้ ที่ ล็อบบี้ ได้ ไหม ครับ	Can you leave it in the lobby?
+c025	Coffee Shop	Beans and Shots	polite	รับ คั่วกลาง หรือ คั่วเข้ม ครับ	Medium roast or dark roast?
+c026	Coffee Shop	Beans and Shots	everyday	คั่วกลาง หรือ คั่วเข้ม ดี ครับ	Medium or dark roast?
+c027	Coffee Shop	Beans and Shots	polite	เพิ่ม ช็อต ไหม ครับ	Would you like an extra shot?
+c028	Coffee Shop	Beans and Shots	everyday	เพิ่ม ช็อต มั้ย พี่	Extra shot?
+c029	Coffee Shop	Beans and Shots	you	คั่วกลาง ครับ	Medium roast, please.
+c030	Coffee Shop	Beans and Shots	you	ไม่ เพิ่ม ครับ	No extra, thanks.
+s025	Convenience Store	Anything Else at the Till	polite	รับ อะไร เพิ่ม อีก ไหม ครับ	Would you like anything more?
+s026	Convenience Store	Anything Else at the Till	everyday	เอา อะไร อีก มั้ย พี่	Anything more?
+s027	Convenience Store	Anything Else at the Till	polite	รับ น้ำแข็ง ด้วย ไหม ครับ	Would you like ice as well?
+s028	Convenience Store	Anything Else at the Till	polite	รับ หลอด ไหม ครับ	Would you like a straw?
+s029	Convenience Store	Anything Else at the Till	you	ไม่ รับ ครับ | ขอบคุณ ครับ	No, thank you.
+s030	Convenience Store	Anything Else at the Till	you	ขอ หลอด ด้วย ครับ	A straw as well, please.
+p025	Drugstore	How Much to Take	polite	กิน ครั้ง ละ หนึ่ง เม็ด ครับ	Take one tablet at a time.
+p026	Drugstore	How Much to Take	polite	กิน ครั้ง ละ สอง เม็ด ครับ	Take two tablets at a time.
+p027	Drugstore	How Much to Take	everyday	ครั้ง ละ เม็ด เดียว พอ นะ พี่	One tablet at a time is enough.
+p028	Drugstore	How Much to Take	polite	กิน วัน ละ สาม ครั้ง ครับ	Take it three times a day.
+p029	Drugstore	How Much to Take	polite	กิน วัน ละ สอง ครั้ง | เช้า กับ เย็น ครับ	Take it twice a day, morning and evening.
+p030	Drugstore	How Much to Take	you	กิน วัน ละ กี่ ครั้ง ครับ	How many times a day do I take it?
+u031	Unknown Caller	They Ask for Your Details	polite	ขอ ชื่อ กับ นามสกุล หน่อย ครับ	May I have your first name and surname?
+u032	Unknown Caller	They Ask for Your Details	polite	ขอ วันเกิด หน่อย ครับ	May I have your date of birth?
+u033	Unknown Caller	They Ask for Your Details	polite	ขอ เลข บัตรเครดิต หน่อย ครับ	May I have your credit card number?
+u034	Unknown Caller	They Ask for Your Details	everyday	ขอ เลข บัญชี หน่อย พี่	Your account number, please.
+u035	Unknown Caller	They Ask for Your Details	you	ผม ไม่ ให้ ทาง โทรศัพท์ ครับ	I don't give that over the phone.
+u036	Unknown Caller	They Ask for Your Details	you	ส่ง จดหมาย มา ได้ ไหม ครับ	Could you send a letter?
+d031	Delivery Rider	He Can't Find the Building	polite	หา คอนโด ไม่ เจอ ครับ	I can't find the condo.
+d032	Delivery Rider	He Can't Find the Building	everyday	หา ไม่ เจอ อะ พี่ | อยู่ ซอย ไหน	I can't find it.  Which soi is it?
+d033	Delivery Rider	He Can't Find the Building	polite	คอนโด อยู่ ทางซ้าย หรือ ทางขวา ครับ	Is the condo on the left or the right?
+d034	Delivery Rider	He Can't Find the Building	everyday	เข้า ซอย ไป ไกล ป่ะ พี่	Is it far down the soi?
+d035	Delivery Rider	He Can't Find the Building	you	เข้า ซอย มา | คอนโด อยู่ ทางซ้าย ครับ	Come into the soi.  The condo is on the left.
+d036	Delivery Rider	He Can't Find the Building	you	ซอย เล็ก ครับ | ตรง มา ก็ เจอ ครับ	It's a small soi.  Come straight on and you'll see it.
+c031	Coffee Shop	Here or Take Away	polite	ทาน ที่นี่ หรือ กลับบ้าน ครับ	To have here or take away?
+c032	Coffee Shop	Here or Take Away	everyday	ทาน นี่ หรือ กลับบ้าน ครับ	Here or take away?
+c033	Coffee Shop	Here or Take Away	polite	นั่ง โต๊ะ ไหน ครับ	Which table are you at?
+c034	Coffee Shop	Here or Take Away	polite	เดี๋ยว ไป เสิร์ฟ ที่ โต๊ะ นะ ครับ	I'll bring it to your table.
+c035	Coffee Shop	Here or Take Away	you	ทาน ที่นี่ ครับ	To have here, please.
+c036	Coffee Shop	Here or Take Away	you	กลับบ้าน ครับ	Take away, please.
+s031	Convenience Store	The Total	polite	ทั้งหมด สี่ สิบ ห้า บาท ครับ	That's 45 baht altogether.
+s032	Convenience Store	The Total	polite	ทั้งหมด ร้อย สาม สิบ แปด บาท ครับ	That's 138 baht altogether.
+s033	Convenience Store	The Total	everyday	หก สิบ สอง บาท ครับ พี่	Sixty-two baht.
+s034	Convenience Store	The Total	polite	ทั้งหมด สอง ร้อย สิบเอ็ด บาท ครับ	That's 211 baht altogether.
+s035	Convenience Store	The Total	everyday	สาม สิบ เจ็ด บาท ครับ	Thirty-seven baht.
+s036	Convenience Store	The Total	you	เท่าไหร่ นะ ครับ	How much was that?
+p031	Drugstore	Before or After Food	polite	กิน หลัง อาหาร ครับ	Take it after food.
+p032	Drugstore	Before or After Food	polite	กิน ก่อน อาหาร ครึ่ง ชั่วโมง ครับ	Take it half an hour before food.
+p033	Drugstore	Before or After Food	everyday	กิน หลัง ข้าว นะ พี่	Take it after you eat.
+p034	Drugstore	Before or After Food	polite	กิน ก่อน นอน ครับ	Take it before bed.
+p035	Drugstore	Before or After Food	polite	กิน ยา แล้ว ดื่ม น้ำ เยอะๆ นะ ครับ	Drink plenty of water after taking it.
+p036	Drugstore	Before or After Food	you	กิน ก่อน หรือ หลัง อาหาร ครับ	Do I take it before or after food?
+u037	Unknown Caller	Wrong Number	polite	ขอ คุย กับ คุณ สมชาย หน่อย ครับ	May I speak to Khun Somchai?
+u038	Unknown Caller	Wrong Number	everyday	พี่ สมชาย อยู่ ป่ะ ครับ	Is Somchai there?
+u039	Unknown Caller	Wrong Number	polite	เบอร์ นี้ ไม่ ใช่ เบอร์ คุณ สมชาย เหรอ ครับ	Isn't this Khun Somchai's number?
+u040	Unknown Caller	Wrong Number	polite	ขอโทษ ครับ | โทร ผิด ครับ	Sorry, wrong number.
+u041	Unknown Caller	Wrong Number	you	โทร ผิด ครับ	You have the wrong number.
+u042	Unknown Caller	Wrong Number	you	ที่นี่ ไม่ มี คน ชื่อ นี้ ครับ	There's nobody of that name here.
+d037	Delivery Rider	Payment on Delivery	polite	พัสดุ เก็บเงินปลายทาง ครับ | สอง ร้อย บาท ครับ	This parcel is cash on delivery: 200 baht.
+d038	Delivery Rider	Payment on Delivery	polite	เก็บเงินปลายทาง สาม ร้อย ห้า สิบ บาท ครับ	Cash on delivery, 350 baht.
+d039	Delivery Rider	Payment on Delivery	everyday	เก็บ เงิน สี่ ร้อย เก้า สิบ นะ พี่	There's 490 to pay.
+d040	Delivery Rider	Payment on Delivery	polite	จ่าย เงินสด หรือ สแกน ครับ	Will you pay cash or scan?
+d041	Delivery Rider	Payment on Delivery	you	ผม ไม่ ได้ สั่ง ครับ | ไม่ รับ ครับ	I didn't order it.  I won't take it.
+d042	Delivery Rider	Payment on Delivery	you	สแกน จ่าย ได้ ไหม ครับ	Can I pay by scanning?
+c037	Coffee Shop	Your Name, and the Wait	polite	ขอ ชื่อ หน่อย ครับ	May I have your name?
+c038	Coffee Shop	Your Name, and the Wait	everyday	ชื่อ อะไร ครับ พี่	What's the name?
+c039	Coffee Shop	Your Name, and the Wait	polite	รอ สักครู่ นะ ครับ	One moment, please.
+c040	Coffee Shop	Your Name, and the Wait	everyday	รอ แป๊บนึง นะ ครับ	Just a moment.
+c041	Coffee Shop	Your Name, and the Wait	polite	ลาเต้ ร้อน ของ คุณ แอนดี้ ได้ แล้ว ครับ	Hot latte for Khun Andy is ready.
+c042	Coffee Shop	Your Name, and the Wait	you	ชื่อ แอนดี้ ครับ	The name is Andy.
+s037	Convenience Store	How You Are Paying	polite	จ่าย ยังไง ดี ครับ	How would you like to pay?
+s038	Convenience Store	How You Are Paying	everyday	จ่าย ไง ครับ พี่	How are you paying?
+s039	Convenience Store	How You Are Paying	polite	สแกน ตรง นี้ ได้ เลย ครับ	You can scan here.
+s040	Convenience Store	How You Are Paying	polite	รับ เงินสด อย่าง เดียว ครับ	We take cash only.
+s041	Convenience Store	How You Are Paying	you	จ่าย บัตรเครดิต ได้ ไหม ครับ	Can I pay by credit card?
+s042	Convenience Store	How You Are Paying	you	สแกน ได้ ไหม ครับ	Can I scan?
+p037	Drugstore	Creams and Storage	polite	ทา วัน ละ สอง ครั้ง ครับ	Apply it twice a day.
+p038	Drugstore	Creams and Storage	polite	ทา ตรง ที่ ปวด ครับ	Apply it where it hurts.
+p039	Drugstore	Creams and Storage	everyday	ทา นิดหน่อย พอ นะ พี่	A little is enough.
+p040	Drugstore	Creams and Storage	polite	ยา นี้ เก็บ ใน ตู้เย็น นะ ครับ	Keep this medicine in the fridge.
+p041	Drugstore	Creams and Storage	you	ยา นี้ ใช้ ยังไง ครับ	How do I use this medicine?
+p042	Drugstore	Creams and Storage	you	ใช้ กี่ วัน ครับ	For how many days do I use it?
+u043	Unknown Caller	When You Can't Follow	polite	ได้ยิน ไหม ครับ	Can you hear me?
+u044	Unknown Caller	When You Can't Follow	everyday	ได้ยิน ป่ะ พี่	Can you hear me?
+u045	Unknown Caller	When You Can't Follow	polite	ผม พูด ภาษาอังกฤษ ไม่ ได้ ครับ	I can't speak English.
+u046	Unknown Caller	When You Can't Follow	you	ขอโทษ ครับ | พูด อีก ที ได้ ไหม ครับ	Sorry, could you say that again?
+u047	Unknown Caller	When You Can't Follow	you	พูด ช้าๆ หน่อย ได้ ไหม ครับ	Could you speak slowly, please?
+u048	Unknown Caller	When You Can't Follow	you	ผม ฟัง ภาษาไทย ไม่ ค่อย เก่ง ครับ	My Thai listening isn't very good.
+d043	Delivery Rider	Signing for It	polite	เซ็น รับ ตรง นี้ ครับ	Sign here.
+d044	Delivery Rider	Signing for It	everyday	เซ็น ตรง นี้ เลย พี่	Just sign here.
+d045	Delivery Rider	Signing for It	polite	ขอ ดู พาสปอร์ต หน่อย ครับ	May I see your passport?
+d046	Delivery Rider	Signing for It	polite	ขอ เบอร์ โทร สี่ ตัว ท้าย ครับ	The last four digits of your phone number, please.
+d047	Delivery Rider	Signing for It	everyday	ขอ ถ่ายรูป หน่อย นะ พี่	Let me take a photo.
+d048	Delivery Rider	Signing for It	you	เซ็น ตรงไหน ครับ	Where do I sign?
+c043	Coffee Shop	Anything Else	polite	รับ อะไร เพิ่ม ไหม ครับ	Would you like anything else?
+c044	Coffee Shop	Anything Else	everyday	เอา อะไร เพิ่ม มั้ย ครับ	Anything else?
+c045	Coffee Shop	Anything Else	polite	รับ ขนม ด้วย ไหม ครับ	Would you like something to eat with it?
+c046	Coffee Shop	Anything Else	everyday	แค่ นี้ เนอะ	That's everything, right?
+c047	Coffee Shop	Anything Else	you	แค่ นี้ ครับ	That's all, thanks.
+c048	Coffee Shop	Anything Else	you	ขอ น้ำเปล่า ขวด หนึ่ง ด้วย ครับ	A bottle of water as well, please.
+s043	Convenience Store	Cash and Change	polite	รับ มา ร้อย บาท นะ ครับ	That's a hundred baht you've given me.
+s044	Convenience Store	Cash and Change	polite	เงินทอน ห้า สิบ ห้า บาท ครับ	Fifty-five baht change.
+s045	Convenience Store	Cash and Change	everyday	ทอน ยี่สิบ บาท ครับ พี่	Twenty baht change.
+s046	Convenience Store	Cash and Change	polite	มี เหรียญ ไหม ครับ	Do you have any coins?
+s047	Convenience Store	Cash and Change	polite	ไม่ มี เงินทอน ครับ	I have no change.
+s048	Convenience Store	Cash and Change	you	มี แต่ แบงค์พัน ครับ	I only have a thousand-baht note.
+p043	Drugstore	Out of Stock	polite	ยา ตัว นี้ หมด ครับ	We're out of this medicine.
+p044	Drugstore	Out of Stock	everyday	ตัว นี้ หมด อะ พี่	This one's run out.
+p045	Drugstore	Out of Stock	polite	มี อีก ยี่ห้อ หนึ่ง ครับ | ใช้ แทน ได้ ครับ	There's another brand.  You can use it instead.
+p046	Drugstore	Out of Stock	polite	ตัว นี้ เหมือนกัน ครับ | แต่ ถูก กว่า ครับ	This one is the same, but cheaper.
+p047	Drugstore	Out of Stock	you	มี ยา แบบ อื่น ไหม ครับ	Do you have another kind?
+p048	Drugstore	Out of Stock	you	ตัว ไหน ดี กว่า ครับ	Which one is better?
+u049	Unknown Caller	Calling Back	polite	งั้น ผม โทร มา ใหม่ นะ ครับ	Then I'll call again.
+u050	Unknown Caller	Calling Back	polite	สะดวก ให้ โทร กี่ โมง ครับ	What time is good for a call?
+u051	Unknown Caller	Calling Back	everyday	พรุ่งนี้ โทร ใหม่ นะ พี่	I'll call again tomorrow.
+u052	Unknown Caller	Calling Back	polite	พรุ่งนี้ ตอน เช้า สะดวก ไหม ครับ	Is tomorrow morning convenient?
+u053	Unknown Caller	Calling Back	you	พรุ่งนี้ โทร มา ใหม่ ได้ ไหม ครับ	Could you call again tomorrow?
+u054	Unknown Caller	Calling Back	you	โทร มา หลัง บ่าย สอง ได้ ครับ	You can call after two in the afternoon.
+d049	Delivery Rider	How Many Boxes	polite	พัสดุ มี สอง กล่อง นะ ครับ	There are two boxes.
+d050	Delivery Rider	How Many Boxes	polite	พัสดุ มี สาม กล่อง นะ ครับ	There are three boxes.
+d051	Delivery Rider	How Many Boxes	everyday	มี กล่อง เดียว นะ พี่	There's just one box.
+d052	Delivery Rider	How Many Boxes	polite	กล่อง ใหญ่ มาก ครับ | วาง ไว้ ที่ไหน ดี ครับ	The box is very big.  Where shall I put it?
+d053	Delivery Rider	How Many Boxes	everyday	กล่อง หนัก มาก พี่ | วาง ไว้ ไหน ดี	The box is very heavy.  Where shall I put it?
+d054	Delivery Rider	How Many Boxes	you	วาง ไว้ หน้า ห้อง ได้ เลย ครับ	Just put it outside my door.
+c049	Coffee Shop	The Price	polite	ทั้งหมด เจ็ด สิบ ห้า บาท ครับ	That's 75 baht altogether.
+c050	Coffee Shop	The Price	polite	ทั้งหมด ร้อย ยี่สิบ บาท ครับ	That's 120 baht altogether.
+c051	Coffee Shop	The Price	everyday	เก้า สิบ บาท ครับ พี่	Ninety baht.
+c052	Coffee Shop	The Price	polite	รับ เงินสด หรือ สแกน ครับ	Cash or scan?
+c053	Coffee Shop	The Price	you	สแกน จ่าย ครับ	I'll scan to pay.
+c054	Coffee Shop	The Price	you	จ่าย เงินสด ครับ	I'll pay cash.
+s049	Convenience Store	The Receipt	polite	รับ ใบเสร็จ ไหม ครับ	Would you like the receipt?
+s050	Convenience Store	The Receipt	everyday	เอา ใบเสร็จ มั้ย ครับ	Want the receipt?
+s051	Convenience Store	The Receipt	polite	ใบเสร็จ อยู่ ใน ถุง นะ ครับ	The receipt is in the bag.
+s052	Convenience Store	The Receipt	polite	ขอบคุณ ที่ ใช้ บริการ ครับ	Thank you for your custom.
+s053	Convenience Store	The Receipt	you	ไม่ รับ ใบเสร็จ ครับ	No receipt, thanks.
+s054	Convenience Store	The Receipt	you	ขอ ใบเสร็จ ด้วย ครับ	The receipt as well, please.
+p049	Drugstore	Asking for a Medicine	you	มี ยา แก้ ปวด ไหม ครับ	Do you have a painkiller?
+p050	Drugstore	Asking for a Medicine	you	มี ยา แก้ ไอ ไหม ครับ	Do you have cough medicine?
+p051	Drugstore	Asking for a Medicine	you	ขอ ยา แก้ แพ้ หน่อย ครับ	Some allergy medicine, please.
+p052	Drugstore	Asking for a Medicine	polite	เอา แบบ เม็ด หรือ แบบ น้ำ ครับ	Would you like tablets or liquid?
+p053	Drugstore	Asking for a Medicine	everyday	เอา กี่ เม็ด ครับ พี่	How many tablets do you want?
+p054	Drugstore	Asking for a Medicine	polite	รับ กล่อง เล็ก หรือ กล่อง ใหญ่ ครับ	Would you like the small box or the large one?
+u055	Unknown Caller	Ending the Call	polite	ขอบคุณ ที่ ให้ เวลา ครับ	Thank you for your time.
+u056	Unknown Caller	Ending the Call	everyday	ได้ ครับ พี่ | ขอบคุณ ครับ	All right, thanks.
+u057	Unknown Caller	Ending the Call	polite	ขอโทษ ที่ รบกวน นะ ครับ	Sorry to have troubled you.
+u058	Unknown Caller	Ending the Call	polite	ไม่เป็นไร ครับ | สวัสดี ครับ	That's all right.  Goodbye.
+u059	Unknown Caller	Ending the Call	you	ไม่เป็นไร ครับ | ขอบคุณ ครับ	No, thank you.
+u060	Unknown Caller	Ending the Call	you	แค่ นี้ นะ ครับ | สวัสดี ครับ	That's all, then.  Goodbye.
+d055	Delivery Rider	Not Today	polite	วันนี้ ไป ส่ง ไม่ ทัน ครับ | พรุ่งนี้ เช้า ไป ส่ง นะ ครับ	I can't get to you today.  I'll deliver tomorrow morning.
+d056	Delivery Rider	Not Today	everyday	วันนี้ ไม่ ทัน อะ พี่ | พรุ่งนี้ ไป ส่ง นะ	I won't make it today.  I'll bring it tomorrow.
+d057	Delivery Rider	Not Today	polite	กลับ ถึง บ้าน กี่ โมง ครับ	What time will you be home?
+d058	Delivery Rider	Not Today	polite	รอ ไม่ ได้ ครับ | ต้อง ไป ส่ง ที่ อื่น ต่อ ครับ	I can't wait.  I have other deliveries to make.
+d059	Delivery Rider	Not Today	you	ตอนนี้ ผม ไม่ อยู่ บ้าน ครับ	I'm not at home at the moment.
+d060	Delivery Rider	Not Today	you	พรุ่งนี้ มา ส่ง ใหม่ ได้ ไหม ครับ	Can you deliver it again tomorrow?
+c055	Coffee Shop	Member Card and Points	polite	มี บัตร สมาชิก ไหม ครับ	Do you have a member card?
+c056	Coffee Shop	Member Card and Points	everyday	มี เมมเบอร์ มั้ย ครับ	Got a member card?
+c057	Coffee Shop	Member Card and Points	polite	สะสม แต้ม ไหม ครับ	Are you collecting points?
+c058	Coffee Shop	Member Card and Points	polite	ขอ เบอร์ โทร สมาชิก หน่อย ครับ	Your member phone number, please.
+c059	Coffee Shop	Member Card and Points	you	ไม่ มี ครับ	No, I haven't.
+c060	Coffee Shop	Member Card and Points	you	ไม่ สะสม ครับ	No, I'm not collecting.
+s055	Convenience Store	Stock and Prices	polite	อัน นี้ หมด แล้ว ครับ	This one has run out.
+s056	Convenience Store	Stock and Prices	everyday	ของ หมด อะ พี่	We're out of it.
+s057	Convenience Store	Stock and Prices	polite	ของ อยู่ ข้างใน ครับ	It's further inside.
+s058	Convenience Store	Stock and Prices	polite	อัน นี้ ไม่ มี ราคา ครับ | รอ สักครู่ นะ ครับ	There's no price on this one.  One moment.
+s059	Convenience Store	Stock and Prices	you	มี น้ำเปล่า ขวด ใหญ่ ไหม ครับ	Do you have large bottles of water?
+s060	Convenience Store	Stock and Prices	you	อัน นี้ ราคา เท่าไหร่ ครับ	How much is this one?
+p055	Drugstore	Advice and the Bill	polite	ถ้า สาม วัน ไม่ หาย | ไป หา หมอ นะ ครับ	If it isn't better in three days, see a doctor.
+p056	Drugstore	Advice and the Bill	everyday	ไม่ หาย ก็ ไป หา หมอ นะ พี่	If it doesn't clear up, see a doctor.
+p057	Drugstore	Advice and the Bill	polite	พักผ่อน เยอะๆ นะ ครับ	Get plenty of rest.
+p058	Drugstore	Advice and the Bill	polite	ทั้งหมด ร้อย ห้า สิบ บาท ครับ	That's 150 baht altogether.
+p059	Drugstore	Advice and the Bill	everyday	แปด สิบ ห้า บาท ครับ พี่	Eighty-five baht.
+p060	Drugstore	Advice and the Bill	you	ขอบคุณ ครับ | ทั้งหมด เท่าไหร่ ครับ	Thank you.  How much is that altogether?
