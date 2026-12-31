@@ -1,0 +1,301 @@
+id	situation	family	form	thai	english
+31-001	BTS and MRT	At the Ticket Office	polite	ไป สถานี ไหน ครับ	Which station are you going to?
+31-002	BTS and MRT	At the Ticket Office	everyday	ลง สถานี ไหน พี่	Which station are you getting off at?
+31-003	BTS and MRT	At the Ticket Office	polite	ไป สถานี สีลม ใช่ ไหม ครับ	To Silom station, is that right?
+31-004	BTS and MRT	At the Ticket Office	polite	กี่ คน ครับ	How many people?
+31-005	BTS and MRT	At the Ticket Office	you	ไป สยาม ครับ	To Siam, please.
+31-006	BTS and MRT	At the Ticket Office	you	ไป อโศก สอง คน ครับ	Two to Asok, please.
+32-001	Asking Directions	Asking the Way	you	ขอโทษ ครับ | รถไฟฟ้า ไป ทาง ไหน ครับ	Excuse me, which way is the Skytrain?
+32-002	Asking Directions	Asking the Way	you	ขอโทษ ครับ | แถว นี้ มี ธนาคาร ไหม ครับ	Excuse me, is there a bank around here?
+32-003	Asking Directions	Asking the Way	polite	ตรง ไป ครับ | อยู่ ทางซ้าย	Straight on.  It's on the left.
+32-004	Asking Directions	Asking the Way	everyday	ตรง ไป เลย พี่	Just go straight.
+32-005	Asking Directions	Asking the Way	polite	ไม่ ไกล ครับ | เดิน ห้า นาที	It's not far.  Five minutes' walk.
+32-006	Asking Directions	Asking the Way	polite	ขอโทษ ครับ | ผม ไม่ ใช่ คน แถว นี้	Sorry, I'm not from round here.
+33-001	Car Park and Gate	At the Entrance	polite	มา ติดต่อ อะไร ครับ	What is your business here?
+33-002	Car Park and Gate	At the Entrance	everyday	มา หา ใคร พี่	Who are you here to see?
+33-003	Car Park and Gate	At the Entrance	polite	มา ร้าน ไหน ครับ	Which shop are you visiting?
+33-004	Car Park and Gate	At the Entrance	polite	ขอ แลก บัตร หน่อย ครับ	I need to hold an ID card, please.
+33-005	Car Park and Gate	At the Entrance	you	มา ร้านอาหาร ครับ	I'm going to the restaurant.
+33-006	Car Park and Gate	At the Entrance	you	มา หา เพื่อน ครับ	I'm visiting a friend.
+34-001	Car Service and Car Wash	Booking the Service	polite	ศูนย์ บริการ ครับ | สวัสดี ครับ	Service centre, hello.
+34-002	Car Service and Car Wash	Booking the Service	everyday	เอา รถ เข้า มา วัน ไหน พี่	Which day are you bringing the car in?
+34-003	Car Service and Car Wash	Booking the Service	polite	นัด เข้า ศูนย์ วัน ไหน ดี ครับ	Which day would you like to book in?
+34-004	Car Service and Car Wash	Booking the Service	polite	วันพุธ เก้า โมง เช้า ว่าง ครับ	Wednesday at nine in the morning is free.
+34-005	Car Service and Car Wash	Booking the Service	you	ผม อยาก นัด เช็ค รถ ครับ	I'd like to book a check for my car.
+34-006	Car Service and Car Wash	Booking the Service	you	วันเสาร์ มี คิว ว่าง ไหม ครับ	Is there a slot free on Saturday?
+35-001	Airport	Checking In	polite	วันนี้ ไป ที่ไหน ครับ	Where are you flying to today?
+35-002	Airport	Checking In	everyday	ไป เชียงใหม่ เหรอ พี่	Going to Chiang Mai?
+35-003	Airport	Checking In	polite	ขอ พาสปอร์ต ด้วย ครับ	Your passport, please.
+35-004	Airport	Checking In	polite	เช็คอิน ที่ เคาน์เตอร์ นี้ ได้ ครับ	You can check in at this counter.
+35-005	Airport	Checking In	you	ผม ไป เชียงใหม่ ครับ	I'm going to Chiang Mai.
+35-006	Airport	Checking In	you	เช็คอิน ที่ไหน ครับ	Where do I check in?
+31-007	BTS and MRT	Fares	polite	สี่ สิบ สี่ บาท ครับ	Forty-four baht.
+31-008	BTS and MRT	Fares	polite	คน ละ สาม สิบ ห้า บาท ครับ	Thirty-five baht each.
+31-009	BTS and MRT	Fares	everyday	ห้า สิบ เก้า บาท พี่	Fifty-nine baht.
+31-010	BTS and MRT	Fares	polite	ซื้อ ตั๋ว ที่ ตู้ ได้ ครับ	You can buy a ticket at the machine.
+31-011	BTS and MRT	Fares	you	ตั๋ว ไป สยาม เท่าไหร่ ครับ	How much is a ticket to Siam?
+31-012	BTS and MRT	Fares	you	ซื้อ ตั๋ว ที่ไหน ครับ	Where do I buy a ticket?
+32-007	Asking Directions	Left and Right	polite	เลี้ยวซ้าย ที่ สี่แยก ครับ	Turn left at the junction.
+32-008	Asking Directions	Left and Right	polite	เลี้ยวขวา ตรง เซเว่น ครับ	Turn right at the 7-Eleven.
+32-009	Asking Directions	Left and Right	everyday	เลี้ยวซ้าย เลย พี่	Just turn left.
+32-010	Asking Directions	Left and Right	polite	ตรง ไป | แล้ว เลี้ยวซ้าย ซอย แรก ครับ	Straight on, then left at the first soi.
+32-011	Asking Directions	Left and Right	you	เลี้ยวซ้าย หรือ เลี้ยวขวา ครับ	Left or right?
+32-012	Asking Directions	Left and Right	you	เลี้ยว ที่ ซอย ไหน ครับ	Which soi do I turn at?
+33-007	Car Park and Gate	The Parking Ticket	polite	รับ บัตร จอด รถ ครับ	Here's your parking ticket.
+33-008	Car Park and Gate	The Parking Ticket	everyday	เอา บัตร ไป พี่	Take the ticket.
+33-009	Car Park and Gate	The Parking Ticket	polite	เก็บ บัตร ไว้ ดีๆ นะ ครับ	Keep the ticket safe.
+33-010	Car Park and Gate	The Parking Ticket	polite	บัตร หาย | เสีย สอง ร้อย บาท ครับ	A lost ticket costs two hundred baht.
+33-011	Car Park and Gate	The Parking Ticket	you	รับ บัตร จอด รถ ที่ไหน ครับ	Where do I get a parking ticket?
+33-012	Car Park and Gate	The Parking Ticket	you	ผม ทำ บัตร จอด รถ หาย ครับ	I've lost my parking ticket.
+34-007	Car Service and Car Wash	What Is Wrong with the Car	polite	รถ เป็น อะไร ครับ	What's wrong with the car?
+34-008	Car Service and Car Wash	What Is Wrong with the Car	everyday	รถ เสีย เหรอ พี่	Car trouble?
+34-009	Car Service and Car Wash	What Is Wrong with the Car	polite	มี เสียง ดัง ตรงไหน ครับ	Where is the noise coming from?
+34-010	Car Service and Car Wash	What Is Wrong with the Car	polite	เป็น ตอน ไหน ครับ | ตอน ขับ หรือ ตอน จอด	When does it happen: driving or parked?
+34-011	Car Service and Car Wash	What Is Wrong with the Car	you	แอร์ ไม่ ค่อย เย็น ครับ	The air-con isn't very cold.
+34-012	Car Service and Car Wash	What Is Wrong with the Car	you	มี เสียง ดัง ตอน เบรก ครับ	There's a noise when I brake.
+35-007	Airport	Your Bags	polite	มี กระเป๋า กี่ ใบ ครับ	How many bags do you have?
+35-008	Airport	Your Bags	everyday	กระเป๋า ใบ เดียว เหรอ พี่	Just the one bag?
+35-009	Airport	Your Bags	polite	กระเป๋า ใบ นี้ ถือ ขึ้น เครื่องบิน ได้ ครับ	You can carry this bag onto the plane.
+35-010	Airport	Your Bags	polite	วาง กระเป๋า บน นี้ ครับ	Put the bag on here.
+35-011	Airport	Your Bags	you	มี กระเป๋า สอง ใบ ครับ	I have two bags.
+35-012	Airport	Your Bags	you	ใบ นี้ ผม ถือ ขึ้น เครื่องบิน ครับ	I'm carrying this one onto the plane.
+31-013	BTS and MRT	Topping Up	polite	เติมเงิน เท่าไหร่ ครับ	How much would you like to top up?
+31-014	BTS and MRT	Topping Up	everyday	เติม เท่าไหร่ พี่	Top up how much?
+31-015	BTS and MRT	Topping Up	polite	เติมเงิน ร้อย บาท ขึ้น ไป ครับ	Top-ups start at a hundred baht.
+31-016	BTS and MRT	Topping Up	polite	เงิน ใน บัตร ไม่ พอ ครับ	There isn't enough money on the card.
+31-017	BTS and MRT	Topping Up	you	ขอ เติมเงิน สอง ร้อย บาท ครับ	I'd like to top up two hundred baht.
+31-018	BTS and MRT	Topping Up	you	เงิน ใน บัตร มี เท่าไหร่ ครับ	How much is on the card?
+32-013	Asking Directions	How Far	polite	ประมาณ สอง ร้อย เมตร ครับ	About two hundred metres.
+32-014	Asking Directions	How Far	polite	เดิน สิบ นาที ถึง ครับ	Ten minutes on foot.
+32-015	Asking Directions	How Far	everyday	ไกล อยู่ นะ พี่ | นั่ง รถ ดี กว่า	It's quite far.  Better take a ride.
+32-016	Asking Directions	How Far	polite	เดิน ไป ไม่ ได้ ครับ | ไกล มาก	You can't walk it.  It's very far.
+32-017	Asking Directions	How Far	you	ไกล ไหม ครับ	Is it far?
+32-018	Asking Directions	How Far	you	เดิน ไป ได้ ไหม ครับ	Can I walk there?
+33-013	Car Park and Gate	Where to Park	polite	จอด ชั้น สาม ครับ	Park on level three.
+33-014	Car Park and Gate	Where to Park	polite	ชั้น นี้ เต็ม ครับ | ขึ้น ไป อีก ชั้น	This level is full.  Go up one more.
+33-015	Car Park and Gate	Where to Park	everyday	จอด ตรงไหน ก็ ได้ พี่	Park anywhere.
+33-016	Car Park and Gate	Where to Park	polite	ตรง นี้ จอด ได้ ครับ	You can park here.
+33-017	Car Park and Gate	Where to Park	you	จอด ได้ ที่ไหน ครับ	Where can I park?
+33-018	Car Park and Gate	Where to Park	you	ชั้น ไหน ว่าง ครับ	Which level has space?
+34-013	Car Service and Car Wash	Battery and Charging	polite	แบตเตอรี่ ยัง ดี อยู่ ครับ	The battery is still good.
+34-014	Car Service and Car Wash	Battery and Charging	polite	ชาร์จ ที่ บ้าน หรือ ชาร์จ ข้างนอก ครับ	Do you charge at home or outside?
+34-015	Car Service and Car Wash	Battery and Charging	everyday	ชาร์จ เต็ม แล้ว พี่	It's fully charged.
+34-016	Car Service and Car Wash	Battery and Charging	polite	ชาร์จ อีก ครึ่ง ชั่วโมง เต็ม ครับ	Another half hour and it's fully charged.
+34-017	Car Service and Car Wash	Battery and Charging	you	ชาร์จ ที่นี่ ได้ ไหม ครับ	Can I charge here?
+34-018	Car Service and Car Wash	Battery and Charging	you	ช่วย เช็ค แบตเตอรี่ ให้ หน่อย ครับ	Could you check the battery for me?
+35-013	Airport	Overweight	polite	กระเป๋า หนัก เกิน สาม กิโล ครับ	The bag is three kilos over.
+35-014	Airport	Overweight	polite	ต้อง จ่าย เพิ่ม หก ร้อย บาท ครับ	There's six hundred baht extra to pay.
+35-015	Airport	Overweight	everyday	หนัก ไป นะ พี่	It's too heavy.
+35-016	Airport	Overweight	polite	เอา ของ ออก ได้ ไหม ครับ	Can you take something out?
+35-017	Airport	Overweight	you	หนัก เกิน เท่าไหร่ ครับ	How much over is it?
+35-018	Airport	Overweight	you	เดี๋ยว ผม เอา ของ ออก ครับ	I'll take something out.
+31-019	BTS and MRT	Card Trouble	polite	บัตร นี้ ใช้ ไม่ ได้ ครับ	This card doesn't work.
+31-020	BTS and MRT	Card Trouble	everyday	บัตร เสีย แล้ว พี่	The card's broken.
+31-021	BTS and MRT	Card Trouble	polite	แตะ บัตร ใหม่ อีก ที ครับ	Tap the card once more.
+31-022	BTS and MRT	Card Trouble	polite	ต้อง ทำ บัตร ใหม่ ครับ	You need a new card.
+31-023	BTS and MRT	Card Trouble	you	บัตร ผม ใช้ ไม่ ได้ ครับ	My card doesn't work.
+31-024	BTS and MRT	Card Trouble	you	ทำ บัตร ใหม่ ที่ไหน ครับ	Where do I get a new card?
+32-019	Asking Directions	Buildings	polite	อยู่ ใน ตึก สี ขาว ครับ	It's in the white building.
+32-020	Asking Directions	Buildings	polite	ตึก ที่ อยู่ ข้างหน้า ครับ	The building up ahead.
+32-021	Asking Directions	Buildings	everyday	ตึก นั้น ไง พี่	That building there.
+32-022	Asking Directions	Buildings	polite	อยู่ ชั้น สอง ของ ตึก นี้ ครับ	It's on floor two of this building.
+32-023	Asking Directions	Buildings	you	ตึก ไหน ครับ	Which building?
+32-024	Asking Directions	Buildings	you	อยู่ ชั้น ไหน ของ ตึก ครับ	Which floor of the building?
+33-019	Car Park and Gate	No Spaces	polite	ที่จอดรถ เต็ม หมด แล้ว ครับ	The car park is completely full.
+33-020	Car Park and Gate	No Spaces	everyday	เต็ม หมด เลย พี่	Completely full.
+33-021	Car Park and Gate	No Spaces	polite	รอ สักครู่ ครับ | มี รถ กำลัง ออก	One moment.  A car is just leaving.
+33-022	Car Park and Gate	No Spaces	polite	จอด ที่ ตึก ข้างๆ ได้ ครับ	You can park at the building next door.
+33-023	Car Park and Gate	No Spaces	you	ต้อง รอ นาน แค่ไหน ครับ	How long is the wait?
+33-024	Car Park and Gate	No Spaces	you	แถว นี้ มี ที่จอดรถ อื่น ไหม ครับ	Is there another car park around here?
+34-019	Car Service and Car Wash	Tyres and Brakes on the Car	polite	ยาง ต้อง เปลี่ยน สอง เส้น ครับ	Two tyres need replacing.
+34-020	Car Service and Car Wash	Tyres and Brakes on the Car	polite	เบรก ยัง ใช้ ได้ อีก นาน ครับ	The brakes have plenty of life left.
+34-021	Car Service and Car Wash	Tyres and Brakes on the Car	everyday	ลม ยาง อ่อน นะ พี่	Your tyres are soft.
+34-022	Car Service and Car Wash	Tyres and Brakes on the Car	polite	ยาง หลัง เก่า แล้ว ครับ | ควร เปลี่ยน	The back tyres are old and should be replaced.
+34-023	Car Service and Car Wash	Tyres and Brakes on the Car	you	ยาง ยัง ใช้ ได้ ไหม ครับ	Are the tyres still all right?
+34-024	Car Service and Car Wash	Tyres and Brakes on the Car	you	เปลี่ยน ยาง สี่ เส้น เท่าไหร่ ครับ	How much to replace all four tyres?
+35-019	Airport	Your Seat	polite	ที่นั่ง ริม หน้าต่าง หรือ ริม ทาง เดิน ครับ	A window seat or an aisle seat?
+35-020	Airport	Your Seat	everyday	เอา ที่นั่ง ตรงไหน พี่	Where do you want to sit?
+35-021	Airport	Your Seat	polite	ที่นั่ง ริม หน้าต่าง เต็ม แล้ว ครับ	The window seats are all taken.
+35-022	Airport	Your Seat	polite	ที่นั่ง ของ คุณ อยู่ แถว สิบ สอง ครับ	Your seat is in row twelve.
+35-023	Airport	Your Seat	you	ขอ ที่นั่ง ริม หน้าต่าง ครับ	A window seat, please.
+35-024	Airport	Your Seat	you	ขอ ที่นั่ง ข้างหน้า ได้ ไหม ครับ	Could I have a seat near the front?
+31-025	BTS and MRT	Which Platform	polite	ชานชาลา หนึ่ง ครับ	Platform one.
+31-026	BTS and MRT	Which Platform	polite	ไป สยาม | ขึ้น ที่ ชานชาลา สอง ครับ	For Siam, board at platform two.
+31-027	BTS and MRT	Which Platform	everyday	ชานชาลา ฝั่ง นั้น พี่	The platform on that side.
+31-028	BTS and MRT	Which Platform	polite	ชานชาลา อยู่ ชั้น บน ครับ	The platform is upstairs.
+31-029	BTS and MRT	Which Platform	you	ไป อโศก ชานชาลา ไหน ครับ	Which platform for Asok?
+31-030	BTS and MRT	Which Platform	you	ชานชาลา นี้ ไป สยาม ไหม ครับ	Does this platform go to Siam?
+32-025	Asking Directions	Opposite, Beside, Behind	polite	อยู่ ตรงข้าม เซเว่น ครับ	It's opposite the 7-Eleven.
+32-026	Asking Directions	Opposite, Beside, Behind	polite	อยู่ ข้างๆ โรงแรม ครับ	It's next to the hotel.
+32-027	Asking Directions	Opposite, Beside, Behind	everyday	อยู่ หลัง ตลาด พี่	It's behind the market.
+32-028	Asking Directions	Opposite, Beside, Behind	polite	อยู่ ฝั่ง นั้น ครับ | ต้อง ข้าม ถนน	It's on that side.  You have to cross the road.
+32-029	Asking Directions	Opposite, Beside, Behind	you	อยู่ ฝั่ง ไหน ของ ถนน ครับ	Which side of the road is it on?
+32-030	Asking Directions	Opposite, Beside, Behind	you	ต้อง ข้าม ถนน ไหม ครับ	Do I have to cross the road?
+33-025	Car Park and Gate	Being Guided In	polite	ถอย ได้ ครับ	You can reverse.
+33-026	Car Park and Gate	Being Guided In	polite	ถอย อีก นิด ครับ	Back a little more.
+33-027	Car Park and Gate	Being Guided In	everyday	ถอย มา เลย พี่	Come on back.
+33-028	Car Park and Gate	Being Guided In	polite	พอ ครับ | หยุด	That's enough.  Stop.
+33-029	Car Park and Gate	Being Guided In	polite	เลี้ยวซ้าย หน่อย ครับ | ตรง ได้ เลย	Left a little.  Now straight.
+33-030	Car Park and Gate	Being Guided In	you	ถอย ได้ อีก ไหม ครับ	Can I back up any more?
+34-025	Car Service and Car Wash	The Call with the Diagnosis	polite	โทร จาก ศูนย์ บริการ ครับ | เรื่อง รถ ของ คุณ	This is the service centre, about your car.
+34-026	Car Service and Car Wash	The Call with the Diagnosis	polite	เช็ค แล้ว ครับ | แอร์ เสีย	We've checked it.  The air-con is faulty.
+34-027	Car Service and Car Wash	The Call with the Diagnosis	everyday	เจอ แล้ว พี่ | ต้อง เปลี่ยน อะไหล่	Found it.  A part needs replacing.
+34-028	Car Service and Car Wash	The Call with the Diagnosis	polite	ต้อง สั่ง อะไหล่ สาม วัน ครับ	The part takes three days to order.
+34-029	Car Service and Car Wash	The Call with the Diagnosis	you	รถ เสีย ตรงไหน ครับ	What's wrong with the car?
+34-030	Car Service and Car Wash	The Call with the Diagnosis	you	ซ่อม ได้ ไหม ครับ	Can it be repaired?
+35-025	Airport	The Gate	polite	ประตู ขึ้น เครื่องบิน เบอร์ ยี่สิบ ครับ	The boarding gate is number twenty.
+35-026	Airport	The Gate	polite	ขึ้น เครื่องบิน เก้า โมง ครึ่ง ครับ	Boarding is at half past nine.
+35-027	Airport	The Gate	everyday	ประตู สิบ ห้า พี่	Gate fifteen.
+35-028	Airport	The Gate	polite	ประตู อยู่ ไกล นะ ครับ | เดิน สิบ ห้า นาที	The gate is a long way: fifteen minutes' walk.
+35-029	Airport	The Gate	you	ประตู เบอร์ อะไร ครับ	Which gate number?
+35-030	Airport	The Gate	you	ขึ้น เครื่องบิน กี่ โมง ครับ	What time is boarding?
+31-031	BTS and MRT	Changing Trains	polite	ต้อง เปลี่ยน รถ ที่ สยาม ครับ	You have to change at Siam.
+31-032	BTS and MRT	Changing Trains	polite	ลง ที่ อโศก | แล้ว ต่อ เอ็มอาร์ที ครับ	Get off at Asok, then take the MRT.
+31-033	BTS and MRT	Changing Trains	everyday	เปลี่ยน สาย ที่ สยาม พี่	Change lines at Siam.
+31-034	BTS and MRT	Changing Trains	polite	ไม่ ต้อง เปลี่ยน รถ ครับ	You don't have to change.
+31-035	BTS and MRT	Changing Trains	you	ต้อง เปลี่ยน รถ ที่ไหน ครับ	Where do I change?
+31-036	BTS and MRT	Changing Trains	you	ต้อง เปลี่ยน รถ ไหม ครับ	Do I have to change?
+32-031	Asking Directions	Lost	you	ผม หลง ทาง ครับ	I'm lost.
+32-032	Asking Directions	Lost	you	ผม คิด ว่า ผม หลง แล้ว ครับ	I think I'm lost.
+32-033	Asking Directions	Lost	polite	หลง ทาง เหรอ ครับ | จะ ไป ไหน ครับ	Lost?  Where are you trying to go?
+32-034	Asking Directions	Lost	everyday	หลง เหรอ พี่	Lost?
+32-035	Asking Directions	Lost	polite	มา ผิด ทาง แล้ว ครับ | ต้อง กลับ ไป	You've come the wrong way.  You have to go back.
+32-036	Asking Directions	Lost	polite	ไม่ หลง ครับ | มา ถูก ทาง แล้ว	You're not lost.  This is the right way.
+33-031	Car Park and Gate	Getting the Ticket Stamped	polite	ประทับตรา บัตร จอด รถ หรือยัง ครับ	Has your parking ticket been stamped?
+33-032	Car Park and Gate	Getting the Ticket Stamped	polite	ประทับตรา ที่ เคาน์เตอร์ ชั้น หนึ่ง ครับ	Get it stamped at the counter on floor one.
+33-033	Car Park and Gate	Getting the Ticket Stamped	everyday	ลืม ประทับตรา เหรอ พี่	Forgot to get it stamped?
+33-034	Car Park and Gate	Getting the Ticket Stamped	polite	ซื้อ ครบ ห้า ร้อย | จอด ฟรี สาม ชั่วโมง ครับ	Spend five hundred and you park free for three hours.
+33-035	Car Park and Gate	Getting the Ticket Stamped	you	ประทับตรา บัตร ได้ ที่ไหน ครับ	Where can I get the ticket stamped?
+33-036	Car Park and Gate	Getting the Ticket Stamped	you	ช่วย ประทับตรา บัตร ให้ หน่อย ครับ	Could you stamp my ticket?
+34-031	Car Service and Car Wash	The Cost, and Your Go-Ahead	polite	ค่า ซ่อม ทั้งหมด แปด พัน บาท ครับ	The repair comes to eight thousand baht.
+34-032	Car Service and Car Wash	The Cost, and Your Go-Ahead	polite	ค่า อะไหล่ ห้า พัน | ค่า ซ่อม สาม พัน ครับ	Five thousand for parts and three thousand for the work.
+34-033	Car Service and Car Wash	The Cost, and Your Go-Ahead	everyday	ประมาณ หมื่น หนึ่ง พี่	About ten thousand.
+34-034	Car Service and Car Wash	The Cost, and Your Go-Ahead	polite	ให้ ซ่อม เลย ไหม ครับ	Shall we go ahead with the repair?
+34-035	Car Service and Car Wash	The Cost, and Your Go-Ahead	you	ซ่อม เลย ครับ	Go ahead.
+34-036	Car Service and Car Wash	The Cost, and Your Go-Ahead	you	ขอ คิด ก่อน ครับ | เดี๋ยว ผม โทร กลับ	Let me think.  I'll call you back.
+35-031	Airport	Security	polite	เอา คอมพิวเตอร์ ออก จาก กระเป๋า ครับ	Take your computer out of the bag.
+35-032	Airport	Security	polite	ถอด รองเท้า ด้วย ครับ	Shoes off as well, please.
+35-033	Airport	Security	everyday	ถอด เข็มขัด ด้วย พี่	Belt off too.
+35-034	Airport	Security	polite	น้ำ ขวด นี้ เอา เข้า ไม่ ได้ ครับ	You can't take this bottle of water through.
+35-035	Airport	Security	you	ต้อง ถอด รองเท้า ไหม ครับ	Do I have to take my shoes off?
+35-036	Airport	Security	you	ใน กระเป๋า ไม่ มี น้ำ ครับ	There's no water in the bag.
+31-037	BTS and MRT	How Many Stops	polite	อีก สาม สถานี ครับ	Three more stations.
+31-038	BTS and MRT	How Many Stops	polite	สถานี หน้า ครับ	The next station.
+31-039	BTS and MRT	How Many Stops	everyday	อีก สถานี เดียว พี่	One more station.
+31-040	BTS and MRT	How Many Stops	polite	ประมาณ สิบ นาที ถึง ครับ	About ten minutes.
+31-041	BTS and MRT	How Many Stops	you	อีก กี่ สถานี ครับ	How many more stations?
+31-042	BTS and MRT	How Many Stops	you	สถานี หน้า สถานี อะไร ครับ	What is the next station?
+32-037	Asking Directions	The Map	polite	มี แผนที่ ไหม ครับ	Do you have a map?
+32-038	Asking Directions	The Map	everyday	ดู แผนที่ ใน มือถือ ได้ พี่	You can look at the map on your phone.
+32-039	Asking Directions	The Map	polite	ขอ ดู แผนที่ หน่อย ครับ	Let me see the map.
+32-040	Asking Directions	The Map	polite	ใน แผนที่ | เรา อยู่ ตรง นี้ ครับ	On the map, we're here.
+32-041	Asking Directions	The Map	you	ช่วย ดู แผนที่ ให้ หน่อย ครับ	Could you look at the map for me?
+32-042	Asking Directions	The Map	you	แผนที่ บอก ว่า อยู่ แถว นี้ ครับ	The map says it's around here.
+33-037	Car Park and Gate	The Parking Fee	polite	ค่าจอด สี่ สิบ บาท ครับ	The parking fee is forty baht.
+33-038	Car Park and Gate	The Parking Fee	polite	ค่าจอด ชั่วโมง ละ ยี่สิบ บาท ครับ	Parking is twenty baht an hour.
+33-039	Car Park and Gate	The Parking Fee	everyday	ค่าจอด หก สิบ พี่	Sixty for parking.
+33-040	Car Park and Gate	The Parking Fee	polite	ชั่วโมง แรก จอด ฟรี ครับ	The first hour is free.
+33-041	Car Park and Gate	The Parking Fee	you	ค่าจอด เท่าไหร่ ครับ	How much is the parking?
+33-042	Car Park and Gate	The Parking Fee	you	จอด ฟรี กี่ ชั่วโมง ครับ	How many hours are free?
+34-037	Car Service and Car Wash	When the Car Is Ready	polite	รถ เสร็จ พรุ่งนี้ ตอน บ่าย ครับ	The car will be ready tomorrow afternoon.
+34-038	Car Service and Car Wash	When the Car Is Ready	polite	รถ เสร็จ แล้ว ครับ | มา รับ ได้ เลย	The car is ready.  You can collect it.
+34-039	Car Service and Car Wash	When the Car Is Ready	everyday	วันศุกร์ เสร็จ พี่	Ready on Friday.
+34-040	Car Service and Car Wash	When the Car Is Ready	polite	จะ รอ รับ รถ หรือ กลับบ้าน ก่อน ครับ	Will you wait for the car or go home first?
+34-041	Car Service and Car Wash	When the Car Is Ready	you	รถ เสร็จ กี่ โมง ครับ	What time will the car be ready?
+34-042	Car Service and Car Wash	When the Car Is Ready	you	ผม รอ รับ รถ ที่นี่ ครับ	I'll wait for the car here.
+35-037	Airport	Delays	polite	เที่ยวบิน ไป เชียงใหม่ ล่าช้า หนึ่ง ชั่วโมง ครับ	The flight to Chiang Mai is delayed by an hour.
+35-038	Airport	Delays	polite	เที่ยวบิน นี้ ล่าช้า | ขอโทษ ด้วย ครับ	This flight is delayed.  We apologise.
+35-039	Airport	Delays	everyday	เครื่องบิน ล่าช้า อะ พี่	The plane's delayed.
+35-040	Airport	Delays	polite	เที่ยวบิน นี้ ยกเลิก แล้ว ครับ	This flight has been cancelled.
+35-041	Airport	Delays	you	ล่าช้า กี่ ชั่วโมง ครับ	How many hours is the delay?
+35-042	Airport	Delays	you	เที่ยวบิน ต่อ ไป กี่ โมง ครับ	What time is the next flight?
+31-043	BTS and MRT	Announcements	polite	สถานี ต่อ ไป | สยาม	Next station, Siam.
+31-044	BTS and MRT	Announcements	polite	ผู้โดยสาร ที่ จะ ไป สีลม | เปลี่ยน รถ ที่ สถานี นี้ ครับ	Passengers for Silom, change here.
+31-045	BTS and MRT	Announcements	polite	ประตู กำลัง จะ ปิด ครับ	The doors are closing.
+31-046	BTS and MRT	Announcements	everyday	ผู้โดยสาร เยอะ มาก พี่ | รอ รถ คัน หน้า ดี กว่า	It's packed.  Better wait for the next train.
+31-047	BTS and MRT	Announcements	you	ผม ลง สถานี นี้ ครับ	I'm getting off at this station.
+31-048	BTS and MRT	Announcements	you	ขอโทษ ครับ | ขอ ทาง หน่อย ครับ	Excuse me, may I get past?
+32-043	Asking Directions	When a Thai Asks You	polite	ขอโทษ ครับ | รู้จัก ซอย สาม ไหม ครับ	Excuse me, do you know Soi 3?
+32-044	Asking Directions	When a Thai Asks You	everyday	พี่ ครับ | ตลาด ไป ทาง ไหน ครับ	Excuse me, which way is the market?
+32-045	Asking Directions	When a Thai Asks You	polite	ห้องน้ำ อยู่ แถว ไหน ครับ	Whereabouts are the toilets?
+32-046	Asking Directions	When a Thai Asks You	polite	รถไฟฟ้า อยู่ ไกล ไหม ครับ	Is the Skytrain far?
+32-047	Asking Directions	When a Thai Asks You	you	ขอโทษ ครับ | ผม ไม่ รู้จัก แถว นี้	Sorry, I don't know this area.
+32-048	Asking Directions	When a Thai Asks You	you	ตรง ไป ครับ | อยู่ ทางขวา	Straight on.  It's on the right.
+33-043	Car Park and Gate	Leaving the Car Park	polite	ขอ บัตร จอด รถ ด้วย ครับ	Your parking ticket, please.
+33-044	Car Park and Gate	Leaving the Car Park	everyday	จ่าย ที่ ตู้ ก่อน นะ พี่	Pay at the machine first.
+33-045	Car Park and Gate	Leaving the Car Park	polite	จ่าย ค่าจอด ก่อน ออก นะ ครับ	Pay for parking before you leave.
+33-046	Car Park and Gate	Leaving the Car Park	polite	ทางออก อยู่ ทางซ้าย ครับ	The exit is on the left.
+33-047	Car Park and Gate	Leaving the Car Park	you	จ่าย ค่าจอด ที่ไหน ครับ	Where do I pay for parking?
+33-048	Car Park and Gate	Leaving the Car Park	you	ทางออก ไป ทาง ไหน ครับ	Which way is the exit?
+34-043	Car Service and Car Wash	The Warranty	polite	ยัง อยู่ ใน ประกัน ครับ | ไม่ ต้อง จ่าย	It's still under warranty.  Nothing to pay.
+34-044	Car Service and Car Wash	The Warranty	everyday	ประกัน หมด แล้ว พี่	The warranty has run out.
+34-045	Car Service and Car Wash	The Warranty	polite	ประกัน ไม่ รวม ยาง นะ ครับ	The warranty doesn't cover tyres.
+34-046	Car Service and Car Wash	The Warranty	polite	ขอ กุญแจ รถ ด้วย ครับ	The car key, please.
+34-047	Car Service and Car Wash	The Warranty	you	อยู่ ใน ประกัน ไหม ครับ	Is it under warranty?
+34-048	Car Service and Car Wash	The Warranty	you	นี่ กุญแจ รถ ครับ	Here's the car key.
+35-043	Airport	Boarding	polite	ผู้โดยสาร ไป ภูเก็ต | เชิญ ที่ ประตู ห้า ครับ	Passengers for Phuket, please go to gate five.
+35-044	Airport	Boarding	polite	เปลี่ยน ประตู เป็น เบอร์ แปด ครับ	The gate has changed to number eight.
+35-045	Airport	Boarding	everyday	ขึ้น เครื่องบิน ได้ แล้ว พี่	You can board now.
+35-046	Airport	Boarding	polite	ขอ ดู ตั๋ว กับ พาสปอร์ต ครับ	Ticket and passport, please.
+35-047	Airport	Boarding	you	ขึ้น เครื่องบิน ได้ หรือยัง ครับ	Can we board yet?
+35-048	Airport	Boarding	you	ประตู เปลี่ยน เหรอ ครับ	Has the gate changed?
+31-049	BTS and MRT	Exits	polite	ทางออก สาม ครับ	Exit three.
+31-050	BTS and MRT	Exits	polite	ทางออก อยู่ ทางขวา ครับ	The exit is on the right.
+31-051	BTS and MRT	Exits	everyday	ออก ทาง นี้ ได้ พี่	You can go out this way.
+31-052	BTS and MRT	Exits	polite	ลิฟต์ อยู่ ข้างหลัง ครับ	The lift is at the back.
+31-053	BTS and MRT	Exits	you	ไป ทางออก ไหน ดี ครับ	Which exit should I take?
+31-054	BTS and MRT	Exits	you	ทางออก หนึ่ง อยู่ ทาง ไหน ครับ	Which way is exit one?
+32-049	Asking Directions	Checking You Understood	you	ตรง ไป | แล้ว เลี้ยวซ้าย ใช่ ไหม ครับ	Straight on, then left, is that right?
+32-050	Asking Directions	Checking You Understood	you	ทาง นี้ ใช่ ไหม ครับ	This way, is that right?
+32-051	Asking Directions	Checking You Understood	polite	ใช่ ครับ | ทาง นี้ เลย	Yes, right this way.
+32-052	Asking Directions	Checking You Understood	everyday	ไม่ ใช่ พี่ | อีก ทาง	No, the other way.
+32-053	Asking Directions	Checking You Understood	polite	ถ้า ไม่ เจอ | ถาม ยาม ได้ ครับ	If you can't find it, ask a guard.
+32-054	Asking Directions	Checking You Understood	polite	เดิน ตรง ไป อีก ครับ | เดี๋ยว ก็ เจอ	Keep walking straight.  You'll come to it.
+33-049	Car Park and Gate	The Security Check	polite	ขอ เปิด ท้าย รถ หน่อย ครับ	Open the boot, please.
+33-050	Car Park and Gate	The Security Check	everyday	เปิด ท้าย รถ หน่อย พี่	Pop the boot.
+33-051	Car Park and Gate	The Security Check	polite	ขอ ดู ใน รถ หน่อย ครับ	Let me look inside the car.
+33-052	Car Park and Gate	The Security Check	polite	เรียบร้อย ครับ | เชิญ ครับ	All clear.  Go ahead.
+33-053	Car Park and Gate	The Security Check	you	ได้ ครับ | เปิด แล้ว ครับ	Sure.  It's open.
+33-054	Car Park and Gate	The Security Check	you	เข้า ได้ เลย ใช่ ไหม ครับ	I can go straight in, is that right?
+34-049	Car Service and Car Wash	The Car Wash	polite	ล้าง อย่าง เดียว หรือ ดูดฝุ่น ด้วย ครับ	A wash only, or a vacuum as well?
+34-050	Car Service and Car Wash	The Car Wash	everyday	ดูดฝุ่น มั้ย พี่	Vacuum?
+34-051	Car Service and Car Wash	The Car Wash	polite	ล้าง กับ ดูดฝุ่น สอง ร้อย ห้า สิบ บาท ครับ	Wash and vacuum is two hundred and fifty baht.
+34-052	Car Service and Car Wash	The Car Wash	polite	รอ ประมาณ สี่ สิบ นาที ครับ	It takes about forty minutes.
+34-053	Car Service and Car Wash	The Car Wash	you	ล้าง กับ ดูดฝุ่น ครับ	Wash and vacuum, please.
+34-054	Car Service and Car Wash	The Car Wash	you	ล้าง ข้างนอก อย่าง เดียว ครับ	Outside only, please.
+35-049	Airport	Arriving Back	polite	มา เมืองไทย ทำ อะไร ครับ	What brings you to Thailand?
+35-050	Airport	Arriving Back	polite	อยู่ เมืองไทย กี่ วัน ครับ	How many days are you staying in Thailand?
+35-051	Airport	Arriving Back	everyday	มอง กล้อง หน่อย พี่	Look at the camera.
+35-052	Airport	Arriving Back	polite	พัก ที่ไหน ครับ	Where are you staying?
+35-053	Airport	Arriving Back	you	ผม พัก ที่ กรุงเทพฯ ครับ	I'm staying in Bangkok.
+35-054	Airport	Arriving Back	you	ผม กลับ มา จาก อังกฤษ ครับ	I've come back from England.
+31-055	BTS and MRT	Crowds and Rules	polite	ผู้โดยสาร ยืน รอ ข้างหลัง นะ ครับ	Passengers, please wait at the back.
+31-056	BTS and MRT	Crowds and Rules	polite	ห้าม กิน ใน สถานี นะ ครับ	No eating in the station.
+31-057	BTS and MRT	Crowds and Rules	everyday	รถ เต็ม แล้ว พี่ | รอ คัน หน้า	The train's full.  Wait for the next one.
+31-058	BTS and MRT	Crowds and Rules	polite	รถ จะ มา อีก สาม นาที ครับ	The train will come in three minutes.
+31-059	BTS and MRT	Crowds and Rules	you	รถ มา อีก กี่ นาที ครับ	How many minutes until the train?
+31-060	BTS and MRT	Crowds and Rules	you	รถ คัน สุดท้าย กี่ โมง ครับ	What time is the last train?
+32-055	Asking Directions	How to Get There	polite	นั่ง วิน ไป ดี กว่า ครับ	Better take a motorbike taxi.
+32-056	Asking Directions	How to Get There	everyday	นั่ง รถไฟฟ้า ไป เร็ว กว่า พี่	The Skytrain is quicker.
+32-057	Asking Directions	How to Get There	polite	ขึ้น รถ ที่ ปากซอย ได้ ครับ	You can get a ride at the top of the soi.
+32-058	Asking Directions	How to Get There	polite	ไป สอง สถานี | แล้ว เดิน ต่อ ครับ	Go two stations, then walk on.
+32-059	Asking Directions	How to Get There	you	นั่ง รถ อะไร ไป ดี ครับ	What's the best way to get there?
+32-060	Asking Directions	How to Get There	you	ขอบคุณ มาก ครับ | ช่วย ได้ เยอะ เลย	Thank you very much.  That's a great help.
+33-055	Car Park and Gate	Visitors' Parking	polite	จอด ได้ ไม่ เกิน สอง ชั่วโมง นะ ครับ	You can park for no more than two hours.
+33-056	Car Park and Gate	Visitors' Parking	everyday	จอด นาน มั้ย พี่	Parking long?
+33-057	Car Park and Gate	Visitors' Parking	polite	ตรง นี้ เป็น ที่จอดรถ ของ เจ้าของ ห้อง ครับ	This space belongs to an owner.
+33-058	Car Park and Gate	Visitors' Parking	polite	ช่วย ย้าย รถ หน่อย ครับ	Please move your car.
+33-059	Car Park and Gate	Visitors' Parking	you	ผม จอด ไม่ นาน ครับ	I won't be parked long.
+33-060	Car Park and Gate	Visitors' Parking	you	ขอโทษ ครับ | เดี๋ยว ผม ย้าย รถ ให้	Sorry.  I'll move the car.
+34-055	Car Service and Car Wash	When the Wash Is Done	polite	ล้าง เสร็จ แล้ว ครับ	The wash is done.
+34-056	Car Service and Car Wash	When the Wash Is Done	everyday	เสร็จ แล้ว พี่ | ดู ก่อน ได้	All done.  Have a look.
+34-057	Car Service and Car Wash	When the Wash Is Done	polite	มี ของ ใน รถ ไหม ครับ | เอา ออก ก่อน นะ ครับ	Is there anything in the car?  Please take it out first.
+34-058	Car Service and Car Wash	When the Wash Is Done	polite	นั่ง รอ ใน ห้อง แอร์ ได้ ครับ	You can wait in the air-conditioned room.
+34-059	Car Service and Car Wash	When the Wash Is Done	you	นั่ง รอ ได้ ที่ไหน ครับ	Where can I wait?
+34-060	Car Service and Car Wash	When the Wash Is Done	you	ตรง นี้ ยัง ไม่ สะอาด ครับ	This bit still isn't clean.
+35-055	Airport	Bags and the Way Out	polite	รับ กระเป๋า ที่ เบอร์ สี่ ครับ	Collect your bags at number four.
+35-056	Airport	Bags and the Way Out	everyday	กระเป๋า ยัง ไม่ มา พี่	The bags haven't come yet.
+35-057	Airport	Bags and the Way Out	polite	กระเป๋า หาย เหรอ ครับ | ขอ ดู ตั๋ว หน่อย	Is your bag lost?  Let me see your ticket.
+35-058	Airport	Bags and the Way Out	polite	รถ ไป ใน เมือง | ขึ้น ที่ ชั้น หนึ่ง ครับ	For transport into town, go to floor one.
+35-059	Airport	Bags and the Way Out	you	กระเป๋า ผม ยัง ไม่ มา ครับ	My bag hasn't come yet.
+35-060	Airport	Bags and the Way Out	you	รับ กระเป๋า ที่ไหน ครับ	Where do I collect my bag?
