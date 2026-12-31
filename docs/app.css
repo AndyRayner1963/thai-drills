@@ -2,7 +2,7 @@
 :root {
   --bg: #0F1113; --card: #191C20; --card2: #22262B; --line: #2C3138;
   --text: #F3F5F6; --muted: #9BA4AE; --faint: #6B747E;
-  --go: #E8772E; --go-ink: #1A0C00; --warn: #F5B84A; --bad: #FF6B5E; --ok: #7BD88F;
+  --go: #F5924A; --go-ink: #1A0C00; --warn: #F5B84A; --bad: #FF6B5E; --ok: #7BD88F;
   --font: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", Arial, sans-serif;
   --thai: "Sarabun", "Thonburi", -apple-system, sans-serif;
   --st: env(safe-area-inset-top, 0px); --sb: env(safe-area-inset-bottom, 0px);
