@@ -1,0 +1,301 @@
+id	situation	family	form	thai	english
+11-001	Condo Guard	Greetings	polite	สวัสดี ครับ | ไป ไหน มา ครับ	Hello.  Where have you been?
+11-002	Condo Guard	Greetings	everyday	กลับ มา แล้ว เหรอ พี่	Back already?
+11-003	Condo Guard	Greetings	polite	กินข้าว หรือยัง ครับ	Have you eaten yet?
+11-004	Condo Guard	Greetings	polite	วันนี้ กลับ ดึก นะ ครับ	You're back late today.
+11-005	Condo Guard	Greetings	you	ไป ออกกำลังกาย มา ครับ	I've been exercising.
+11-006	Condo Guard	Greetings	you	กิน แล้ว ครับ | คุณ ล่ะ ครับ	I've eaten.  And you?
+12-001	Gym	Hello at the Gym	polite	วันนี้ มา ออกกำลังกาย เหรอ ครับ	Here to work out today?
+12-002	Gym	Hello at the Gym	everyday	วันนี้ เล่น อะไร พี่	What are you training today?
+12-003	Gym	Hello at the Gym	polite	มา ทุก วัน เลย นะ ครับ	You're here every day.
+12-004	Gym	Hello at the Gym	polite	วันนี้ คน เยอะ นะ ครับ	It's busy today.
+12-005	Gym	Hello at the Gym	you	วันนี้ ผม เล่น ขา ครับ	I'm training legs today.
+12-006	Gym	Hello at the Gym	you	ผม มา อาทิตย์ ละ สี่ วัน ครับ	I come four days a week.
+13-001	Personal Trainer	Starting the Session	polite	วันนี้ พร้อม ไหม ครับ	Ready for today?
+13-002	Personal Trainer	Starting the Session	everyday	พร้อม ยัง พี่	Ready?
+13-003	Personal Trainer	Starting the Session	polite	วอร์ม ก่อน ห้า นาที นะ ครับ	Five minutes' warm-up first.
+13-004	Personal Trainer	Starting the Session	polite	วันนี้ เรา เล่น ขา กับ หลัง นะ ครับ	Today we're doing legs and back.
+13-005	Personal Trainer	Starting the Session	you	พร้อม แล้ว ครับ	I'm ready.
+13-006	Personal Trainer	Starting the Session	you	ขอ วอร์ม อีก หน่อย ครับ	Let me warm up a bit more.
+14-001	Clothes at a Discount Mall	At the Stall	polite	เชิญ ดู ก่อน ได้ นะ ครับ	Feel free to have a look.
+14-002	Clothes at a Discount Mall	At the Stall	everyday	ดู ก่อน ได้ พี่ | ไม่ ซื้อ ไม่เป็นไร	Have a look.  No need to buy.
+14-003	Clothes at a Discount Mall	At the Stall	polite	หา เสื้อ หรือ กางเกง ครับ	Are you after a shirt or trousers?
+14-004	Clothes at a Discount Mall	At the Stall	polite	เสื้อยืด ตัว ละ ร้อย ครับ	T-shirts are a hundred each.
+14-005	Clothes at a Discount Mall	At the Stall	you	ผม หา กางเกงขาสั้น ครับ	I'm looking for shorts.
+14-006	Clothes at a Discount Mall	At the Stall	you	ขอ ดู เสื้อยืด หน่อย ครับ	Let me see the T-shirts.
+23-001	Street Food	What Will It Be	polite	รับ อะไร ครับ	What would you like?
+23-002	Street Food	What Will It Be	everyday	เอา ไร ดี พี่	What'll it be?
+23-003	Street Food	What Will It Be	polite	ทาน ที่นี่ หรือ ห่อ กลับบ้าน ครับ	To eat here or wrapped to take home?
+23-004	Street Food	What Will It Be	polite	สั่ง ได้ เลย ครับ	Go ahead and order.
+23-005	Street Food	What Will It Be	you	ขอ ข้าวมันไก่ จาน หนึ่ง ครับ	One chicken rice, please.
+23-006	Street Food	What Will It Be	you	ขอ ก๋วยเตี๋ยว ชาม หนึ่ง ครับ	One bowl of noodles, please.
+11-007	Condo Guard	The Weather	polite	วันนี้ ร้อน มาก นะ ครับ	It's very hot today.
+11-008	Condo Guard	The Weather	everyday	ร้อน จัง เลย พี่	It's so hot.
+11-009	Condo Guard	The Weather	polite	เดี๋ยว ฝนตก นะ ครับ	It's going to rain soon.
+11-010	Condo Guard	The Weather	polite	เอา ร่ม ไป ด้วย นะ ครับ	Take an umbrella with you.
+11-011	Condo Guard	The Weather	you	ร้อน มาก ครับ	Very hot.
+11-012	Condo Guard	The Weather	you	ผม ลืม เอา ร่ม มา ครับ	I forgot to bring an umbrella.
+12-007	Gym	Is This Machine Free	polite	เครื่อง นี้ ใช้ อยู่ ไหม ครับ	Are you using this machine?
+12-008	Gym	Is This Machine Free	everyday	ใช้ เครื่อง นี้ อยู่ ป่ะ พี่	Using this machine?
+12-009	Gym	Is This Machine Free	polite	ผม ใช้ ต่อ ได้ ไหม ครับ	Can I use it after you?
+12-010	Gym	Is This Machine Free	polite	อีก กี่ เซ็ต ครับ	How many more sets?
+12-011	Gym	Is This Machine Free	you	ใช้ อยู่ ครับ | อีก สอง เซ็ต	I'm using it.  Two more sets.
+12-012	Gym	Is This Machine Free	you	ไม่ ได้ ใช้ ครับ | เชิญ เลย	I'm not using it.  Go ahead.
+13-007	Personal Trainer	Counting	polite	อีก ห้า ครั้ง ครับ	Five more.
+13-008	Personal Trainer	Counting	polite	อีก สาม ครั้ง | สาม | สอง | หนึ่ง ครับ	Three more: three, two, one.
+13-009	Personal Trainer	Counting	everyday	อีก ครั้ง เดียว พี่	Just one more.
+13-010	Personal Trainer	Counting	polite	ครั้ง สุดท้าย แล้ว ครับ	This is the last one.
+13-011	Personal Trainer	Counting	you	อีก กี่ ครั้ง ครับ	How many more?
+13-012	Personal Trainer	Counting	you	ขอ พัก หน่อย ครับ	Let me rest a moment.
+14-007	Clothes at a Discount Mall	Sizes in Stock	polite	ไซซ์ นี้ มี สี เดียว ครับ	This size comes in one colour only.
+14-008	Clothes at a Discount Mall	Sizes in Stock	everyday	ไซซ์ ใหญ่ ที่สุด แค่ นี้ พี่	This is the biggest size we've got.
+14-009	Clothes at a Discount Mall	Sizes in Stock	polite	ตัว นี้ ไซซ์ ใหญ่ ที่สุด แล้ว ครับ	This one is the largest size.
+14-010	Clothes at a Discount Mall	Sizes in Stock	polite	ไซซ์ ของ เรา เล็ก กว่า ปกติ นะ ครับ	Our sizes run smaller than usual.
+14-011	Clothes at a Discount Mall	Sizes in Stock	you	มี ไซซ์ ใหญ่ ที่สุด ไหม ครับ	Do you have the largest size?
+14-012	Clothes at a Discount Mall	Sizes in Stock	you	ตัว นี้ ไซซ์ อะไร ครับ	What size is this one?
+23-007	Street Food	Which Noodles	polite	เส้น อะไร ครับ	Which noodles?
+23-008	Street Food	Which Noodles	everyday	เส้น ไร พี่	What noodles?
+23-009	Street Food	Which Noodles	polite	เส้น เล็ก หรือ เส้น ใหญ่ ครับ	Thin noodles or wide?
+23-010	Street Food	Which Noodles	polite	น้ำ หรือ แห้ง ครับ	With soup or dry?
+23-011	Street Food	Which Noodles	you	เส้น เล็ก น้ำ ครับ	Thin noodles with soup.
+23-012	Street Food	Which Noodles	you	เส้น ใหญ่ แห้ง ครับ	Wide noodles, dry.
+11-013	Condo Guard	Parcels That Came	polite	มี พัสดุ มา ถึง ครับ	A parcel has arrived for you.
+11-014	Condo Guard	Parcels That Came	everyday	มี ของ มา ส่ง นะ พี่	Something was delivered for you.
+11-015	Condo Guard	Parcels That Came	polite	มี พัสดุ สอง กล่อง ครับ | อยู่ ที่ ป้อมยาม	There are two parcels, at the guard post.
+11-016	Condo Guard	Parcels That Came	polite	พัสดุ ฝาก ไว้ ที่ นิติ แล้ว ครับ	The parcel has been left at the juristic office.
+11-017	Condo Guard	Parcels That Came	you	ขอบคุณ ครับ | เดี๋ยว ผม ไป รับ ครับ	Thank you.  I'll go and get it.
+11-018	Condo Guard	Parcels That Came	you	มี พัสดุ ของ ผม ไหม ครับ	Are there any parcels for me?
+12-013	Gym	Sets and Repetitions	polite	เล่น กี่ เซ็ต ครับ	How many sets are you doing?
+12-014	Gym	Sets and Repetitions	everyday	ทำ กี่ ครั้ง พี่	How many reps?
+12-015	Gym	Sets and Repetitions	polite	เซ็ต ละ สิบ ครั้ง ครับ	Ten reps a set.
+12-016	Gym	Sets and Repetitions	polite	พัก หนึ่ง นาที | แล้ว ทำ อีก เซ็ต ครับ	Rest a minute, then do another set.
+12-017	Gym	Sets and Repetitions	you	ผม ทำ สาม เซ็ต ครับ	I do three sets.
+12-018	Gym	Sets and Repetitions	you	เซ็ต ละ สิบ สอง ครั้ง ครับ	Twelve reps a set.
+13-013	Personal Trainer	Correcting Your Form	polite	หลัง ตรง ครับ	Back straight.
+13-014	Personal Trainer	Correcting Your Form	polite	งอ เข่า อีก หน่อย ครับ	Bend your knees a bit more.
+13-015	Personal Trainer	Correcting Your Form	everyday	ช้าๆ พี่ | ไม่ ต้อง รีบ	Slowly.  No need to rush.
+13-016	Personal Trainer	Correcting Your Form	polite	หายใจ เข้า | หายใจ ออก ครับ	Breathe in, breathe out.
+13-017	Personal Trainer	Correcting Your Form	you	แบบ นี้ ถูก ไหม ครับ	Is this right?
+13-018	Personal Trainer	Correcting Your Form	you	งอ เข่า แบบ นี้ ใช่ ไหม ครับ	Bend my knees like this, is that right?
+14-013	Clothes at a Discount Mall	Your Waist	polite	เอว เท่าไหร่ ครับ	What's your waist?
+14-014	Clothes at a Discount Mall	Your Waist	everyday	เอว กี่ นิ้ว พี่	How many inches is your waist?
+14-015	Clothes at a Discount Mall	Your Waist	polite	เอว สาม สิบ หก นิ้ว มี ครับ	We have a 36-inch waist.
+14-016	Clothes at a Discount Mall	Your Waist	polite	เอว ใหญ่ ไป ไหม ครับ	Is the waist too big?
+14-017	Clothes at a Discount Mall	Your Waist	you	เอว สาม สิบ สี่ นิ้ว ครับ	A 34-inch waist.
+14-018	Clothes at a Discount Mall	Your Waist	you	เอว คับ ไป หน่อย ครับ	The waist is a bit too tight.
+23-013	Street Food	Regular or Large	polite	ธรรมดา หรือ พิเศษ ครับ	Regular or large?
+23-014	Street Food	Regular or Large	everyday	ธรรมดา หรือ พิเศษ พี่	Regular or large?
+23-015	Street Food	Regular or Large	polite	พิเศษ เพิ่ม สิบ บาท ครับ	Large is ten baht more.
+23-016	Street Food	Regular or Large	polite	ใส่ ไข่ ไหม ครับ	Egg with it?
+23-017	Street Food	Regular or Large	you	ธรรมดา ครับ	Regular, please.
+23-018	Street Food	Regular or Large	you	พิเศษ ครับ | ใส่ ไข่ ด้วย	Large, with an egg.
+11-019	Condo Guard	Who Came While You Were Out	polite	ตอน เช้า มี คน มา หา ครับ	Someone came to see you this morning.
+11-020	Condo Guard	Who Came While You Were Out	everyday	มี เพื่อน มา หา นะ พี่	A friend came looking for you.
+11-021	Condo Guard	Who Came While You Were Out	polite	ช่าง แอร์ มา แล้ว ครับ	The air-con technician has been.
+11-022	Condo Guard	Who Came While You Were Out	polite	เขา บอก ว่า จะ มา ใหม่ พรุ่งนี้ ครับ	He said he'd come again tomorrow.
+11-023	Condo Guard	Who Came While You Were Out	you	ใคร มา ครับ	Who came?
+11-024	Condo Guard	Who Came While You Were Out	you	เขา มา กี่ โมง ครับ	What time did he come?
+12-019	Gym	How Much Weight	polite	ใช้ น้ำหนัก เท่าไหร่ ครับ	How much weight are you using?
+12-020	Gym	How Much Weight	everyday	ยก กี่ กิโล พี่	How many kilos are you lifting?
+12-021	Gym	How Much Weight	polite	เพิ่ม น้ำหนัก อีก ห้า กิโล ไหม ครับ	Shall we add five more kilos?
+12-022	Gym	How Much Weight	polite	หนัก ไป ไหม ครับ	Is it too heavy?
+12-023	Gym	How Much Weight	you	สี่ สิบ กิโล ครับ	Forty kilos.
+12-024	Gym	How Much Weight	you	หนัก ไป หน่อย ครับ	It's a bit too heavy.
+13-019	Personal Trainer	Down and Up	polite	ลง ช้าๆ ครับ	Go down slowly.
+13-020	Personal Trainer	Down and Up	polite	ขึ้น เร็วๆ ครับ	Come up fast.
+13-021	Personal Trainer	Down and Up	everyday	ลง อีก หน่อย พี่	A bit lower.
+13-022	Personal Trainer	Down and Up	polite	ค้าง ไว้ สาม วินาที ครับ	Hold it for three seconds.
+13-023	Personal Trainer	Down and Up	you	ลง แค่ นี้ พอ ไหม ครับ	Is this low enough?
+13-024	Personal Trainer	Down and Up	you	ช้า กว่า นี้ ใช่ ไหม ครับ	Slower than this, is that right?
+14-019	Clothes at a Discount Mall	Whether You Can Try It On	polite	ลอง ไม่ ได้ นะ ครับ	You can't try it on.
+14-020	Clothes at a Discount Mall	Whether You Can Try It On	everyday	เสื้อ ลอง ได้ | กางเกง ลอง ไม่ ได้ พี่	You can try shirts, not trousers.
+14-021	Clothes at a Discount Mall	Whether You Can Try It On	polite	ไม่ มี ห้อง ลอง ครับ	There's no fitting room.
+14-022	Clothes at a Discount Mall	Whether You Can Try It On	polite	ห้อง ลอง อยู่ หลัง ร้าน ครับ	The fitting room is at the back of the shop.
+14-023	Clothes at a Discount Mall	Whether You Can Try It On	you	มี ห้อง ลอง ไหม ครับ	Is there a fitting room?
+14-024	Clothes at a Discount Mall	Whether You Can Try It On	you	ลอง กางเกง ได้ ไหม ครับ	Can I try the trousers on?
+23-019	Street Food	Cooked to Order	polite	ร้าน นี้ เป็น อาหาร ตามสั่ง ครับ	This stall cooks to order.
+23-020	Street Food	Cooked to Order	polite	อาหาร ตามสั่ง รอ สิบ นาที นะ ครับ	Cooked-to-order dishes take ten minutes.
+23-021	Street Food	Cooked to Order	everyday	ตามสั่ง รอ หน่อย นะ พี่	It's cooked to order, so a short wait.
+23-022	Street Food	Cooked to Order	polite	ราดข้าว หรือ แยก ครับ	On the rice or separate?
+23-023	Street Food	Cooked to Order	you	ราดข้าว ครับ	On the rice, please.
+23-024	Street Food	Cooked to Order	you	ขอ ผัดกะเพรา หมู ครับ	Pork with holy basil, please.
+11-025	Condo Guard	A Visitor at the Gate	polite	มี แขก มา หา ครับ | ให้ ขึ้น ไป ไหม ครับ	You have a visitor.  Shall I let them up?
+11-026	Condo Guard	A Visitor at the Gate	everyday	เพื่อน พี่ มา ถึง แล้ว นะ	Your friend's here.
+11-027	Condo Guard	A Visitor at the Gate	polite	ช่าง มา ซ่อม แอร์ ครับ | ให้ ขึ้น ไป เลย ไหม ครับ	The technician is here to fix the air-con.  Shall I send him straight up?
+11-028	Condo Guard	A Visitor at the Gate	polite	แขก ต้อง แลก บัตร ก่อน นะ ครับ	Visitors have to leave an ID card first.
+11-029	Condo Guard	A Visitor at the Gate	you	ให้ ขึ้น มา ได้ เลย ครับ	Yes, send them up.
+11-030	Condo Guard	A Visitor at the Gate	you	รอ สักครู่ ครับ | ผม ลง ไป รับ เอง	One moment.  I'll come down for them myself.
+12-025	Gym	How You Feel	polite	เหนื่อย ไหม ครับ	Are you tired?
+12-026	Gym	How You Feel	everyday	เหนื่อย ยัง พี่	Tired yet?
+12-027	Gym	How You Feel	polite	วันนี้ มี แรง ไหม ครับ	Do you have energy today?
+12-028	Gym	How You Feel	polite	ไหว ไหม ครับ	Can you manage?
+12-029	Gym	How You Feel	you	เหนื่อย นิดหน่อย ครับ	A little tired.
+12-030	Gym	How You Feel	you	วันนี้ ไม่ ค่อย มี แรง ครับ	I don't have much energy today.
+13-025	Personal Trainer	Pain and Tightness	polite	เจ็บ ตรงไหน ไหม ครับ	Does it hurt anywhere?
+13-026	Personal Trainer	Pain and Tightness	everyday	เจ็บ มั้ย พี่	Does it hurt?
+13-027	Personal Trainer	Pain and Tightness	polite	ตึง ตรงไหน ครับ	Where does it feel tight?
+13-028	Personal Trainer	Pain and Tightness	polite	ถ้า เจ็บ | หยุด เลย นะ ครับ	If it hurts, stop straight away.
+13-029	Personal Trainer	Pain and Tightness	you	ไม่ เจ็บ ครับ | แต่ ตึง นิดหน่อย	It doesn't hurt, but it's a little tight.
+13-030	Personal Trainer	Pain and Tightness	you	ตึง ที่ ขา ครับ	It's tight in my legs.
+14-025	Clothes at a Discount Mall	The Fit	polite	คับ ไป ไหม ครับ	Is it too tight?
+14-026	Clothes at a Discount Mall	The Fit	everyday	หลวม ไป มั้ย พี่	Too loose?
+14-027	Clothes at a Discount Mall	The Fit	polite	ตัว นี้ ใส่ สบาย นะ ครับ	This one is comfortable to wear.
+14-028	Clothes at a Discount Mall	The Fit	polite	ยาว ไป ไหม ครับ	Is it too long?
+14-029	Clothes at a Discount Mall	The Fit	you	คับ ไป ครับ	It's too tight.
+14-030	Clothes at a Discount Mall	The Fit	you	หลวม ไป หน่อย ครับ	It's a bit too loose.
+23-025	Street Food	Spice and Extras	polite	เอา เผ็ด ไหม ครับ	Do you want it spicy?
+23-026	Street Food	Spice and Extras	everyday	เผ็ด มั้ย พี่	Spicy?
+23-027	Street Food	Spice and Extras	polite	ใส่ ผัก ไหม ครับ	Vegetables in it?
+23-028	Street Food	Spice and Extras	polite	ใส่ ถั่ว ไหม ครับ	Peanuts in it?
+23-029	Street Food	Spice and Extras	you	ไม่ ใส่ ผัก ครับ	No vegetables, please.
+23-030	Street Food	Spice and Extras	you	เผ็ด น้อย ครับ	Only a little spicy, please.
+11-031	Condo Guard	The Key Card	polite	ลืม คีย์การ์ด เหรอ ครับ	Forgotten your key card?
+11-032	Condo Guard	The Key Card	everyday	ลืม คีย์การ์ด อีก แล้ว เหรอ พี่	Forgotten your key card again?
+11-033	Condo Guard	The Key Card	polite	คีย์การ์ด ใบ นี้ ใช้ ไม่ ได้ ครับ	This key card doesn't work.
+11-034	Condo Guard	The Key Card	polite	ต้อง ไป ทำ คีย์การ์ด ใหม่ ที่ นิติ ครับ	You need to get a new key card at the juristic office.
+11-035	Condo Guard	The Key Card	you	ผม ลืม คีย์การ์ด ครับ	I've forgotten my key card.
+11-036	Condo Guard	The Key Card	you	ช่วย เปิด ประตู ให้ หน่อย ได้ ไหม ครับ	Could you open the door for me?
+12-031	Gym	Sore Muscles	polite	ปวด ตรงไหน ครับ	Where does it ache?
+12-032	Gym	Sore Muscles	everyday	ปวด ขา เหรอ พี่	Legs aching?
+12-033	Gym	Sore Muscles	polite	กล้ามเนื้อ ขา ปวด ไหม ครับ	Do your leg muscles ache?
+12-034	Gym	Sore Muscles	polite	เมื่อวาน เล่น อะไร มา ครับ	What did you train yesterday?
+12-035	Gym	Sore Muscles	you	ผม ปวด ขา ครับ	My legs ache.
+12-036	Gym	Sore Muscles	you	กล้ามเนื้อ ไหล่ ปวด นิดหน่อย ครับ	My shoulder muscles ache a little.
+13-031	Personal Trainer	Changing the Weight	polite	เพิ่ม น้ำหนัก นะ ครับ	I'm adding weight.
+13-032	Personal Trainer	Changing the Weight	polite	ลด น้ำหนัก ลง หน่อย นะ ครับ	I'll take a little weight off.
+13-033	Personal Trainer	Changing the Weight	everyday	หนัก ไป มั้ย พี่	Too heavy?
+13-034	Personal Trainer	Changing the Weight	polite	น้ำหนัก นี้ ไหว ไหม ครับ	Can you manage this weight?
+13-035	Personal Trainer	Changing the Weight	you	ไหว ครับ	I can manage.
+13-036	Personal Trainer	Changing the Weight	you	ไม่ ไหว ครับ | ลด หน่อย ได้ ไหม ครับ	I can't manage.  Could you take some off?
+14-031	Clothes at a Discount Mall	Other Colours	polite	มี สี เทา กับ สี น้ำเงิน ครับ	It comes in grey and blue.
+14-032	Clothes at a Discount Mall	Other Colours	everyday	สี นี้ ขาย ดี นะ พี่	This colour sells well.
+14-033	Clothes at a Discount Mall	Other Colours	polite	แบบ นี้ มี สาม สี ครับ	This style comes in three colours.
+14-034	Clothes at a Discount Mall	Other Colours	polite	สี ขาว หมด ครับ | มี แต่ สี ดำ	The white is sold out.  There's only black.
+14-035	Clothes at a Discount Mall	Other Colours	you	มี สี น้ำเงิน ไหม ครับ	Do you have it in blue?
+14-036	Clothes at a Discount Mall	Other Colours	you	เอา สี เทา ครับ	I'll take the grey.
+23-031	Street Food	Wrapped to Take Away	polite	ห่อ กลับบ้าน ใช่ ไหม ครับ	To take home, is that right?
+23-032	Street Food	Wrapped to Take Away	everyday	ห่อ มั้ย พี่	To take away?
+23-033	Street Food	Wrapped to Take Away	polite	ใส่ ถุง หรือ ใส่ กล่อง ครับ	In a bag or in a box?
+23-034	Street Food	Wrapped to Take Away	polite	น้ำ แยก ถุง นะ ครับ	The soup goes in a separate bag.
+23-035	Street Food	Wrapped to Take Away	you	ห่อ กลับบ้าน ครับ	To take home, please.
+23-036	Street Food	Wrapped to Take Away	you	ใส่ กล่อง ครับ	In a box, please.
+11-037	Condo Guard	Parking	polite	ที่จอดรถ เต็ม แล้ว ครับ	The car park is full.
+11-038	Condo Guard	Parking	everyday	ที่จอดรถ เต็ม อะ พี่	The car park's full.
+11-039	Condo Guard	Parking	polite	จอด ตรง นี้ ไม่ ได้ ครับ	You can't park here.
+11-040	Condo Guard	Parking	polite	มี รถ จอด อยู่ ใน ที่จอดรถ ของ คุณ ครับ	There's a car in your parking space.
+11-041	Condo Guard	Parking	you	ที่จอดรถ ของ แขก อยู่ ที่ไหน ครับ	Where is the visitors' parking?
+11-042	Condo Guard	Parking	you	เพื่อน ผม จอด รถ ได้ ที่ไหน ครับ	Where can my friend park?
+12-037	Gym	Kinds of Exercise	polite	วิ่ง หรือ ขี่ จักรยาน ดี ครับ	Running or cycling?
+12-038	Gym	Kinds of Exercise	everyday	วันนี้ วิ่ง มั้ย พี่	Running today?
+12-039	Gym	Kinds of Exercise	polite	ชอบ ยก น้ำหนัก หรือ วิ่ง ครับ	Do you prefer lifting weights or running?
+12-040	Gym	Kinds of Exercise	polite	วิ่ง กี่ นาที ครับ	How many minutes do you run?
+12-041	Gym	Kinds of Exercise	you	ผม วิ่ง ยี่สิบ นาที ครับ	I run for twenty minutes.
+12-042	Gym	Kinds of Exercise	you	ผม ชอบ ขี่ จักรยาน มาก กว่า ครับ	I prefer cycling.
+13-037	Personal Trainer	Encouragement	polite	ดี มาก ครับ	Very good.
+13-038	Personal Trainer	Encouragement	everyday	เก่ง มาก พี่	Well done.
+13-039	Personal Trainer	Encouragement	polite	ดี กว่า อาทิตย์ ที่แล้ว นะ ครับ	Better than last week.
+13-040	Personal Trainer	Encouragement	polite	อีก นิด เดียว ครับ	Just a little more.
+13-041	Personal Trainer	Encouragement	you	ขอบคุณ ครับ | เหนื่อย มาก	Thanks.  I'm exhausted.
+13-042	Personal Trainer	Encouragement	you	วันนี้ ผม ทำ ได้ ดี ไหม ครับ	Did I do well today?
+14-037	Clothes at a Discount Mall	The Price for Two	polite	ตัว ละ สอง ร้อย ครับ	Two hundred each.
+14-038	Clothes at a Discount Mall	The Price for Two	polite	สอง ตัว สาม ร้อย ห้า สิบ ครับ	Two for three hundred and fifty.
+14-039	Clothes at a Discount Mall	The Price for Two	everyday	สาม ตัว ห้า ร้อย พี่	Three for five hundred.
+14-040	Clothes at a Discount Mall	The Price for Two	polite	ซื้อ หก ตัว ได้ ราคา ขายส่ง ครับ	Buy six and you get the wholesale price.
+14-041	Clothes at a Discount Mall	The Price for Two	you	สอง ตัว เท่าไหร่ ครับ	How much for two?
+14-042	Clothes at a Discount Mall	The Price for Two	you	ราคา ขายส่ง เท่าไหร่ ครับ	What's the wholesale price?
+23-037	Street Food	Sold Out	polite	ไก่ หมด แล้ว ครับ	The chicken has run out.
+23-038	Street Food	Sold Out	everyday	หมู หมด อะ พี่ | เอา ไก่ แทน มั้ย	We're out of pork.  Chicken instead?
+23-039	Street Food	Sold Out	polite	ข้าว หมด ครับ | มี แต่ ก๋วยเตี๋ยว	The rice has run out.  There are only noodles.
+23-040	Street Food	Sold Out	polite	วันนี้ ขาย หมด แล้ว ครับ	We've sold out for today.
+23-041	Street Food	Sold Out	you	งั้น เอา ไก่ ครับ	Then I'll have chicken.
+23-042	Street Food	Sold Out	you	ไม่เป็นไร ครับ | พรุ่งนี้ ผม มา ใหม่	Never mind.  I'll come back tomorrow.
+11-043	Condo Guard	Building News	polite	พรุ่งนี้ ไม่ มี น้ำ ถึง เที่ยง นะ ครับ	There'll be no water tomorrow until noon.
+11-044	Condo Guard	Building News	everyday	ลิฟต์ เสีย อะ พี่	The lift's broken.
+11-045	Condo Guard	Building News	polite	ลิฟต์ ซ่อม เสร็จ แล้ว ครับ	The lift has been repaired.
+11-046	Condo Guard	Building News	polite	คืน นี้ ไฟ จะ ดับ หนึ่ง ชั่วโมง ครับ	The power will be off for an hour tonight.
+11-047	Condo Guard	Building News	you	ลิฟต์ ใช้ ได้ กี่ โมง ครับ	What time will the lift be working?
+11-048	Condo Guard	Building News	you	ไฟ จะ ดับ กี่ โมง ครับ	What time will the power go off?
+12-043	Gym	What You Are Training	polite	วันนี้ เล่น ขา หรือ เล่น แขน ครับ	Legs or arms today?
+12-044	Gym	What You Are Training	everyday	เล่น ไหล่ เหรอ พี่	Training shoulders?
+12-045	Gym	What You Are Training	polite	พรุ่งนี้ เล่น อะไร ครับ	What are you training tomorrow?
+12-046	Gym	What You Are Training	polite	เล่น หลัง กับ แขน ใช่ ไหม ครับ	Back and arms, is that right?
+12-047	Gym	What You Are Training	you	พรุ่งนี้ ผม เล่น หลัง ครับ	I'm training back tomorrow.
+12-048	Gym	What You Are Training	you	วันนี้ เล่น แขน กับ ไหล่ ครับ	Arms and shoulders today.
+13-043	Personal Trainer	Stretching	polite	ยืด ขา ก่อน นะ ครับ	Stretch your legs first.
+13-044	Personal Trainer	Stretching	everyday	ยืด หน่อย นะ พี่	Have a stretch.
+13-045	Personal Trainer	Stretching	polite	ยืด ค้าง ไว้ ยี่สิบ วินาที ครับ	Hold the stretch for twenty seconds.
+13-046	Personal Trainer	Stretching	polite	กลับบ้าน แล้ว ดื่ม น้ำ เยอะๆ นะ ครับ	Drink plenty of water when you get home.
+13-047	Personal Trainer	Stretching	you	ยืด ตรงไหน ดี ครับ	Where should I stretch?
+13-048	Personal Trainer	Stretching	you	ผม ยืด ทุก วัน ครับ	I stretch every day.
+14-043	Clothes at a Discount Mall	Bargaining	polite	ลด ไม่ ได้ แล้ว ครับ	I can't go any lower.
+14-044	Clothes at a Discount Mall	Bargaining	everyday	ลด ให้ ยี่สิบ บาท พี่	I'll take twenty baht off.
+14-045	Clothes at a Discount Mall	Bargaining	polite	ราคา นี้ ถูก ที่สุด แล้ว ครับ	This is the lowest price.
+14-046	Clothes at a Discount Mall	Bargaining	polite	ถ้า เอา สอง ตัว | ลด ให้ ห้า สิบ บาท ครับ	If you take two, I'll take fifty baht off.
+14-047	Clothes at a Discount Mall	Bargaining	you	ลด หน่อย ได้ ไหม ครับ	Could you take a bit off?
+14-048	Clothes at a Discount Mall	Bargaining	you	สาม ร้อย ได้ ไหม ครับ	Would you take three hundred?
+23-043	Street Food	Food Court Coupons	polite	ที่นี่ ต้อง ใช้ คูปอง ครับ	You have to use coupons here.
+23-044	Street Food	Food Court Coupons	polite	ซื้อ คูปอง ที่ เคาน์เตอร์ นะ ครับ	Buy coupons at the counter.
+23-045	Street Food	Food Court Coupons	everyday	ไม่ รับ เงินสด พี่ | ใช้ คูปอง	No cash.  Use coupons.
+23-046	Street Food	Food Court Coupons	polite	คูปอง แลก เงิน คืน ได้ ครับ	You can cash unused coupons back in.
+23-047	Street Food	Food Court Coupons	you	ซื้อ คูปอง ที่ไหน ครับ	Where do I buy coupons?
+23-048	Street Food	Food Court Coupons	you	ขอ คูปอง สอง ร้อย บาท ครับ	Two hundred baht of coupons, please.
+11-049	Condo Guard	The Owners' Meeting	polite	วันเสาร์ นี้ มี ประชุม นะ ครับ	There's a meeting this Saturday.
+11-050	Condo Guard	The Owners' Meeting	polite	ประชุม เริ่ม สิบ โมง ครับ	The meeting starts at ten.
+11-051	Condo Guard	The Owners' Meeting	everyday	ประชุม ที่ ล็อบบี้ นะ พี่	The meeting's in the lobby.
+11-052	Condo Guard	The Owners' Meeting	polite	ไป ประชุม ไหม ครับ	Are you going to the meeting?
+11-053	Condo Guard	The Owners' Meeting	you	ประชุม เรื่อง อะไร ครับ	What is the meeting about?
+11-054	Condo Guard	The Owners' Meeting	you	ผม ไป ประชุม ครับ	I'm going to the meeting.
+12-049	Gym	Around the Gym	polite	น้ำ ดื่ม อยู่ ตรง นั้น ครับ	The drinking water is over there.
+12-050	Gym	Around the Gym	everyday	ห้องน้ำ อยู่ ข้างใน พี่	The toilets are inside.
+12-051	Gym	Around the Gym	polite	ที่นี่ ปิด สี่ ทุ่ม ครับ	We close at ten.
+12-052	Gym	Around the Gym	polite	วันอาทิตย์ เปิด แปด โมง เช้า ครับ	On Sundays we open at eight.
+12-053	Gym	Around the Gym	you	ที่นี่ เปิด กี่ โมง ครับ	What time do you open?
+12-054	Gym	Around the Gym	you	อาบน้ำ ได้ ที่ไหน ครับ	Where can I shower?
+13-049	Personal Trainer	How the Last Session Felt	polite	ครั้ง ที่แล้ว เป็น ยังไง บ้าง ครับ	How was it after last time?
+13-050	Personal Trainer	How the Last Session Felt	everyday	เมื่อวาน ปวด มั้ย พี่	Were you sore yesterday?
+13-051	Personal Trainer	How the Last Session Felt	polite	หลัง จาก ครั้ง ที่แล้ว ปวด ขา ไหม ครับ	Did your legs ache after last time?
+13-052	Personal Trainer	How the Last Session Felt	polite	นอน หลับ ดี ไหม ครับ	Did you sleep well?
+13-053	Personal Trainer	How the Last Session Felt	you	ปวด ขา สอง วัน ครับ	My legs ached for two days.
+13-054	Personal Trainer	How the Last Session Felt	you	ไม่ ปวด เลย ครับ	No aches at all.
+14-049	Clothes at a Discount Mall	The Fabric	polite	ผ้า ดี นะ ครับ	It's good fabric.
+14-050	Clothes at a Discount Mall	The Fabric	everyday	ผ้า นี้ ใส่ แล้ว ไม่ ร้อน พี่	This fabric isn't hot to wear.
+14-051	Clothes at a Discount Mall	The Fabric	polite	ซัก แล้ว ไม่ หด ครับ	It doesn't shrink in the wash.
+14-052	Clothes at a Discount Mall	The Fabric	polite	ซัก แล้ว หด นิดหน่อย ครับ	It shrinks a little in the wash.
+14-053	Clothes at a Discount Mall	The Fabric	you	ซัก แล้ว หด ไหม ครับ	Does it shrink in the wash?
+14-054	Clothes at a Discount Mall	The Fabric	you	ผ้า อะไร ครับ	What fabric is it?
+23-049	Street Food	Waiting Your Turn	polite	รอ สักครู่ นะ ครับ | มี สอง คิว	One moment.  There are two orders ahead of you.
+23-050	Street Food	Waiting Your Turn	everyday	รอ ห้า นาที นะ พี่	Five minutes' wait.
+23-051	Street Food	Waiting Your Turn	polite	นั่ง รอ ได้ เลย ครับ	Have a seat while you wait.
+23-052	Street Food	Waiting Your Turn	polite	เดี๋ยว เรียก นะ ครับ	I'll call you.
+23-053	Street Food	Waiting Your Turn	you	รอ นาน ไหม ครับ	Is it a long wait?
+23-054	Street Food	Waiting Your Turn	you	ผม นั่ง ตรง นั้น นะ ครับ	I'll sit over there.
+11-055	Condo Guard	A Hand with the Bags	polite	ให้ ช่วย ถือ ไหม ครับ	Shall I help you carry that?
+11-056	Condo Guard	A Hand with the Bags	everyday	เดี๋ยว ผม ช่วย ถือ พี่	I'll help you carry it.
+11-057	Condo Guard	A Hand with the Bags	polite	ผม เรียก ลิฟต์ ให้ นะ ครับ	I'll call the lift for you.
+11-058	Condo Guard	A Hand with the Bags	polite	โชคดี นะ ครับ	Take care.
+11-059	Condo Guard	A Hand with the Bags	you	ไม่เป็นไร ครับ | ผม ถือ เอง ได้	It's all right.  I can carry it myself.
+11-060	Condo Guard	A Hand with the Bags	you	ขอบคุณ มาก ครับ	Thank you very much.
+12-055	Gym	Talking to Regulars	polite	มา เล่น ที่นี่ นาน แล้ว เหรอ ครับ	Have you been training here long?
+12-056	Gym	Talking to Regulars	everyday	เล่น มา กี่ ปี แล้ว พี่	How many years have you been training?
+12-057	Gym	Talking to Regulars	polite	กล้ามเนื้อ ใหญ่ ขึ้น นะ ครับ	Your muscles have got bigger.
+12-058	Gym	Talking to Regulars	polite	วันนี้ เล่น นาน นะ ครับ	You're training a long time today.
+12-059	Gym	Talking to Regulars	you	เล่น มา หลาย ปี แล้ว ครับ	I've been training for several years.
+12-060	Gym	Talking to Regulars	you	ขอบคุณ ครับ | คุณ ก็ เหมือนกัน ครับ	Thank you.  You too.
+13-055	Personal Trainer	Booking the Next Session	polite	ครั้ง หน้า วัน ไหน ดี ครับ	Which day for next time?
+13-056	Personal Trainer	Booking the Next Session	everyday	เลื่อน เป็น พรุ่งนี้ ได้ มั้ย พี่	Can we move it to tomorrow?
+13-057	Personal Trainer	Booking the Next Session	polite	วันพุธ สี่ โมง เย็น ได้ ไหม ครับ	Is Wednesday at four all right?
+13-058	Personal Trainer	Booking the Next Session	polite	อาทิตย์ หน้า ผม ไม่ อยู่ ครับ | มี เทรนเนอร์ อีก คน สอน แทน ครับ	I'm away next week.  Another trainer will take you.
+13-059	Personal Trainer	Booking the Next Session	you	ขอ เลื่อน เป็น วันศุกร์ ได้ ไหม ครับ	Could we move it to Friday?
+13-060	Personal Trainer	Booking the Next Session	you	เทรนเนอร์ ว่าง กี่ โมง ครับ	What time is the trainer free?
+14-055	Clothes at a Discount Mall	No Returns	polite	ซื้อ แล้ว ไม่ รับ คืน นะ ครับ	No returns once bought.
+14-056	Clothes at a Discount Mall	No Returns	everyday	เปลี่ยน ได้ | แต่ ไม่ คืน เงิน นะ พี่	You can exchange it, but no refunds.
+14-057	Clothes at a Discount Mall	No Returns	polite	เปลี่ยน ไซซ์ ได้ ใน สาม วัน ครับ	You can change the size within three days.
+14-058	Clothes at a Discount Mall	No Returns	polite	เก็บ ใบเสร็จ ไว้ นะ ครับ	Keep the receipt.
+14-059	Clothes at a Discount Mall	No Returns	you	ถ้า ใส่ ไม่ ได้ | เปลี่ยน ได้ ไหม ครับ	If it doesn't fit, can I exchange it?
+14-060	Clothes at a Discount Mall	No Returns	you	เปลี่ยน ไซซ์ ได้ ไหม ครับ	Can I change the size?
+23-055	Street Food	Paying at the Stall	polite	ห้า สิบ บาท ครับ	Fifty baht.
+23-056	Street Food	Paying at the Stall	polite	ทั้งหมด ร้อย สิบ บาท ครับ	A hundred and ten baht altogether.
+23-057	Street Food	Paying at the Stall	everyday	หก สิบ ครับ พี่	Sixty.
+23-058	Street Food	Paying at the Stall	polite	สแกน ได้ นะ ครับ	You can scan to pay.
+23-059	Street Food	Paying at the Stall	you	ทั้งหมด เท่าไหร่ ครับ	How much altogether?
+23-060	Street Food	Paying at the Stall	you	อร่อย มาก ครับ | พรุ่งนี้ มา ใหม่	Delicious.  I'll be back tomorrow.
