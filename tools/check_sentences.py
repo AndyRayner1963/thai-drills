@@ -4,8 +4,8 @@ check_sentences.py — every word of every drill sentence must be one Andy alrea
 
 A word passes if it is in his two word lists or the course's COMMON set (through the Thai course's
 pack_common.py), is a card or a declared word of a situation pack, or is listed in sentences/words.tsv
-(names, and words he knows only inside a longer phrase: each of those must be found in a list phrase,
-or carry a note saying why it is allowed).  The word lists are his own and stay out of this repository.
+(kind "name": names of people, places, brands and dishes; kind "part": a word he knows only inside a
+longer phrase, which must be found in a list phrase; kind "noted": allowed for the reason in its note).  The word lists are his own and stay out of this repository.
 
 Run     PACK_WORK=<folder with known.json and paiboon.py> python3 tools/check_sentences.py <course tools/build folder> sentences/*.tsv
 Prints  the words that do not pass, repeated Thai lines and repeated ids.  Exit code 1 if there are any.
@@ -31,7 +31,8 @@ here = os.path.dirname(os.path.abspath(__file__))
 bad_part = []
 for r in csv.DictReader(open(os.path.join(here, "..", "sentences", "words.tsv"), encoding="utf8"), delimiter="\t"):
     allowed.add(r["word"])
-    if r["kind"] == "part" and not pc.in_phrase(r["word"]) and "doubled" not in r["note"]: bad_part.append(r["word"])
+    if r["kind"] == "part" and not pc.in_phrase(r["word"]): bad_part.append(r["word"])
+    if r["kind"] == "noted" and not r["note"].strip(): bad_part.append(r["word"])
 
 miss, thai, ids, n = collections.OrderedDict(), collections.Counter(), collections.Counter(), 0
 for path in files:
