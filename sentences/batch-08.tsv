@@ -1,0 +1,301 @@
+id	situation	family	form	thai	english
+36-001	Hotel	Checking In at the Hotel	polite	สวัสดี ครับ | เช็คอิน ใช่ ไหม ครับ	Hello.  Checking in?
+36-002	Hotel	Checking In at the Hotel	everyday	เช็คอิน เหรอ พี่	Checking in?
+36-003	Hotel	Checking In at the Hotel	polite	จอง ไว้ ใน ชื่อ อะไร ครับ	What name is the booking under?
+36-004	Hotel	Checking In at the Hotel	polite	จอง ไว้ กี่ คืน ครับ	How many nights have you booked?
+36-005	Hotel	Checking In at the Hotel	you	ผม จอง ห้อง ไว้ ครับ	I have a room booked.
+36-006	Hotel	Checking In at the Hotel	you	จอง ไว้ สอง คืน ครับ	I've booked two nights.
+37-001	Cinema	What Is On	polite	ดู หนัง เรื่อง อะไร ครับ	Which film would you like to see?
+37-002	Cinema	What Is On	everyday	ดู เรื่อง ไหน พี่	Which film?
+37-003	Cinema	What Is On	polite	วันนี้ มี หนัง ใหม่ สอง เรื่อง ครับ	There are two new films today.
+37-004	Cinema	What Is On	polite	เรื่อง นี้ เข้า วันนี้ วัน แรก ครับ	This one opens today.
+37-005	Cinema	What Is On	you	วันนี้ มี หนัง อะไร บ้าง ครับ	What films are on today?
+37-006	Cinema	What Is On	you	ขอ ตั๋ว หนัง เรื่อง นี้ ครับ	Tickets for this film, please.
+38-001	Tickets and Attractions	How Many Tickets	polite	กี่ ใบ ครับ	How many tickets?
+38-002	Tickets and Attractions	How Many Tickets	everyday	เอา กี่ ใบ พี่	How many?
+38-003	Tickets and Attractions	How Many Tickets	polite	ผู้ใหญ่ กี่ คน ครับ	How many adults?
+38-004	Tickets and Attractions	How Many Tickets	polite	มี เด็ก ไหม ครับ	Any children?
+38-005	Tickets and Attractions	How Many Tickets	you	ผู้ใหญ่ สอง คน ครับ	Two adults.
+38-006	Tickets and Attractions	How Many Tickets	you	ขอ ตั๋ว สอง ใบ ครับ	Two tickets, please.
+39-001	Hospital Registration	Registering	polite	เคย มา ที่นี่ ไหม ครับ	Have you been here before?
+39-002	Hospital Registration	Registering	everyday	มา ครั้ง แรก เหรอ พี่	First time here?
+39-003	Hospital Registration	Registering	polite	ขอ พาสปอร์ต หรือ บัตร โรงพยาบาล ครับ	Your passport or hospital card, please.
+39-004	Hospital Registration	Registering	polite	มี นัด ไหม ครับ	Do you have an appointment?
+39-005	Hospital Registration	Registering	you	ผม มา ครั้ง แรก ครับ	It's my first time here.
+39-006	Hospital Registration	Registering	you	ผม มี นัด กับ หมอ สิบ โมง ครับ	I have an appointment with the doctor at ten.
+40-001	Doctor	What Is the Matter	polite	วันนี้ มี อาการ อะไร ครับ	What symptoms do you have today?
+40-002	Doctor	What Is the Matter	everyday	เป็น ไง บ้าง พี่	How are you feeling?
+40-003	Doctor	What Is the Matter	polite	บอก อาการ หน่อย ครับ	Tell me your symptoms.
+40-004	Doctor	What Is the Matter	polite	มี อาการ มา กี่ วัน แล้ว ครับ	How many days have you had the symptoms?
+40-005	Doctor	What Is the Matter	you	ผม ไอ กับ เจ็บคอ ครับ	I have a cough and a sore throat.
+40-006	Doctor	What Is the Matter	you	ผม ปวดท้อง มา สอง วัน ครับ	I've had a stomach ache for two days.
+36-007	Hotel	Passport and Deposit	polite	ขอ พาสปอร์ต หน่อย ครับ	May I have your passport?
+36-008	Hotel	Passport and Deposit	polite	ขอ บัตรเครดิต ไว้ เป็น มัดจำ ครับ	A credit card for the deposit, please.
+36-009	Hotel	Passport and Deposit	everyday	มัดจำ พัน หนึ่ง พี่	The deposit is a thousand.
+36-010	Hotel	Passport and Deposit	polite	เซ็น ชื่อ ตรง นี้ ด้วย ครับ	Sign here as well, please.
+36-011	Hotel	Passport and Deposit	you	มัดจำ เท่าไหร่ ครับ	How much is the deposit?
+36-012	Hotel	Passport and Deposit	you	จ่าย มัดจำ เป็น เงินสด ได้ ไหม ครับ	Can I pay the deposit in cash?
+37-007	Cinema	Show Times	polite	รอบ กี่ โมง ครับ	Which showing?
+37-008	Cinema	Show Times	everyday	เอา รอบ ไหน พี่	Which showing do you want?
+37-009	Cinema	Show Times	polite	มี รอบ บ่าย สอง กับ รอบ ห้า โมง ครับ	There are showings at two and at five.
+37-010	Cinema	Show Times	polite	รอบ หนึ่ง ทุ่ม เต็ม แล้ว ครับ	The seven o'clock showing is full.
+37-011	Cinema	Show Times	you	รอบ ต่อ ไป กี่ โมง ครับ	What time is the next showing?
+37-012	Cinema	Show Times	you	ขอ รอบ ห้า โมง ครับ	The five o'clock showing, please.
+38-007	Tickets and Attractions	Thai and Foreign Prices	polite	ผู้ใหญ่ ร้อย บาท | เด็ก ห้า สิบ บาท ครับ	Adults a hundred baht, children fifty.
+38-008	Tickets and Attractions	Thai and Foreign Prices	polite	คนไทย สี่ สิบ บาท | ต่างชาติ สอง ร้อย บาท ครับ	Thais forty baht, foreigners two hundred.
+38-009	Tickets and Attractions	Thai and Foreign Prices	everyday	ต่างชาติ สอง ร้อย พี่	Foreigners two hundred.
+38-010	Tickets and Attractions	Thai and Foreign Prices	polite	มี ใบขับขี่ ไทย | จ่าย ราคา คนไทย ได้ ครับ	With a Thai driving licence you can pay the Thai price.
+38-011	Tickets and Attractions	Thai and Foreign Prices	you	ผม มี ใบขับขี่ ไทย ครับ	I have a Thai driving licence.
+38-012	Tickets and Attractions	Thai and Foreign Prices	you	ราคา คนไทย ได้ ไหม ครับ | ผม อยู่ ที่นี่	Can I have the Thai price?  I live here.
+39-007	Hospital Registration	Your Record	polite	กรอก ประวัติ ตรง นี้ ครับ	Fill in your details here.
+39-008	Hospital Registration	Your Record	polite	มี ประวัติ ที่นี่ แล้ว ครับ	We already have your record here.
+39-009	Hospital Registration	Your Record	everyday	กรอก ประวัติ ก่อน นะ พี่	Fill in your details first.
+39-010	Hospital Registration	Your Record	polite	ประวัติ แพ้ ยา มี ไหม ครับ	Any history of drug allergies?
+39-011	Hospital Registration	Your Record	you	ผม เคย มี ประวัติ ที่นี่ ครับ	I have a record here.
+39-012	Hospital Registration	Your Record	you	ต้อง กรอก ประวัติ ใหม่ ไหม ครับ	Do I have to fill in my details again?
+40-007	Doctor	Where It Hurts	polite	เจ็บ ตรงไหน ครับ	Where does it hurt?
+40-008	Doctor	Where It Hurts	everyday	กด ตรง นี้ เจ็บ มั้ย พี่	Does it hurt when I press here?
+40-009	Doctor	Where It Hurts	polite	เจ็บ มาก ไหม ครับ	Does it hurt a lot?
+40-010	Doctor	Where It Hurts	polite	เจ็บ ตอน ไหน ครับ | ตอน เดิน หรือ ตอน นั่ง	When does it hurt: walking or sitting?
+40-011	Doctor	Where It Hurts	you	เจ็บ ตรง นี้ ครับ	It hurts here.
+40-012	Doctor	Where It Hurts	you	เจ็บ ตอน เดิน ครับ	It hurts when I walk.
+36-013	Hotel	The Room	polite	ห้อง อยู่ ชั้น แปด ครับ	The room is on floor eight.
+36-014	Hotel	The Room	polite	ห้อง เบอร์ แปด ร้อย สิบ สอง ครับ	Room number 812.
+36-015	Hotel	The Room	everyday	ห้อง ยัง ไม่ เสร็จ พี่ | รอ ครึ่ง ชั่วโมง	The room isn't ready.  Half an hour's wait.
+36-016	Hotel	The Room	polite	เตียง ใหญ่ หรือ สอง เตียง ครับ	A double bed or two beds?
+36-017	Hotel	The Room	you	ขอ เตียง ใหญ่ ครับ	A double bed, please.
+36-018	Hotel	The Room	you	ขอ ห้อง ชั้น บน ได้ ไหม ครับ	Could I have a room on a high floor?
+37-013	Cinema	Dubbed or Subtitled	polite	พากย์ ไทย หรือ ซับ ไทย ครับ	Dubbed in Thai or with Thai subtitles?
+37-014	Cinema	Dubbed or Subtitled	polite	รอบ นี้ พากย์ ไทย ครับ	This showing is dubbed in Thai.
+37-015	Cinema	Dubbed or Subtitled	everyday	มี แต่ พากย์ ไทย พี่	There's only the Thai-dubbed one.
+37-016	Cinema	Dubbed or Subtitled	polite	เสียง อังกฤษ | ซับ ไทย ครับ	English sound with Thai subtitles.
+37-017	Cinema	Dubbed or Subtitled	you	มี ซับ อังกฤษ ไหม ครับ	Are there English subtitles?
+37-018	Cinema	Dubbed or Subtitled	you	ผม ขอ เสียง อังกฤษ ครับ	I'd like the English soundtrack.
+38-013	Tickets and Attractions	The Entrance Fee	polite	ค่าเข้า ห้า ร้อย บาท ครับ	The entrance fee is five hundred baht.
+38-014	Tickets and Attractions	The Entrance Fee	polite	วันนี้ ไม่ มี ค่าเข้า ครับ	There's no entrance fee today.
+38-015	Tickets and Attractions	The Entrance Fee	everyday	ค่าเข้า ร้อย เดียว พี่	Entry is just a hundred.
+38-016	Tickets and Attractions	The Entrance Fee	polite	ค่าเข้า รวม น้ำ หนึ่ง ขวด ครับ	The entrance fee includes a bottle of water.
+38-017	Tickets and Attractions	The Entrance Fee	you	ค่าเข้า เท่าไหร่ ครับ	How much is the entrance fee?
+38-018	Tickets and Attractions	The Entrance Fee	you	ค่าเข้า รวม อะไร บ้าง ครับ	What does the entrance fee include?
+39-013	Hospital Registration	Which Department	polite	วันนี้ เป็น อะไร มา ครับ	What brings you in today?
+39-014	Hospital Registration	Which Department	everyday	มา หา หมอ เรื่อง อะไร พี่	What are you seeing the doctor about?
+39-015	Hospital Registration	Which Department	polite	ไป แผนก ไหน ครับ	Which department are you going to?
+39-016	Hospital Registration	Which Department	polite	แผนก นี้ อยู่ ชั้น สาม ครับ	That department is on floor three.
+39-017	Hospital Registration	Which Department	you	ผม มา หา หมอ ครับ | ไอ มา สาม วัน	I've come to see a doctor.  I've had a cough for three days.
+39-018	Hospital Registration	Which Department	you	แผนก นี้ ไป ทาง ไหน ครับ	Which way is this department?
+40-013	Doctor	Other Symptoms the Doctor Asks About	polite	ไอ มาก ตอน กลางคืน ไหม ครับ	Do you cough a lot at night?
+40-014	Doctor	Other Symptoms the Doctor Asks About	everyday	เหนื่อย ง่าย มั้ย พี่	Do you tire easily?
+40-015	Doctor	Other Symptoms the Doctor Asks About	polite	นอน หลับ ไหม ครับ	Are you sleeping?
+40-016	Doctor	Other Symptoms the Doctor Asks About	polite	กินข้าว ได้ ไหม ครับ	Are you able to eat?
+40-017	Doctor	Other Symptoms the Doctor Asks About	you	ผม นอน ไม่ ค่อย หลับ ครับ	I'm not sleeping well.
+40-018	Doctor	Other Symptoms the Doctor Asks About	you	กิน ได้ นิดหน่อย ครับ	I can eat a little.
+36-019	Hotel	Breakfast	polite	อาหาร เช้า เริ่ม หก โมง ครึ่ง ครับ	Breakfast starts at half past six.
+36-020	Hotel	Breakfast	polite	อาหาร เช้า อยู่ ชั้น สอง ครับ	Breakfast is on floor two.
+36-021	Hotel	Breakfast	everyday	อาหาร เช้า ถึง สิบ โมง พี่	Breakfast runs until ten.
+36-022	Hotel	Breakfast	polite	ราคา นี้ รวม อาหาร เช้า แล้ว ครับ	This price includes breakfast.
+36-023	Hotel	Breakfast	you	อาหาร เช้า กี่ โมง ครับ	What time is breakfast?
+36-024	Hotel	Breakfast	you	รวม อาหาร เช้า ไหม ครับ	Is breakfast included?
+37-019	Cinema	Choosing Seats	polite	เลือก ที่นั่ง ได้ เลย ครับ	Go ahead and choose your seats.
+37-020	Cinema	Choosing Seats	everyday	นั่ง ตรงไหน ดี พี่	Where do you want to sit?
+37-021	Cinema	Choosing Seats	polite	ที่นั่ง แถว หลัง หรือ แถว กลาง ครับ	Seats in the back row or the middle?
+37-022	Cinema	Choosing Seats	polite	แถว หลัง เต็ม แล้ว ครับ	The back row is full.
+37-023	Cinema	Choosing Seats	you	ขอ ที่นั่ง แถว กลาง ครับ	Seats in the middle, please.
+37-024	Cinema	Choosing Seats	you	ขอ สอง ที่นั่ง ติด กัน ครับ	Two seats together, please.
+38-019	Tickets and Attractions	Opening Times	polite	เปิด แปด โมง ครึ่ง ถึง ห้า โมง เย็น ครับ	Open from half past eight until five.
+38-020	Tickets and Attractions	Opening Times	polite	วันจันทร์ ปิด ครับ	Closed on Mondays.
+38-021	Tickets and Attractions	Opening Times	everyday	ปิด แล้ว พี่ | พรุ่งนี้ มา ใหม่	We're closed.  Come back tomorrow.
+38-022	Tickets and Attractions	Opening Times	polite	ขาย ตั๋ว ถึง สี่ โมง เย็น ครับ	Tickets are sold until four.
+38-023	Tickets and Attractions	Opening Times	you	เปิด ถึง กี่ โมง ครับ	What time are you open until?
+38-024	Tickets and Attractions	Opening Times	you	พรุ่งนี้ เปิด ไหม ครับ	Are you open tomorrow?
+39-019	Hospital Registration	Insurance	polite	ใช้ ประกัน หรือ จ่าย เอง ครับ	Are you using insurance or paying yourself?
+39-020	Hospital Registration	Insurance	everyday	ใช้ ประกัน มั้ย พี่	Using insurance?
+39-021	Hospital Registration	Insurance	polite	ขอ บัตร ประกัน ด้วย ครับ	Your insurance card, please.
+39-022	Hospital Registration	Insurance	polite	ประกัน นี้ ใช้ ที่นี่ ไม่ ได้ ครับ	This insurance can't be used here.
+39-023	Hospital Registration	Insurance	you	ผม ใช้ ประกัน ครับ	I'm using insurance.
+39-024	Hospital Registration	Insurance	you	ผม จ่าย เอง ครับ	I'm paying myself.
+40-019	Doctor	Your History	polite	เคย เป็น แบบ นี้ ไหม ครับ	Have you had this before?
+40-020	Doctor	Your History	everyday	เป็น บ่อย มั้ย พี่	Do you get it often?
+40-021	Doctor	Your History	polite	สูบบุหรี่ ไหม ครับ	Do you smoke?
+40-022	Doctor	Your History	polite	ดื่ม เหล้า ไหม ครับ	Do you drink alcohol?
+40-023	Doctor	Your History	you	ไม่ เคย เป็น ครับ	I've never had it.
+40-024	Doctor	Your History	you	เคย เป็น ครั้ง หนึ่ง ครับ	I've had it once before.
+36-025	Hotel	The Wi-Fi	polite	รหัส ไวไฟ อยู่ ใน ห้อง ครับ	The Wi-Fi password is in the room.
+36-026	Hotel	The Wi-Fi	polite	ไวไฟ ฟรี ครับ	The Wi-Fi is free.
+36-027	Hotel	The Wi-Fi	everyday	รหัส อยู่ หลัง คีย์การ์ด พี่	The password is on the back of the key card.
+36-028	Hotel	The Wi-Fi	polite	รหัส คือ เบอร์ ห้อง ครับ	The password is your room number.
+36-029	Hotel	The Wi-Fi	you	รหัส ไวไฟ อะไร ครับ	What is the Wi-Fi password?
+36-030	Hotel	The Wi-Fi	you	ไวไฟ ใช้ ไม่ ได้ ครับ	The Wi-Fi isn't working.
+37-025	Cinema	How Many and Which Kind	polite	กี่ ที่นั่ง ครับ	How many seats?
+37-026	Cinema	How Many and Which Kind	everyday	สอง ที่ เหรอ พี่	Two seats?
+37-027	Cinema	How Many and Which Kind	polite	ที่นั่ง ธรรมดา หรือ ที่นั่ง พิเศษ ครับ	Standard seats or premium?
+37-028	Cinema	How Many and Which Kind	polite	ที่นั่ง พิเศษ เพิ่ม ร้อย บาท ครับ	Premium seats are a hundred baht more.
+37-029	Cinema	How Many and Which Kind	you	สอง ที่นั่ง ครับ	Two seats, please.
+37-030	Cinema	How Many and Which Kind	you	ที่นั่ง ธรรมดา ครับ	Standard seats, please.
+38-025	Tickets and Attractions	Dress Rules	polite	ใส่ กางเกงขาสั้น เข้า ไม่ ได้ ครับ	You can't go in wearing shorts.
+38-026	Tickets and Attractions	Dress Rules	polite	ต้อง ถอด รองเท้า ก่อน เข้า ครับ	Shoes off before you go in.
+38-027	Tickets and Attractions	Dress Rules	everyday	ถอด หมวก ด้วย นะ พี่	Hat off as well.
+38-028	Tickets and Attractions	Dress Rules	polite	มี กางเกงขายาว ให้ ใช้ ที่ ทางเข้า ครับ	There are long trousers to borrow at the entrance.
+38-029	Tickets and Attractions	Dress Rules	you	ใส่ กางเกงขาสั้น เข้า ได้ ไหม ครับ	Can I go in wearing shorts?
+38-030	Tickets and Attractions	Dress Rules	you	ถอด รองเท้า ตรงไหน ครับ	Where do I take my shoes off?
+39-025	Hospital Registration	Your Queue Number	polite	คิว เบอร์ สี่ สิบ สอง ครับ	Queue number forty-two.
+39-026	Hospital Registration	Your Queue Number	polite	รอ เรียก ชื่อ นะ ครับ	Wait for your name to be called.
+39-027	Hospital Registration	Your Queue Number	everyday	รอ อีก ห้า คิว พี่	Five more ahead of you.
+39-028	Hospital Registration	Your Queue Number	polite	นั่ง รอ หน้า ห้อง เบอร์ สาม ครับ	Sit and wait outside room three.
+39-029	Hospital Registration	Your Queue Number	you	ต้อง รอ กี่ คิว ครับ	How many are ahead of me?
+39-030	Hospital Registration	Your Queue Number	you	นั่ง รอ ตรงไหน ครับ	Where do I sit and wait?
+40-025	Doctor	The Examination	polite	หายใจ เข้า ช้าๆ ครับ	Breathe in slowly.
+40-026	Doctor	The Examination	polite	เปิด ปาก หน่อย ครับ	Open your mouth, please.
+40-027	Doctor	The Examination	everyday	นอน ลง ก่อน พี่	Lie down first.
+40-028	Doctor	The Examination	polite	ยก เสื้อ ขึ้น หน่อย ครับ	Lift your shirt a little.
+40-029	Doctor	The Examination	you	นอน ตรง นี้ ใช่ ไหม ครับ	Lie here, is that right?
+40-030	Doctor	The Examination	you	หายใจ แบบ นี้ ใช่ ไหม ครับ	Breathe like this, is that right?
+36-031	Hotel	Checking Out	polite	เช็คเอาท์ ก่อน เที่ยง นะ ครับ	Check-out is before noon.
+36-032	Hotel	Checking Out	polite	เช็คเอาท์ ช้า ได้ ถึง บ่าย สอง ครับ	Late check-out is possible until two.
+36-033	Hotel	Checking Out	everyday	เช็คเอาท์ วัน ไหน พี่	Which day are you checking out?
+36-034	Hotel	Checking Out	polite	เช็คเอาท์ แล้ว ฝาก กระเป๋า ได้ ครับ	You can leave your bags after checking out.
+36-035	Hotel	Checking Out	you	เช็คเอาท์ กี่ โมง ครับ	What time is check-out?
+36-036	Hotel	Checking Out	you	ขอ เช็คเอาท์ ช้า หน่อย ได้ ไหม ครับ	Could I check out a little late?
+37-031	Cinema	Ticket Prices	polite	ที่นั่ง ละ สอง ร้อย ยี่สิบ บาท ครับ	Two hundred and twenty baht a seat.
+37-032	Cinema	Ticket Prices	polite	ทั้งหมด สี่ ร้อย สี่ สิบ บาท ครับ	That's 440 baht altogether.
+37-033	Cinema	Ticket Prices	everyday	วันพุธ ร้อย เดียว พี่	Wednesdays are just a hundred.
+37-034	Cinema	Ticket Prices	polite	สมาชิก ลด ยี่สิบ บาท ครับ	Members get twenty baht off.
+37-035	Cinema	Ticket Prices	you	ตั๋ว ใบ ละ เท่าไหร่ ครับ	How much is a ticket?
+37-036	Cinema	Ticket Prices	you	วันนี้ มี ลด ราคา ไหม ครับ	Is there a discount today?
+38-031	Tickets and Attractions	Where to Queue	polite	ต่อ คิว ทาง นี้ ครับ	Queue this way, please.
+38-032	Tickets and Attractions	Where to Queue	polite	คิว นี้ ของ คน ที่ มี ตั๋ว แล้ว ครับ	This queue is for people who already have tickets.
+38-033	Tickets and Attractions	Where to Queue	everyday	ซื้อ ตั๋ว ฝั่ง นั้น พี่	Buy tickets on that side.
+38-034	Tickets and Attractions	Where to Queue	polite	คิว ยาว หน่อย นะ ครับ | รอ ประมาณ ยี่สิบ นาที	The queue is a bit long: about twenty minutes.
+38-035	Tickets and Attractions	Where to Queue	you	ต้อง ต่อ คิว ตรงไหน ครับ	Where do I queue?
+38-036	Tickets and Attractions	Where to Queue	you	คิว นี้ ซื้อ ตั๋ว ใช่ ไหม ครับ	Is this the queue for tickets?
+39-031	Hospital Registration	Weight and Height	polite	ชั่ง น้ำหนัก ก่อน นะ ครับ	Let's weigh you first.
+39-032	Hospital Registration	Weight and Height	polite	วัด ส่วนสูง ด้วย ครับ	And measure your height.
+39-033	Hospital Registration	Weight and Height	everyday	ขึ้น ชั่ง เลย พี่	Step on the scales.
+39-034	Hospital Registration	Weight and Height	polite	ส่วนสูง เท่าไหร่ ครับ	What is your height?
+39-035	Hospital Registration	Weight and Height	you	ถอด รองเท้า ก่อน ชั่ง ไหม ครับ	Shoes off before weighing?
+39-036	Hospital Registration	Weight and Height	you	วัด ส่วนสูง ตรง นี้ ใช่ ไหม ครับ	Height is measured here, is that right?
+40-031	Doctor	What the Doctor Found	polite	คอ อักเสบ ครับ	Your throat is inflamed.
+40-032	Doctor	What the Doctor Found	polite	ไม่ เป็น อะไร มาก ครับ	It's nothing serious.
+40-033	Doctor	What the Doctor Found	everyday	ติดเชื้อ นิดหน่อย พี่	A slight infection.
+40-034	Doctor	What the Doctor Found	polite	ท้อง อักเสบ นิดหน่อย ครับ	Your stomach is a little inflamed.
+40-035	Doctor	What the Doctor Found	you	ผม เป็น อะไร ครับ	What's wrong with me?
+40-036	Doctor	What the Doctor Found	you	ติดเชื้อ ไหม ครับ	Is it an infection?
+36-037	Hotel	Asking for Things	you	ขอ ผ้าเช็ดตัว เพิ่ม ได้ ไหม ครับ	Could I have more towels?
+36-038	Hotel	Asking for Things	you	ขอ น้ำ ดื่ม สอง ขวด ครับ	Two bottles of drinking water, please.
+36-039	Hotel	Asking for Things	polite	ได้ ครับ | เดี๋ยว ส่ง ขึ้น ไป ให้ ครับ	Certainly.  We'll send them up.
+36-040	Hotel	Asking for Things	everyday	เดี๋ยว เอา ไป ให้ พี่	I'll bring them up.
+36-041	Hotel	Asking for Things	polite	ต้องการ อะไร เพิ่ม ไหม ครับ	Do you need anything else?
+36-042	Hotel	Asking for Things	polite	คุณ อยู่ ห้อง เบอร์ อะไร ครับ	Which room number are you in?
+37-037	Cinema	Snacks	polite	รับ ขนม หรือ น้ำ ไหม ครับ	Would you like snacks or a drink?
+37-038	Cinema	Snacks	everyday	เอา น้ำ มั้ย พี่	Want a drink?
+37-039	Cinema	Snacks	polite	น้ำ แก้ว เล็ก หรือ แก้ว ใหญ่ ครับ	A small drink or a large one?
+37-040	Cinema	Snacks	polite	ชุด นี้ ร้อย ห้า สิบ บาท ครับ	This set is a hundred and fifty baht.
+37-041	Cinema	Snacks	you	ขอ น้ำ แก้ว ใหญ่ ครับ	A large drink, please.
+37-042	Cinema	Snacks	you	ไม่ เอา ขนม ครับ	No snacks, thanks.
+38-037	Tickets and Attractions	Photographs and Rules	polite	ถ่ายรูป ได้ ครับ	You can take photographs.
+38-038	Tickets and Attractions	Photographs and Rules	polite	ข้างใน ห้าม ถ่ายรูป ครับ	No photographs inside.
+38-039	Tickets and Attractions	Photographs and Rules	everyday	ถ่ายรูป ไม่ ได้ นะ พี่	No photos.
+38-040	Tickets and Attractions	Photographs and Rules	polite	ห้าม เอา อาหาร เข้า ไป ครับ	No food to be taken in.
+38-041	Tickets and Attractions	Photographs and Rules	you	ถ่ายรูป ได้ ไหม ครับ	Can I take photographs?
+38-042	Tickets and Attractions	Photographs and Rules	you	เอา น้ำ เข้า ไป ได้ ไหม ครับ	Can I take water in?
+39-037	Hospital Registration	Blood Pressure	polite	วัด ความดัน นะ ครับ	I'll take your blood pressure.
+39-038	Hospital Registration	Blood Pressure	polite	ความดัน ปกติ ครับ	Your blood pressure is normal.
+39-039	Hospital Registration	Blood Pressure	everyday	ความดัน สูง นิดหน่อย พี่	Your blood pressure's a little high.
+39-040	Hospital Registration	Blood Pressure	polite	นั่ง พัก ห้า นาที | แล้ว วัด ความดัน ใหม่ ครับ	Sit and rest for five minutes, then I'll take it again.
+39-041	Hospital Registration	Blood Pressure	you	ความดัน เท่าไหร่ ครับ	What is my blood pressure?
+39-042	Hospital Registration	Blood Pressure	you	ความดัน สูง ไหม ครับ	Is my blood pressure high?
+40-037	Doctor	The Treatment	polite	หมอ จะ ให้ ยา ไป กิน ครับ	I'll give you some medicine to take.
+40-038	Doctor	The Treatment	polite	ต้อง ฉีดยา วันนี้ ครับ	You need an injection today.
+40-039	Doctor	The Treatment	everyday	ไม่ ต้อง ฉีดยา พี่ | กิน ยา พอ	No injection needed.  Tablets will do.
+40-040	Doctor	The Treatment	polite	กิน ยา ให้ หมด นะ ครับ	Finish all the medicine.
+40-041	Doctor	The Treatment	you	ต้อง ฉีดยา ไหม ครับ	Do I need an injection?
+40-042	Doctor	The Treatment	you	ต้อง กิน ยา กี่ วัน ครับ	How many days do I take the medicine?
+36-043	Hotel	A Problem with the Room	you	แอร์ ใน ห้อง เสีย ครับ	The air-con in my room is broken.
+36-044	Hotel	A Problem with the Room	you	น้ำ ร้อน ไม่ มี ครับ	There's no hot water.
+36-045	Hotel	A Problem with the Room	polite	ขอโทษ ครับ | เดี๋ยว ส่ง ช่าง ขึ้น ไป ครับ	I'm sorry.  I'll send a technician up.
+36-046	Hotel	A Problem with the Room	everyday	เดี๋ยว ช่าง ขึ้น ไป ดู พี่	A technician will come up and look.
+36-047	Hotel	A Problem with the Room	polite	เปลี่ยน ห้อง ให้ ได้ ครับ	We can move you to another room.
+36-048	Hotel	A Problem with the Room	polite	ช่าง จะ ไป ถึง ใน สิบ นาที ครับ	The technician will be there in ten minutes.
+37-043	Cinema	Finding the Screen	polite	โรง สาม ครับ | ทางซ้าย	Screen three, on the left.
+37-044	Cinema	Finding the Screen	everyday	โรง ห้า อยู่ ชั้น บน พี่	Screen five is upstairs.
+37-045	Cinema	Finding the Screen	polite	เข้า ได้ ก่อน หนัง เริ่ม สิบ นาที ครับ	You can go in ten minutes before the film starts.
+37-046	Cinema	Finding the Screen	polite	ขอ ดู ตั๋ว หน่อย ครับ	May I see your tickets?
+37-047	Cinema	Finding the Screen	you	โรง สาม อยู่ ทาง ไหน ครับ	Which way is screen three?
+37-048	Cinema	Finding the Screen	you	เข้า ได้ หรือยัง ครับ	Can we go in yet?
+38-043	Tickets and Attractions	Leaving Your Bag	polite	ฝาก กระเป๋า ที่ ทางเข้า ครับ	Leave your bag at the entrance.
+38-044	Tickets and Attractions	Leaving Your Bag	polite	กระเป๋า ใหญ่ เอา เข้า ไม่ ได้ ครับ	Large bags can't be taken in.
+38-045	Tickets and Attractions	Leaving Your Bag	everyday	ฝาก ของ ตรง นี้ ได้ พี่	You can leave your things here.
+38-046	Tickets and Attractions	Leaving Your Bag	polite	ฝาก ของ ฟรี ครับ	Leaving things is free.
+38-047	Tickets and Attractions	Leaving Your Bag	you	ฝาก กระเป๋า ได้ ที่ไหน ครับ	Where can I leave my bag?
+38-048	Tickets and Attractions	Leaving Your Bag	you	ฝาก ของ เท่าไหร่ ครับ	How much is it to leave things?
+39-043	Hospital Registration	The Nurse's Questions	polite	วัด ไข้ ก่อน นะ ครับ	I'll take your temperature first.
+39-044	Hospital Registration	The Nurse's Questions	everyday	ไม่ มี ไข้ พี่	No fever.
+39-045	Hospital Registration	The Nurse's Questions	polite	แพ้ ยา หรือ อาหาร อะไร ไหม ครับ	Are you allergic to any medicine or food?
+39-046	Hospital Registration	The Nurse's Questions	polite	กิน ยา อะไร อยู่ ไหม ครับ	Are you taking any medicine?
+39-047	Hospital Registration	The Nurse's Questions	you	ไม่ แพ้ อะไร ครับ	I'm not allergic to anything.
+39-048	Hospital Registration	The Nurse's Questions	you	ผม ไม่ มี ไข้ ครับ	I don't have a fever.
+40-043	Doctor	The Doctor's Advice	polite	นอน พัก สอง สาม วัน ครับ	Rest in bed for two or three days.
+40-044	Doctor	The Doctor's Advice	everyday	ดื่ม น้ำ เยอะๆ นะ พี่	Drink plenty of water.
+40-045	Doctor	The Doctor's Advice	polite	ห้าม กิน อาหาร เผ็ด สาม วัน ครับ	No spicy food for three days.
+40-046	Doctor	The Doctor's Advice	polite	ถ้า ไม่ ดี ขึ้น | กลับ มา หา หมอ ครับ	If it doesn't improve, come back and see me.
+40-047	Doctor	The Doctor's Advice	you	ออกกำลังกาย ได้ ไหม ครับ	Can I exercise?
+40-048	Doctor	The Doctor's Advice	you	กิน อะไร ไม่ ได้ บ้าง ครับ	What shouldn't I eat?
+36-049	Hotel	Cleaning and Facilities	polite	ให้ ทำ ห้อง ตอนนี้ เลย ไหม ครับ	Shall we make up the room now?
+36-050	Hotel	Cleaning and Facilities	everyday	ทำ ห้อง มั้ย พี่	Room made up?
+36-051	Hotel	Cleaning and Facilities	polite	สระว่ายน้ำ เปิด ถึง สอง ทุ่ม ครับ	The pool is open until eight.
+36-052	Hotel	Cleaning and Facilities	polite	ห้อง ออกกำลังกาย อยู่ ชั้น ห้า ครับ	The gym is on floor five.
+36-053	Hotel	Cleaning and Facilities	you	ช่วย ทำ ห้อง ตอน บ่าย ได้ ไหม ครับ	Could you make up the room in the afternoon?
+36-054	Hotel	Cleaning and Facilities	you	สระว่ายน้ำ อยู่ ชั้น ไหน ครับ	Which floor is the pool on?
+37-049	Cinema	When It Starts and Ends	polite	หนัง เริ่ม บ่าย สอง สิบ ห้า ครับ	The film starts at 2.15.
+37-050	Cinema	When It Starts and Ends	polite	หนัง ยาว สอง ชั่วโมง ครึ่ง ครับ	The film is two and a half hours long.
+37-051	Cinema	When It Starts and Ends	everyday	หนัง เริ่ม แล้ว พี่	The film's started.
+37-052	Cinema	When It Starts and Ends	polite	หนัง จบ ประมาณ ห้า โมง ครับ	The film ends at about five.
+37-053	Cinema	When It Starts and Ends	you	หนัง เริ่ม กี่ โมง ครับ	What time does the film start?
+37-054	Cinema	When It Starts and Ends	you	หนัง จบ กี่ โมง ครับ	What time does the film end?
+38-049	Tickets and Attractions	Tour Times	polite	รอบ ต่อ ไป สิบ โมง ครับ	The next tour is at ten.
+38-050	Tickets and Attractions	Tour Times	polite	รอบ นี้ เต็ม แล้ว ครับ	This tour is full.
+38-051	Tickets and Attractions	Tour Times	everyday	มี รอบ บ่าย พี่	There's an afternoon tour.
+38-052	Tickets and Attractions	Tour Times	polite	ใช้ เวลา ประมาณ หนึ่ง ชั่วโมง ครับ	It takes about an hour.
+38-053	Tickets and Attractions	Tour Times	you	รอบ ภาษาอังกฤษ มี ไหม ครับ	Is there a tour in English?
+38-054	Tickets and Attractions	Tour Times	you	ใช้ เวลา นาน ไหม ครับ	Does it take long?
+39-049	Hospital Registration	Where to Go Next	polite	เชิญ ห้อง ตรวจ เบอร์ ห้า ครับ	Examination room five, please.
+39-050	Hospital Registration	Where to Go Next	polite	หมอ ยัง ไม่ มา ครับ | รอ สักครู่	The doctor isn't here yet.  One moment.
+39-051	Hospital Registration	Where to Go Next	everyday	เข้า ห้อง ได้ เลย พี่	You can go straight in.
+39-052	Hospital Registration	Where to Go Next	polite	ตรวจ เสร็จ แล้ว | ไป จ่าย เงิน ที่ ชั้น หนึ่ง ครับ	When you've been seen, pay on floor one.
+39-053	Hospital Registration	Where to Go Next	you	ห้อง ตรวจ อยู่ ที่ไหน ครับ	Where is the examination room?
+39-054	Hospital Registration	Where to Go Next	you	ต้อง รอ หมอ นาน ไหม ครับ	Is it a long wait for the doctor?
+40-049	Doctor	Test Results	polite	ผล เลือด ปกติ ครับ	Your blood results are normal.
+40-050	Doctor	Test Results	polite	ต้อง ตรวจ เพิ่ม ครับ	We need more tests.
+40-051	Doctor	Test Results	everyday	ผล ดี ทุกอย่าง พี่	The results are all good.
+40-052	Doctor	Test Results	polite	ผล ออก แล้ว | หมอ จะ โทร บอก ครับ	When the results are out, I'll call you.
+40-053	Doctor	Test Results	you	ผล เลือด เป็น ยังไง ครับ	How are the blood results?
+40-054	Doctor	Test Results	you	ต้อง ตรวจ อะไร เพิ่ม ครับ	What other tests do I need?
+36-055	Hotel	Leaving the Hotel	polite	ใช้ อะไร ใน ห้อง ไหม ครับ	Did you have anything from the room?
+36-056	Hotel	Leaving the Hotel	everyday	เรียก รถ ให้ มั้ย พี่	Shall I call you a car?
+36-057	Hotel	Leaving the Hotel	polite	ทั้งหมด สี่ พัน แปด ร้อย บาท ครับ	That's 4,800 baht altogether.
+36-058	Hotel	Leaving the Hotel	polite	คืน มัดจำ ให้ แล้ว นะ ครับ	Your deposit has been returned.
+36-059	Hotel	Leaving the Hotel	you	ช่วย เรียก รถ ไป สนามบิน ให้ หน่อย ครับ	Could you call me a car to the airport?
+36-060	Hotel	Leaving the Hotel	you	ขอ ฝาก กระเป๋า ถึง บ่าย สาม ครับ	I'd like to leave my bags until three.
+37-055	Cinema	Changes	polite	ตั๋ว เปลี่ยน รอบ ไม่ ได้ ครับ	Tickets can't be moved to another showing.
+37-056	Cinema	Changes	everyday	คืน ตั๋ว ไม่ ได้ นะ พี่	No refunds on tickets.
+37-057	Cinema	Changes	polite	เปลี่ยน ที่นั่ง ได้ ครับ	You can change seats.
+37-058	Cinema	Changes	polite	เรื่อง นี้ เด็ก ดู ไม่ ได้ ครับ	Children can't see this one.
+37-059	Cinema	Changes	you	เปลี่ยน รอบ ได้ ไหม ครับ	Can I change to another showing?
+37-060	Cinema	Changes	you	หนัง เรื่อง นี้ ดี ไหม ครับ	Is this film any good?
+38-055	Tickets and Attractions	Paying and Going In	polite	จ่าย เงินสด อย่าง เดียว ครับ	Cash only.
+38-056	Tickets and Attractions	Paying and Going In	everyday	สแกน ได้ พี่	You can scan.
+38-057	Tickets and Attractions	Paying and Going In	polite	ตั๋ว ใช้ ได้ วัน เดียว นะ ครับ	The ticket is valid for one day only.
+38-058	Tickets and Attractions	Paying and Going In	polite	ทางเข้า อยู่ ทางขวา ครับ	The entrance is on the right.
+38-059	Tickets and Attractions	Paying and Going In	you	ทางเข้า อยู่ ที่ไหน ครับ	Where is the entrance?
+38-060	Tickets and Attractions	Paying and Going In	you	ตั๋ว นี้ ใช้ ได้ ถึง วัน ไหน ครับ	Until which day is this ticket valid?
+39-055	Hospital Registration	Blood Tests	polite	หมอ ให้ ตรวจ เลือด ครับ	The doctor wants a blood test.
+39-056	Hospital Registration	Blood Tests	polite	ไป ห้อง ตรวจ เลือด ที่ ชั้น สอง ครับ	Go to the blood test room on floor two.
+39-057	Hospital Registration	Blood Tests	everyday	เจ็บ นิด เดียว พี่	It only hurts a little.
+39-058	Hospital Registration	Blood Tests	polite	ผล ออก ใน หนึ่ง ชั่วโมง ครับ	The results come out in an hour.
+39-059	Hospital Registration	Blood Tests	you	ผล ออก เมื่อไหร่ ครับ	When do the results come out?
+39-060	Hospital Registration	Blood Tests	you	ต้อง ตรวจ เลือด ไหม ครับ	Do I need a blood test?
+40-055	Doctor	Coming Back	polite	นัด อีก ครั้ง อาทิตย์ หน้า ครับ	Another appointment next week.
+40-056	Doctor	Coming Back	polite	อีก สอง อาทิตย์ มา ตรวจ ใหม่ ครับ	Come for another check in two weeks.
+40-057	Doctor	Coming Back	everyday	ไม่ ต้อง มา แล้ว พี่ | หาย แล้ว	No need to come again.  You're better.
+40-058	Doctor	Coming Back	polite	รับ ยา ที่ ชั้น หนึ่ง ครับ	Collect your medicine on floor one.
+40-059	Doctor	Coming Back	you	ต้อง มา หา หมอ อีก ไหม ครับ	Do I need to see you again?
+40-060	Doctor	Coming Back	you	ขอบคุณ ครับ คุณ หมอ	Thank you, doctor.
