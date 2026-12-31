@@ -1,0 +1,301 @@
+id	situation	family	form	thai	english
+06-001	Ordering Food	Arriving	polite	มา กี่ คน ครับ	How many of you are there?
+06-002	Ordering Food	Arriving	everyday	กี่ คน ครับ พี่	How many?
+06-003	Ordering Food	Arriving	polite	จอง โต๊ะ ไว้ ไหม ครับ	Have you booked a table?
+06-004	Ordering Food	Arriving	polite	นั่ง ข้างใน หรือ ข้างนอก ครับ	Would you like to sit inside or outside?
+06-005	Ordering Food	Arriving	you	สอง คน ครับ	Two of us.
+06-006	Ordering Food	Arriving	you	ไม่ ได้ จอง ครับ	I haven't booked.
+07-001	Bar	What to Drink	polite	ดื่ม อะไร ดี ครับ	What would you like to drink?
+07-002	Bar	What to Drink	everyday	ดื่ม ไร ดี พี่	What are you drinking?
+07-003	Bar	What to Drink	polite	รับ เบียร์ หรือ ไวน์ ครับ	Beer or wine?
+07-004	Bar	What to Drink	polite	เบียร์ มี สาม ยี่ห้อ ครับ	We have three brands of beer.
+07-005	Bar	What to Drink	you	ขอ เบียร์ ขวด หนึ่ง ครับ	A bottle of beer, please.
+07-006	Bar	What to Drink	you	มี เบียร์ อะไร บ้าง ครับ	What beers do you have?
+08-001	Other Shops	Browsing	polite	สวัสดี ครับ | หา อะไร อยู่ ครับ	Hello.  What are you looking for?
+08-002	Other Shops	Browsing	everyday	ดู ได้ เลย นะ พี่	Go ahead and look.
+08-003	Other Shops	Browsing	polite	สนใจ ตัว ไหน ครับ	Which one are you interested in?
+08-004	Other Shops	Browsing	polite	ให้ ช่วย อะไร ไหม ครับ	Can I help you with anything?
+08-005	Other Shops	Browsing	you	ขอ ดู ก่อน นะ ครับ	I'm just looking, thanks.
+08-006	Other Shops	Browsing	you	ผม หา เสื้อ อยู่ ครับ	I'm looking for a shirt.
+09-001	Light Chat	Where You Are From	polite	คุณ มา จาก ประเทศ อะไร ครับ	Which country are you from?
+09-002	Light Chat	Where You Are From	everyday	พี่ มา จาก ไหน ครับ	Where are you from?
+09-003	Light Chat	Where You Are From	polite	เป็น คน อังกฤษ เหรอ ครับ	Oh, you're English?
+09-004	Light Chat	Where You Are From	polite	มา จาก เมือง อะไร ครับ	Which town are you from?
+09-005	Light Chat	Where You Are From	you	ผม มา จาก อังกฤษ ครับ	I'm from England.
+09-006	Light Chat	Where You Are From	you	คุณ ล่ะ ครับ | เป็น คน ที่ไหน ครับ	And you?  Where are you from?
+10-001	Taxi	Where To	polite	ไป ไหน ครับ	Where to?
+10-002	Taxi	Where To	everyday	ไป ไหน พี่	Where to?
+10-003	Taxi	Where To	polite	ไป สีลม ใช่ ไหม ครับ	Silom, is that right?
+10-004	Taxi	Where To	polite	ไป ถนน อะไร ครับ	Which road are you going to?
+10-005	Taxi	Where To	you	ไป สนามบิน ครับ	To the airport, please.
+10-006	Taxi	Where To	you	ไป สุขุมวิท ซอย ยี่สิบ ครับ	Sukhumvit Soi 20, please.
+06-007	Ordering Food	Waiting for a Table	polite	ตอนนี้ โต๊ะ เต็ม ครับ	All the tables are full at the moment.
+06-008	Ordering Food	Waiting for a Table	polite	รอ ประมาณ สิบ นาที นะ ครับ	It'll be about a ten-minute wait.
+06-009	Ordering Food	Waiting for a Table	everyday	รอ แป๊บนึง นะ ครับ พี่	Just a short wait.
+06-010	Ordering Food	Waiting for a Table	polite	เชิญ ทาง นี้ ครับ	This way, please.
+06-011	Ordering Food	Waiting for a Table	you	รอ ได้ ครับ	I can wait.
+06-012	Ordering Food	Waiting for a Table	you	มี โต๊ะ ข้างนอก ไหม ครับ	Is there a table outside?
+07-007	Bar	Bottle or Glass	polite	รับ เป็น ขวด หรือ เป็น แก้ว ครับ	By the bottle or by the glass?
+07-008	Bar	Bottle or Glass	everyday	ขวด หรือ แก้ว ดี ครับ	Bottle or glass?
+07-009	Bar	Bottle or Glass	polite	ขวด เล็ก หรือ ขวด ใหญ่ ครับ	Small bottle or large?
+07-010	Bar	Bottle or Glass	polite	ไวน์ แดง หรือ ไวน์ ขาว ครับ	Red wine or white?
+07-011	Bar	Bottle or Glass	you	เป็น แก้ว ครับ	By the glass, please.
+07-012	Bar	Bottle or Glass	you	ไวน์ แดง แก้ว หนึ่ง ครับ	A glass of red wine, please.
+08-007	Other Shops	Your Size	polite	ใส่ ไซซ์ อะไร ครับ	What size do you wear?
+08-008	Other Shops	Your Size	everyday	ไซซ์ ไร ครับ พี่	What size?
+08-009	Other Shops	Your Size	polite	ไซซ์ นี้ หมด ครับ	We're out of this size.
+08-010	Other Shops	Your Size	polite	มี ไซซ์ ใหญ่ กว่า นี้ ครับ	We have a larger size than this.
+08-011	Other Shops	Your Size	you	มี ไซซ์ ใหญ่ กว่า นี้ ไหม ครับ	Do you have a larger size than this?
+08-012	Other Shops	Your Size	you	ตัว นี้ เล็ก ไป ครับ	This one is too small.
+09-007	Light Chat	How Long You Have Been Here	polite	อยู่ เมืองไทย นาน แค่ไหน แล้ว ครับ	How long have you been in Thailand?
+09-008	Light Chat	How Long You Have Been Here	everyday	อยู่ ไทย กี่ ปี แล้ว พี่	How many years in Thailand now?
+09-009	Light Chat	How Long You Have Been Here	polite	มา เมืองไทย ตั้งแต่ เมื่อไหร่ ครับ	When did you come to Thailand?
+09-010	Light Chat	How Long You Have Been Here	polite	จะ อยู่ อีก นาน ไหม ครับ	Will you stay much longer?
+09-011	Light Chat	How Long You Have Been Here	you	อยู่ มา หลาย ปี แล้ว ครับ	I've been here several years.
+09-012	Light Chat	How Long You Have Been Here	you	ผม อยู่ กรุงเทพฯ ครับ	I live in Bangkok.
+10-007	Taxi	When He Won't Go	polite	ไม่ ไป ครับ | รถติด มาก	I'm not going there.  The traffic's too bad.
+10-008	Taxi	When He Won't Go	everyday	ไม่ ไป อะ พี่ | ไกล	Not going.  It's far.
+10-009	Taxi	When He Won't Go	polite	ต้อง ไป ส่ง รถ ครับ	I have to hand the car back.
+10-010	Taxi	When He Won't Go	polite	ไป ทาง นั้น ไม่ ได้ ครับ	I can't go that way.
+10-011	Taxi	When He Won't Go	you	ไม่เป็นไร ครับ	Never mind.
+10-012	Taxi	When He Won't Go	you	ทำไม ไม่ ไป ครับ	Why won't you go?
+06-013	Ordering Food	Ready to Order	polite	รับ อะไร ดี ครับ	What would you like?
+06-014	Ordering Food	Ready to Order	everyday	เอา อะไร ดี ครับ พี่	What'll it be?
+06-015	Ordering Food	Ready to Order	polite	สั่ง อาหาร เลย ไหม ครับ	Would you like to order now?
+06-016	Ordering Food	Ready to Order	polite	รับ น้ำ อะไร ก่อน ไหม ครับ	Would you like something to drink first?
+06-017	Ordering Food	Ready to Order	you	ขอ ดู เมนู ก่อน ครับ	Let me see the menu first.
+06-018	Ordering Food	Ready to Order	you	ขอ ผัดไทย กุ้ง จาน หนึ่ง ครับ	One prawn pad thai, please.
+07-013	Bar	Offers	polite	ตอนนี้ ซื้อ หนึ่ง แถม หนึ่ง ครับ	It's buy one, get one free at the moment.
+07-014	Bar	Offers	polite	ถึง สอง ทุ่ม ลด ครึ่ง ราคา ครับ	It's half price until eight o'clock.
+07-015	Bar	Offers	everyday	สาม ขวด สอง ร้อย พี่	Three bottles for two hundred.
+07-016	Bar	Offers	polite	เบียร์ ห้า ขวด ถูก กว่า นะ ครับ	Five bottles of beer works out cheaper.
+07-017	Bar	Offers	you	งั้น เอา สาม ขวด ครับ	Then I'll take three bottles.
+07-018	Bar	Offers	you	ลด ถึง กี่ โมง ครับ	Until what time is the discount?
+08-013	Other Shops	Colours	polite	มี สี ดำ กับ สี ขาว ครับ	It comes in black and white.
+08-014	Other Shops	Colours	polite	สี น้ำเงิน หมด แล้ว ครับ	The blue has sold out.
+08-015	Other Shops	Colours	everyday	สี นี้ สวย นะ พี่	This colour looks good.
+08-016	Other Shops	Colours	polite	รับ สี ไหน ดี ครับ	Which colour would you like?
+08-017	Other Shops	Colours	you	มี สี อื่น ไหม ครับ	Do you have other colours?
+08-018	Other Shops	Colours	you	เอา สี ดำ ครับ	I'll take the black.
+09-013	Light Chat	Your Thai	polite	พูด ไทย เก่ง จัง ครับ	Your Thai is really good.
+09-014	Light Chat	Your Thai	everyday	พูด ไทย ชัด นะ พี่	You speak Thai clearly.
+09-015	Light Chat	Your Thai	polite	เรียน ภาษาไทย ที่ไหน ครับ	Where did you learn Thai?
+09-016	Light Chat	Your Thai	polite	อ่าน ภาษาไทย ได้ ไหม ครับ	Can you read Thai?
+09-017	Light Chat	Your Thai	you	พูด ได้ นิดหน่อย ครับ	I speak a little.
+09-018	Light Chat	Your Thai	you	ผม ยัง เรียน อยู่ ครับ	I'm still learning.
+10-013	Taxi	Which Way	polite	ไป ทาง ไหน ดี ครับ	Which way would you like to go?
+10-014	Taxi	Which Way	everyday	ไป ทาง ไหน พี่	Which way?
+10-015	Taxi	Which Way	polite	ไป ทาง สาทร ไหม ครับ	Shall I go via Sathorn?
+10-016	Taxi	Which Way	polite	ทาง นี้ รถติด น้อย กว่า ครับ	There's less traffic this way.
+10-017	Taxi	Which Way	you	ไป ทาง ไหน ก็ ได้ ครับ	Any way is fine.
+10-018	Taxi	Which Way	you	ไป ทาง ที่ เร็ว ที่สุด ครับ	The fastest way, please.
+06-019	Ordering Food	How Spicy	polite	รับ เผ็ด ไหม ครับ	Would you like it spicy?
+06-020	Ordering Food	How Spicy	everyday	กิน เผ็ด ได้ มั้ย ครับ	Can you eat spicy food?
+06-021	Ordering Food	How Spicy	polite	เผ็ด มาก หรือ เผ็ด น้อย ครับ	Very spicy or a little spicy?
+06-022	Ordering Food	How Spicy	polite	ใส่ พริก ไหม ครับ	Chilli in it?
+06-023	Ordering Food	How Spicy	you	ไม่ เผ็ด ครับ	Not spicy, please.
+06-024	Ordering Food	How Spicy	you	เผ็ด นิดหน่อย ครับ	A little spicy, please.
+07-019	Bar	Ice and Glasses	polite	ใส่ น้ำแข็ง ไหม ครับ	Ice in it?
+07-020	Bar	Ice and Glasses	everyday	เอา น้ำแข็ง มั้ย พี่	Want ice?
+07-021	Bar	Ice and Glasses	polite	รับ น้ำเปล่า ด้วย ไหม ครับ	Would you like water as well?
+07-022	Bar	Ice and Glasses	polite	รับ แก้ว กี่ ใบ ครับ	How many glasses would you like?
+07-023	Bar	Ice and Glasses	you	ไม่ ใส่ น้ำแข็ง ครับ	No ice, please.
+07-024	Bar	Ice and Glasses	you	ขอ แก้ว สอง ใบ ครับ	Two glasses, please.
+08-019	Other Shops	Trying It On	polite	ลอง ได้ นะ ครับ	You can try it on.
+08-020	Other Shops	Trying It On	everyday	ลอง ก่อน ได้ เลย พี่	Go ahead and try it first.
+08-021	Other Shops	Trying It On	polite	ห้อง ลอง อยู่ ทาง นั้น ครับ	The fitting room is that way.
+08-022	Other Shops	Trying It On	polite	ใส่ พอดี ไหม ครับ	Does it fit?
+08-023	Other Shops	Trying It On	you	ลอง ได้ ไหม ครับ	Can I try it on?
+08-024	Other Shops	Trying It On	you	พอดี ครับ	It fits.
+09-019	Light Chat	Food	polite	กิน เผ็ด ได้ ไหม ครับ	Can you eat spicy food?
+09-020	Light Chat	Food	everyday	ชอบ อาหาร ไทย มั้ย พี่	Do you like Thai food?
+09-021	Light Chat	Food	polite	ชอบ กิน อะไร ที่สุด ครับ	What do you like to eat most?
+09-022	Light Chat	Food	polite	เคย กิน ส้มตำ ไหม ครับ	Have you ever had som tam?
+09-023	Light Chat	Food	you	กิน เผ็ด ได้ นิดหน่อย ครับ	I can eat it a little spicy.
+09-024	Light Chat	Food	you	ผม ชอบ ต้มยำ ครับ	I like tom yum.
+10-019	Taxi	The Tollway	polite	ขึ้น ทางด่วน ไหม ครับ	Shall I take the tollway?
+10-020	Taxi	The Tollway	everyday	ขึ้น ทางด่วน มั้ย พี่	Tollway?
+10-021	Taxi	The Tollway	polite	ค่า ทางด่วน ห้า สิบ บาท นะ ครับ	The toll is fifty baht.
+10-022	Taxi	The Tollway	polite	ทางด่วน เร็ว กว่า ยี่สิบ นาที ครับ	The tollway is twenty minutes faster.
+10-023	Taxi	The Tollway	you	ขึ้น ทางด่วน ครับ	Take the tollway, please.
+10-024	Taxi	The Tollway	you	ไม่ ขึ้น ทางด่วน ครับ	Not the tollway, please.
+06-025	Ordering Food	Which Meat	polite	รับ หมู หรือ ไก่ ครับ	Pork or chicken?
+06-026	Ordering Food	Which Meat	polite	รับ กุ้ง หรือ ปลา ครับ	Prawn or fish?
+06-027	Ordering Food	Which Meat	everyday	หมู หรือ ไก่ ดี ครับ	Pork or chicken?
+06-028	Ordering Food	Which Meat	polite	ใส่ ไข่ดาว ไหม ครับ	A fried egg on it?
+06-029	Ordering Food	Which Meat	you	เอา ไก่ ครับ	Chicken, please.
+06-030	Ordering Food	Which Meat	you	ใส่ ไข่ดาว ด้วย ครับ	With a fried egg, please.
+07-025	Bar	Another Round	polite	รับ อีก ขวด ไหม ครับ	Would you like another bottle?
+07-026	Bar	Another Round	everyday	เอา อีก มั้ย พี่	Another one?
+07-027	Bar	Another Round	polite	เหมือนเดิม ไหม ครับ	The same again?
+07-028	Bar	Another Round	polite	แก้ว นี้ เก็บ ได้ ไหม ครับ	May I take this glass?
+07-029	Bar	Another Round	you	ขอ อีก ขวด หนึ่ง ครับ	One more bottle, please.
+07-030	Bar	Another Round	you	พอ แล้ว ครับ	That's enough, thanks.
+08-025	Other Shops	Stock	polite	เดี๋ยว ดู ให้ นะ ครับ	I'll check for you.
+08-026	Other Shops	Stock	polite	ของ หมด ครับ | อาทิตย์ หน้า ของ เข้า ครับ	It's sold out.  More comes in next week.
+08-027	Other Shops	Stock	everyday	มี ตัว เดียว แล้ว พี่	There's only one now.
+08-028	Other Shops	Stock	polite	ที่ ร้าน นี้ ไม่ มี ครับ	We don't have it at this shop.
+08-029	Other Shops	Stock	you	มี ตัว ใหม่ ไหม ครับ	Do you have a new one?
+08-030	Other Shops	Stock	you	ของ เข้า เมื่อไหร่ ครับ	When does it come in?
+09-025	Light Chat	Whether You Like It Here	polite	ชอบ เมืองไทย ไหม ครับ	Do you like Thailand?
+09-026	Light Chat	Whether You Like It Here	everyday	ชอบ ที่นี่ มั้ย พี่	Do you like it here?
+09-027	Light Chat	Whether You Like It Here	polite	ทำไม ถึง มา อยู่ เมืองไทย ครับ	What brought you to live in Thailand?
+09-028	Light Chat	Whether You Like It Here	polite	อากาศ ร้อน ไป ไหม ครับ	Is the weather too hot for you?
+09-029	Light Chat	Whether You Like It Here	you	ชอบ มาก ครับ	I like it very much.
+09-030	Light Chat	Whether You Like It Here	you	ร้อน ครับ | แต่ ผม ชอบ	It's hot, but I like it.
+10-025	Taxi	Traffic	polite	วันนี้ รถติด มาก ครับ	The traffic is very bad today.
+10-026	Taxi	Traffic	everyday	รถติด จัง เลย พี่	The traffic's terrible.
+10-027	Taxi	Traffic	polite	ฝนตก | รถ เลย ติด ครับ	It's raining, so the traffic is jammed.
+10-028	Taxi	Traffic	polite	อีก ประมาณ ครึ่ง ชั่วโมง ถึง ครับ	We'll be there in about half an hour.
+10-029	Taxi	Traffic	you	อีก นาน ไหม ครับ	Is it much longer?
+10-030	Taxi	Traffic	you	ไม่ รีบ ครับ	I'm not in a hurry.
+06-031	Ordering Food	A Dish Has Run Out	polite	ปลา หมด แล้ว ครับ	The fish has run out.
+06-032	Ordering Food	A Dish Has Run Out	everyday	วันนี้ กุ้ง หมด อะ พี่	We're out of prawns today.
+06-033	Ordering Food	A Dish Has Run Out	polite	เปลี่ยน เป็น ไก่ ได้ ไหม ครับ	Can I change it to chicken?
+06-034	Ordering Food	A Dish Has Run Out	polite	อัน นี้ วันนี้ ไม่ มี ครับ	We don't have this one today.
+06-035	Ordering Food	A Dish Has Run Out	you	งั้น เอา หมู แทน ครับ	Then I'll have pork instead.
+06-036	Ordering Food	A Dish Has Run Out	you	มี อะไร แนะนำ ไหม ครับ	Is there anything you'd recommend?
+07-031	Bar	The Tab	polite	จ่าย เลย หรือ จ่าย ทีหลัง ครับ	Will you pay now or later?
+07-032	Bar	The Tab	everyday	จ่าย ทีหลัง ก็ ได้ พี่	You can pay later.
+07-033	Bar	The Tab	polite	ขอ บัตรเครดิต ไว้ ก่อน ได้ ไหม ครับ	Could I hold a credit card for the tab?
+07-034	Bar	The Tab	polite	โต๊ะ เบอร์ สิบ สอง นะ ครับ	You're table twelve.
+07-035	Bar	The Tab	you	จ่าย ทีหลัง ได้ ไหม ครับ	Can I pay later?
+07-036	Bar	The Tab	you	จ่าย เลย ครับ	I'll pay now.
+08-031	Other Shops	Price and Discounts	polite	ตัว นี้ ห้า ร้อย เก้า สิบ บาท ครับ	This one is 590 baht.
+08-032	Other Shops	Price and Discounts	polite	ตัว นี้ ลด สาม สิบ เปอร์เซ็นต์ ครับ	This one is thirty per cent off.
+08-033	Other Shops	Price and Discounts	everyday	สอง ตัว พัน เดียว พี่	Two for just a thousand.
+08-034	Other Shops	Price and Discounts	polite	ซื้อ สอง ตัว ลด เพิ่ม อีก ครับ	Buy two and there's a further discount.
+08-035	Other Shops	Price and Discounts	you	ลด ได้ อีก ไหม ครับ	Can you take a bit more off?
+08-036	Other Shops	Price and Discounts	you	แพง ไป หน่อย ครับ	It's a bit too expensive.
+09-031	Light Chat	Work	polite	ทำงาน อะไร ครับ	What work do you do?
+09-032	Light Chat	Work	everyday	พี่ ทำงาน ไร ครับ	What do you do?
+09-033	Light Chat	Work	polite	ทำงาน ที่ กรุงเทพฯ เหรอ ครับ	Do you work in Bangkok?
+09-034	Light Chat	Work	polite	มา ทำงาน หรือ มา เที่ยว ครับ	Are you here for work or on holiday?
+09-035	Light Chat	Work	you	ผม เกษียณ แล้ว ครับ	I'm retired.
+09-036	Light Chat	Work	you	ไม่ ได้ ทำงาน แล้ว ครับ	I don't work any more.
+10-031	Taxi	Turns	you	เลี้ยวซ้าย ข้างหน้า ครับ	Turn left up ahead.
+10-032	Taxi	Turns	you	เลี้ยวขวา ที่ สี่แยก ครับ	Turn right at the junction.
+10-033	Taxi	Turns	you	ตรง ไป อีก หน่อย ครับ	Straight on a little further.
+10-034	Taxi	Turns	polite	เลี้ยวซ้าย ตรง นี้ ใช่ ไหม ครับ	Left here, is that right?
+10-035	Taxi	Turns	everyday	เลี้ยว ตรง นี้ ป่ะ พี่	Turn here?
+10-036	Taxi	Turns	polite	ต้อง กลับรถ ข้างหน้า ครับ	I have to make a U-turn up ahead.
+06-037	Ordering Food	Drinks with the Meal	polite	รับ น้ำ อะไร ดี ครับ	What would you like to drink?
+06-038	Ordering Food	Drinks with the Meal	everyday	น้ำ อะไร ดี พี่	What to drink?
+06-039	Ordering Food	Drinks with the Meal	polite	รับ น้ำแข็ง ไหม ครับ	Would you like ice?
+06-040	Ordering Food	Drinks with the Meal	polite	เบียร์ ขวด เล็ก หรือ ขวด ใหญ่ ครับ	A small or a large bottle of beer?
+06-041	Ordering Food	Drinks with the Meal	you	ขอ เบียร์ ขวด ใหญ่ ครับ	A large bottle of beer, please.
+06-042	Ordering Food	Drinks with the Meal	you	ขอ น้ำแข็ง แก้ว หนึ่ง ครับ	A glass of ice, please.
+07-037	Bar	Last Orders	polite	อีก ครึ่ง ชั่วโมง ร้าน ปิด นะ ครับ	We close in half an hour.
+07-038	Bar	Last Orders	polite	สั่ง ได้ อีก ครั้ง เดียว นะ ครับ	You can order once more.
+07-039	Bar	Last Orders	everyday	ร้าน ปิด เที่ยงคืน นะ พี่	We close at midnight.
+07-040	Bar	Last Orders	polite	ครัว ปิด แล้ว ครับ	The kitchen has closed.
+07-041	Bar	Last Orders	you	ร้าน ปิด กี่ โมง ครับ	What time do you close?
+07-042	Bar	Last Orders	you	ขอ สั่ง อีก ครั้ง หนึ่ง ครับ	I'd like to order once more.
+08-037	Other Shops	The Shop's Member Card	polite	มี บัตร สมาชิก ของ ร้าน ไหม ครับ	Do you have the shop's member card?
+08-038	Other Shops	The Shop's Member Card	everyday	เป็น เมมเบอร์ มั้ย ครับ	Are you a member?
+08-039	Other Shops	The Shop's Member Card	polite	สมัคร สมาชิก ไหม ครับ | ลด สิบ เปอร์เซ็นต์ ครับ	Would you like to join?  You get ten per cent off.
+08-040	Other Shops	The Shop's Member Card	polite	ไม่ มี ค่า สมัคร ครับ	There's no joining fee.
+08-041	Other Shops	The Shop's Member Card	you	ไม่ สมัคร ครับ | ขอบคุณ ครับ	I won't join, thank you.
+08-042	Other Shops	The Shop's Member Card	you	สมัคร ยังไง ครับ	How do I join?
+09-037	Light Chat	Where You Live	polite	พัก อยู่ แถว ไหน ครับ	Whereabouts are you staying?
+09-038	Light Chat	Where You Live	everyday	บ้าน อยู่ ไหน พี่	Where's home?
+09-039	Light Chat	Where You Live	polite	อยู่ คอนโด หรือ อยู่ บ้าน ครับ	Do you live in a condo or a house?
+09-040	Light Chat	Where You Live	polite	อยู่ ใกล้ รถไฟฟ้า ไหม ครับ	Are you near the Skytrain?
+09-041	Light Chat	Where You Live	you	อยู่ คอนโด ครับ	I live in a condo.
+09-042	Light Chat	Where You Live	you	อยู่ ไม่ ไกล จาก ที่นี่ ครับ	Not far from here.
+10-037	Taxi	Where to Stop	polite	จอด ตรงไหน ครับ	Where shall I stop?
+10-038	Taxi	Where to Stop	everyday	จอด ไหน ดี พี่	Where shall I stop?
+10-039	Taxi	Where to Stop	polite	จอด หน้า เซเว่น ได้ ไหม ครับ	Can I stop outside the 7-Eleven?
+10-040	Taxi	Where to Stop	polite	ตรง นี้ จอด ไม่ ได้ ครับ	I can't stop here.
+10-041	Taxi	Where to Stop	you	จอด ตรง นี้ ครับ	Stop here, please.
+10-042	Taxi	Where to Stop	you	จอด หน้า คอนโด ครับ	Stop outside the condo, please.
+06-043	Ordering Food	A Second Server Asks Again	polite	ทั้งหมด สาม รายการ นะ ครับ	That's three items in all.
+06-044	Ordering Food	A Second Server Asks Again	polite	ผัดไทย หนึ่ง | ข้าวผัด หนึ่ง | น้ำเปล่า สอง ครับ	One pad thai, one fried rice, two waters.
+06-045	Ordering Food	A Second Server Asks Again	everyday	สั่ง อาหาร ยัง ครับ พี่	Have you ordered yet?
+06-046	Ordering Food	A Second Server Asks Again	polite	ได้ อาหาร ทุกอย่าง แล้ว ใช่ ไหม ครับ	You have all your food now, is that right?
+06-047	Ordering Food	A Second Server Asks Again	you	สั่ง แล้ว ครับ	I've already ordered.
+06-048	Ordering Food	A Second Server Asks Again	you	ยัง ไม่ ได้ ข้าวผัด ครับ	The fried rice hasn't come yet.
+07-043	Bar	Somewhere to Sit	polite	นั่ง ตรง นี้ ได้ เลย ครับ	You can sit right here.
+07-044	Bar	Somewhere to Sit	everyday	นั่ง ไหน ก็ ได้ พี่	Sit anywhere.
+07-045	Bar	Somewhere to Sit	polite	เพื่อน มา อีก กี่ คน ครับ	How many more friends are coming?
+07-046	Bar	Somewhere to Sit	polite	โต๊ะ นี้ มี คน จอง แล้ว ครับ	This table is reserved.
+07-047	Bar	Somewhere to Sit	you	ตรง นี้ ว่าง ไหม ครับ	Is this seat free?
+07-048	Bar	Somewhere to Sit	you	เพื่อน มา อีก สอง คน ครับ	Two more friends are coming.
+08-043	Other Shops	Exchanges and Refunds	polite	เปลี่ยน ได้ ใน เจ็ด วัน นะ ครับ	You can exchange it within seven days.
+08-044	Other Shops	Exchanges and Refunds	polite	เปลี่ยน ได้ | แต่ คืน เงิน ไม่ ได้ ครับ	You can exchange it, but we can't refund.
+08-045	Other Shops	Exchanges and Refunds	everyday	ของ ลด ราคา เปลี่ยน ไม่ ได้ นะ พี่	Sale items can't be exchanged.
+08-046	Other Shops	Exchanges and Refunds	polite	ต้อง มี ใบเสร็จ นะ ครับ	You need the receipt.
+08-047	Other Shops	Exchanges and Refunds	you	เปลี่ยน ได้ ไหม ครับ	Can I exchange it?
+08-048	Other Shops	Exchanges and Refunds	you	คืน เงิน ได้ ไหม ครับ	Can I get a refund?
+09-043	Light Chat	Family	polite	มี ครอบครัว หรือ ยัง ครับ	Do you have a family yet?
+09-044	Light Chat	Family	everyday	มี แฟน ยัง พี่	Got a partner yet?
+09-045	Light Chat	Family	polite	มี ลูก ไหม ครับ	Do you have children?
+09-046	Light Chat	Family	polite	ครอบครัว อยู่ ที่ อังกฤษ เหรอ ครับ	Is your family in England?
+09-047	Light Chat	Family	you	คุณ ล่ะ ครับ | มี ลูก กี่ คน ครับ	And you?  How many children do you have?
+09-048	Light Chat	Family	you	ครอบครัว คุณ อยู่ ที่ไหน ครับ	Where does your family live?
+10-043	Taxi	Going into the Soi	polite	เข้า ซอย ไหม ครับ	Shall I go into the soi?
+10-044	Taxi	Going into the Soi	everyday	เข้า ซอย มั้ย พี่	Into the soi?
+10-045	Taxi	Going into the Soi	polite	ซอย นี้ เข้า ไม่ ได้ ครับ	I can't go into this soi.
+10-046	Taxi	Going into the Soi	polite	เข้า ซอย ไป ไกล ไหม ครับ	Is it far down the soi?
+10-047	Taxi	Going into the Soi	you	เข้า ซอย ด้วย ครับ	Into the soi, please.
+10-048	Taxi	Going into the Soi	you	ลง ปากซอย ก็ ได้ ครับ	I can get out at the top of the soi.
+06-049	Ordering Food	The Wrong Dish	polite	จาน นี้ ของ โต๊ะ นี้ ใช่ ไหม ครับ	Is this dish for this table?
+06-050	Ordering Food	The Wrong Dish	everyday	ข้าวผัด ของ ใคร ครับ	Who's the fried rice for?
+06-051	Ordering Food	The Wrong Dish	polite	ขอโทษ ครับ | เดี๋ยว เปลี่ยน ให้ ครับ	Sorry.  I'll change it for you.
+06-052	Ordering Food	The Wrong Dish	polite	รอ อีก ห้า นาที นะ ครับ	Five more minutes, please.
+06-053	Ordering Food	The Wrong Dish	you	ผม ไม่ ได้ สั่ง จาน นี้ ครับ	I didn't order this dish.
+06-054	Ordering Food	The Wrong Dish	you	ผม สั่ง ไก่ ครับ | ไม่ ใช่ หมู	I ordered chicken, not pork.
+07-049	Bar	Music, and the Toilets	polite	วันนี้ มี ดนตรี สด นะ ครับ	There's live music today.
+07-050	Bar	Music, and the Toilets	polite	ดนตรี เริ่ม สาม ทุ่ม ครับ	The music starts at nine.
+07-051	Bar	Music, and the Toilets	everyday	เสียง ดัง ไป มั้ย พี่	Is it too loud?
+07-052	Bar	Music, and the Toilets	polite	ห้องน้ำ อยู่ ชั้น สอง ครับ	The toilets are on floor two.
+07-053	Bar	Music, and the Toilets	you	ห้องน้ำ อยู่ ที่ไหน ครับ	Where are the toilets?
+07-054	Bar	Music, and the Toilets	you	ดนตรี เริ่ม กี่ โมง ครับ	What time does the music start?
+08-049	Other Shops	Deciding	polite	รับ ตัว นี้ ไหม ครับ	Will you take this one?
+08-050	Other Shops	Deciding	everyday	เอา ตัว ไหน ดี พี่	Which one will you have?
+08-051	Other Shops	Deciding	polite	รับ กี่ ตัว ครับ	How many would you like?
+08-052	Other Shops	Deciding	polite	ใส่ ถุง ให้ นะ ครับ	I'll put it in a bag for you.
+08-053	Other Shops	Deciding	you	เอา ตัว นี้ ครับ	I'll take this one.
+08-054	Other Shops	Deciding	you	ขอ คิด ก่อน นะ ครับ	Let me think about it.
+09-049	Light Chat	Travel in Thailand	polite	เคย ไป เชียงใหม่ ไหม ครับ	Have you been to Chiang Mai?
+09-050	Light Chat	Travel in Thailand	polite	เคย ไป ภูเก็ต ไหม ครับ	Have you been to Phuket?
+09-051	Light Chat	Travel in Thailand	everyday	ไป เที่ยว ไหน มา บ้าง พี่	Where have you travelled?
+09-052	Light Chat	Travel in Thailand	polite	ชอบ ทะเล หรือ ภูเขา ครับ	Do you prefer the sea or the mountains?
+09-053	Light Chat	Travel in Thailand	you	เคย ไป แล้ว ครับ	Yes, I've been.
+09-054	Light Chat	Travel in Thailand	you	ยัง ไม่ เคย ไป ครับ	I've never been.
+10-049	Taxi	The Fare	polite	ร้อย ยี่สิบ บาท ครับ	A hundred and twenty baht.
+10-050	Taxi	The Fare	polite	สอง ร้อย สี่ สิบ ห้า บาท ครับ	Two hundred and forty-five baht.
+10-051	Taxi	The Fare	everyday	เจ็ด สิบ เก้า บาท พี่	Seventy-nine baht.
+10-052	Taxi	The Fare	polite	รวม ค่า ทางด่วน แล้ว นะ ครับ	That includes the toll.
+10-053	Taxi	The Fare	you	เท่าไหร่ ครับ	How much is it?
+10-054	Taxi	The Fare	you	ไม่ต้องทอน ครับ	Keep the change.
+06-055	Ordering Food	The Bill	polite	ทั้งหมด สี่ ร้อย แปด สิบ บาท ครับ	That's 480 baht altogether.
+06-056	Ordering Food	The Bill	everyday	หก ร้อย ยี่สิบ บาท ครับ พี่	Six hundred and twenty baht.
+06-057	Ordering Food	The Bill	polite	รวมบิล หรือ แยกบิล ครับ	One bill or separate bills?
+06-058	Ordering Food	The Bill	polite	อาหาร อร่อย ไหม ครับ	Did you enjoy the food?
+06-059	Ordering Food	The Bill	you	เก็บเงิน ด้วย ครับ	The bill, please.
+06-060	Ordering Food	The Bill	you	อร่อย มาก ครับ	It was delicious.
+07-055	Bar	Paying at the Bar	polite	ทั้งหมด เก้า ร้อย ห้า สิบ บาท ครับ	That's 950 baht altogether.
+07-056	Bar	Paying at the Bar	everyday	พัน สอง ร้อย บาท ครับ พี่	Twelve hundred baht.
+07-057	Bar	Paying at the Bar	polite	รวม ค่าบริการ แล้ว นะ ครับ	Service is included.
+07-058	Bar	Paying at the Bar	polite	เงินทอน สี่ สิบ บาท ครับ	Forty baht change.
+07-059	Bar	Paying at the Bar	you	เช็คบิล ด้วย ครับ	The bill, please.
+07-060	Bar	Paying at the Bar	you	จ่าย บัตรเครดิต ครับ	I'll pay by credit card.
+08-055	Other Shops	Where to Pay	polite	จ่าย ที่ เคาน์เตอร์ นะ ครับ	Please pay at the counter.
+08-056	Other Shops	Where to Pay	polite	เชิญ ที่ เคาน์เตอร์ ครับ	This way to the counter, please.
+08-057	Other Shops	Where to Pay	everyday	จ่าย ตรง นี้ ได้ เลย พี่	You can pay right here.
+08-058	Other Shops	Where to Pay	polite	รับ บัตรเครดิต ครับ	We take credit cards.
+08-059	Other Shops	Where to Pay	you	จ่าย ที่ไหน ครับ	Where do I pay?
+08-060	Other Shops	Where to Pay	you	รับ บัตรเครดิต ไหม ครับ	Do you take credit cards?
+09-055	Light Chat	Free Time, and Goodbye	polite	เวลา ว่าง ชอบ ทำ อะไร ครับ	What do you like doing in your free time?
+09-056	Light Chat	Free Time, and Goodbye	everyday	วันนี้ ไป ไหน มา พี่	Where have you been today?
+09-057	Light Chat	Free Time, and Goodbye	polite	กลับ อังกฤษ บ่อย ไหม ครับ	Do you go back to England often?
+09-058	Light Chat	Free Time, and Goodbye	polite	ยินดี ที่ ได้ รู้จัก ครับ	Nice to meet you.
+09-059	Light Chat	Free Time, and Goodbye	you	ผม ชอบ ออกกำลังกาย ครับ	I like to exercise.
+09-060	Light Chat	Free Time, and Goodbye	you	ยินดี ที่ ได้ รู้จัก เหมือนกัน ครับ	Nice to meet you too.
+10-055	Taxi	Change, and the Meter	polite	ไม่ มี แบงค์ย่อย ครับ	I have no small notes.
+10-056	Taxi	Change, and the Meter	polite	มี แบงค์ย่อย ไหม ครับ	Do you have any small notes?
+10-057	Taxi	Change, and the Meter	everyday	มี ร้อย มั้ย พี่	Got a hundred?
+10-058	Taxi	Change, and the Meter	polite	พูด ไทย ได้ ด้วย เหรอ ครับ	Oh, you speak Thai as well?
+10-059	Taxi	Change, and the Meter	you	เปิด มิเตอร์ ด้วย นะ ครับ	Put the meter on, please.
+10-060	Taxi	Change, and the Meter	you	มี แต่ แบงค์ ห้า ร้อย ครับ	I only have a five-hundred note.

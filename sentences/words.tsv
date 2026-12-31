@@ -20,3 +20,30 @@ word	kind	note
 ละ	part	in วันละ2ครั้ง
 ปวด	part	in ปวดหัว, ปวดท้อง
 เยอะๆ	noted	เยอะ, doubled
+สาทร	name	road
+สีลม	name	road
+สุขุมวิท	name	road
+เชียงใหม่	name	province
+ภูเก็ต	name	province
+เซเว่น	name	shop
+ผัดไทย	name	dish
+ส้มตำ	name	dish
+ต้มยำ	name	dish
+ข้างนอก	noted	in the list as (ข้าง)นอก
+เสื้อ	part	in เสื้อผ้า, เสื้อยืด
+สี	part	in สีดำ, สีแดง
+ดำ	part	in สีดำ
+แดง	part	in สีแดง
+น้ำเงิน	part	in สีน้ำเงิน
+นาน	part	in นานมาแล้ว
+ไทย	part	in อยู่ไทยมานานสองปี
+เที่ยว	part	in ไปเที่ยว
+เลี้ยว	part	in เลี้ยวซ้าย, เลี้ยวขวา
+ครัว	part	in ห้องครัว, แม่ครัว
+ดนตรี	part	in วงดนตรี
+เสียง	part	in ออกเสียง
+ดัง	part	in พูดดังๆ, ดังนิดหน่อย
+รวม	part	in รวมบิล
+บ่อย	part	in บ่อยแค่ไหน
+มิเตอร์	part	in ใช้มิเตอร์
+แบงค์	part	in แบงค์พัน, แบงค์ย่อย
