@@ -1,0 +1,301 @@
+id	situation	family	form	thai	english
+46-001	Maid or Cleaner	Agreeing the Days	polite	ผม มา ได้ วันอังคาร กับ วันศุกร์ ครับ	I can come on Tuesdays and Fridays.
+46-002	Maid or Cleaner	Agreeing the Days	everyday	อาทิตย์ ละ กี่ วัน พี่	How many days a week?
+46-003	Maid or Cleaner	Agreeing the Days	polite	จะ ให้ มา กี่ โมง ครับ	What time would you like me to come?
+46-004	Maid or Cleaner	Agreeing the Days	polite	ครั้ง ละ สาม ชั่วโมง พอ ไหม ครับ	Is three hours a visit enough?
+46-005	Maid or Cleaner	Agreeing the Days	you	มา อาทิตย์ ละ สอง วัน ได้ ไหม ครับ	Could you come two days a week?
+46-006	Maid or Cleaner	Agreeing the Days	you	มา ตอน เช้า เก้า โมง ได้ ไหม ครับ	Could you come at nine in the morning?
+46-007	Maid or Cleaner	The Pay	polite	ค่า ทำความสะอาด ครั้ง ละ ห้า ร้อย บาท ครับ	Cleaning is 500 baht a visit.
+46-008	Maid or Cleaner	The Pay	polite	จ่าย ทุก ครั้ง หรือ จ่าย เดือน ละ ครั้ง ครับ	Will you pay each time or once a month?
+46-009	Maid or Cleaner	The Pay	everyday	ชั่วโมง ละ ร้อย ห้า สิบ พี่	150 an hour.
+46-010	Maid or Cleaner	The Pay	polite	ถ้า รีดผ้า ด้วย | เพิ่ม อีก ร้อย บาท ครับ	With ironing as well it's another 100 baht.
+46-011	Maid or Cleaner	The Pay	you	ทำความสะอาด ครั้ง ละ เท่าไหร่ ครับ	How much is each cleaning visit?
+46-012	Maid or Cleaner	The Pay	you	ผม จ่าย เงินสด ทุก ครั้ง นะ ครับ	I'll pay cash each time.
+46-013	Maid or Cleaner	The Tasks	polite	จะ ให้ ทำ อะไร บ้าง ครับ	What would you like me to do?
+46-014	Maid or Cleaner	The Tasks	polite	ให้ ซักผ้า กับ รีดผ้า ด้วย ไหม ครับ	Do you want washing and ironing as well?
+46-015	Maid or Cleaner	The Tasks	everyday	ล้าง จาน ด้วย มั้ย พี่	The washing-up too?
+46-016	Maid or Cleaner	The Tasks	polite	ห้อง ไหน ต้อง ทำ ก่อน ครับ	Which room should I do first?
+46-017	Maid or Cleaner	The Tasks	you	ช่วย กวาด กับ ถู พื้น ทุก ห้อง ครับ	Please sweep and mop the floor in every room.
+46-018	Maid or Cleaner	The Tasks	you	ช่วย เปลี่ยน ผ้าปูที่นอน ด้วย ครับ	Please change the sheets as well.
+46-019	Maid or Cleaner	Where Things Are	polite	น้ำยา ถู พื้น อยู่ ที่ไหน ครับ	Where's the floor cleaner?
+46-020	Maid or Cleaner	Where Things Are	polite	ผ้าปูที่นอน ชุด ใหม่ อยู่ ตู้ ไหน ครับ	Which cupboard are the clean sheets in?
+46-021	Maid or Cleaner	Where Things Are	everyday	ถุงขยะ อยู่ ไหน พี่	Where are the bin bags?
+46-022	Maid or Cleaner	Where Things Are	polite	เครื่องซักผ้า เครื่อง นี้ ใช้ ยังไง ครับ	How does this washing machine work?
+46-023	Maid or Cleaner	Where Things Are	you	น้ำยา อยู่ ใน ตู้ ใน ห้องครัว ครับ	The cleaning liquids are in the kitchen cupboard.
+46-024	Maid or Cleaner	Where Things Are	you	ผ้าปูที่นอน อยู่ ใน ตู้เสื้อผ้า ครับ	The sheets are in the wardrobe.
+46-025	Maid or Cleaner	Something Has Run Out	polite	น้ำยาล้างจาน หมด แล้ว ครับ	The washing-up liquid has run out.
+46-026	Maid or Cleaner	Something Has Run Out	polite	ผงซักฟอก ใกล้ หมด แล้ว ครับ	The washing powder is nearly finished.
+46-027	Maid or Cleaner	Something Has Run Out	everyday	ถุงขยะ หมด พี่ | ซื้อ ให้ ด้วย	We're out of bin bags.  Could you buy some?
+46-028	Maid or Cleaner	Something Has Run Out	polite	ผม ซื้อ น้ำยา ถู พื้น มา ให้ แล้ว นะ ครับ | ร้อย ยี่สิบ บาท	I've bought the floor cleaner for you.  It was 120 baht.
+46-029	Maid or Cleaner	Something Has Run Out	you	อะไร หมด บ้าง ครับ | ผม จะ ซื้อ มา	What's run out?  I'll buy it.
+46-030	Maid or Cleaner	Something Has Run Out	you	เดี๋ยว ผม ซื้อ ผงซักฟอก มา ให้ ครับ	I'll buy some washing powder for you.
+46-031	Maid or Cleaner	Something Is Broken	polite	ขอโทษ ครับ | ผม ทำ แก้ว แตก หนึ่ง ใบ	I'm sorry, I've broken a glass.
+46-032	Maid or Cleaner	Something Is Broken	polite	เครื่อง ดูดฝุ่น เสีย ครับ | เปิด ไม่ ติด	The vacuum cleaner's broken.  It won't switch on.
+46-033	Maid or Cleaner	Something Is Broken	everyday	จาน แตก หนึ่ง ใบ พี่ | ขอโทษ นะ	One plate got broken.  Sorry.
+46-034	Maid or Cleaner	Something Is Broken	polite	ก๊อกน้ำ ใน ห้องครัว รั่ว ครับ	The kitchen tap is leaking.
+46-035	Maid or Cleaner	Something Is Broken	you	ไม่ เป็น ไร ครับ | แก้ว ใบ เดียว เอง	It doesn't matter.  It's only one glass.
+46-036	Maid or Cleaner	Something Is Broken	you	อะไร เสีย ครับ | เดี๋ยว ผม เรียก ช่าง	What's broken?  I'll call someone to fix it.
+46-037	Maid or Cleaner	Special Requests	polite	วันนี้ จะ ให้ เช็ด กระจก ด้วย ไหม ครับ	Would you like the windows wiped today as well?
+46-038	Maid or Cleaner	Special Requests	polite	ระเบียง มี ฝุ่น เยอะ ครับ | ให้ ล้าง ไหม	The balcony is very dusty.  Shall I wash it?
+46-039	Maid or Cleaner	Special Requests	everyday	ตู้เย็น ให้ เช็ด ข้างใน ด้วย มั้ย พี่	Shall I wipe inside the fridge too?
+46-040	Maid or Cleaner	Special Requests	polite	เสื้อ ตัว นี้ ซัก เครื่อง ได้ ไหม ครับ	Can this shirt go in the machine?
+46-041	Maid or Cleaner	Special Requests	you	วันนี้ ช่วย เช็ด กระจก ด้วย นะ ครับ	Please wipe the windows as well today.
+46-042	Maid or Cleaner	Special Requests	you	เสื้อ ตัว นี้ ไม่ ต้อง รีด ครับ	This shirt doesn't need ironing.
+46-043	Maid or Cleaner	Changes to the Day	polite	พรุ่งนี้ ผม มา ไม่ ได้ ครับ | ลูก ป่วย	I can't come tomorrow.  My child is ill.
+46-044	Maid or Cleaner	Changes to the Day	polite	ขอ เปลี่ยน เป็น วันพฤหัส ได้ ไหม ครับ	Could I change to Thursday?
+46-045	Maid or Cleaner	Changes to the Day	everyday	วันนี้ มา สาย หน่อย นะ พี่ | รถติด	I'll be a bit late today.  Traffic.
+46-046	Maid or Cleaner	Changes to the Day	polite	อาทิตย์ หน้า ผม กลับ ต่างจังหวัด ครับ | ขอ หยุด หนึ่ง อาทิตย์	I'm going home upcountry next week.  Could I have a week off?
+46-047	Maid or Cleaner	Changes to the Day	you	พรุ่งนี้ ไม่ ต้อง มา นะ ครับ | ผม ไม่ อยู่	No need to come tomorrow.  I'll be out.
+46-048	Maid or Cleaner	Changes to the Day	you	อาทิตย์ หน้า มา วัน ไหน ได้ บ้าง ครับ	Which days can you come next week?
+46-049	Maid or Cleaner	Keys and Coming In	polite	ผม ไม่ มี คีย์การ์ด ครับ | ขึ้น ลิฟต์ ไม่ ได้	I don't have a key card, so I can't use the lift.
+46-050	Maid or Cleaner	Keys and Coming In	polite	ฝาก กุญแจ ไว้ ที่ นิติ ได้ ไหม ครับ	Could you leave the key at the juristic office?
+46-051	Maid or Cleaner	Keys and Coming In	everyday	ถึง แล้ว พี่ | เปิด ประตู หน่อย	I'm here.  Could you open the door?
+46-052	Maid or Cleaner	Keys and Coming In	polite	เสร็จ แล้ว ผม ปิด ประตู ให้ นะ ครับ	I'll shut the door for you when I've finished.
+46-053	Maid or Cleaner	Keys and Coming In	you	ผม ฝาก กุญแจ ไว้ ที่ ยาม นะ ครับ	I'll leave the key with the guard.
+46-054	Maid or Cleaner	Keys and Coming In	you	เสร็จ แล้ว ช่วย ปิด แอร์ ด้วย นะ ครับ	When you've finished, please switch the air conditioning off.
+46-055	Maid or Cleaner	When the Work Is Done	polite	ทำ เสร็จ ทุก ห้อง แล้ว ครับ	Every room is done.
+46-056	Maid or Cleaner	When the Work Is Done	polite	ผ้า ยัง ไม่ แห้ง ครับ | ตาก ไว้ ที่ ระเบียง	The washing isn't dry yet.  It's hanging on the balcony.
+46-057	Maid or Cleaner	When the Work Is Done	everyday	เสร็จ แล้ว พี่ | ไป ก่อน นะ	All done.  I'm off now.
+46-058	Maid or Cleaner	When the Work Is Done	polite	ใต้ เตียง มี ฝุ่น เยอะ ครับ | วันนี้ ดูดฝุ่น ให้ แล้ว	There was a lot of dust under the bed.  I've vacuumed it today.
+46-059	Maid or Cleaner	When the Work Is Done	you	สะอาด มาก ครับ | ขอบคุณ ครับ	It's very clean.  Thank you.
+46-060	Maid or Cleaner	When the Work Is Done	you	วันนี้ ห้องน้ำ ยัง ไม่ ค่อย สะอาด ครับ	The bathroom isn't quite clean yet today.
+47-001	Neighbours	Hello in the Lift	polite	สวัสดี ครับ | ไป ชั้น ไหน ครับ	Hello.  Which floor?
+47-002	Neighbours	Hello in the Lift	everyday	ไป ไหน มา พี่	Where have you been?
+47-003	Neighbours	Hello in the Lift	polite	เรา อยู่ ชั้น เดียวกัน ใช่ ไหม ครับ	We're on the same floor, aren't we?
+47-004	Neighbours	Hello in the Lift	polite	วันนี้ กลับบ้าน เร็ว นะ ครับ	You're home early today.
+47-005	Neighbours	Hello in the Lift	you	ชั้น สิบ ครับ | ขอบคุณ ครับ	Tenth floor, thank you.
+47-006	Neighbours	Hello in the Lift	you	ผม ไป ซื้อ ของ มา ครับ	I've been shopping.
+47-007	Neighbours	Small Talk	polite	ตึก นี้ ลิฟต์ ช้า จัง นะ ครับ	The lifts in this building are so slow, aren't they?
+47-008	Neighbours	Small Talk	everyday	ฝนตก อีก แล้ว พี่	It's raining again.
+47-009	Neighbours	Small Talk	polite	ช่วงนี้ ไม่ ค่อย เห็น เลย นะ ครับ	I haven't seen much of you lately.
+47-010	Neighbours	Small Talk	polite	วันหยุด นี้ ไป เที่ยว ไหน ไหม ครับ	Are you going anywhere this holiday?
+47-011	Neighbours	Small Talk	you	ช่วงนี้ ผม ไม่ ค่อย ได้ ออก ไป ไหน ครับ	I haven't been going out much lately.
+47-012	Neighbours	Small Talk	you	ผม เพิ่ง กลับ มา จาก เชียงใหม่ ครับ	I've just come back from Chiang Mai.
+47-013	Neighbours	Getting to Know You	polite	ย้าย มา อยู่ ที่ นี่ นาน หรือยัง ครับ	Have you lived here long?
+47-014	Neighbours	Getting to Know You	everyday	พี่ เป็น คน ประเทศ ไหน	Which country are you from?
+47-015	Neighbours	Getting to Know You	polite	อยู่ เมืองไทย มา กี่ ปี แล้ว ครับ	How many years have you been in Thailand?
+47-016	Neighbours	Getting to Know You	polite	พูด ไทย ชัด มาก เลย นะ ครับ	Your Thai is very clear.
+47-017	Neighbours	Getting to Know You	you	ผม เป็น คน อังกฤษ ครับ | เกษียณ แล้ว	I'm English, and retired.
+47-018	Neighbours	Getting to Know You	you	ผม อยู่ ตึก นี้ มา สอง ปี แล้ว ครับ	I've lived in this building for two years.
+47-019	Neighbours	A Complaint About Your Noise	polite	ขอโทษ ครับ | เมื่อคืน เสียง ทีวี ดัง ไป หน่อย ครับ	Excuse me, the television was a bit loud last night.
+47-020	Neighbours	A Complaint About Your Noise	polite	ช่วย ลด เสียง เพลง หน่อย ได้ ไหม ครับ	Could you turn the music down a little?
+47-021	Neighbours	A Complaint About Your Noise	everyday	เมื่อคืน เสียง ดัง มาก เลย พี่ | นอน ไม่ หลับ	It was really noisy last night.  I couldn't sleep.
+47-022	Neighbours	A Complaint About Your Noise	polite	หลัง สี่ ทุ่ม ลูก ผม นอน แล้ว ครับ	My child is asleep after ten at night.
+47-023	Neighbours	A Complaint About Your Noise	you	ขอโทษ ครับ | ผม จะ ลด เสียง ครับ	I'm sorry.  I'll turn it down.
+47-024	Neighbours	A Complaint About Your Noise	you	ขอโทษ จริงๆ ครับ | เมื่อคืน เพื่อน มา หา	I'm really sorry.  Friends came round last night.
+47-025	Neighbours	Your Complaint About Noise	polite	ขอโทษ ด้วย ครับ | เมื่อคืน มี งานเลี้ยง	I do apologise.  We had a party last night.
+47-026	Neighbours	Your Complaint About Noise	polite	ผม จะ บอก ลูก ไม่ ให้ วิ่ง ครับ	I'll tell the children not to run.
+47-027	Neighbours	Your Complaint About Noise	everyday	หมา เห่า เหรอ พี่ | ขอโทษ นะ	The dog was barking?  Sorry.
+47-028	Neighbours	Your Complaint About Noise	polite	ช่าง จะ ทำ เสร็จ วันศุกร์ นี้ ครับ | ขอโทษ ที่ เสียง ดัง	The workmen finish this Friday.  Sorry about the noise.
+47-029	Neighbours	Your Complaint About Noise	you	ขอโทษ ครับ | เมื่อคืน เสียง ดัง ถึง เที่ยงคืน ครับ	Excuse me, it was noisy until midnight last night.
+47-030	Neighbours	Your Complaint About Noise	you	ช่วย ลด เสียง หลัง สี่ ทุ่ม ได้ ไหม ครับ	Could you keep the noise down after ten?
+47-031	Neighbours	A Favour Asked of You	polite	ผม ไม่ อยู่ สาม วัน ครับ | ช่วย รับ พัสดุ ให้ หน่อย ได้ ไหม	I'm away for three days.  Could you take in a parcel for me?
+47-032	Neighbours	A Favour Asked of You	polite	ขอ ยืม บันได หน่อย ได้ ไหม ครับ	Could I borrow your ladder?
+47-033	Neighbours	A Favour Asked of You	everyday	ฝาก ดู ห้อง หน่อย นะ พี่	Keep an eye on my room, would you?
+47-034	Neighbours	A Favour Asked of You	polite	ช่วย ถือ ประตู ให้ หน่อย ครับ	Could you hold the door for me?
+47-035	Neighbours	A Favour Asked of You	you	ได้ ครับ | ไม่ มี ปัญหา	Of course.  No problem.
+47-036	Neighbours	A Favour Asked of You	you	ได้ ครับ | ฝาก ไว้ ที่ ห้อง ผม ได้ เลย	Of course.  You can leave it at my room.
+47-037	Neighbours	Asking a Favour Yourself	polite	ได้ ครับ | เดี๋ยว ผม ช่วย ถือ	Of course.  Let me carry that.
+47-038	Neighbours	Asking a Favour Yourself	polite	ยินดี ครับ | ฝาก ไว้ กี่ วัน ก็ ได้	Gladly.  Leave it as many days as you like.
+47-039	Neighbours	Asking a Favour Yourself	everyday	ได้ เลย พี่ | ไม่ ต้อง เกรงใจ	Of course.  Don't hesitate to ask.
+47-040	Neighbours	Asking a Favour Yourself	polite	ผม มี เบอร์ ช่าง ดีๆ ครับ | เดี๋ยว ส่ง ให้	I have the number of a good technician.  I'll send it to you.
+47-041	Neighbours	Asking a Favour Yourself	you	ขอ ยืม ร่ม หน่อย ได้ ไหม ครับ	Could I borrow an umbrella?
+47-042	Neighbours	Asking a Favour Yourself	you	รู้จัก ช่าง แอร์ ดีๆ ไหม ครับ	Do you know a good air-conditioning technician?
+47-043	Neighbours	A Leak Between Rooms	polite	ขอโทษ ครับ | น้ำ จาก ห้อง คุณ รั่ว ลง มา ห้อง ผม	Excuse me, water from your room is leaking down into mine.
+47-044	Neighbours	A Leak Between Rooms	polite	ห้องน้ำ ผม มี น้ำ รั่ว ลง มา จาก ข้างบน ครับ	There's water coming into my bathroom from above.
+47-045	Neighbours	A Leak Between Rooms	everyday	น้ำ รั่ว จาก ห้อง พี่ ป่ะ	Is the water leaking from your room?
+47-046	Neighbours	A Leak Between Rooms	polite	ผม แจ้ง นิติ แล้ว ครับ | ช่าง จะ ขึ้น มา ดู	I've told the juristic office.  The technician will come up and look.
+47-047	Neighbours	A Leak Between Rooms	you	ขอโทษ ครับ | ผม จะ เรียก ช่าง มา ดู วันนี้	I'm sorry.  I'll get a technician to look at it today.
+47-048	Neighbours	A Leak Between Rooms	you	รั่ว ตรงไหน ครับ | ขอ ผม ลง ไป ดู หน่อย	Where is it leaking?  Let me come down and look.
+47-049	Neighbours	Smoke and Smells	polite	กลิ่น บุหรี่ เข้า มา ใน ห้อง ผม ครับ	The smell of cigarettes is coming into my room.
+47-050	Neighbours	Smoke and Smells	polite	ช่วย อย่า สูบบุหรี่ ที่ ระเบียง ได้ ไหม ครับ	Could you not smoke on the balcony?
+47-051	Neighbours	Smoke and Smells	everyday	ทำ อะไร กิน พี่ | หอม จัง	What are you cooking?  It smells lovely.
+47-052	Neighbours	Smoke and Smells	polite	กลิ่น อาหาร แรง ไป หน่อย ครับ	The cooking smell is a bit strong.
+47-053	Neighbours	Smoke and Smells	you	ขอโทษ ครับ | ผม จะ ปิด ประตู ระเบียง	I'm sorry.  I'll close the balcony door.
+47-054	Neighbours	Smoke and Smells	you	ผม ไม่ ได้ สูบบุหรี่ ครับ | น่าจะ เป็น ห้อง อื่น	I don't smoke.  It's probably another room.
+47-055	Neighbours	Gifts and Goodbyes	polite	ผม ไป ต่างจังหวัด มา ครับ | เอา ขนม มา ฝาก	I've been upcountry and brought you some sweets.
+47-056	Neighbours	Gifts and Goodbyes	polite	มี อะไร ให้ ช่วย | บอก ได้ เลย นะ ครับ	If there's anything I can help with, just say.
+47-057	Neighbours	Gifts and Goodbyes	everyday	ไป ก่อน นะ พี่ | แล้ว เจอ กัน	I'm off now.  See you.
+47-058	Neighbours	Gifts and Goodbyes	polite	สวัสดีปีใหม่ ครับ | ขอ ให้ มีความสุข นะ ครับ	Happy New Year.  I wish you happiness.
+47-059	Neighbours	Gifts and Goodbyes	you	ขอบคุณ มาก ครับ | ขนม อร่อย มาก	Thank you very much.  The sweets are delicious.
+47-060	Neighbours	Gifts and Goodbyes	you	สวัสดีปีใหม่ ครับ | โชคดี นะ ครับ	Happy New Year.  Good luck.
+48-001	Bank Branch	Taking a Queue Ticket	polite	วันนี้ มา ทำ อะไร ครับ	What have you come to do today?
+48-002	Bank Branch	Taking a Queue Ticket	polite	รับ บัตรคิว ที่ เครื่อง นี้ ครับ	Take a queue ticket from this machine.
+48-003	Bank Branch	Taking a Queue Ticket	everyday	ฝาก หรือ ถอน พี่	Paying in or taking out?
+48-004	Bank Branch	Taking a Queue Ticket	polite	รอ เรียก คิว ที่ เก้าอี้ ก่อน นะ ครับ	Please take a seat and wait for your number.
+48-005	Bank Branch	Taking a Queue Ticket	you	ผม มา เปิด บัญชี ครับ	I've come to open an account.
+48-006	Bank Branch	Taking a Queue Ticket	you	ต้อง รับ บัตรคิว ที่ไหน ครับ	Where do I get a queue ticket?
+48-007	Bank Branch	At the Counter	polite	หมายเลข ยี่สิบ สาม | เชิญ เคาน์เตอร์ สอง ครับ	Number twenty-three, counter two, please.
+48-008	Bank Branch	At the Counter	polite	ขอ สมุดบัญชี กับ หนังสือเดินทาง ด้วย ครับ	Your passbook and passport, please.
+48-009	Bank Branch	At the Counter	everyday	นั่ง ก่อน เลย พี่	Have a seat.
+48-010	Bank Branch	At the Counter	polite	กรอก ใบ ฝาก เงิน ก่อน นะ ครับ	Please fill in a paying-in slip first.
+48-011	Bank Branch	At the Counter	you	นี่ สมุดบัญชี ครับ	Here's my passbook.
+48-012	Bank Branch	At the Counter	you	ผม ต้อง กรอก ใบ ไหน ครับ	Which slip do I fill in?
+48-013	Bank Branch	Paying In and Taking Out	polite	จะ ฝาก เท่าไหร่ ครับ	How much are you paying in?
+48-014	Bank Branch	Paying In and Taking Out	polite	ถอน เงินสด ได้ วัน ละ ห้า หมื่น บาท ครับ	You can withdraw 50,000 baht in cash a day.
+48-015	Bank Branch	Paying In and Taking Out	everyday	ถอน เท่าไหร่ พี่	How much are you taking out?
+48-016	Bank Branch	Paying In and Taking Out	polite	นับ เงิน ก่อน นะ ครับ | ครบ ไหม	Please count the money.  Is it all there?
+48-017	Bank Branch	Paying In and Taking Out	you	ผม ขอ ถอน สอง หมื่น บาท ครับ	I'd like to withdraw 20,000 baht.
+48-018	Bank Branch	Paying In and Taking Out	you	ผม จะ ฝาก เงิน หนึ่ง หมื่น บาท ครับ	I'd like to pay in 10,000 baht.
+48-019	Bank Branch	Opening an Account	polite	เปิด บัญชี ต้อง ใช้ หนังสือเดินทาง กับ เอกสาร ที่อยู่ ครับ	To open an account you need your passport and proof of address.
+48-020	Bank Branch	Opening an Account	polite	ต้อง ฝาก ครั้งแรก ห้า ร้อย บาท ครับ	The first deposit must be 500 baht.
+48-021	Bank Branch	Opening an Account	everyday	ทำ บัตร เอทีเอ็ม ด้วย มั้ย พี่	Do you want an ATM card as well?
+48-022	Bank Branch	Opening an Account	polite	ต้องการ ใช้ แอป ธนาคาร ด้วย ไหม ครับ	Would you like to use the bank's app as well?
+48-023	Bank Branch	Opening an Account	you	เปิด บัญชี ต้อง ใช้ เอกสาร อะไร บ้าง ครับ	What documents do I need to open an account?
+48-024	Bank Branch	Opening an Account	you	ผม ขอ ทำ บัตร เอทีเอ็ม ด้วย ครับ	I'd like an ATM card as well.
+48-025	Bank Branch	Documents and Signatures	polite	เซ็น ชื่อ ให้ เหมือน ใน หนังสือเดินทาง นะ ครับ	Please sign as in your passport.
+48-026	Bank Branch	Documents and Signatures	polite	ลายเซ็น ไม่ เหมือน เดิม ครับ | เซ็น ใหม่ อีก ที	The signature doesn't match.  Please sign again.
+48-027	Bank Branch	Documents and Signatures	everyday	สำเนา นี้ ไม่ ชัด พี่	This copy isn't clear.
+48-028	Bank Branch	Documents and Signatures	polite	ขอ สำเนา หนังสือเดินทาง หนึ่ง ใบ ครับ | เซ็น ชื่อ ด้วย	One copy of your passport, please, signed.
+48-029	Bank Branch	Documents and Signatures	you	ต้อง เซ็น กี่ ที่ ครับ	How many places do I sign?
+48-030	Bank Branch	Documents and Signatures	you	ผม ไม่ มี สำเนา ครับ | ที่ นี่ ทำ สำเนา ได้ ไหม	I don't have a copy.  Can you make one here?
+48-031	Bank Branch	Transfers	polite	โอน ไป ธนาคาร อะไร ครับ	Which bank are you transferring to?
+48-032	Bank Branch	Transfers	polite	โอน ไป ต่างประเทศ มี ค่าธรรมเนียม ครับ	There's a fee for transfers abroad.
+48-033	Bank Branch	Transfers	everyday	เงิน เข้า แล้ว นะ พี่	The money's gone in.
+48-034	Bank Branch	Transfers	polite	เงิน จาก ต่างประเทศ จะ เข้า ภายใน สาม วันทำการ ครับ	Money from abroad arrives within three working days.
+48-035	Bank Branch	Transfers	you	ผม จะ โอน เงิน ไป อังกฤษ ครับ	I'd like to transfer money to England.
+48-036	Bank Branch	Transfers	you	เงิน จาก อังกฤษ เข้า บัญชี หรือยัง ครับ	Has the money from England reached the account?
+48-037	Bank Branch	Fees	polite	ค่าธรรมเนียม บัตร ปี ละ สาม ร้อย บาท ครับ	The card fee is 300 baht a year.
+48-038	Bank Branch	Fees	polite	โอน ใน แอป ไม่ มี ค่าธรรมเนียม ครับ	There's no fee for transfers in the app.
+48-039	Bank Branch	Fees	everyday	ค่า ทำ บัตร ใหม่ ร้อย เดียว พี่	A new card's only a hundred.
+48-040	Bank Branch	Fees	polite	ถอน เงิน ที่ ตู้ ธนาคาร อื่น | มี ค่าธรรมเนียม ครับ	There's a fee for withdrawing at another bank's machine.
+48-041	Bank Branch	Fees	you	ค่าธรรมเนียม เท่าไหร่ ครับ	How much is the fee?
+48-042	Bank Branch	Fees	you	ทำไม มี ค่าธรรมเนียม ครับ	Why is there a fee?
+48-043	Bank Branch	Cards and Machines	polite	ตู้ เอทีเอ็ม อยู่ หน้า สาขา ครับ	The ATM is outside the branch.
+48-044	Bank Branch	Cards and Machines	polite	รหัส บัตร ต้อง มี หก ตัว ครับ	The card's PIN must have six digits.
+48-045	Bank Branch	Cards and Machines	everyday	บัตร ติด ใน ตู้ เหรอ พี่	The card's stuck in the machine?
+48-046	Bank Branch	Cards and Machines	polite	บัตร หาย ต้อง ทำ ใหม่ ที่ สาขา ครับ	A lost card has to be replaced at a branch.
+48-047	Bank Branch	Cards and Machines	you	บัตร ผม หาย ครับ | ขอ ทำ ใหม่	I've lost my card.  I'd like a new one.
+48-048	Bank Branch	Cards and Machines	you	ผม ลืม รหัส บัตร ครับ	I've forgotten my card's PIN.
+48-049	Bank Branch	The App and Your Details	polite	ขอ เบอร์ มือถือ ที่ ใช้ กับ แอป ครับ	The mobile number you use with the app, please.
+48-050	Bank Branch	The App and Your Details	polite	ระบบ จะ ส่ง รหัส ไป ที่ มือถือ ครับ	The system will send a code to your mobile.
+48-051	Bank Branch	The App and Your Details	everyday	เปิด แอป ให้ ดู หน่อย พี่	Open the app and show me.
+48-052	Bank Branch	The App and Your Details	polite	ถ้า เปลี่ยน ที่อยู่ | ต้อง มา แจ้ง ที่ สาขา ครับ	If you change your address you must tell the branch.
+48-053	Bank Branch	The App and Your Details	you	ผม เข้า แอป ไม่ ได้ ครับ	I can't get into the app.
+48-054	Bank Branch	The App and Your Details	you	ผม ขอ เปลี่ยน เบอร์ มือถือ ครับ	I'd like to change my mobile number.
+48-055	Bank Branch	Closing Time and Other Branches	polite	สาขา นี้ ปิด สี่ โมง เย็น ครับ	This branch closes at four in the afternoon.
+48-056	Bank Branch	Closing Time and Other Branches	polite	วันเสาร์ อาทิตย์ | เปิด แต่ สาขา ใน ห้าง ครับ	At weekends only the branches in shopping centres are open.
+48-057	Bank Branch	Closing Time and Other Branches	everyday	ระบบ ช้า นิดหน่อย พี่ | รอ แป๊บ	The system's a bit slow.  Just a moment.
+48-058	Bank Branch	Closing Time and Other Branches	polite	เรื่อง นี้ ต้อง ไป ทำ ที่ สาขา ที่ เปิด บัญชี ครับ	For this you have to go to the branch where the account was opened.
+48-059	Bank Branch	Closing Time and Other Branches	you	สาขา นี้ ปิด กี่ โมง ครับ	What time does this branch close?
+48-060	Bank Branch	Closing Time and Other Branches	you	วันเสาร์ สาขา นี้ เปิด ไหม ครับ	Is this branch open on Saturdays?
+49-001	Government Counters	Which Counter	polite	มา ติดต่อ เรื่อง อะไร ครับ	What have you come about?
+49-002	Government Counters	Which Counter	polite	ทำ ใบขับขี่ ไป ที่ ตึก สอง ครับ	For driving licences go to building two.
+49-003	Government Counters	Which Counter	everyday	เรื่อง นี้ ไป ชั้น สอง พี่	For that, go to the second floor.
+49-004	Government Counters	Which Counter	polite	รับ บัตรคิว ที่ ประชาสัมพันธ์ ก่อน ครับ	Take a queue ticket at the information desk first.
+49-005	Government Counters	Which Counter	you	ผม มา ต่อ ใบขับขี่ ครับ	I've come to renew my driving licence.
+49-006	Government Counters	Which Counter	you	เรื่อง นี้ ต้อง ไป ช่อง ไหน ครับ	Which counter do I go to for this?
+49-007	Government Counters	The Queue	polite	วันนี้ คิว เต็ม แล้ว ครับ	Today's queue is full.
+49-008	Government Counters	The Queue	polite	รอ ประมาณ สอง ชั่วโมง นะ ครับ	The wait is about two hours.
+49-009	Government Counters	The Queue	everyday	คิว ยาว นะ พี่ | มา ใหม่ พรุ่งนี้ ดีกว่า	It's a long queue.  Better to come back tomorrow.
+49-010	Government Counters	The Queue	polite	ถ้า ไม่ อยู่ ตอน เรียก คิว | ต้อง รับ บัตรคิว ใหม่ ครับ	If you're not here when your number is called, you must take a new ticket.
+49-011	Government Counters	The Queue	you	ตอนนี้ ถึง คิว ที่ เท่าไหร่ แล้ว ครับ	What number are they on now?
+49-012	Government Counters	The Queue	you	พรุ่งนี้ ต้อง มา กี่ โมง ถึง จะ ได้ คิว ครับ	What time do I need to come tomorrow to get a ticket?
+49-013	Government Counters	Your Documents	polite	ขอ ดู เอกสาร ทั้งหมด ครับ	May I see all your documents?
+49-014	Government Counters	Your Documents	polite	ต้อง ใช้ หนังสือเดินทาง ตัว จริง ด้วย ครับ	You need the original passport as well.
+49-015	Government Counters	Your Documents	everyday	เอา สำเนา มา กี่ ใบ พี่	How many copies have you brought?
+49-016	Government Counters	Your Documents	polite	ลายเซ็น ต้อง เหมือน ใน หนังสือเดินทาง ครับ	The signature must match the one in your passport.
+49-017	Government Counters	Your Documents	you	เอกสาร ครบ ไหม ครับ	Are the documents all there?
+49-018	Government Counters	Your Documents	you	นี่ หนังสือเดินทาง กับ สำเนา ครับ	Here are my passport and the copies.
+49-019	Government Counters	A Missing Document	polite	เอกสาร ไม่ ครบ ครับ | ขาด สำเนา หนึ่ง ใบ	The documents aren't complete.  One copy is missing.
+49-020	Government Counters	A Missing Document	polite	ขาด รูป สอง ใบ ครับ	Two photographs are missing.
+49-021	Government Counters	A Missing Document	everyday	ยัง ไม่ มี ใบ หมอ เหรอ พี่	You don't have a medical certificate yet?
+49-022	Government Counters	A Missing Document	polite	เอกสาร นี้ หมดอายุ แล้ว ครับ | ต้อง ขอ ใหม่	This document has expired.  You need a new one.
+49-023	Government Counters	A Missing Document	you	ขาด เอกสาร อะไร ครับ	Which document is missing?
+49-024	Government Counters	A Missing Document	you	ผม ไป ทำ สำเนา มา ตอนนี้ ได้ ไหม ครับ	Can I go and make a copy now?
+49-025	Government Counters	Forms	polite	กรอก แบบฟอร์ม เป็น ภาษาไทย นะ ครับ	Fill in the form in Thai, please.
+49-026	Government Counters	Forms	polite	ตรง นี้ กรอก ที่อยู่ ใน เมืองไทย ครับ	Put your address in Thailand here.
+49-027	Government Counters	Forms	everyday	กรอก ผิด พี่ | เขียน ใหม่	That's filled in wrong.  Write it again.
+49-028	Government Counters	Forms	polite	เซ็น ชื่อ ข้างล่าง ด้วย ครับ	Sign at the bottom as well.
+49-029	Government Counters	Forms	you	ตรง นี้ ต้อง กรอก อะไร ครับ	What do I put here?
+49-030	Government Counters	Forms	you	ผม กรอก เป็น ภาษาอังกฤษ ได้ ไหม ครับ	Can I fill it in in English?
+49-031	Government Counters	Photographs and Tests	polite	ถ่ายรูป ที่ ช่อง ห้า ครับ	Photographs at counter five.
+49-032	Government Counters	Photographs and Tests	polite	มอง กล้อง ครับ | ไม่ ต้อง ยิ้ม	Look at the camera.  No need to smile.
+49-033	Government Counters	Photographs and Tests	everyday	ถอด หมวก ก่อน พี่	Take your hat off first.
+49-034	Government Counters	Photographs and Tests	polite	ต้อง ตรวจ ตา ก่อน นะ ครับ	You need the eyesight test first.
+49-035	Government Counters	Photographs and Tests	you	ต้อง ถ่ายรูป ใหม่ ไหม ครับ	Do I need a new photograph?
+49-036	Government Counters	Photographs and Tests	you	ตรวจ ตา ที่ ห้อง ไหน ครับ	Which room is the eyesight test in?
+49-037	Government Counters	Where to Pay	polite	จ่าย ค่าธรรมเนียม ที่ ช่อง เจ็ด ครับ	Pay the fee at counter seven.
+49-038	Government Counters	Where to Pay	polite	ค่าธรรมเนียม ห้า ร้อย ห้า บาท ครับ	The fee is 505 baht.
+49-039	Government Counters	Where to Pay	everyday	จ่าย เงินสด อย่าง เดียว นะ พี่	Cash only.
+49-040	Government Counters	Where to Pay	polite	จ่าย แล้ว | เอา ใบเสร็จ กลับ มา ที่ ช่อง นี้ ครับ	When you've paid, bring the receipt back to this counter.
+49-041	Government Counters	Where to Pay	you	ค่าธรรมเนียม จ่าย ที่ ช่อง ไหน ครับ	Which counter do I pay the fee at?
+49-042	Government Counters	Where to Pay	you	จ่าย ค่าธรรมเนียม ด้วย บัตร ได้ ไหม ครับ	Can I pay the fee by card?
+49-043	Government Counters	When to Come Back	polite	มา รับ ได้ พรุ่งนี้ บ่าย ครับ	You can collect it tomorrow afternoon.
+49-044	Government Counters	When to Come Back	polite	รอ รับ ได้ เลย ครับ | ประมาณ ครึ่ง ชั่วโมง	You can wait for it.  About half an hour.
+49-045	Government Counters	When to Come Back	everyday	อีก สาม วันทำการ มา รับ นะ พี่	Come and collect it in three working days.
+49-046	Government Counters	When to Come Back	polite	เอา ใบ นี้ มา ด้วย ตอน มา รับ ครับ	Bring this slip when you come to collect it.
+49-047	Government Counters	When to Come Back	you	ผม ต้อง มา รับ วัน ไหน ครับ	Which day do I come to collect it?
+49-048	Government Counters	When to Come Back	you	ให้ คน อื่น มา รับ แทน ได้ ไหม ครับ	Can someone else collect it for me?
+49-049	Government Counters	Opening Hours and Breaks	polite	พัก เที่ยง ครับ | เปิด อีก ที บ่ายโมง	It's the lunch break.  We open again at one.
+49-050	Government Counters	Opening Hours and Breaks	polite	วันนี้ ปิด รับ เรื่อง แล้ว ครับ	We've stopped taking applications for today.
+49-051	Government Counters	Opening Hours and Breaks	everyday	เจ้าหน้าที่ ไป กินข้าว พี่ | รอ แป๊บ	The officer's gone for lunch.  Wait a moment.
+49-052	Government Counters	Opening Hours and Breaks	polite	พรุ่งนี้ วันหยุด ครับ | ที่ นี่ ปิด	Tomorrow is a holiday.  We're closed.
+49-053	Government Counters	Opening Hours and Breaks	you	ตอน บ่าย เปิด กี่ โมง ครับ	What time do you open in the afternoon?
+49-054	Government Counters	Opening Hours and Breaks	you	วันเสาร์ ที่ นี่ ทำงาน ไหม ครับ	Do you work on Saturdays here?
+49-055	Government Counters	The District Office and Other Places	polite	เรื่อง นี้ ต้อง ไป ทำ ที่ เขต ครับ	For this you have to go to the district office.
+49-056	Government Counters	The District Office and Other Places	polite	เรื่อง นี้ ที่ นี่ ไม่ ได้ ทำ ครับ | ต้อง ไป ขนส่ง	We don't handle that here.  You need the Land Transport office.
+49-057	Government Counters	The District Office and Other Places	everyday	เขต อยู่ ไม่ ไกล พี่ | นั่ง วิน ไป ได้	The district office isn't far.  You can take a motorbike taxi.
+49-058	Government Counters	The District Office and Other Places	polite	ต้อง เอา เอกสาร จาก เขต มา ก่อน ครับ	You need to bring a document from the district office first.
+49-059	Government Counters	The District Office and Other Places	you	เขต เปิด ถึง กี่ โมง ครับ	What time is the district office open until?
+49-060	Government Counters	The District Office and Other Places	you	ขนส่ง อยู่ ที่ไหน ครับ	Where is the Land Transport office?
+50-001	Police Checkpoint	Being Stopped	polite	จอด ชิดซ้าย ด้วย ครับ	Pull over to the left, please.
+50-002	Police Checkpoint	Being Stopped	polite	ด่าน ตรวจ ครับ | ลด กระจก ลง หน่อย	This is a checkpoint.  Wind your window down, please.
+50-003	Police Checkpoint	Being Stopped	everyday	ดับ เครื่อง ก่อน พี่	Switch the engine off first.
+50-004	Police Checkpoint	Being Stopped	polite	สวัสดี ครับ | ด่าน ตรวจ ใบขับขี่ ครับ	Good evening.  This is a driving licence check.
+50-005	Police Checkpoint	Being Stopped	you	สวัสดี ครับ | มี อะไร ครับ	Hello.  What is it?
+50-006	Police Checkpoint	Being Stopped	you	ต้อง ดับ เครื่อง ไหม ครับ	Do I need to switch the engine off?
+50-007	Police Checkpoint	Your Licence	polite	ขอ ดู ใบขับขี่ ครับ	May I see your driving licence?
+50-008	Police Checkpoint	Your Licence	polite	ใบขับขี่ ต่างประเทศ ใช้ ไม่ ได้ นะ ครับ	A foreign licence isn't valid.
+50-009	Police Checkpoint	Your Licence	everyday	มี ใบขับขี่ ไทย มั้ย พี่	Do you have a Thai licence?
+50-010	Police Checkpoint	Your Licence	polite	ใบขับขี่ หมดอายุ แล้ว นะ ครับ	This licence has expired.
+50-011	Police Checkpoint	Your Licence	you	นี่ ใบขับขี่ ครับ	Here's my licence.
+50-012	Police Checkpoint	Your Licence	you	ผม มี ใบขับขี่ ไทย มา สอง ปี แล้ว ครับ	I've had a Thai licence for two years.
+50-013	Police Checkpoint	Where Are You Going	polite	จะ ไป ไหน ครับ	Where are you going?
+50-014	Police Checkpoint	Where Are You Going	polite	มา จาก ไหน ครับ	Where have you come from?
+50-015	Police Checkpoint	Where Are You Going	everyday	ไป ทำ อะไร ที่ นั่น พี่	What are you going there for?
+50-016	Police Checkpoint	Where Are You Going	polite	รถ คัน นี้ เป็น ของ ใคร ครับ	Whose car is this?
+50-017	Police Checkpoint	Where Are You Going	you	ผม กำลัง จะ กลับบ้าน ครับ	I'm on my way home.
+50-018	Police Checkpoint	Where Are You Going	you	รถ คัน นี้ เป็น ของ ผม เอง ครับ	This is my own car.
+50-019	Police Checkpoint	Drinking	polite	วันนี้ ดื่มเหล้า มา ไหม ครับ	Have you been drinking today?
+50-020	Police Checkpoint	Drinking	polite	เป่า เครื่อง นี้ หน่อย ครับ	Blow into this machine, please.
+50-021	Police Checkpoint	Drinking	everyday	ดื่ม มา กี่ แก้ว พี่	How many glasses have you had?
+50-022	Police Checkpoint	Drinking	polite	ไม่ เมา ครับ | ไป ได้	You're not over the limit.  You can go.
+50-023	Police Checkpoint	Drinking	you	ผม ไม่ ได้ ดื่ม ครับ	I haven't been drinking.
+50-024	Police Checkpoint	Drinking	you	ผม ดื่ม แต่ น้ำเปล่า ครับ	I've only had water.
+50-025	Police Checkpoint	Seat Belts and Helmets	polite	คุณ ไม่ ได้ คาด เข็มขัด นะ ครับ	You aren't wearing your seat belt.
+50-026	Police Checkpoint	Seat Belts and Helmets	polite	คน นั่ง ข้างหลัง ต้อง คาด เข็มขัด ด้วย ครับ	Passengers in the back must wear seat belts too.
+50-027	Police Checkpoint	Seat Belts and Helmets	everyday	หมวกกันน็อก อยู่ ไหน พี่	Where's your helmet?
+50-028	Police Checkpoint	Seat Belts and Helmets	polite	ขี่ มอเตอร์ไซค์ ต้อง ใส่ หมวกกันน็อก ทุก ครั้ง ครับ	You must wear a helmet every time you ride a motorbike.
+50-029	Police Checkpoint	Seat Belts and Helmets	you	ขอโทษ ครับ | ผม ลืม คาด เข็มขัด	I'm sorry.  I forgot to put my seat belt on.
+50-030	Police Checkpoint	Seat Belts and Helmets	you	ผม คาด เข็มขัด อยู่ ครับ	I am wearing my seat belt.
+50-031	Police Checkpoint	Speed and Lights	polite	คุณ ขับ เร็ว เกิน ครับ	You were driving too fast.
+50-032	Police Checkpoint	Speed and Lights	polite	ตรง นี้ ห้าม ใช้ ความเร็ว เกิน แปด สิบ ครับ	The limit here is eighty.
+50-033	Police Checkpoint	Speed and Lights	everyday	พี่ ไม่ หยุด ตอน ไฟแดง นะ	You didn't stop at the red light.
+50-034	Police Checkpoint	Speed and Lights	polite	กล้อง ถ่ายรูป รถ คุณ ไว้ แล้ว ครับ	The camera has photographed your car.
+50-035	Police Checkpoint	Speed and Lights	you	ผม ขับ เร็ว เท่าไหร่ ครับ	How fast was I going?
+50-036	Police Checkpoint	Speed and Lights	you	ผม ไม่ เห็น ป้าย ความเร็ว ครับ	I didn't see the speed sign.
+50-037	Police Checkpoint	Wrong Turns	polite	ตรง นี้ ห้าม เลี้ยวขวา ครับ	No right turn here.
+50-038	Police Checkpoint	Wrong Turns	polite	ตรง นี้ ห้าม กลับรถ ครับ	No U-turn here.
+50-039	Police Checkpoint	Wrong Turns	everyday	ซอย นี้ รถ เข้า ไม่ ได้ พี่	Cars can't go into this soi.
+50-040	Police Checkpoint	Wrong Turns	polite	ตรง นี้ ห้าม จอด ครับ | ย้าย รถ ด้วย	No parking here.  Please move the car.
+50-041	Police Checkpoint	Wrong Turns	you	ขอโทษ ครับ | ผม ไม่ เห็น ป้าย	I'm sorry.  I didn't see the sign.
+50-042	Police Checkpoint	Wrong Turns	you	ผม ไม่ รู้ ว่า ห้าม เลี้ยว ครับ	I didn't know turning wasn't allowed.
+50-043	Police Checkpoint	The Ticket	polite	ผม ต้อง เขียน ใบสั่ง นะ ครับ	I have to write you a ticket.
+50-044	Police Checkpoint	The Ticket	polite	ค่า ปรับ ห้า ร้อย บาท ครับ	The fine is 500 baht.
+50-045	Police Checkpoint	The Ticket	everyday	ครั้ง นี้ ไม่ ปรับ นะ พี่ | ครั้ง หน้า ระวัง	No fine this time.  Be careful next time.
+50-046	Police Checkpoint	The Ticket	polite	เซ็น รับ ใบสั่ง ตรง นี้ ครับ	Sign here for the ticket.
+50-047	Police Checkpoint	The Ticket	you	ค่า ปรับ เท่าไหร่ ครับ	How much is the fine?
+50-048	Police Checkpoint	The Ticket	you	ผม ผิด อะไร ครับ	What did I do wrong?
+50-049	Police Checkpoint	Paying the Fine	polite	จ่าย ค่า ปรับ ที่ สถานีตำรวจ ภายใน เจ็ด วัน ครับ	Pay the fine at the police station within seven days.
+50-050	Police Checkpoint	Paying the Fine	polite	จ่าย ใน แอป ธนาคาร ก็ ได้ ครับ	You can also pay in your banking app.
+50-051	Police Checkpoint	Paying the Fine	everyday	จ่าย ที่ โรงพัก นะ พี่	Pay at the police station.
+50-052	Police Checkpoint	Paying the Fine	polite	จ่าย แล้ว | เก็บ ใบเสร็จ ไว้ ด้วย ครับ	When you've paid, keep the receipt.
+50-053	Police Checkpoint	Paying the Fine	you	จ่าย ค่า ปรับ ที่ นี่ ได้ ไหม ครับ	Can I pay the fine here?
+50-054	Police Checkpoint	Paying the Fine	you	ต้อง จ่าย ภายใน กี่ วัน ครับ	How many days do I have to pay?
+50-055	Police Checkpoint	Checking the Car and Going	polite	ขอ ดู ข้างหลัง รถ หน่อย ครับ	May I look in the back of the car?
+50-056	Police Checkpoint	Checking the Car and Going	polite	ขอ ดู เอกสาร ประกัน รถ ด้วย ครับ	May I see the car's insurance papers as well?
+50-057	Police Checkpoint	Checking the Car and Going	everyday	ใน กระเป๋า มี อะไร พี่	What's in the bag?
+50-058	Police Checkpoint	Checking the Car and Going	polite	เรียบร้อย ครับ | ขับรถ ระวัง นะ ครับ	All in order.  Drive carefully.
+50-059	Police Checkpoint	Checking the Car and Going	you	เชิญ ดู ได้ เลย ครับ	Please go ahead and look.
+50-060	Police Checkpoint	Checking the Car and Going	you	ผม ไป ได้ แล้ว ใช่ ไหม ครับ	I can go now, is that right?

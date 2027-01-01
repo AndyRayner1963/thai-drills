@@ -1,0 +1,301 @@
+id	situation	family	form	thai	english
+41-001	Dentist	Arriving at the Clinic	polite	นัด ไว้ กี่ โมง ครับ	What time is your appointment?
+41-002	Dentist	Arriving at the Clinic	everyday	มา คลินิก นี้ ครั้งแรก ป่ะ พี่	Is this your first time at this clinic?
+41-003	Dentist	Arriving at the Clinic	polite	กรอก ประวัติ ตรง นี้ ก่อน ครับ	Fill in your details here first.
+41-004	Dentist	Arriving at the Clinic	polite	รอ สัก สิบ นาที นะ ครับ | คุณ หมอ ยัง ไม่ ว่าง	Please wait about ten minutes.  The dentist isn't free yet.
+41-005	Dentist	Arriving at the Clinic	you	ผม นัด หมอฟัน ไว้ สิบ โมง ครับ	I have a dentist's appointment at ten.
+41-006	Dentist	Arriving at the Clinic	you	ผม มา คลินิก นี้ ครั้งแรก ครับ	This is my first time at this clinic.
+41-007	Dentist	What Is the Problem	polite	วันนี้ ฟัน เป็น อะไร มา ครับ	What's the trouble with your teeth today?
+41-008	Dentist	What Is the Problem	everyday	ปวด ฟัน ตรงไหน พี่	Where's the toothache?
+41-009	Dentist	What Is the Problem	polite	ปวด ฟัน มา กี่ วัน แล้ว ครับ	How many days has the tooth been hurting?
+41-010	Dentist	What Is the Problem	polite	ปวด ตอน กิน ของ เย็น ไหม ครับ	Does it hurt when you have something cold?
+41-011	Dentist	What Is the Problem	you	ผม ปวด ฟัน ข้างล่าง ครับ	My lower tooth hurts.
+41-012	Dentist	What Is the Problem	you	ปวด ฟัน มา สาม วัน แล้ว ครับ	The tooth has been hurting for three days.
+41-013	Dentist	In the Chair	polite	เชิญ นอน ที่ เก้าอี้ เลย ครับ	Please lie back in the chair.
+41-014	Dentist	In the Chair	polite	อ้า ปาก หน่อย ครับ	Open your mouth, please.
+41-015	Dentist	In the Chair	everyday	อ้า ปาก อีก นิด พี่	Open a little wider.
+41-016	Dentist	In the Chair	polite	ถ้า เจ็บ | ยก มือ ซ้าย นะ ครับ	If it hurts, raise your left hand.
+41-017	Dentist	In the Chair	you	เจ็บ ฟัน ตรง นี้ ครับ	This tooth here hurts.
+41-018	Dentist	In the Chair	you	ขอ พัก สักครู่ ได้ ไหม ครับ	Could I have a moment's rest?
+41-019	Dentist	The X-Ray	polite	ต้อง เอกซเรย์ ฟัน ก่อน ครับ	We need to X-ray the tooth first.
+41-020	Dentist	The X-Ray	polite	กัด อัน นี้ ไว้ นะ ครับ	Bite on this and hold it.
+41-021	Dentist	The X-Ray	everyday	อยู่ เฉยๆ นะ พี่ | แป๊บ เดียว	Keep still.  It only takes a moment.
+41-022	Dentist	The X-Ray	polite	เอกซเรย์ เสร็จ แล้ว ครับ | เชิญ ห้อง เดิม	The X-ray is done.  Back to the same room, please.
+41-023	Dentist	The X-Ray	you	ต้อง เอกซเรย์ ด้วย เหรอ ครับ	Do I need an X-ray as well?
+41-024	Dentist	The X-Ray	you	เอกซเรย์ ราคา เท่าไหร่ ครับ	How much is an X-ray?
+41-025	Dentist	What the Dentist Found	polite	ฟัน ข้างล่าง ผุ ครับ	Your lower tooth has decay.
+41-026	Dentist	What the Dentist Found	polite	ผุ ไม่ ลึก ครับ | อุด ได้	The decay isn't deep.  It can be filled.
+41-027	Dentist	What the Dentist Found	everyday	ฟัน ตรง นี้ แตก นิดหน่อย พี่	The tooth here is slightly cracked.
+41-028	Dentist	What the Dentist Found	polite	ผุ ลึก มาก ครับ | อาจจะ ต้อง ถอน	The decay is very deep.  The tooth may have to come out.
+41-029	Dentist	What the Dentist Found	you	ฟัน ผม ผุ กี่ ที่ ครับ	How many places are decayed?
+41-030	Dentist	What the Dentist Found	you	ต้อง ถอน ฟัน ไหม ครับ	Does the tooth have to come out?
+41-031	Dentist	A Filling	polite	วันนี้ อุด ฟัน ได้ เลย ครับ	I can fill the tooth today.
+41-032	Dentist	A Filling	polite	หมอ จะ ฉีด ยาชา ก่อน นะ ครับ	I'll give you an anaesthetic first.
+41-033	Dentist	A Filling	everyday	ปาก ชา หรือยัง พี่	Is your mouth numb yet?
+41-034	Dentist	A Filling	polite	อุด เสร็จ แล้ว ครับ | ลอง กัด ดู	The filling is done.  Try biting.
+41-035	Dentist	A Filling	you	ต้อง ฉีด ยาชา ไหม ครับ	Do I need an anaesthetic?
+41-036	Dentist	A Filling	you	อุด ฟัน ใช้ เวลา นาน ไหม ครับ	Does a filling take long?
+41-037	Dentist	An Extraction	polite	ฟัน นี้ ต้อง ถอน ครับ	This tooth has to come out.
+41-038	Dentist	An Extraction	polite	ถอน แล้ว | กัด ผ้า ไว้ หนึ่ง ชั่วโมง ครับ	After the extraction, bite on the gauze for an hour.
+41-039	Dentist	An Extraction	everyday	ถอน ไม่ เจ็บ หรอก พี่	The extraction won't hurt.
+41-040	Dentist	An Extraction	polite	เลือด หยุด แล้ว ครับ	The bleeding has stopped.
+41-041	Dentist	An Extraction	you	จะ ถอน วันนี้ เลย เหรอ ครับ	You'll take it out today?
+41-042	Dentist	An Extraction	you	เลือด ยัง ออก อยู่ ครับ	It's still bleeding.
+41-043	Dentist	Cleaning and Scaling	polite	วันนี้ ขูดหินปูน ด้วย ไหม ครับ	Would you like scaling today as well?
+41-044	Dentist	Cleaning and Scaling	polite	บ้วน ปาก ได้ ครับ	You can rinse now.
+41-045	Dentist	Cleaning and Scaling	everyday	บ้วน ปาก อีก ที พี่	Rinse once more.
+41-046	Dentist	Cleaning and Scaling	polite	ควร ขูดหินปูน ทุก หก เดือน ครับ	You should have scaling every six months.
+41-047	Dentist	Cleaning and Scaling	you	ขูดหินปูน เจ็บ ไหม ครับ	Does scaling hurt?
+41-048	Dentist	Cleaning and Scaling	you	ผม แปรง ฟัน วัน ละ สอง ครั้ง ครับ	I brush my teeth twice a day.
+41-049	Dentist	Afterwards	polite	ห้าม กิน อะไร หนึ่ง ชั่วโมง ครับ	Nothing to eat for an hour.
+41-050	Dentist	Afterwards	polite	วันนี้ อย่า กิน ของ ร้อน นะ ครับ	No hot food or drink today.
+41-051	Dentist	Afterwards	everyday	ยาชา หมด แล้ว อาจจะ ปวด นิดหน่อย พี่	When the anaesthetic wears off it may ache a little.
+41-052	Dentist	Afterwards	polite	ถ้า ปวด มาก | กิน ยา แก้ ปวด ได้ ครับ	If it hurts a lot you can take a painkiller.
+41-053	Dentist	Afterwards	you	กินข้าว ได้ ตอน ไหน ครับ	When can I eat?
+41-054	Dentist	Afterwards	you	วันนี้ ดื่ม กาแฟ ได้ ไหม ครับ	Can I drink coffee today?
+41-055	Dentist	Paying and the Next Appointment	polite	ค่า อุด ฟัน หนึ่ง พัน ห้า ร้อย บาท ครับ	The filling is 1,500 baht.
+41-056	Dentist	Paying and the Next Appointment	polite	นัด ครั้ง ต่อไป อีก หก เดือน ครับ	Your next appointment is in six months.
+41-057	Dentist	Paying and the Next Appointment	everyday	ค่า ทำ ฟัน จ่าย เงินสด หรือ โอน พี่	Cash or transfer for the dental work?
+41-058	Dentist	Paying and the Next Appointment	polite	อาทิตย์ หน้า มา ดู ฟัน อีก ที ครับ	Come back next week so I can look at the tooth again.
+41-059	Dentist	Paying and the Next Appointment	you	ขอ ใบเสร็จ ค่า ทำ ฟัน ด้วย ครับ	Could I have a receipt for the dental work?
+41-060	Dentist	Paying and the Next Appointment	you	นัด หมอฟัน วันเสาร์ ได้ ไหม ครับ	Can I see the dentist on a Saturday?
+42-001	Hospital Cashier and Pharmacy	Your Number Is Called	polite	หมายเลข สี่ สิบ ห้า | เชิญ ช่อง สาม ครับ	Number forty-five, counter three, please.
+42-002	Hospital Cashier and Pharmacy	Your Number Is Called	everyday	คิว ต่อไป เลย พี่	Next in the queue, please.
+42-003	Hospital Cashier and Pharmacy	Your Number Is Called	polite	ขอ บัตร คนไข้ ด้วย ครับ	Your patient card, please.
+42-004	Hospital Cashier and Pharmacy	Your Number Is Called	polite	รอ เรียก ชื่อ ที่ หน้า ห้อง ยา นะ ครับ	Wait outside the pharmacy for your name to be called.
+42-005	Hospital Cashier and Pharmacy	Your Number Is Called	you	คิว ผม ถึง หรือยัง ครับ	Has my number come up yet?
+42-006	Hospital Cashier and Pharmacy	Your Number Is Called	you	จ่าย เงิน ที่ ช่อง ไหน ครับ	Which counter do I pay at?
+42-007	Hospital Cashier and Pharmacy	The Bill	polite	ค่า ยา กับ ค่า หมอ | รวม สอง พัน สาม ร้อย บาท ครับ	Medicine and the doctor's fee come to 2,300 baht.
+42-008	Hospital Cashier and Pharmacy	The Bill	polite	ค่า เอกซเรย์ แปด ร้อย บาท ครับ	The X-ray is 800 baht.
+42-009	Hospital Cashier and Pharmacy	The Bill	everyday	ทั้งหมด พัน สอง พี่	1,200 altogether.
+42-010	Hospital Cashier and Pharmacy	The Bill	polite	อัน นี้ ค่า ตรวจ เลือด ครับ	This is the charge for the blood test.
+42-011	Hospital Cashier and Pharmacy	The Bill	you	บิล นี้ มี ค่า อะไร บ้าง ครับ	What are the charges on this bill?
+42-012	Hospital Cashier and Pharmacy	The Bill	you	ทำไม ค่า ยา แพง จัง ครับ	Why is the medicine so expensive?
+42-013	Hospital Cashier and Pharmacy	Insurance	polite	ใช้ ประกัน ของ บริษัท ไหน ครับ	Which company is your insurance with?
+42-014	Hospital Cashier and Pharmacy	Insurance	polite	ประกัน จ่าย ไม่ ครบ ครับ | ต้อง จ่าย เพิ่ม ห้า ร้อย บาท	The insurance doesn't cover all of it.  There's 500 baht more to pay.
+42-015	Hospital Cashier and Pharmacy	Insurance	everyday	ประกัน ไม่ จ่าย ค่า ยา นี้ พี่	The insurance doesn't pay for this medicine.
+42-016	Hospital Cashier and Pharmacy	Insurance	polite	รอ ประกัน ตอบ สัก สิบ นาที นะ ครับ	Please wait about ten minutes for the insurer to reply.
+42-017	Hospital Cashier and Pharmacy	Insurance	you	ประกัน จ่าย ทั้งหมด ไหม ครับ	Does the insurance pay for everything?
+42-018	Hospital Cashier and Pharmacy	Insurance	you	ผม ต้อง จ่าย เอง เท่าไหร่ ครับ	How much do I have to pay myself?
+42-019	Hospital Cashier and Pharmacy	How to Pay	polite	จะ จ่าย ด้วย บัตรเครดิต ไหม ครับ	Will you pay by credit card?
+42-020	Hospital Cashier and Pharmacy	How to Pay	polite	สแกน จ่าย ตรง นี้ ได้ ครับ	You can scan and pay here.
+42-021	Hospital Cashier and Pharmacy	How to Pay	everyday	บัตร ไม่ ผ่าน พี่ | ลอง ใหม่ อีก ที	The card didn't go through.  Try again.
+42-022	Hospital Cashier and Pharmacy	How to Pay	polite	เซ็น ชื่อ ใน ใบ นี้ ด้วย ครับ	Please sign this slip as well.
+42-023	Hospital Cashier and Pharmacy	How to Pay	you	ค่า ยา จ่าย ด้วย บัตร ได้ ไหม ครับ	Can I pay for the medicine by card?
+42-024	Hospital Cashier and Pharmacy	How to Pay	you	ผม ขอ โอน จ่าย ได้ ไหม ครับ	Could I pay by transfer?
+42-025	Hospital Cashier and Pharmacy	Receipts and Papers	polite	ใบเสร็จ กับ เอกสาร ประกัน ครับ	Here are your receipt and the insurance papers.
+42-026	Hospital Cashier and Pharmacy	Receipts and Papers	polite	ต้องการ สำเนา ใบเสร็จ ไหม ครับ	Do you need a copy of the receipt?
+42-027	Hospital Cashier and Pharmacy	Receipts and Papers	everyday	เก็บ ใบเสร็จ ไว้ ให้ ประกัน นะ พี่	Keep the receipt for the insurer.
+42-028	Hospital Cashier and Pharmacy	Receipts and Papers	polite	ใบ นี้ เอา ไป ให้ ห้อง ยา ครับ	Take this slip to the pharmacy.
+42-029	Hospital Cashier and Pharmacy	Receipts and Papers	you	ขอ สำเนา ใบเสร็จ หนึ่ง ใบ ครับ	One copy of the receipt, please.
+42-030	Hospital Cashier and Pharmacy	Receipts and Papers	you	ใบ นี้ ต้อง ให้ ใคร ครับ	Who do I give this slip to?
+42-031	Hospital Cashier and Pharmacy	At the Pharmacy Window	polite	คุณ แอนดี้ | เชิญ ช่อง รับ ยา สอง ครับ	Khun Andy, medicine counter two, please.
+42-032	Hospital Cashier and Pharmacy	At the Pharmacy Window	polite	ชื่อ อะไร ครับ | ขอ ดู ใบเสร็จ ด้วย	What's your name?  May I see the receipt?
+42-033	Hospital Cashier and Pharmacy	At the Pharmacy Window	everyday	ยา ได้ ครบ แล้ว นะ พี่	That's all your medicine.
+42-034	Hospital Cashier and Pharmacy	At the Pharmacy Window	polite	วันนี้ ได้ ยา สาม อย่าง ครับ	You have three medicines today.
+42-035	Hospital Cashier and Pharmacy	At the Pharmacy Window	you	ผม มา รับ ยา ครับ	I've come to collect my medicine.
+42-036	Hospital Cashier and Pharmacy	At the Pharmacy Window	you	ยา ของ ผม ได้ หรือยัง ครับ	Is my medicine ready?
+42-037	Hospital Cashier and Pharmacy	How to Take the Tablets	polite	ยา นี้ กิน ครั้ง ละ หนึ่ง เม็ด | วัน ละ สาม ครั้ง ครับ	Take one of these tablets three times a day.
+42-038	Hospital Cashier and Pharmacy	How to Take the Tablets	polite	กิน หลัง อาหาร เช้า กับ เย็น ครับ	Take it after breakfast and after your evening meal.
+42-039	Hospital Cashier and Pharmacy	How to Take the Tablets	everyday	อัน นี้ กิน ก่อน นอน พี่	This one at bedtime.
+42-040	Hospital Cashier and Pharmacy	How to Take the Tablets	polite	ยา แก้ อักเสบ | ต้อง กิน ให้ หมด นะ ครับ	The anti-inflammatory: you must finish the course.
+42-041	Hospital Cashier and Pharmacy	How to Take the Tablets	you	ยา นี้ กิน ก่อน หรือ หลัง อาหาร ครับ	Is this one before or after food?
+42-042	Hospital Cashier and Pharmacy	How to Take the Tablets	you	ถ้า ลืม กิน ยา | ต้อง ทำ ยังไง ครับ	What should I do if I forget a dose?
+42-043	Hospital Cashier and Pharmacy	Creams and Other Medicines	polite	ยา นี้ ใช้ ทา | ห้าม กิน นะ ครับ	This one is for the skin.  Don't swallow it.
+42-044	Hospital Cashier and Pharmacy	Creams and Other Medicines	polite	ทา วัน ละ สอง ครั้ง | เช้า กับ ก่อน นอน ครับ	Apply it twice a day, in the morning and at bedtime.
+42-045	Hospital Cashier and Pharmacy	Creams and Other Medicines	everyday	ขวด นี้ เก็บ ใน ตู้เย็น นะ พี่	Keep this bottle in the fridge.
+42-046	Hospital Cashier and Pharmacy	Creams and Other Medicines	polite	ยา น้ำ กิน ครั้ง ละ หนึ่ง ช้อน ครับ	The liquid medicine: one spoonful at a time.
+42-047	Hospital Cashier and Pharmacy	Creams and Other Medicines	you	ยา นี้ ทา ตรงไหน ครับ	Where do I apply this?
+42-048	Hospital Cashier and Pharmacy	Creams and Other Medicines	you	ยา นี้ ต้อง เก็บ ใน ตู้เย็น ไหม ครับ	Does this need to be kept in the fridge?
+42-049	Hospital Cashier and Pharmacy	Warnings	polite	ยา นี้ กิน แล้ว ง่วง ครับ	This medicine makes you drowsy.
+42-050	Hospital Cashier and Pharmacy	Warnings	polite	กิน ยา นี้ แล้ว | ห้าม ขับรถ นะ ครับ	Don't drive after taking this.
+42-051	Hospital Cashier and Pharmacy	Warnings	everyday	แพ้ ยา อะไร มั้ย พี่	Are you allergic to any medicine?
+42-052	Hospital Cashier and Pharmacy	Warnings	polite	ถ้า แพ้ ยา | หยุด กิน แล้ว มา หา หมอ ครับ	If you react to it, stop taking it and come and see the doctor.
+42-053	Hospital Cashier and Pharmacy	Warnings	you	ยา นี้ กิน แล้ว ง่วง ไหม ครับ	Does this medicine make you drowsy?
+42-054	Hospital Cashier and Pharmacy	Warnings	you	ถ้า แพ้ ยา | ผม ต้อง ทำ ยังไง ครับ	What should I do if I react to the medicine?
+42-055	Hospital Cashier and Pharmacy	Your Questions at the End	polite	ยา หมด แล้ว | มา รับ เพิ่ม ได้ ครับ	When the medicine runs out you can come for more.
+42-056	Hospital Cashier and Pharmacy	Your Questions at the End	polite	ถ้า มี คำถาม | โทร มา ที่ ห้อง ยา ได้ ครับ	If you have a question you can phone the pharmacy.
+42-057	Hospital Cashier and Pharmacy	Your Questions at the End	everyday	ยา นี้ ซื้อ ที่ ร้าน ยา ก็ ได้ พี่	You can buy this one at a chemist's too.
+42-058	Hospital Cashier and Pharmacy	Your Questions at the End	polite	ยา นี้ หมดอายุ ปี หน้า ครับ	This medicine expires next year.
+42-059	Hospital Cashier and Pharmacy	Your Questions at the End	you	กิน ยา นี้ แล้ว ดื่ม เบียร์ ได้ ไหม ครับ	Can I drink beer while I'm taking this?
+42-060	Hospital Cashier and Pharmacy	Your Questions at the End	you	ยา นี้ ต้อง กิน กี่ วัน ครับ	How many days do I take this for?
+43-001	Appointment Call	Who Is Calling	polite	สวัสดี ครับ | โทร จาก โรงพยาบาล ครับ	Hello, I'm calling from the hospital.
+43-002	Appointment Call	Who Is Calling	everyday	ฮัลโหล | คลินิก หมอฟัน นะ พี่	Hello, it's the dental clinic.
+43-003	Appointment Call	Who Is Calling	polite	ใช่ คุณ แอนดี้ ที่ นัด หมอ ไว้ ไหม ครับ	Is that Khun Andy, who has an appointment with the doctor?
+43-004	Appointment Call	Who Is Calling	polite	ผม โทร จาก แผนก ตา ครับ	I'm calling from the eye department.
+43-005	Appointment Call	Who Is Calling	you	ใช่ ครับ | ผม นัด หมอ ไว้ ครับ	Yes, I have an appointment with the doctor.
+43-006	Appointment Call	Who Is Calling	you	โทร จาก โรงพยาบาล ไหน ครับ	Which hospital are you calling from?
+43-007	Appointment Call	Confirming Your Appointment	polite	โทร มา ยืนยัน นัด พรุ่งนี้ ครับ	I'm calling to confirm tomorrow's appointment.
+43-008	Appointment Call	Confirming Your Appointment	polite	คุณ มี นัด วันพุธ | เก้า โมง เช้า ครับ	You have an appointment on Wednesday at nine in the morning.
+43-009	Appointment Call	Confirming Your Appointment	everyday	พรุ่งนี้ มา ได้ มั้ย พี่	Can you come tomorrow?
+43-010	Appointment Call	Confirming Your Appointment	polite	ยืนยัน นัด วันศุกร์ นี้ นะ ครับ	Confirming your appointment this Friday.
+43-011	Appointment Call	Confirming Your Appointment	you	ครับ | พรุ่งนี้ ผม ไป ได้ ครับ	Yes, I can come tomorrow.
+43-012	Appointment Call	Confirming Your Appointment	you	ยืนยัน ครับ | ผม จะ ไป ตาม นัด	Confirmed.  I'll be there as arranged.
+43-013	Appointment Call	Date and Time	polite	นัด วันที่ สิบ ห้า | บ่าย สอง โมง ครับ	The appointment is on the fifteenth at two in the afternoon.
+43-014	Appointment Call	Date and Time	polite	มา ก่อน เวลา นัด สิบ ห้า นาที นะ ครับ	Please come fifteen minutes before your appointment.
+43-015	Appointment Call	Date and Time	everyday	นัด บ่าย สาม นะ พี่ | ไม่ ใช่ บ่าย สอง	The appointment's at three, not two.
+43-016	Appointment Call	Date and Time	polite	วันที่ ยี่สิบ | คุณ หมอ ว่าง ตอน เช้า ครับ	On the twentieth the doctor is free in the morning.
+43-017	Appointment Call	Date and Time	you	นัด กี่ โมง นะ ครับ	What time is the appointment again?
+43-018	Appointment Call	Date and Time	you	วันที่ เท่าไหร่ นะ ครับ | ผม ฟัง ไม่ ทัน	What date was that?  I didn't catch it.
+43-019	Appointment Call	The Doctor Cannot See You	polite	พรุ่งนี้ คุณ หมอ ไม่ เข้า ครับ	The doctor isn't in tomorrow.
+43-020	Appointment Call	The Doctor Cannot See You	polite	คุณ หมอ ติด ผ่าตัด ครับ | ต้อง ขอ เลื่อน นัด	The doctor is in surgery.  We have to move your appointment.
+43-021	Appointment Call	The Doctor Cannot See You	everyday	หมอ ป่วย พี่ | วันนี้ ไม่ มา	The doctor's ill and isn't coming in today.
+43-022	Appointment Call	The Doctor Cannot See You	polite	ขอโทษ ด้วย นะ ครับ | ต้อง เปลี่ยน วัน นัด	I'm sorry, we have to change the date.
+43-023	Appointment Call	The Doctor Cannot See You	you	ไม่ เป็น ไร ครับ | เลื่อน นัด ได้ ครับ	That's all right.  You can move the appointment.
+43-024	Appointment Call	The Doctor Cannot See You	you	มี หมอ คน อื่น ไหม ครับ	Is there another doctor?
+43-025	Appointment Call	Moving the Appointment	polite	จะ เลื่อน นัด เป็น วัน ไหน ดี ครับ	Which day would you like to move it to?
+43-026	Appointment Call	Moving the Appointment	polite	เลื่อน ได้ ครับ | แต่ ต้อง รอ อีก สอง อาทิตย์	We can move it, but there's a two-week wait.
+43-027	Appointment Call	Moving the Appointment	everyday	เลื่อน ไป อาทิตย์ หน้า ได้ ป่ะ พี่	Can we move it to next week?
+43-028	Appointment Call	Moving the Appointment	polite	เลื่อน เป็น วันจันทร์ หน้า | เวลา เดิม นะ ครับ	Moved to next Monday, same time.
+43-029	Appointment Call	Moving the Appointment	you	ผม ขอ เลื่อน นัด ครับ | พรุ่งนี้ ผม ไม่ ว่าง	I'd like to move my appointment.  I'm not free tomorrow.
+43-030	Appointment Call	Moving the Appointment	you	ขอ เลื่อน นัด เป็น อาทิตย์ หน้า ได้ ไหม ครับ	Could I move the appointment to next week?
+43-031	Appointment Call	Choosing a New Time	polite	สะดวก มา วัน ไหน ครับ	Which day suits you?
+43-032	Appointment Call	Choosing a New Time	polite	วันอังคาร กับ วันพฤหัส ยัง ว่าง ครับ	Tuesday and Thursday are still free.
+43-033	Appointment Call	Choosing a New Time	everyday	นัด เช้า หรือ บ่าย ดี พี่	Morning or afternoon?
+43-034	Appointment Call	Choosing a New Time	polite	ตอน เช้า เต็ม แล้ว ครับ | มี แต่ ตอน บ่าย	Mornings are full.  There are only afternoons.
+43-035	Appointment Call	Choosing a New Time	you	ผม สะดวก ตอน เช้า ครับ	Mornings suit me.
+43-036	Appointment Call	Choosing a New Time	you	วันพฤหัส บ่าย สอง โมง ได้ ไหม ครับ	Is Thursday at two possible?
+43-037	Appointment Call	Cancelling	polite	ต้องการ ยกเลิก นัด ใช่ ไหม ครับ	You'd like to cancel the appointment, is that right?
+43-038	Appointment Call	Cancelling	polite	ยกเลิก นัด ให้ แล้ว ครับ	I've cancelled the appointment for you.
+43-039	Appointment Call	Cancelling	everyday	ไม่ มา แล้ว เหรอ พี่ | จะ นัด ใหม่ มั้ย	You're not coming?  Do you want a new appointment?
+43-040	Appointment Call	Cancelling	polite	ถ้า จะ นัด ใหม่ | โทร มา ที่ เบอร์ นี้ ได้ ครับ	If you want a new appointment you can call this number.
+43-041	Appointment Call	Cancelling	you	ผม ขอ ยกเลิก นัด วันศุกร์ ครับ	I'd like to cancel Friday's appointment.
+43-042	Appointment Call	Cancelling	you	ผม หาย แล้ว ครับ | ไม่ ต้อง ไป หา หมอ แล้ว	I'm better now and don't need to see the doctor.
+43-043	Appointment Call	Before You Come	polite	ห้าม กิน อะไร หลัง เที่ยงคืน นะ ครับ	Nothing to eat after midnight.
+43-044	Appointment Call	Before You Come	polite	ดื่ม น้ำเปล่า ได้ ครับ | แต่ ห้าม ดื่ม กาแฟ	You can drink water, but no coffee.
+43-045	Appointment Call	Before You Come	everyday	เอา ยา ที่ กิน อยู่ มา ด้วย นะ พี่	Bring the medicines you're taking.
+43-046	Appointment Call	Before You Come	polite	เอา บัตร ประกัน มา ด้วย นะ ครับ	Please bring your insurance card.
+43-047	Appointment Call	Before You Come	you	ตอน เช้า ผม กินข้าว ได้ ไหม ครับ	Can I eat in the morning?
+43-048	Appointment Call	Before You Come	you	ต้อง เอา อะไร ไป บ้าง ครับ	What do I need to bring?
+43-049	Appointment Call	Where to Go	polite	มา ที่ ตึก ใหม่ | ชั้น สาม ครับ	Come to the new building, third floor.
+43-050	Appointment Call	Where to Go	polite	ถึง แล้ว | ลงทะเบียน ที่ ชั้น หนึ่ง ก่อน ครับ	When you arrive, register on the first floor first.
+43-051	Appointment Call	Where to Go	everyday	แผนก ตา อยู่ ชั้น สอง พี่	The eye department's on the second floor.
+43-052	Appointment Call	Where to Go	polite	จอด รถ ที่ ตึก จอด รถ ได้ ครับ | จอด ฟรี สาม ชั่วโมง	You can park in the car park building.  Three hours are free.
+43-053	Appointment Call	Where to Go	you	แผนก อยู่ ชั้น ไหน ครับ	Which floor is the department on?
+43-054	Appointment Call	Where to Go	you	ต้อง ลงทะเบียน ก่อน ไหม ครับ	Do I need to register first?
+43-055	Appointment Call	Ending the Call	polite	แล้ว เจอ กัน วันพุธ นะ ครับ	See you on Wednesday, then.
+43-056	Appointment Call	Ending the Call	polite	ถ้า มา ไม่ ได้ | ช่วย โทร บอก ก่อน นะ ครับ	If you can't come, please call and let us know.
+43-057	Appointment Call	Ending the Call	everyday	ได้ พี่ | เจอ กัน พรุ่งนี้	Fine.  See you tomorrow.
+43-058	Appointment Call	Ending the Call	polite	ขอบคุณ ที่ ยืนยัน นัด ครับ	Thank you for confirming the appointment.
+43-059	Appointment Call	Ending the Call	you	ขอบคุณ ที่ โทร มา บอก ครับ	Thank you for calling to let me know.
+43-060	Appointment Call	Ending the Call	you	ถ้า ไป ไม่ ได้ | ผม จะ โทร บอก ครับ	If I can't come, I'll call and tell you.
+44-001	Technician's Visit	The Arrival Call	polite	สวัสดี ครับ | ช่าง แอร์ ครับ | อีก ครึ่ง ชั่วโมง ถึง ครับ	Hello, it's the air-conditioning technician.  I'll be there in half an hour.
+44-002	Technician's Visit	The Arrival Call	everyday	ช่าง นะ พี่ | ถึง หน้า คอนโด แล้ว	It's the technician.  I'm outside the condo.
+44-003	Technician's Visit	The Arrival Call	polite	วันนี้ ผม เข้า ไป บ่าย สอง โมง นะ ครับ	I'll be there at two this afternoon.
+44-004	Technician's Visit	The Arrival Call	polite	รถติด ครับ | ผม จะ ไป สาย ครึ่ง ชั่วโมง	The traffic's bad.  I'll be half an hour late.
+44-005	Technician's Visit	The Arrival Call	you	ครับ | ผม อยู่ ห้อง ครับ | ขึ้น มา ได้ เลย	Yes, I'm in.  Come straight up.
+44-006	Technician's Visit	The Arrival Call	you	ช่าง จะ มา ถึง กี่ โมง ครับ	What time will you get here?
+44-007	Technician's Visit	Getting Into the Building	polite	ผม ต้อง แลก บัตร ที่ ยาม ก่อน ไหม ครับ	Do I need to leave my ID with the guard first?
+44-008	Technician's Visit	Getting Into the Building	polite	ช่วย บอก ยาม ให้ หน่อย ครับ | ว่า ช่าง มา	Could you tell the guard the technician is here?
+44-009	Technician's Visit	Getting Into the Building	everyday	ห้อง อยู่ ชั้น ไหน พี่	Which floor's the room on?
+44-010	Technician's Visit	Getting Into the Building	polite	จอด รถ ช่าง ได้ ที่ไหน ครับ	Where can I park the van?
+44-011	Technician's Visit	Getting Into the Building	you	ผม แจ้ง นิติ ไว้ แล้ว ครับ	I've already told the juristic office.
+44-012	Technician's Visit	Getting Into the Building	you	ขึ้น ลิฟต์ มา ได้ เลย ครับ | ผม รอ หน้า ห้อง	Take the lift up.  I'll wait outside the room.
+44-013	Technician's Visit	What Is Wrong	polite	แอร์ เป็น อะไร ครับ	What's wrong with the air conditioner?
+44-014	Technician's Visit	What Is Wrong	polite	เสีย มา กี่ วัน แล้ว ครับ	How many days has it been broken?
+44-015	Technician's Visit	What Is Wrong	everyday	น้ำ รั่ว ตรงไหน พี่	Where's the water leaking?
+44-016	Technician's Visit	What Is Wrong	polite	แอร์ ไม่ เย็น | หรือ มี น้ำ รั่ว ครับ	Is the air conditioner not cooling, or is it leaking water?
+44-017	Technician's Visit	What Is Wrong	you	แอร์ ไม่ เย็น ครับ	The air conditioner isn't cooling.
+44-018	Technician's Visit	What Is Wrong	you	ก๊อกน้ำ ใน ห้องน้ำ รั่ว ครับ	The tap in the bathroom is leaking.
+44-019	Technician's Visit	Taking a Look	polite	ขอ ดู เครื่อง ก่อน นะ ครับ	Let me look at the unit first.
+44-020	Technician's Visit	Taking a Look	polite	ขอ ปิด ไฟ สักครู่ นะ ครับ	I need to switch the power off for a moment.
+44-021	Technician's Visit	Taking a Look	everyday	มี บันได มั้ย พี่	Do you have a ladder?
+44-022	Technician's Visit	Taking a Look	polite	ผม ต้อง ไป ดู เครื่อง ที่ ระเบียง ด้วย ครับ	I need to look at the unit on the balcony as well.
+44-023	Technician's Visit	Taking a Look	you	เชิญ ครับ | แอร์ อยู่ ใน ห้องนอน	Come in.  The air conditioner is in the bedroom.
+44-024	Technician's Visit	Taking a Look	you	ต้อง ปิด ไฟ ทั้ง ห้อง ไหม ครับ	Do you need the power off for the whole room?
+44-025	Technician's Visit	The Diagnosis	polite	ท่อ น้ำ ตัน ครับ	The drain pipe is blocked.
+44-026	Technician's Visit	The Diagnosis	polite	น้ำยา แอร์ หมด ครับ | ต้อง เติม	The refrigerant has run out.  It needs topping up.
+44-027	Technician's Visit	The Diagnosis	everyday	แอร์ สกปรก มาก พี่ | ต้อง ล้าง	The air conditioner is very dirty.  It needs cleaning.
+44-028	Technician's Visit	The Diagnosis	polite	เครื่อง เก่า มาก แล้ว ครับ | ซ่อม ไม่ คุ้ม	The unit is very old.  It isn't worth repairing.
+44-029	Technician's Visit	The Diagnosis	you	ท่อ ตัน เหรอ ครับ | ล้าง ได้ ไหม	The pipe's blocked?  Can it be cleared?
+44-030	Technician's Visit	The Diagnosis	you	ซ่อม ได้ ไหม ครับ | หรือ ต้อง ซื้อ ใหม่	Can it be repaired, or do I need a new one?
+44-031	Technician's Visit	Parts	polite	ต้อง เปลี่ยน อะไหล่ หนึ่ง ตัว ครับ	One part needs replacing.
+44-032	Technician's Visit	Parts	polite	อะไหล่ ต้อง สั่ง ครับ | รอ สาม วัน	The part has to be ordered.  It takes three days.
+44-033	Technician's Visit	Parts	everyday	อะไหล่ รุ่น นี้ หา ยาก พี่	Parts for this model are hard to find.
+44-034	Technician's Visit	Parts	polite	วันนี้ ผม ไม่ มี อะไหล่ มา ครับ	I don't have the part with me today.
+44-035	Technician's Visit	Parts	you	อะไหล่ ราคา เท่าไหร่ ครับ	How much is the part?
+44-036	Technician's Visit	Parts	you	ต้อง รอ อะไหล่ กี่ วัน ครับ	How many days do I wait for the part?
+44-037	Technician's Visit	The Cost	polite	ค่าแรง ห้า ร้อย บาท ครับ	Labour is 500 baht.
+44-038	Technician's Visit	The Cost	polite	ล้าง แอร์ เครื่อง ละ หก ร้อย บาท ครับ	Cleaning is 600 baht a unit.
+44-039	Technician's Visit	The Cost	everyday	ทั้งหมด พัน ห้า พี่ | รวม อะไหล่ แล้ว	1,500 altogether, parts included.
+44-040	Technician's Visit	The Cost	polite	ค่า อะไหล่ กับ ค่าแรง | รวม สอง พัน บาท ครับ	Parts and labour come to 2,000 baht.
+44-041	Technician's Visit	The Cost	you	ราคา นี้ รวม ค่าแรง แล้ว ใช่ ไหม ครับ	That price includes labour, is that right?
+44-042	Technician's Visit	The Cost	you	ลด ได้ ไหม ครับ | ผม ล้าง สอง เครื่อง	Can you take something off?  I'm having two units cleaned.
+44-043	Technician's Visit	While He Works	polite	จะ มี เสียง ดัง นิดหน่อย นะ ครับ	There'll be a bit of noise.
+44-044	Technician's Visit	While He Works	polite	ขอ ใช้ ห้องน้ำ ล้าง ของ หน่อย ได้ ไหม ครับ	May I use the bathroom to wash the parts?
+44-045	Technician's Visit	While He Works	everyday	ใช้ เวลา ประมาณ หนึ่ง ชั่วโมง พี่	It'll take about an hour.
+44-046	Technician's Visit	While He Works	polite	พื้น เปียก นิดหน่อย ครับ | เดี๋ยว ผม เช็ด ให้	The floor's a little wet.  I'll wipe it for you.
+44-047	Technician's Visit	While He Works	you	ซ่อม นาน ไหม ครับ	Will the repair take long?
+44-048	Technician's Visit	While He Works	you	ดื่ม น้ำ ไหม ครับ | ผม เอา มา ให้	Would you like some water?  I'll bring you some.
+44-049	Technician's Visit	Finished, or Coming Back	polite	เสร็จ แล้ว ครับ | ลอง เปิด แอร์ ดู	All done.  Try switching the air conditioner on.
+44-050	Technician's Visit	Finished, or Coming Back	polite	วันนี้ ซ่อม ไม่ เสร็จ ครับ | พรุ่งนี้ ผม มา ใหม่	I can't finish the repair today.  I'll come back tomorrow.
+44-051	Technician's Visit	Finished, or Coming Back	everyday	เย็น แล้ว นะ พี่ | ลอง ดู	It's cold now.  Have a feel.
+44-052	Technician's Visit	Finished, or Coming Back	polite	อะไหล่ มา แล้ว | ผม จะ โทร นัด อีก ที ครับ	When the part arrives I'll call to arrange a time.
+44-053	Technician's Visit	Finished, or Coming Back	you	เย็น ดี แล้ว ครับ | ขอบคุณ ครับ	It's nice and cold now.  Thank you.
+44-054	Technician's Visit	Finished, or Coming Back	you	พรุ่งนี้ ช่าง มา ได้ กี่ โมง ครับ	What time can you come tomorrow?
+44-055	Technician's Visit	Paying and the Guarantee	polite	งาน นี้ รับ ประกัน สาม เดือน ครับ	This work is guaranteed for three months.
+44-056	Technician's Visit	Paying and the Guarantee	polite	ถ้า เสีย อีก | โทร หา ผม ได้ เลย ครับ	If it goes wrong again, just call me.
+44-057	Technician's Visit	Paying and the Guarantee	everyday	โอน ได้ นะ พี่ | สแกน ตรง นี้	You can pay by transfer.  Scan here.
+44-058	Technician's Visit	Paying and the Guarantee	polite	ควร ล้าง แอร์ ทุก หก เดือน ครับ	You should have the air conditioner cleaned every six months.
+44-059	Technician's Visit	Paying and the Guarantee	you	รับ ประกัน กี่ เดือน ครับ	How many months is the guarantee?
+44-060	Technician's Visit	Paying and the Guarantee	you	ขอ เบอร์ โทร ช่าง ไว้ หน่อย ครับ	Could I have your phone number?
+45-001	Juristic Office	Reporting a Fault	polite	ห้อง เลข อะไร ครับ | มี ปัญหา อะไร	Which room number?  What's the problem?
+45-002	Juristic Office	Reporting a Fault	polite	เสีย ตั้งแต่ เมื่อไหร่ ครับ	When did it stop working?
+45-003	Juristic Office	Reporting a Fault	everyday	ไฟ ตรงไหน ดับ พี่	Which light has gone out?
+45-004	Juristic Office	Reporting a Fault	polite	ผม จะ แจ้ง ช่าง ให้ นะ ครับ	I'll tell the technician for you.
+45-005	Juristic Office	Reporting a Fault	you	ผม มา แจ้ง ครับ | ไฟ หน้า ห้อง ดับ	I've come to report that the light outside my room is out.
+45-006	Juristic Office	Reporting a Fault	you	น้ำ ใน ห้อง ผม ไม่ ไหล ครับ	There's no water in my room.
+45-007	Juristic Office	What the Office Says	polite	ช่าง จะ ขึ้น ไป ดู บ่าย นี้ ครับ	The technician will go up and look this afternoon.
+45-008	Juristic Office	What the Office Says	polite	อัน นี้ อยู่ ใน ห้อง | เจ้าของ ห้อง ต้อง ซ่อม เอง ครับ	This is inside the room, so the owner has to repair it.
+45-009	Juristic Office	What the Office Says	everyday	ช่าง ไม่ อยู่ พี่ | พรุ่งนี้ นะ	The technician's out.  Tomorrow, all right?
+45-010	Juristic Office	What the Office Says	polite	ส่วน นี้ นิติ ซ่อม ให้ ฟรี ครับ	The juristic office repairs this part free of charge.
+45-011	Juristic Office	What the Office Says	you	ช่าง จะ มา เมื่อไหร่ ครับ	When will the technician come?
+45-012	Juristic Office	What the Office Says	you	ผม ต้อง จ่าย ค่า ซ่อม เอง ไหม ครับ	Do I have to pay for the repair myself?
+45-013	Juristic Office	Common Fees	polite	ค่าส่วนกลาง ปี นี้ | จ่าย ภายใน เดือน มกราคม ครับ	This year's common fee is due by the end of January.
+45-014	Juristic Office	Common Fees	polite	ค่าส่วนกลาง ห้อง นี้ ยัง ไม่ ได้ จ่าย ครับ	The common fee for this room hasn't been paid yet.
+45-015	Juristic Office	Common Fees	everyday	จ่าย ค่า น้ำ ที่ นี่ ได้ เลย พี่	You can pay the water bill here.
+45-016	Juristic Office	Common Fees	polite	จ่าย ช้า มี ค่า ปรับ นะ ครับ	There's a penalty for late payment.
+45-017	Juristic Office	Common Fees	you	ผม มา จ่าย ค่าส่วนกลาง ครับ	I've come to pay the common fee.
+45-018	Juristic Office	Common Fees	you	ค่า น้ำ เดือน นี้ เท่าไหร่ ครับ	How much is this month's water bill?
+45-019	Juristic Office	Parcels and Post	polite	มี พัสดุ ของ ห้อง คุณ สอง กล่อง ครับ	There are two parcels for your room.
+45-020	Juristic Office	Parcels and Post	polite	เซ็น รับ พัสดุ ตรง นี้ ครับ	Sign for the parcel here.
+45-021	Juristic Office	Parcels and Post	everyday	พัสดุ อยู่ ที่ ยาม นะ พี่	The parcel's with the guard.
+45-022	Juristic Office	Parcels and Post	polite	จดหมาย อยู่ ใน ตู้ จดหมาย ข้างล่าง ครับ	Letters are in the letter boxes downstairs.
+45-023	Juristic Office	Parcels and Post	you	ผม มา รับ พัสดุ ของ ห้อง ผม ครับ	I've come to collect a parcel for my room.
+45-024	Juristic Office	Parcels and Post	you	มี จดหมาย ของ ห้อง ผม ไหม ครับ	Is there any post for my room?
+45-025	Juristic Office	Water and Power Cuts	polite	ประกาศ ครับ | พรุ่งนี้ จะ ปิด น้ำ ตั้งแต่ เก้า โมง ถึง เที่ยง	Announcement: the water will be off tomorrow from nine until noon.
+45-026	Juristic Office	Water and Power Cuts	polite	วันเสาร์ นี้ ไฟ จะ ดับ ทั้ง ตึก สอง ชั่วโมง ครับ	This Saturday the power will be off in the whole building for two hours.
+45-027	Juristic Office	Water and Power Cuts	everyday	บ่าย นี้ น้ำ ไม่ ไหล นะ พี่	There'll be no water this afternoon.
+45-028	Juristic Office	Water and Power Cuts	polite	ช่วย เก็บ น้ำ ไว้ ใช้ ก่อน นะ ครับ	Please store some water to use beforehand.
+45-029	Juristic Office	Water and Power Cuts	you	น้ำ จะ มา กี่ โมง ครับ	What time will the water come back?
+45-030	Juristic Office	Water and Power Cuts	you	ไฟ จะ ดับ นาน ไหม ครับ	Will the power be off for long?
+45-031	Juristic Office	Lifts and Repairs	polite	ประกาศ ครับ | วันนี้ ลิฟต์ ตัว ที่ สอง ปิด ซ่อม	Announcement: lift number two is closed for repair today.
+45-032	Juristic Office	Lifts and Repairs	polite	ช่วย ใช้ ลิฟต์ อีก ตัว ก่อน นะ ครับ	Please use the other lift for now.
+45-033	Juristic Office	Lifts and Repairs	everyday	ลิฟต์ เสีย พี่ | ใช้ บันได ก่อน	The lift's broken.  Use the stairs for now.
+45-034	Juristic Office	Lifts and Repairs	polite	สระว่ายน้ำ ปิด ทำความสะอาด ทุก วันจันทร์ ครับ	The pool is closed for cleaning every Monday.
+45-035	Juristic Office	Lifts and Repairs	you	ลิฟต์ จะ ซ่อม เสร็จ เมื่อไหร่ ครับ	When will the lift be repaired?
+45-036	Juristic Office	Lifts and Repairs	you	วันนี้ สระว่ายน้ำ เปิด ไหม ครับ	Is the pool open today?
+45-037	Juristic Office	The Rules	polite	ห้าม สูบบุหรี่ ที่ ระเบียง นะ ครับ	No smoking on the balcony.
+45-038	Juristic Office	The Rules	polite	หลัง สี่ ทุ่ม | ช่วย อย่า ทำ เสียง ดัง ครับ	After ten at night, please keep the noise down.
+45-039	Juristic Office	The Rules	everyday	ห้าม เลี้ยง หมา นะ พี่	No dogs allowed.
+45-040	Juristic Office	The Rules	polite	ช่าง เข้า มา ทำงาน ได้ แต่ วันจันทร์ ถึง วันเสาร์ ครับ	Workmen may come in only from Monday to Saturday.
+45-041	Juristic Office	The Rules	you	ที่ นี่ เลี้ยง แมว ได้ ไหม ครับ	Are cats allowed here?
+45-042	Juristic Office	The Rules	you	ห้อง ข้างบน เสียง ดัง มาก ครับ	The room above is very noisy.
+45-043	Juristic Office	Workmen and Visitors	polite	ถ้า จะ มี ช่าง เข้า | ต้อง แจ้ง นิติ ก่อน หนึ่ง วัน ครับ	If a workman is coming, you must tell the office a day ahead.
+45-044	Juristic Office	Workmen and Visitors	polite	ช่าง ต้อง แลก บัตร ที่ ยาม ครับ	Workmen must leave their ID with the guard.
+45-045	Juristic Office	Workmen and Visitors	everyday	เพื่อน พี่ มา หา | รอ อยู่ ข้างล่าง	Your friend's here to see you, waiting downstairs.
+45-046	Juristic Office	Workmen and Visitors	polite	รถ ของ เพื่อน จอด ได้ สอง ชั่วโมง ครับ	Your friend's car can park for two hours.
+45-047	Juristic Office	Workmen and Visitors	you	พรุ่งนี้ จะ มี ช่าง แอร์ มา ครับ	An air-conditioning technician is coming tomorrow.
+45-048	Juristic Office	Workmen and Visitors	you	รถ ของ เพื่อน ผม จอด ตรงไหน ได้ ครับ	Where can my friend's car park?
+45-049	Juristic Office	Key Cards and Parking	polite	คีย์การ์ด ใหม่ ใบ ละ สอง ร้อย บาท ครับ	A new key card is 200 baht.
+45-050	Juristic Office	Key Cards and Parking	polite	ขอ สำเนา บัตร ของ เจ้าของ ห้อง ด้วย ครับ	I need a copy of the owner's ID as well.
+45-051	Juristic Office	Key Cards and Parking	everyday	คีย์การ์ด หาย เหรอ พี่	You've lost your key card?
+45-052	Juristic Office	Key Cards and Parking	polite	กรอก แบบฟอร์ม ขอ คีย์การ์ด ใหม่ ก่อน นะ ครับ	Fill in the form for a new key card first, please.
+45-053	Juristic Office	Key Cards and Parking	you	คีย์การ์ด ผม หาย ครับ | ขอ ทำ ใหม่	I've lost my key card.  I'd like a new one.
+45-054	Juristic Office	Key Cards and Parking	you	ผม ขอ ที่จอดรถ เพิ่ม ได้ ไหม ครับ	Could I have another parking space?
+45-055	Juristic Office	Meetings and Notices	polite	ประชุม เจ้าของ ห้อง วันเสาร์ หน้า | สิบ โมง ครับ	The owners' meeting is next Saturday at ten.
+45-056	Juristic Office	Meetings and Notices	polite	ประกาศ อยู่ ที่ หน้า ลิฟต์ ครับ	The notice is by the lift.
+45-057	Juristic Office	Meetings and Notices	everyday	อ่าน ประกาศ หรือยัง พี่	Have you read the notice?
+45-058	Juristic Office	Meetings and Notices	polite	ถ้า ไป ประชุม ไม่ ได้ | เซ็น ใบ นี้ ให้ คน อื่น ไป ได้ ครับ	If you can't attend, sign this form so someone else can go for you.
+45-059	Juristic Office	Meetings and Notices	you	ประชุม ที่ ห้อง ไหน ครับ	Which room is the meeting in?
+45-060	Juristic Office	Meetings and Notices	you	ประกาศ นี้ หมายความ ว่า อะไร ครับ	What does this notice mean?

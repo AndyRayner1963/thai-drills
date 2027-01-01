@@ -1,0 +1,301 @@
+id	situation	family	form	thai	english
+51-001	Mobile and Internet	At the Shop Counter	polite	ใช้ เบอร์ อะไร อยู่ ครับ	Which number are you on?
+51-002	Mobile and Internet	At the Shop Counter	polite	เบอร์ นี้ เป็น ชื่อ คุณ ใช่ ไหม ครับ	This number is in your name, is that right?
+51-003	Mobile and Internet	At the Shop Counter	everyday	เติมเงิน หรือ จ่าย ทุก เดือน พี่	Top-up or monthly bill?
+51-004	Mobile and Internet	At the Shop Counter	polite	รับ บัตรคิว แล้ว รอ สักครู่ นะ ครับ	Take a queue ticket and wait a moment, please.
+51-005	Mobile and Internet	At the Shop Counter	you	ผม มา เรื่อง บิล มือถือ ครับ	I've come about my mobile bill.
+51-006	Mobile and Internet	At the Shop Counter	you	ผม อยาก เปลี่ยน แพ็กเกจ ครับ	I'd like to change my package.
+51-007	Mobile and Internet	The Bill	polite	บิล เดือน นี้ หก ร้อย เก้า สิบ เก้า บาท ครับ	This month's bill is 699 baht.
+51-008	Mobile and Internet	The Bill	polite	บิล เดือน ที่ แล้ว ยัง ไม่ ได้ จ่าย ครับ	Last month's bill hasn't been paid.
+51-009	Mobile and Internet	The Bill	everyday	ใช้ เน็ต เกิน นะ พี่ | บิล เลย แพง	You went over on data, so the bill's high.
+51-010	Mobile and Internet	The Bill	polite	มี ค่า โทร ต่างประเทศ สอง ร้อย บาท ครับ	There are 200 baht of international calls.
+51-011	Mobile and Internet	The Bill	you	ทำไม บิล เดือน นี้ แพง กว่า เดือน ที่ แล้ว ครับ	Why is this month's bill higher than last month's?
+51-012	Mobile and Internet	The Bill	you	ผม ไม่ ได้ โทร ไป ต่างประเทศ ครับ	I didn't call abroad.
+51-013	Mobile and Internet	Paying	polite	จ่าย บิล ใน แอป ได้ ครับ	You can pay the bill in the app.
+51-014	Mobile and Internet	Paying	polite	ต้อง จ่าย ก่อน วันที่ ยี่สิบ ห้า นะ ครับ	It has to be paid before the twenty-fifth.
+51-015	Mobile and Internet	Paying	everyday	จ่าย ที่ เซเว่น ก็ ได้ พี่	You can pay at 7-Eleven too.
+51-016	Mobile and Internet	Paying	polite	ถ้า จ่าย ช้า | ระบบ จะ ตัด เน็ต ครับ	If you pay late, the system cuts off your data.
+51-017	Mobile and Internet	Paying	you	ผม ขอ จ่าย บิล ที่ นี่ ได้ ไหม ครับ	Could I pay the bill here?
+51-018	Mobile and Internet	Paying	you	ต้อง จ่าย ภายใน วันที่ เท่าไหร่ ครับ	What date does it have to be paid by?
+51-019	Mobile and Internet	Choosing a Package	polite	แพ็กเกจ นี้ เน็ต เร็ว กว่า เดิม สอง เท่า ครับ	This package has data twice as fast as before.
+51-020	Mobile and Internet	Choosing a Package	polite	แพ็กเกจ นี้ เดือน ละ ห้า ร้อย เก้า สิบ เก้า บาท ครับ	This package is 599 baht a month.
+51-021	Mobile and Internet	Choosing a Package	everyday	แพ็กเกจ เดิม ก็ ดี อยู่ แล้ว พี่	Your current package is fine as it is.
+51-022	Mobile and Internet	Choosing a Package	polite	แพ็กเกจ ใหม่ เริ่ม ใช้ ได้ เดือน หน้า ครับ	The new package starts next month.
+51-023	Mobile and Internet	Choosing a Package	you	มี แพ็กเกจ ที่ ถูก กว่า นี้ ไหม ครับ	Do you have a cheaper package than this?
+51-024	Mobile and Internet	Choosing a Package	you	แพ็กเกจ นี้ โทร ฟรี กี่ นาที ครับ	How many free minutes does this package have?
+51-025	Mobile and Internet	Contracts and Changes	polite	แพ็กเกจ นี้ มี สัญญา หนึ่ง ปี ครับ	This package has a one-year contract.
+51-026	Mobile and Internet	Contracts and Changes	polite	ถ้า ยกเลิก ก่อน | มี ค่า ปรับ ครับ	There's a penalty if you cancel early.
+51-027	Mobile and Internet	Contracts and Changes	everyday	เปลี่ยน ได้ เลย พี่ | ฟรี	You can change straight away.  It's free.
+51-028	Mobile and Internet	Contracts and Changes	polite	เซ็น ชื่อ ตรง นี้ เพื่อ ยืนยัน ครับ	Sign here to confirm.
+51-029	Mobile and Internet	Contracts and Changes	you	ต้อง เซ็น สัญญา กี่ ปี ครับ	How many years is the contract?
+51-030	Mobile and Internet	Contracts and Changes	you	ผม ขอ ยกเลิก แพ็กเกจ นี้ ครับ	I'd like to cancel this package.
+51-031	Mobile and Internet	SIM Cards	polite	ซิม ใหม่ ห้า สิบ บาท ครับ	A new SIM is 50 baht.
+51-032	Mobile and Internet	SIM Cards	polite	ใส่ ซิม ให้ เลย ไหม ครับ	Shall I put the SIM in for you?
+51-033	Mobile and Internet	SIM Cards	everyday	ซิม เสีย พี่ | ต้อง เปลี่ยน	The SIM's faulty.  It needs replacing.
+51-034	Mobile and Internet	SIM Cards	polite	เปลี่ยน ซิม แล้ว ใช้ เบอร์ เดิม ได้ ครับ	You keep the same number with the new SIM.
+51-035	Mobile and Internet	SIM Cards	you	ผม ทำ ซิม หาย ครับ | ขอ ซิม ใหม่ เบอร์ เดิม	I've lost my SIM.  I'd like a new one with the same number.
+51-036	Mobile and Internet	SIM Cards	you	ผม ขอ ซื้อ ซิม เติมเงิน ครับ	I'd like to buy a top-up SIM.
+51-037	Mobile and Internet	Signal Problems	polite	ที่ บ้าน สัญญาณ เป็น ยังไง ครับ	How's the signal at home?
+51-038	Mobile and Internet	Signal Problems	polite	ลอง ปิด เครื่อง แล้ว เปิด ใหม่ ครับ	Try switching the phone off and on again.
+51-039	Mobile and Internet	Signal Problems	everyday	ใน ตึก สัญญาณ ไม่ ค่อย ดี พี่	The signal's not great inside the building.
+51-040	Mobile and Internet	Signal Problems	polite	ตอนนี้ สัญญาณ ใน ซอย นั้น มีปัญหา ครับ | กำลัง ซ่อม	There's a signal problem in that soi at the moment.  It's being fixed.
+51-041	Mobile and Internet	Signal Problems	you	ที่ ห้อง ผม ไม่ มี สัญญาณ ครับ	There's no signal in my room.
+51-042	Mobile and Internet	Signal Problems	you	มือถือ ผม โทร ออก ไม่ ได้ ครับ	My mobile can't make calls.
+51-043	Mobile and Internet	Home Internet Faults	polite	เน็ต ใช้ ไม่ ได้ ตั้งแต่ เมื่อไหร่ ครับ	Since when has the internet been down?
+51-044	Mobile and Internet	Home Internet Faults	polite	ไฟ ที่ กล่อง เป็น สี อะไร ครับ	What colour is the light on the box?
+51-045	Mobile and Internet	Home Internet Faults	everyday	ไฟ สีแดง เหรอ พี่ | สาย น่าจะ เสีย	A red light?  The cable's probably faulty.
+51-046	Mobile and Internet	Home Internet Faults	polite	ลอง ปิด กล่อง ไวไฟ หนึ่ง นาที แล้ว เปิด ใหม่ ครับ	Try switching the Wi-Fi box off for a minute and on again.
+51-047	Mobile and Internet	Home Internet Faults	you	เน็ต ที่ บ้าน ใช้ ไม่ ได้ ครับ	The internet at home isn't working.
+51-048	Mobile and Internet	Home Internet Faults	you	เน็ต ช้า มาก ตั้งแต่ เมื่อวานนี้ ครับ	The internet has been very slow since yesterday.
+51-049	Mobile and Internet	The Technician's Appointment	polite	ช่าง จะ เข้า ไป ดู พรุ่งนี้ ครับ	A technician will come and look tomorrow.
+51-050	Mobile and Internet	The Technician's Appointment	polite	ช่าง ไป ได้ ตอน เช้า หรือ ตอน บ่าย ครับ | สะดวก ตอน ไหน	The technician can come in the morning or the afternoon.  Which suits you?
+51-051	Mobile and Internet	The Technician's Appointment	everyday	ช่าง จะ โทร หา ก่อน ไป นะ พี่	The technician will call before he comes.
+51-052	Mobile and Internet	The Technician's Appointment	polite	ช่าง เข้า ไป ซ่อม ไม่ มี ค่าบริการ ครับ	There's no charge for the technician's visit.
+51-053	Mobile and Internet	The Technician's Appointment	you	ช่าง มา วันนี้ ได้ ไหม ครับ	Can the technician come today?
+51-054	Mobile and Internet	The Technician's Appointment	you	ผม อยู่ บ้าน ตอน บ่าย ครับ	I'm at home in the afternoon.
+51-055	Mobile and Internet	Messages and Calls You Get	polite	ข้อความ นี้ ไม่ ใช่ ของ บริษัท เรา ครับ | อย่า กด	This message isn't from our company.  Don't tap it.
+51-056	Mobile and Internet	Messages and Calls You Get	polite	เรา จะ ส่ง ข้อความ ยืนยัน ไป ที่ มือถือ ครับ	We'll send a confirmation message to your mobile.
+51-057	Mobile and Internet	Messages and Calls You Get	everyday	ได้ ข้อความ หรือยัง พี่	Have you had the message yet?
+51-058	Mobile and Internet	Messages and Calls You Get	polite	ถ้า มี คน โทร มา ขอ รหัส | อย่า บอก นะ ครับ	If anyone calls asking for your code, don't give it.
+51-059	Mobile and Internet	Messages and Calls You Get	you	ผม ได้ ข้อความ นี้ ครับ | ของ จริง ไหม	I got this message.  Is it genuine?
+51-060	Mobile and Internet	Messages and Calls You Get	you	ผม ยัง ไม่ ได้ ข้อความ ครับ	I haven't had the message yet.
+52-001	Family and Friends	Meeting Her Family	polite	สวัสดี ครับ | ผม เป็น พี่ชาย ของ แฟน คุณ ครับ	Hello, I'm your girlfriend's elder brother.
+52-002	Family and Friends	Meeting Her Family	polite	คน นี้ คุณ แม่ ครับ | คน นั้น คุณ ยาย	This is Mum, and that's Grandma.
+52-003	Family and Friends	Meeting Her Family	everyday	นี่ ป้า นะ | พี่ ของ แม่	This is Auntie, Mum's elder sister.
+52-004	Family and Friends	Meeting Her Family	polite	เชิญ นั่ง ก่อน ครับ | เดินทาง มา เหนื่อย ไหม	Do sit down.  Are you tired from the journey?
+52-005	Family and Friends	Meeting Her Family	you	สวัสดี ครับ คุณ แม่ | ผม ชื่อ แอนดี้ ครับ	Hello, Mum.  My name's Andy.
+52-006	Family and Friends	Meeting Her Family	you	คน ที่ นั่ง ตรง นั้น เป็น ใคร ครับ	Who is the person sitting over there?
+52-007	Family and Friends	Kin Terms You Hear	polite	เรียก ผม ว่า ลุง ก็ ได้ ครับ	You can call me Uncle.
+52-008	Family and Friends	Kin Terms You Hear	polite	คน นี้ เป็น ญาติ กัน ครับ | ลูก ของ ป้า	This one's a relative, Auntie's child.
+52-009	Family and Friends	Kin Terms You Hear	everyday	ไหว้ ยาย ก่อน นะ	Wai Grandma first.
+52-010	Family and Friends	Kin Terms You Hear	polite	น้องสาว ของ แฟน คุณ ทำงาน ที่ กรุงเทพฯ ครับ	Your girlfriend's younger sister works in Bangkok.
+52-011	Family and Friends	Kin Terms You Hear	you	ผม ควร เรียก เขา ว่า อะไร ครับ	What should I call him?
+52-012	Family and Friends	Kin Terms You Hear	you	เขา เป็น ญาติ ทาง พ่อ หรือ ทาง แม่ ครับ	Is he a relative on the father's side or the mother's?
+52-013	Family and Friends	Questions About You	polite	มา จาก ประเทศ ไหน ครับ | อเมริกา หรือ อังกฤษ	Which country are you from?  America or England?
+52-014	Family and Friends	Questions About You	polite	ทำงาน อะไร ครับ | หรือ เกษียณ แล้ว	What work do you do?  Or are you retired?
+52-015	Family and Friends	Questions About You	everyday	อายุ เท่าไหร่ แล้ว	How old are you now?
+52-016	Family and Friends	Questions About You	polite	อยู่ เมืองไทย นาน หรือยัง ครับ	Have you been in Thailand long?
+52-017	Family and Friends	Questions About You	you	ผม มา จาก อังกฤษ ครับ | ตอนนี้ อยู่ กรุงเทพฯ	I'm from England.  I live in Bangkok now.
+52-018	Family and Friends	Questions About You	you	ผม เกษียณ แล้ว ครับ | เมื่อก่อน ทำงาน บริษัท	I'm retired.  I used to work for a company.
+52-019	Family and Friends	Questions Asked Through Her	polite	ถาม เขา หน่อย | ว่า กิน เผ็ด ได้ ไหม ครับ	Ask him whether he can eat spicy food.
+52-020	Family and Friends	Questions Asked Through Her	polite	เขา ฟัง ภาษาไทย รู้เรื่อง ไหม ครับ	Does he understand Thai when he hears it?
+52-021	Family and Friends	Questions Asked Through Her	everyday	เขา ชอบ เมืองไทย มั้ย	Does he like Thailand?
+52-022	Family and Friends	Questions Asked Through Her	polite	บอก เขา ว่า ไม่ ต้อง เกรงใจ นะ ครับ	Tell him to make himself at home.
+52-023	Family and Friends	Questions Asked Through Her	you	ผม ฟัง รู้เรื่อง นิดหน่อย ครับ | ช่วย พูด ช้าๆ	I understand a little.  Please speak slowly.
+52-024	Family and Friends	Questions Asked Through Her	you	เมื่อกี้ คุณ ป้า ถาม ว่า อะไร ครับ	What did Auntie ask just now?
+52-025	Family and Friends	At the Table	polite	กิน เยอะๆ นะ ครับ | ไม่ ต้อง อาย	Eat plenty.  Don't be shy.
+52-026	Family and Friends	At the Table	polite	อัน นี้ ยาย ทำ เอง ครับ | ลอง ชิม ดู	Grandma made this herself.  Have a taste.
+52-027	Family and Friends	At the Table	everyday	เผ็ด ไป มั้ย	Is it too spicy?
+52-028	Family and Friends	At the Table	polite	เอา ข้าว เพิ่ม อีก ไหม ครับ	Would you like some more rice?
+52-029	Family and Friends	At the Table	you	อร่อย มาก ครับ | ใคร ทำ ครับ	It's delicious.  Who made it?
+52-030	Family and Friends	At the Table	you	ผม อิ่ม แล้ว ครับ | ขอบคุณ ครับ	I'm full, thank you.
+52-031	Family and Friends	Plans Made Around You	polite	พรุ่งนี้ เรา จะ ไป วัด กัน ครับ | ไป ด้วย กัน นะ	We're going to the temple tomorrow.  Come with us.
+52-032	Family and Friends	Plans Made Around You	polite	วันเสาร์ มี งานเลี้ยง ที่ บ้าน ลุง ครับ	There's a party at Uncle's house on Saturday.
+52-033	Family and Friends	Plans Made Around You	everyday	เดี๋ยว ไป ตลาด กัน | ไป ด้วย มั้ย	We're off to the market in a bit.  Coming?
+52-034	Family and Friends	Plans Made Around You	polite	คืนนี้ นอน ที่ นี่ ได้ เลย ครับ | ห้อง ว่าง	You can sleep here tonight.  There's a spare room.
+52-035	Family and Friends	Plans Made Around You	you	พรุ่งนี้ เรา จะ ออก กี่ โมง ครับ	What time are we leaving tomorrow?
+52-036	Family and Friends	Plans Made Around You	you	ผม ไป ด้วย ได้ ครับ | ต้อง เอา อะไร ไป บ้าง	I can come.  What should I bring?
+52-037	Family and Friends	Drinks and Jokes	polite	ดื่ม เบียร์ ด้วย กัน ไหม ครับ	Will you have a beer with us?
+52-038	Family and Friends	Drinks and Jokes	polite	ผม พูดเล่น ครับ | อย่า คิด มาก	I'm joking.  Don't take it seriously.
+52-039	Family and Friends	Drinks and Jokes	everyday	ชน แก้ว หน่อย	Cheers!
+52-040	Family and Friends	Drinks and Jokes	polite	เขา บอก ว่า คุณ หล่อ ครับ	She says you're handsome.
+52-041	Family and Friends	Drinks and Jokes	you	แก้ว เดียว พอ ครับ | ผม ดื่ม ไม่ เก่ง	One glass is enough.  I'm not much of a drinker.
+52-042	Family and Friends	Drinks and Jokes	you	เขา หัวเราะ เรื่อง อะไร กัน ครับ	What are they laughing about?
+52-043	Family and Friends	Her Friends	polite	เรา เป็น เพื่อน กัน มา สิบ ปี แล้ว ครับ	We've been friends for ten years.
+52-044	Family and Friends	Her Friends	polite	เจอ แฟน ได้ ยังไง ครับ	How did you meet your girlfriend?
+52-045	Family and Friends	Her Friends	everyday	เป็น แฟน กัน มา กี่ ปี แล้ว	How many years have you two been together?
+52-046	Family and Friends	Her Friends	polite	ครั้ง หน้า ไป กินข้าว ด้วย กัน อีก นะ ครับ	Let's eat together again next time.
+52-047	Family and Friends	Her Friends	you	เรา เจอ กัน ที่ กรุงเทพฯ ครับ	We met in Bangkok.
+52-048	Family and Friends	Her Friends	you	ยินดี ที่ ได้ เจอ ทุกคน ครับ	It's good to meet you all.
+52-049	Family and Friends	Marriage and the Future	polite	จะ แต่งงาน กัน เมื่อไหร่ ครับ	When are you two getting married?
+52-050	Family and Friends	Marriage and the Future	polite	จะ อยู่ เมืองไทย อีก นาน ไหม ครับ	Will you be staying in Thailand for a long time?
+52-051	Family and Friends	Marriage and the Future	everyday	มี ลูก กี่ คน แล้ว	How many children do you have?
+52-052	Family and Friends	Marriage and the Future	polite	ดูแล ลูกสาว ผม ดีๆ นะ ครับ	Take good care of my daughter.
+52-053	Family and Friends	Marriage and the Future	you	เรา ยัง ไม่ ได้ คิด เรื่อง แต่งงาน ครับ	We haven't thought about marriage yet.
+52-054	Family and Friends	Marriage and the Future	you	ผม จะ ดูแล เขา อย่าง ดี ครับ	I'll take good care of her.
+52-055	Family and Friends	Leaving	polite	กลับ ดีๆ นะ ครับ | ขับรถ ระวัง	Safe journey home.  Drive carefully.
+52-056	Family and Friends	Leaving	polite	มา เที่ยว อีก นะ ครับ	Come and visit again.
+52-057	Family and Friends	Leaving	everyday	ถึง บ้าน แล้ว โทร บอก ด้วย	Call to say when you're home.
+52-058	Family and Friends	Leaving	polite	เอา ผลไม้ กลับ ไป กิน ด้วย นะ ครับ	Take some fruit home with you.
+52-059	Family and Friends	Leaving	you	ขอบคุณ สำหรับ อาหาร ครับ | อร่อย ทุกอย่าง	Thank you for the food.  Everything was delicious.
+52-060	Family and Friends	Leaving	you	แล้ว ผม จะ มา ไหว้ คุณ แม่ อีก ครับ	I'll come and pay my respects to you again, Mum.
+53-001	Arranging to Meet	Are You Free	polite	พรุ่งนี้ ว่าง ไหม ครับ	Are you free tomorrow?
+53-002	Arranging to Meet	Are You Free	polite	วันเสาร์ นี้ มี นัด หรือยัง ครับ	Do you have plans this Saturday?
+53-003	Arranging to Meet	Are You Free	everyday	เย็น นี้ ว่าง ป่ะ พี่	Are you free this evening?
+53-004	Arranging to Meet	Are You Free	polite	อาทิตย์ หน้า เจอ กัน ได้ ไหม ครับ	Can we meet next week?
+53-005	Arranging to Meet	Are You Free	you	พรุ่งนี้ ผม ว่าง ตอน บ่าย ครับ	I'm free tomorrow afternoon.
+53-006	Arranging to Meet	Are You Free	you	วันเสาร์ ผม ไม่ ว่าง ครับ | วันอาทิตย์ ได้ ไหม	I'm not free on Saturday.  How about Sunday?
+53-007	Arranging to Meet	Choosing the Time	polite	เจอ กัน กี่ โมง ดี ครับ	What time shall we meet?
+53-008	Arranging to Meet	Choosing the Time	polite	หก โมง เย็น สะดวก ไหม ครับ	Does six in the evening suit you?
+53-009	Arranging to Meet	Choosing the Time	everyday	สัก หนึ่ง ทุ่ม ได้ มั้ย พี่	About seven, is that all right?
+53-010	Arranging to Meet	Choosing the Time	polite	ผม เลิกงาน ห้า โมง ครับ | เจอ กัน หลังจาก นั้น	I finish work at five.  Let's meet after that.
+53-011	Arranging to Meet	Choosing the Time	you	เจอ กัน เที่ยง ได้ ไหม ครับ	Can we meet at noon?
+53-012	Arranging to Meet	Choosing the Time	you	เร็ว กว่า นั้น ได้ ไหม ครับ	Could it be earlier than that?
+53-013	Arranging to Meet	Choosing the Place	polite	เจอ กัน ที่ไหน ดี ครับ	Where shall we meet?
+53-014	Arranging to Meet	Choosing the Place	polite	เจอ กัน ที่ ร้านกาแฟ ใน ห้าง ได้ ไหม ครับ	Can we meet at the coffee shop in the mall?
+53-015	Arranging to Meet	Choosing the Place	everyday	ร้าน เดิม นะ พี่	The usual place, then.
+53-016	Arranging to Meet	Choosing the Place	polite	ผม ส่ง ที่อยู่ ร้าน ให้ ทาง ข้อความ นะ ครับ	I'll send you the restaurant's address by message.
+53-017	Arranging to Meet	Choosing the Place	you	เจอ กัน ที่ สถานี อโศก ได้ ไหม ครับ	Can we meet at Asok station?
+53-018	Arranging to Meet	Choosing the Place	you	ร้าน อยู่ ใกล้ รถไฟฟ้า ไหม ครับ	Is the restaurant near the Skytrain?
+53-019	Arranging to Meet	Confirming	polite	พรุ่งนี้ ยัง ไป ได้ อยู่ ใช่ ไหม ครับ	You can still make it tomorrow, can't you?
+53-020	Arranging to Meet	Confirming	polite	ตกลง ครับ | เจอ กัน หก โมง หน้า ร้าน	Agreed.  See you at six outside the restaurant.
+53-021	Arranging to Meet	Confirming	everyday	ตกลง ตาม นี้ นะ พี่	That's settled, then.
+53-022	Arranging to Meet	Confirming	polite	ผม จองโต๊ะ ไว้ แล้ว ครับ | ชื่อ สมชาย	I've booked a table in the name of Somchai.
+53-023	Arranging to Meet	Confirming	you	ตกลง ครับ | เจอ กัน พรุ่งนี้ หก โมง	Agreed.  See you tomorrow at six.
+53-024	Arranging to Meet	Confirming	you	ผม ยืนยัน อีก ที พรุ่งนี้ เช้า นะ ครับ	I'll confirm again tomorrow morning.
+53-025	Arranging to Meet	Running Late	polite	ขอโทษ ครับ | ผม จะ ไป สาย สิบ ห้า นาที	I'm sorry, I'll be fifteen minutes late.
+53-026	Arranging to Meet	Running Late	polite	รถติด มาก ครับ | อีก ยี่สิบ นาที ถึง	The traffic's very bad.  I'll be there in twenty minutes.
+53-027	Arranging to Meet	Running Late	everyday	ใกล้ ถึง แล้ว พี่ | รอ แป๊บ	Nearly there.  Hang on.
+53-028	Arranging to Meet	Running Late	polite	ผม เพิ่ง ออกจาก บ้าน ครับ	I've only just left home.
+53-029	Arranging to Meet	Running Late	you	ไม่ เป็น ไร ครับ | ผม สั่ง กาแฟ รอ	That's all right.  I'll order a coffee while I wait.
+53-030	Arranging to Meet	Running Late	you	ผม จะ ไป สาย นิดหน่อย ครับ | ฝนตกหนัก	I'll be a little late.  It's raining hard.
+53-031	Arranging to Meet	Changing the Plan	polite	ขอ เลื่อน เป็น วัน อื่น ได้ ไหม ครับ	Could we move it to another day?
+53-032	Arranging to Meet	Changing the Plan	polite	ผม ติด ประชุม ครับ | เลื่อน เป็น หนึ่ง ทุ่ม ได้ ไหม	I'm stuck in a meeting.  Can we make it seven?
+53-033	Arranging to Meet	Changing the Plan	everyday	วันนี้ ไป ไม่ ได้ แล้ว พี่ | ขอโทษ นะ	I can't make it today after all.  Sorry.
+53-034	Arranging to Meet	Changing the Plan	polite	เปลี่ยน ร้าน ได้ ไหม ครับ | ร้าน เดิม ปิด	Can we change the restaurant?  The usual one is closed.
+53-035	Arranging to Meet	Changing the Plan	you	ได้ ครับ | เลื่อน เป็น วัน ไหน ดี	Of course.  Which day shall we move it to?
+53-036	Arranging to Meet	Changing the Plan	you	ขอโทษ ครับ | วันนี้ ผม ไป ไม่ ได้ แล้ว	I'm sorry, I can't make it today after all.
+53-037	Arranging to Meet	Where Are You	polite	ตอนนี้ อยู่ ไหน แล้ว ครับ	Where are you now?
+53-038	Arranging to Meet	Where Are You	polite	ผม ถึง แล้ว ครับ | นั่ง อยู่ ข้างใน	I'm here, sitting inside.
+53-039	Arranging to Meet	Where Are You	everyday	ถึง ไหน แล้ว พี่	How far have you got?
+53-040	Arranging to Meet	Where Are You	polite	ผม รอ อยู่ ที่ ทางออก สาม ครับ	I'm waiting at exit three.
+53-041	Arranging to Meet	Where Are You	you	ผม อยู่ บน รถไฟฟ้า ครับ | อีก สอง สถานี	I'm on the Skytrain, two stations away.
+53-042	Arranging to Meet	Where Are You	you	ผม ถึง แล้ว ครับ | คุณ อยู่ ตรงไหน	I'm here.  Where are you?
+53-043	Arranging to Meet	Finding Each Other	polite	ผม ใส่ เสื้อ สีฟ้า ครับ	I'm wearing a light blue shirt.
+53-044	Arranging to Meet	Finding Each Other	polite	เดิน เข้า มา ใน ร้าน เลย ครับ | โต๊ะ ริม หน้าต่าง	Come straight into the restaurant.  The table by the window.
+53-045	Arranging to Meet	Finding Each Other	everyday	มอง ไม่ เห็น เลย พี่ | ยก มือ หน่อย	I can't see you.  Put your hand up.
+53-046	Arranging to Meet	Finding Each Other	polite	ผม ยืน อยู่ หน้า เซเว่น ครับ	I'm standing outside the 7-Eleven.
+53-047	Arranging to Meet	Finding Each Other	you	ผม หา ร้าน ไม่ เจอ ครับ	I can't find the restaurant.
+53-048	Arranging to Meet	Finding Each Other	you	ผม ยืน อยู่ หน้า ทางเข้า ห้าง ครับ	I'm standing at the entrance to the mall.
+53-049	Arranging to Meet	Calls That Do Not Connect	polite	ผม โทร หา คุณ สอง ครั้ง แล้ว ครับ | ไม่ รับ	I've called you twice and you didn't answer.
+53-050	Arranging to Meet	Calls That Do Not Connect	polite	เมื่อกี้ สัญญาณ ไม่ ดี ครับ | พูด อีก ที	The signal was bad just then.  Say that again.
+53-051	Arranging to Meet	Calls That Do Not Connect	everyday	แบตเตอรี่ จะ หมด แล้ว พี่ | ส่ง ข้อความ มา นะ	My battery's about to die.  Send me a message.
+53-052	Arranging to Meet	Calls That Do Not Connect	polite	เสียง ไม่ ชัด ครับ | ผม จะ โทร กลับ	The line isn't clear.  I'll call you back.
+53-053	Arranging to Meet	Calls That Do Not Connect	you	ขอโทษ ครับ | ผม ไม่ เห็น ว่า คุณ โทร มา	I'm sorry, I didn't see that you'd called.
+53-054	Arranging to Meet	Calls That Do Not Connect	you	ผม ส่ง ข้อความ ไป แล้ว ครับ | ได้ หรือยัง	I've sent you a message.  Have you got it?
+53-055	Arranging to Meet	Inviting and Declining	polite	ไป กินข้าว ด้วย กัน ไหม ครับ	Shall we go and eat together?
+53-056	Arranging to Meet	Inviting and Declining	polite	ชวน แฟน มา ด้วย ก็ ได้ นะ ครับ	You can bring your girlfriend along too.
+53-057	Arranging to Meet	Inviting and Declining	everyday	ไป ด้วย กัน มั้ย พี่ | สนุก นะ	Coming with us?  It'll be fun.
+53-058	Arranging to Meet	Inviting and Declining	polite	ไม่ เป็น ไร ครับ | ไว้ ครั้ง หน้า	Never mind.  Next time, then.
+53-059	Arranging to Meet	Inviting and Declining	you	ขอบคุณ ที่ ชวน ครับ | ผม ไป ครับ	Thanks for asking.  I'll come.
+53-060	Arranging to Meet	Inviting and Declining	you	เสียดาย จัง ครับ | วัน นั้น ผม ติด ธุระ	What a shame.  I'm busy that day.
+54-001	Temples and Ceremonies	Arriving at the Temple	polite	ถอด รองเท้า ก่อน ขึ้น บันได นะ ครับ	Take your shoes off before you go up the steps.
+54-002	Temples and Ceremonies	Arriving at the Temple	polite	วันนี้ มา ทำบุญ ใช่ ไหม ครับ	You've come to make merit today, is that right?
+54-003	Temples and Ceremonies	Arriving at the Temple	everyday	กางเกงขาสั้น เข้า ไม่ ได้ พี่	You can't go in wearing shorts.
+54-004	Temples and Ceremonies	Arriving at the Temple	polite	เชิญ ข้างใน เลย ครับ | พระ กำลัง จะ เริ่ม	Please go in.  The monks are about to begin.
+54-005	Temples and Ceremonies	Arriving at the Temple	you	ผม มา ทำบุญ กับ ครอบครัว แฟน ครับ	I've come to make merit with my girlfriend's family.
+54-006	Temples and Ceremonies	Arriving at the Temple	you	ถอด รองเท้า ไว้ ที่ไหน ครับ	Where do I leave my shoes?
+54-007	Temples and Ceremonies	What to Wear	polite	ใส่ เสื้อผ้า สุภาพ นะ ครับ	Please dress respectfully.
+54-008	Temples and Ceremonies	What to Wear	polite	งานศพ ควร ใส่ เสื้อ สีดำ หรือ สีขาว ครับ	At a funeral you should wear a black or white shirt.
+54-009	Temples and Ceremonies	What to Wear	everyday	ใส่ กางเกงขายาว มา นะ	Wear long trousers.
+54-010	Temples and Ceremonies	What to Wear	polite	ใน วัด ต้อง ถอด หมวก ด้วย ครับ	You must take your hat off in the temple as well.
+54-011	Temples and Ceremonies	What to Wear	you	ผม ต้อง ใส่ เสื้อ สี อะไร ครับ	What colour shirt should I wear?
+54-012	Temples and Ceremonies	What to Wear	you	ใส่ แบบ นี้ สุภาพ พอ ไหม ครับ	Is what I'm wearing respectful enough?
+54-013	Temples and Ceremonies	Where to Sit	polite	นั่ง กับ ครอบครัว ตรง นี้ ได้ เลย ครับ	You can sit here with the family.
+54-014	Temples and Ceremonies	Where to Sit	polite	นั่ง พื้น ไม่ ไหว | นั่ง เก้าอี้ ข้างหลัง ได้ ครับ	If you can't manage the floor, you can sit on a chair at the back.
+54-015	Temples and Ceremonies	Where to Sit	everyday	อย่า นั่ง สูง กว่า พระ นะ	Don't sit higher than the monks.
+54-016	Temples and Ceremonies	Where to Sit	polite	ผู้ชาย นั่ง ฝั่ง นี้ ครับ	Men sit on this side.
+54-017	Temples and Ceremonies	Where to Sit	you	ผม นั่ง ตรงไหน ได้ ครับ	Where can I sit?
+54-018	Temples and Ceremonies	Where to Sit	you	ผม นั่ง เก้าอี้ ได้ ไหม ครับ | นั่ง พื้น ไม่ ไหว	May I sit on a chair?  I can't manage the floor.
+54-019	Temples and Ceremonies	How to Behave	polite	นั่ง แล้ว อย่า ให้ เท้า อยู่ ทาง พระ นะ ครับ	When you sit, don't let your feet point towards the monks.
+54-020	Temples and Ceremonies	How to Behave	polite	ไหว้ พระ สาม ครั้ง ครับ	Bow to the Buddha three times.
+54-021	Temples and Ceremonies	How to Behave	everyday	ทำ ตาม คน อื่น ก็ ได้	Just do what the others do.
+54-022	Temples and Ceremonies	How to Behave	polite	ตอน พระ สวด | ช่วย เงียบ นะ ครับ	Please keep quiet while the monks chant.
+54-023	Temples and Ceremonies	How to Behave	you	ตอน พระ สวด ผม ต้อง ทำ ยังไง ครับ	What should I do while the monks chant?
+54-024	Temples and Ceremonies	How to Behave	you	ผม ไหว้ แบบ นี้ ถูก ไหม ครับ	Am I doing the wai correctly like this?
+54-025	Temples and Ceremonies	Incense and Flowers	polite	ใช้ ธูป สาม ดอก ครับ	Use three sticks of incense.
+54-026	Temples and Ceremonies	Incense and Flowers	polite	ดอกไม้ กับ ธูป ชุด ละ ยี่สิบ บาท ครับ	Flowers and incense are 20 baht a set.
+54-027	Temples and Ceremonies	Incense and Flowers	everyday	ซื้อ ดอกไม้ ตรง นั้น ก่อน	Buy the flowers over there first.
+54-028	Temples and Ceremonies	Incense and Flowers	polite	วาง ดอกไม้ ตรง นี้ ได้ ครับ	You can lay the flowers here.
+54-029	Temples and Ceremonies	Incense and Flowers	you	ธูป ต้อง ใช้ กี่ ดอก ครับ	How many sticks of incense do I use?
+54-030	Temples and Ceremonies	Incense and Flowers	you	ดอกไม้ ชุด ละ เท่าไหร่ ครับ	How much is a set of flowers?
+54-031	Temples and Ceremonies	Giving Alms	polite	พรุ่งนี้ เช้า เรา จะ ใส่บาตร กัน ครับ	We're giving alms tomorrow morning.
+54-032	Temples and Ceremonies	Giving Alms	polite	พระ จะ มา หก โมง เช้า ครับ	The monks will come at six in the morning.
+54-033	Temples and Ceremonies	Giving Alms	everyday	ถอด รองเท้า ก่อน ใส่บาตร นะ	Take your shoes off before you give alms.
+54-034	Temples and Ceremonies	Giving Alms	polite	ใส่ ข้าว ก่อน | แล้ว ค่อย ใส่ อาหาร ครับ	Put the rice in first, then the food.
+54-035	Temples and Ceremonies	Giving Alms	you	ใส่บาตร ต้อง ใช้ อะไร บ้าง ครับ	What do I need for giving alms?
+54-036	Temples and Ceremonies	Giving Alms	you	ผม ใส่บาตร ด้วย ได้ ไหม ครับ	May I give alms as well?
+54-037	Temples and Ceremonies	Making Merit and Money	polite	ทำบุญ เท่าไหร่ ก็ ได้ ครับ	You can give whatever you like.
+54-038	Temples and Ceremonies	Making Merit and Money	polite	ใส่ เงิน ใน ซอง | แล้ว เขียน ชื่อ ครับ	Put the money in an envelope and write your name on it.
+54-039	Temples and Ceremonies	Making Merit and Money	everyday	ใส่ ซอง สัก ห้า ร้อย ก็ พอ	About five hundred in the envelope is enough.
+54-040	Temples and Ceremonies	Making Merit and Money	polite	ตู้ ทำบุญ อยู่ ข้างหน้า ครับ	The donation box is at the front.
+54-041	Temples and Ceremonies	Making Merit and Money	you	ปกติ ใส่ ซอง เท่าไหร่ ครับ	How much do people usually put in the envelope?
+54-042	Temples and Ceremonies	Making Merit and Money	you	ผม อยาก ทำบุญ ครับ | ต้อง ทำ ยังไง	I'd like to make merit.  What do I do?
+54-043	Temples and Ceremonies	Funerals	polite	งานศพ มี สาม คืน ครับ | พระ สวด ตอน หนึ่ง ทุ่ม	The funeral lasts three nights.  The monks chant at seven.
+54-044	Temples and Ceremonies	Funerals	polite	วาง ดอกไม้ แล้ว ไหว้ หนึ่ง ครั้ง ครับ	Lay the flower, then wai once.
+54-045	Temples and Ceremonies	Funerals	everyday	คืนนี้ ไป งานศพ ด้วย กัน นะ	Come to the funeral with us tonight.
+54-046	Temples and Ceremonies	Funerals	polite	งาน เริ่ม หนึ่ง ทุ่ม | เลิก ประมาณ สอง ทุ่ม ครับ	It starts at seven and finishes about eight.
+54-047	Temples and Ceremonies	Funerals	you	เสียใจด้วย นะ ครับ	I'm sorry for your loss.
+54-048	Temples and Ceremonies	Funerals	you	งานศพ ผม ต้อง ใส่ ซอง ไหม ครับ	Should I give an envelope at the funeral?
+54-049	Temples and Ceremonies	Weddings and House Blessings	polite	เชิญ ไป งาน แต่งงาน ลูกสาว ผม นะ ครับ	Please come to my daughter's wedding.
+54-050	Temples and Ceremonies	Weddings and House Blessings	polite	ตอน เช้า พระ จะ มา สวด ที่ บ้าน ครับ	In the morning the monks will come and chant at the house.
+54-051	Temples and Ceremonies	Weddings and House Blessings	everyday	งาน เริ่ม เก้า โมง | มา เช้า หน่อย นะ	It starts at nine.  Come a bit early.
+54-052	Temples and Ceremonies	Weddings and House Blessings	polite	แขก นั่ง โต๊ะ ไหน ก็ ได้ ครับ	Guests may sit at any table.
+54-053	Temples and Ceremonies	Weddings and House Blessings	you	ยินดี ด้วย นะ ครับ	Congratulations.
+54-054	Temples and Ceremonies	Weddings and House Blessings	you	งาน แต่งงาน ใส่ ซอง เท่าไหร่ ดี ครับ	How much should I put in the envelope at a wedding?
+54-055	Temples and Ceremonies	After the Ceremony	polite	เสร็จ แล้ว ครับ | ไป กินข้าว ด้วย กัน	That's it.  Let's go and eat together.
+54-056	Temples and Ceremonies	After the Ceremony	polite	พระ สวด เสร็จ แล้ว ครับ | กลับ ได้	The monks have finished chanting.  You may go.
+54-057	Temples and Ceremonies	After the Ceremony	everyday	กิน ก่อน แล้ว ค่อย กลับ นะ	Eat first, then go home.
+54-058	Temples and Ceremonies	After the Ceremony	polite	ขอบคุณ ที่ มา ทำบุญ ด้วย กัน นะ ครับ	Thank you for coming to make merit with us.
+54-059	Temples and Ceremonies	After the Ceremony	you	ขอบคุณ ที่ ชวน ผม มา ครับ	Thank you for inviting me.
+54-060	Temples and Ceremonies	After the Ceremony	you	งาน นี้ เรียก ว่า อะไร ครับ	What is this ceremony called?
+55-001	Emergencies	Calling 1669	polite	หนึ่ง หก หก เก้า ครับ | เกิดอะไรขึ้น ครับ	1669.  What has happened?
+55-002	Emergencies	Calling 1669	polite	คนไข้ อยู่ ที่ไหน ครับ	Where is the patient?
+55-003	Emergencies	Calling 1669	everyday	พูด ช้าๆ นะ พี่ | ไม่ ต้อง รีบ	Speak slowly.  There's no need to rush.
+55-004	Emergencies	Calling 1669	polite	ขอ เบอร์ โทร กลับ ด้วย ครับ	Give me a number to call you back on, please.
+55-005	Emergencies	Calling 1669	you	ช่วย ด้วย ครับ | ผม ต้องการ รถพยาบาล	Help, please.  I need an ambulance.
+55-006	Emergencies	Calling 1669	you	มี คน เป็นลม ครับ | ช่วย ส่ง รถพยาบาล มา หน่อย	Someone has collapsed.  Please send an ambulance.
+55-007	Emergencies	Where You Are	polite	อยู่ ซอย อะไร ครับ	Which soi are you in?
+55-008	Emergencies	Where You Are	polite	อยู่ ใกล้ อะไร ครับ | มี ตึก ใหญ่ ไหม	What are you near?  Is there a big building?
+55-009	Emergencies	Where You Are	everyday	อยู่ หน้า ตึก หรือ ใน ตึก พี่	Are you outside the building or inside?
+55-010	Emergencies	Where You Are	polite	รอ ที่ ปากซอย ได้ ไหม ครับ | รถพยาบาล จะ ได้ เห็น	Can you wait at the mouth of the soi, so the ambulance can see you?
+55-011	Emergencies	Where You Are	you	ผม อยู่ ที่ ถนน สุขุมวิท ครับ | หน้า ธนาคาร	I'm on Sukhumvit Road, outside a bank.
+55-012	Emergencies	Where You Are	you	ผม จะ ไป รอ ที่ ปากซอย ครับ	I'll go and wait at the mouth of the soi.
+55-013	Emergencies	The Patient	polite	คนไข้ หายใจ อยู่ ไหม ครับ	Is the patient breathing?
+55-014	Emergencies	The Patient	polite	คนไข้ พูด ได้ ไหม ครับ	Can the patient speak?
+55-015	Emergencies	The Patient	everyday	เขา อายุ ประมาณ เท่าไหร่ พี่	About how old is he?
+55-016	Emergencies	The Patient	polite	มี เลือด ออก ไหม ครับ	Is there any bleeding?
+55-017	Emergencies	The Patient	you	เขา หายใจ อยู่ ครับ | แต่ ไม่ พูด	He's breathing, but he isn't speaking.
+55-018	Emergencies	The Patient	you	เขา เจ็บ ที่ ขา ครับ | เดิน ไม่ ได้	His leg is hurt.  He can't walk.
+55-019	Emergencies	Until Help Comes	polite	อย่า ย้าย คนไข้ นะ ครับ	Don't move the patient.
+55-020	Emergencies	Until Help Comes	polite	ใช้ ผ้า สะอาด กด ตรง ที่ เลือด ออก ครับ	Press a clean cloth on the place that's bleeding.
+55-021	Emergencies	Until Help Comes	everyday	อยู่ กับ เขา ก่อน นะ พี่	Stay with him for now.
+55-022	Emergencies	Until Help Comes	polite	อย่า เพิ่ง วาง สาย นะ ครับ	Don't hang up yet.
+55-023	Emergencies	Until Help Comes	you	ผม ต้อง ทำ อะไร บ้าง ครับ	What should I do?
+55-024	Emergencies	Until Help Comes	you	รถพยาบาล จะ ถึง อีก กี่ นาที ครับ	How many minutes until the ambulance gets here?
+55-025	Emergencies	An Accident	polite	รถชน กัน กี่ คัน ครับ	How many vehicles were in the collision?
+55-026	Emergencies	An Accident	polite	มี คน เจ็บ กี่ คน ครับ	How many people are hurt?
+55-027	Emergencies	An Accident	everyday	พี่ เห็น ตอน รถชน มั้ย	Did you see the crash happen?
+55-028	Emergencies	An Accident	polite	คน ขับ ยัง อยู่ ใน รถ ไหม ครับ	Is the driver still in the vehicle?
+55-029	Emergencies	An Accident	you	มี อุบัติเหตุ ครับ | มอเตอร์ไซค์ กับ รถ ชน กัน	There's been an accident.  A motorbike and a car have collided.
+55-030	Emergencies	An Accident	you	ผม เห็น อุบัติเหตุ ครับ | มี คน เจ็บ สอง คน	I saw the accident.  Two people are hurt.
+55-031	Emergencies	Calling the Police	polite	หนึ่ง เก้า หนึ่ง ครับ | แจ้ง เรื่อง อะไร ครับ	191.  What are you reporting?
+55-032	Emergencies	Calling the Police	polite	เกิด ตอน กี่ โมง ครับ	What time did it happen?
+55-033	Emergencies	Calling the Police	everyday	ตอนนี้ ขโมย ยัง อยู่ มั้ย พี่	Is the thief still there?
+55-034	Emergencies	Calling the Police	polite	ตำรวจ กำลัง ไป ครับ | อยู่ ที่ เดิม นะ ครับ	The police are on their way.  Stay where you are.
+55-035	Emergencies	Calling the Police	you	ผม ขอ แจ้ง ครับ | มี ขโมย เข้า ห้อง	I want to report a break-in at my room.
+55-036	Emergencies	Calling the Police	you	เมื่อกี้ มี คน ขโมย กระเป๋า ผม ครับ	Someone has just stolen my bag.
+55-037	Emergencies	Describing Someone	polite	เขา เป็น ผู้ชาย หรือ ผู้หญิง ครับ	Was it a man or a woman?
+55-038	Emergencies	Describing Someone	polite	เขา ใส่ เสื้อ สี อะไร ครับ	What colour shirt was he wearing?
+55-039	Emergencies	Describing Someone	everyday	สูง ประมาณ เท่าไหร่ พี่	About how tall?
+55-040	Emergencies	Describing Someone	polite	เขา ไป ทาง ไหน ครับ	Which way did he go?
+55-041	Emergencies	Describing Someone	you	เป็น ผู้ชาย ครับ | ใส่ เสื้อ สีดำ	It was a man in a black shirt.
+55-042	Emergencies	Describing Someone	you	เขา ขี่ มอเตอร์ไซค์ ไป ทาง สีลม ครับ	He rode off on a motorbike towards Silom.
+55-043	Emergencies	A Lost Item	polite	ทำ อะไร หาย ครับ	What have you lost?
+55-044	Emergencies	A Lost Item	polite	หาย ที่ไหน ครับ | จำ ได้ ไหม	Where did you lose it?  Can you remember?
+55-045	Emergencies	A Lost Item	everyday	ลืม ไว้ บน รถ ป่ะ พี่	Did you leave it in the car?
+55-046	Emergencies	A Lost Item	polite	ใน กระเป๋า มี อะไร บ้าง ครับ	What was in the bag?
+55-047	Emergencies	A Lost Item	you	ผม ทำ กระเป๋าเงิน หาย ครับ	I've lost my wallet.
+55-048	Emergencies	A Lost Item	you	ผม ลืม มือถือ ไว้ ใน รถ ครับ	I left my mobile in the car.
+55-049	Emergencies	Making a Report	polite	ต้อง ไป แจ้งความ ที่ สถานีตำรวจ ครับ	You have to go and report it at the police station.
+55-050	Emergencies	Making a Report	polite	แจ้งความ แล้ว | จะ ได้ เอกสาร หนึ่ง ใบ ครับ	When you've made the report you'll get a document.
+55-051	Emergencies	Making a Report	everyday	เอา หนังสือเดินทาง มา ด้วย นะ พี่	Bring your passport.
+55-052	Emergencies	Making a Report	polite	ถ้า เจอ ของ | ตำรวจ จะ โทร ไป ครับ	If it's found, the police will call you.
+55-053	Emergencies	Making a Report	you	ผม มา แจ้งความ ครับ | หนังสือเดินทาง หาย	I've come to make a report.  I've lost my passport.
+55-054	Emergencies	Making a Report	you	ผม ขอ เอกสาร แจ้งความ ไป ให้ ประกัน ครับ	I'd like the police report for my insurer.
+55-055	Emergencies	Fire and Alarms	polite	ไฟไหม้ ครับ | ทุกคน ออกจาก ตึก	There's a fire.  Everyone out of the building.
+55-056	Emergencies	Fire and Alarms	polite	ห้าม ใช้ ลิฟต์ ครับ | ลง บันได	Don't use the lift.  Take the stairs.
+55-057	Emergencies	Fire and Alarms	everyday	ไฟไหม้ ชั้น ไหน พี่	Which floor's the fire on?
+55-058	Emergencies	Fire and Alarms	polite	ไป ที่ ทางออก ฉุกเฉิน ครับ	Go to the emergency exit.
+55-059	Emergencies	Fire and Alarms	you	ทางออก ฉุกเฉิน อยู่ ทาง ไหน ครับ	Which way is the emergency exit?
+55-060	Emergencies	Fire and Alarms	you	ผม เห็น ไฟไหม้ ที่ ชั้น สาม ครับ	I can see a fire on the third floor.
