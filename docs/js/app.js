@@ -59,21 +59,22 @@ function toast(text) {
 function go(screen) { state.screen = screen; render(); }
 
 // ---------------------------------------------------------------- the joined clip
-async function fetchBytes(id) {
-  const res = await fetch(`audio/${id}.mp3`);
-  if (!res.ok) throw new Error(`audio/${id}.mp3: HTTP ${res.status}`);
+async function fetchBytes(id, fast) {
+  const path = fast ? `audio/fast/${id}.mp3` : `audio/${id}.mp3`;
+  const res = await fetch(path);
+  if (!res.ok) throw new Error(`${path}: HTTP ${res.status}`);
   return new Uint8Array(await res.arrayBuffer());
 }
 
 /** Fetch each different file once, then lay the files end to end in queue order. */
-async function buildClip(queue, onProgress) {
+async function buildClip(queue, fast, onProgress) {
   const unique = [...new Set(queue)];
   const files = new Map();
   let done = 0;
   const workers = Array.from({ length: 6 }, async () => {
     while (unique.length) {
       const id = unique.shift();
-      files.set(id, await fetchBytes(id));
+      files.set(id, await fetchBytes(id, fast.has(id)));
       onProgress(++done);
     }
   });
@@ -101,7 +102,7 @@ async function startSession(minutes) {
   const off = new Set(state.settings.off || []);
   const plan = buildSession(state.sentences, state.progress, today(), minutes * 60, state.settings.newPer10, Math.random, s => !off.has(s.situation));
   if (!plan.queue.length) { toast('Nothing to play: every sentence is retired or dropped.'); return; }
-  state.session = { id: uuid(), date: today(), queue: plan.queue, newIds: plan.newIds, ends: [], total: 0, pos: 0,
+  state.session = { id: uuid(), date: today(), queue: plan.queue, newIds: plan.newIds, fast: plan.fast, ends: [], total: 0, pos: 0,
     startedAt: new Date().toISOString(), hiddenTicks: 0, resumed: 0 };
   await prepare(0);
 }
@@ -111,7 +112,7 @@ async function prepare(seekTo) {
   state.building = { done: 0, of: new Set(ses.queue).size };
   go('building');
   try {
-    const clip = await buildClip(ses.queue, done => { state.building.done = done; renderBuilding(); });
+    const clip = await buildClip(ses.queue, new Set(ses.fast || []), done => { state.building.done = done; renderBuilding(); });
     ses.ends = clip.ends; ses.total = clip.total;
     releaseClip();
     state.blobUrl = URL.createObjectURL(clip.blob);
@@ -128,7 +129,7 @@ async function prepare(seekTo) {
 
 function sessionForStore() {
   const s = state.session;
-  return { id: s.id, date: s.date, queue: s.queue, newIds: s.newIds, pos: s.pos, total: s.total, startedAt: s.startedAt, hiddenTicks: s.hiddenTicks, resumed: s.resumed };
+  return { id: s.id, date: s.date, queue: s.queue, newIds: s.newIds, fast: s.fast || [], pos: s.pos, total: s.total, startedAt: s.startedAt, hiddenTicks: s.hiddenTicks, resumed: s.resumed };
 }
 
 function notePosition() {
@@ -142,13 +143,16 @@ function notePosition() {
 }
 
 function playsUpTo(ses, pos) {
-  const ends = ses.ends.length ? ses.ends : endsFromIndex(ses.queue);
+  const ends = ses.ends.length ? ses.ends : endsFromIndex(ses.queue, ses.fast);
   const complete = indexAt(ends, pos);
   const plays = {};
   for (let i = 0; i < complete; i++) plays[ses.queue[i]] = (plays[ses.queue[i]] || 0) + 1;
   return { plays, complete };
 }
-function endsFromIndex(queue) { let b = 0; return queue.map(id => (b += state.byId.get(id).bytes) / BYTES_PER_SECOND); }
+function endsFromIndex(queue, fast) {
+  const f = new Set(fast || []); let b = 0;
+  return queue.map(id => { const s = state.byId.get(id); return (b += (f.has(id) && s.fast ? s.fast : s.bytes)) / BYTES_PER_SECOND; });
+}
 
 function finishSession() {
   const ses = state.session; if (!ses) return;

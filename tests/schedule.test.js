@@ -2,7 +2,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
-import { INTERVALS, addDays, buildSession, credit, applyMark, status, summary, seconds } from '../docs/js/schedule.js';
+import { INTERVALS, FAST_FROM, isFast, addDays, buildSession, credit, applyMark, status, summary, seconds } from '../docs/js/schedule.js';
 
 const DATA = JSON.parse(readFileSync(new URL('../docs/data/sentences.json', import.meta.url), 'utf8'));
 const S = DATA.sentences;
@@ -42,10 +42,17 @@ test('credit: one step a day, and the due date follows the intervals', () => {
   assert.equal(p.a.due, '2027-01-05');                   // third interval is two days
 });
 
-test('a sentence retires after it has been heard on eight days', () => {
-  let p = {}, day = '2027-01-01';
-  for (let i = 0; i < INTERVALS.length; i++) { p = credit(p, { a: 1 }, day); day = p.a.due; }
+test('a sentence is heard after every gap, at full speed after the last two, then retires', () => {
+  let p = {}, day = '2027-01-01'; const gaps = [], fast = [];
+  for (let i = 0; i <= INTERVALS.length; i++) {
+    fast.push(isFast(p.a)); const before = day;
+    p = credit(p, { a: 1 }, day);
+    if (i < INTERVALS.length) { assert.equal(status(p.a), 'active'); day = p.a.due; gaps.push((Date.parse(day) - Date.parse(before)) / 864e5); }
+  }
+  assert.deepEqual(gaps, [1, 1, 2, 3, 5, 8, 13, 21, 34, 55]);
   assert.equal(status(p.a), 'retired');
+  assert.equal(FAST_FROM, 9);
+  assert.deepEqual(fast, [false, false, false, false, false, false, false, false, false, true, true]);
 });
 
 test('second day: due sentences come back and new ones are added', () => {
@@ -92,4 +99,21 @@ test('new sentences come only from the situations allowed; started ones still re
   assert.deepEqual(plan.newIds.sort(), ['b1', 'b2']);
   assert.ok(plan.queue.includes('a1'), 'the started sentence from A is still reviewed');
   assert.ok(!plan.queue.includes('a2'), 'the unstarted sentence from A is left alone');
+});
+
+test('a full-speed sentence is planned by the length of its full-speed file', () => {
+  const list = [{ id: 'a', situation: 'A', bytes: 60000, fast: 48000 }, { id: 'b', situation: 'A', bytes: 60000 }];
+  const rec = n => ({ n, last: '2027-01-01', due: '2027-02-01', plays: n, dropped: false });
+  const plan = buildSession(list, { a: rec(9), b: rec(9) }, '2027-02-01', 18, 8, () => 0.5);
+  assert.deepEqual(plan.fast, ['a']);                    // b has no full-speed file, so it stays at the slow one
+  assert.equal(plan.seconds, 18);                        // 8 s for a, 10 s for b
+  assert.equal(seconds(list[0], true), 8);
+});
+
+test('hearing a sentence before it is due earns no step', () => {
+  let p = credit({}, { a: 2 }, '2027-01-01');            // new: step 1, due on the 2nd
+  p = credit(p, { a: 1 }, '2027-01-02');                 // due: step 2, due on the 3rd
+  p = credit(p, { a: 1 }, '2027-01-03');                 // due: step 3, due on the 5th
+  p = credit(p, { a: 3 }, '2027-01-04');                 // early: plays counted, nothing else
+  assert.equal(p.a.n, 3); assert.equal(p.a.due, '2027-01-05'); assert.equal(p.a.plays, 7);
 });

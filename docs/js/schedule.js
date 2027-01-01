@@ -2,15 +2,19 @@
 // Pure functions, no DOM and no storage, so they can be tested with node.
 //
 // A sentence's record: { n, last, due, plays, dropped }
-//   n       days on which it has been heard
+//   n       steps earned: days on which it was heard when new or due
 //   last    the last such day (YYYY-MM-DD)
 //   due     the day it is next due
 //   plays   every play, for interest only
 //   dropped true once Andy has marked it "Drop"
-// A sentence with no record is new.  It retires when n reaches INTERVALS.length.
+// A sentence with no record is new.  It retires once it has been heard after the last gap: n > INTERVALS.length.
+// From FAST_FROM listening days onwards it is played from its full-speed file, where there is one.
 
 /** Days until a sentence is due again after the nth day on which it was heard. */
-export const INTERVALS = [1, 1, 2, 3, 5, 8, 13, 21];
+export const INTERVALS = [1, 1, 2, 3, 5, 8, 13, 21, 34, 55];
+/** A sentence already heard on this many days is played at 100% speed: the hearings after the 34- and 55-day gaps. */
+export const FAST_FROM = 9;
+export function isFast(rec) { return !!rec && rec.n >= FAST_FROM; }
 /** Every audio file is 48 kbit/s constant bit rate: 6000 bytes a second, exactly. */
 export const BYTES_PER_SECOND = 6000;
 
@@ -21,13 +25,14 @@ export function addDays(dateStr, days) {
   return `${t.getUTCFullYear()}-${p(t.getUTCMonth() + 1)}-${p(t.getUTCDate())}`;
 }
 
-export function seconds(sentence) { return sentence.bytes / BYTES_PER_SECOND; }
+/** Length of a sentence's file; `fast` asks for the full-speed file, used if the sentence has one. */
+export function seconds(sentence, fast = false) { return (fast && sentence.fast ? sentence.fast : sentence.bytes) / BYTES_PER_SECOND; }
 
 /** new | active | retired | dropped */
 export function status(rec) {
   if (!rec) return 'new';
   if (rec.dropped) return 'dropped';
-  if (rec.n >= INTERVALS.length) return 'retired';
+  if (rec.n > INTERVALS.length) return 'retired';
   return 'active';
 }
 
@@ -56,9 +61,10 @@ function shuffled(list, rng) {
  *      first pass, a few sentences apart.
  *   3. If time is left: active sentences not yet due and not heard today, soonest due first.
  *   4. If time is still left: the same set again in a fresh random order, pass after pass, until the time is filled.
- * Returns { queue: [ids in play order], newIds, seconds }.
+ * Returns { queue: [ids in play order], newIds, seconds, fast: [ids to play from the full-speed file] }.
  */
 export function buildSession(sentences, progress, today, targetSeconds, newPer10, rng = Math.random, allowNew = null) {
+  const sec = s => seconds(s, isFast(progress[s.id]));
   const order = new Map(sentences.map((s, i) => [s.id, i]));
   const byId = new Map(sentences.map(s => [s.id, s]));
   const active = sentences.filter(s => status(progress[s.id]) === 'active');
@@ -70,13 +76,13 @@ export function buildSession(sentences, progress, today, targetSeconds, newPer10
 
   let used = 0;
   const reviews = [], news = [];
-  for (const s of due) { if (used + seconds(s) > targetSeconds) break; reviews.push(s); used += seconds(s); }
+  for (const s of due) { if (used + sec(s) > targetSeconds) break; reviews.push(s); used += sec(s); }
   const maxNew = Math.max(1, Math.round(targetSeconds / 600 * newPer10));
   for (const s of fresh) {
-    if (news.length >= maxNew || used + 2 * seconds(s) > targetSeconds) break;
-    news.push(s); used += 2 * seconds(s);
+    if (news.length >= maxNew || used + 2 * sec(s) > targetSeconds) break;
+    news.push(s); used += 2 * sec(s);
   }
-  for (const s of early) { if (used + seconds(s) > targetSeconds) break; reviews.push(s); used += seconds(s); }
+  for (const s of early) { if (used + sec(s) > targetSeconds) break; reviews.push(s); used += sec(s); }
 
   // First pass: a new sentence, two reviews, the new sentence again, and so on.
   const first = [];
@@ -101,18 +107,18 @@ export function buildSession(sentences, progress, today, targetSeconds, newPer10
     let added = false;
     for (const id of shuffled(set, rng)) {
       if (queue[queue.length - 1] === id) continue;
-      const d = seconds(byId.get(id));
+      const d = sec(byId.get(id));
       if (used + d > targetSeconds) continue;
       queue.push(id); used += d; added = true;
     }
     if (!added) break;
   }
-  return { queue, newIds: news.map(s => s.id), seconds: used };
+  return { queue, newIds: news.map(s => s.id), seconds: used, fast: [...new Set(queue)].filter(id => isFast(progress[id]) && byId.get(id).fast) };
 }
 
 /**
  * Record a day's listening.  `plays` maps id -> times heard in the session.
- * A sentence moves one step along the schedule at most once a day.  Returns a new progress object.
+ * A sentence moves one step along the schedule at most once a day, and only when it is new or due.  Returns a new progress object.
  */
 export function credit(progress, plays, today) {
   const out = { ...progress };
@@ -120,7 +126,9 @@ export function credit(progress, plays, today) {
     if (!count) continue;
     const old = out[id] || { n: 0, last: null, due: today, plays: 0, dropped: false };
     const rec = { ...old, plays: (old.plays || 0) + count };
-    if (rec.last !== today) { rec.n = old.n + 1; rec.last = today; rec.due = dueAfter(rec.n, today); }
+    // A step is earned only on or after the day the sentence is due.  Heard early, as a filler, it keeps its date:
+    // otherwise spare listening time would carry a sentence up the ladder a step a day and undo the spacing.
+    if (rec.last !== today && (!out[id] || old.due <= today)) { rec.n = old.n + 1; rec.last = today; rec.due = dueAfter(rec.n, today); }
     out[id] = rec;
   }
   return out;
@@ -136,6 +144,6 @@ export function applyMark(rec, mark, today) {
   if (!rec || mark === 'ok') return rec;
   if (mark === 'drop') return { ...rec, dropped: true };
   if (mark === 'more') return { ...rec, n: Math.max(1, rec.n - 2), due: addDays(today, 1) };
-  if (mark === 'less') { const n = Math.min(INTERVALS.length, rec.n + 2); return { ...rec, n, due: dueAfter(n, today) }; }
+  if (mark === 'less') { const n = Math.min(INTERVALS.length + 1, rec.n + 2); return { ...rec, n, due: dueAfter(n, today) }; }
   return rec;
 }
