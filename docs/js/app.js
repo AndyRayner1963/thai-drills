@@ -478,8 +478,12 @@ function render() {
     loading: () => [h('main.main', h('p.hint', 'Loading…'))],
     error: () => [h('main.main', h('div.banner.bad', state.error))] };
   if (state.screen !== 'settings') state.confirmReset = false;
+  // Drawing the same screen again (after a mark, a switch or a tick) must leave the list where it was scrolled to.
+  const before = $app.dataset.screen === state.screen ? $app.querySelector('.main') : null;
+  const top = before ? before.scrollTop : 0;
   $app.replaceChildren(...screens[state.screen]());
   $app.dataset.screen = state.screen;
+  if (top) { const main = $app.querySelector('.main'); if (main) main.scrollTop = top; }
   if (state.screen === 'player') renderPlayerLive();
 }
 

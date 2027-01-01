@@ -113,6 +113,15 @@ with sync_playwright() as p:
     page.wait_for_function("t => __drills.audio.currentTime > t || __drills.audio.ended", arg=plan["total"] - 1.5, timeout=15000)
     page.click('[data-action="finish"]'); page.wait_for_selector('[data-action="save-review"]')
     assert page.get_attribute(f'.rev[data-id="{quick}"] .speed', "aria-pressed") == "true"          # the review shows the switch as it stands
+    # Pressing a button far down a long review must not throw the list back to the top.
+    last = list(dict.fromkeys(plan["queue"]))[-1]
+    page.eval_on_selector(f'.rev[data-id="{last}"]', "el => el.scrollIntoView()")
+    down = page.evaluate("() => document.querySelector('.main').scrollTop")
+    assert down > 400, down
+    page.click(f'.rev[data-id="{last}"] [data-mark="more"]'); page.click(f'.rev[data-id="{last}"] .speed')
+    assert abs(page.evaluate("() => document.querySelector('.main').scrollTop") - down) < 2
+    assert page.get_attribute(f'.rev[data-id="{last}"] .speed', "aria-pressed") == "true"
+    page.click(f'.rev[data-id="{last}"] .speed'); page.click(f'.rev[data-id="{last}"] [data-mark="ok"]')
     assert page.get_attribute(f'.rev[data-id="{plan["queue"][0]}"] .speed', "aria-pressed") == "false"
     page.click('[data-action="save-review"]'); page.wait_for_selector('[data-action="build"]')
 
@@ -138,6 +147,13 @@ with sync_playwright() as p:
     page.click(f'{row} .pickmain')
     other = page.query_selector_all('.pick .speed')[-1]
     assert other.is_disabled()                                                                        # nothing started there: nothing to switch
+    bottom = page.query_selector_all('.pick .pickmain')[-1]
+    bottom.scroll_into_view_if_needed()
+    down = page.evaluate("() => document.querySelector('.main').scrollTop")
+    assert down > 400, down
+    bottom.click()                                                                                    # a tick far down the list leaves it where it was
+    assert abs(page.evaluate("() => document.querySelector('.main').scrollTop") - down) < 2
+    page.query_selector_all('.pick .pickmain')[-1].click()
     assert not errors, errors
     browser.close()
 srv.shutdown()
