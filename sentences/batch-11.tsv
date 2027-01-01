@@ -76,7 +76,7 @@ id	situation	family	form	thai	english
 52-015	Family and Friends	Questions About You	everyday	อายุ เท่าไหร่ แล้ว	How old are you now?
 52-016	Family and Friends	Questions About You	polite	อยู่ เมืองไทย นาน หรือยัง ครับ	Have you been in Thailand long?
 52-017	Family and Friends	Questions About You	you	ผม มา จาก อังกฤษ ครับ | ตอนนี้ อยู่ กรุงเทพฯ	I'm from England.  I live in Bangkok now.
-52-018	Family and Friends	Questions About You	you	ผม เกษียณ แล้ว ครับ | เมื่อก่อน ทำงาน บริษัท	I'm retired.  I used to work for a company.
+52-018	Family and Friends	Questions About You	you	ผม เกษียณ แล้ว ครับ | เมื่อก่อน เป็น เจ้าของ บริษัท ที่ อังกฤษ	I'm retired.  I used to own a company in England.
 52-019	Family and Friends	Questions Asked Through Her	polite	ถาม เขา หน่อย | ว่า กิน เผ็ด ได้ ไหม ครับ	Ask him whether he can eat spicy food.
 52-020	Family and Friends	Questions Asked Through Her	polite	เขา ฟัง ภาษาไทย รู้เรื่อง ไหม ครับ	Does he understand Thai when he hears it?
 52-021	Family and Friends	Questions Asked Through Her	everyday	เขา ชอบ เมืองไทย มั้ย	Does he like Thailand?
@@ -107,12 +107,12 @@ id	situation	family	form	thai	english
 52-046	Family and Friends	Her Friends	polite	ครั้ง หน้า ไป กินข้าว ด้วย กัน อีก นะ ครับ	Let's eat together again next time.
 52-047	Family and Friends	Her Friends	you	เรา เจอ กัน ที่ กรุงเทพฯ ครับ	We met in Bangkok.
 52-048	Family and Friends	Her Friends	you	ยินดี ที่ ได้ เจอ ทุกคน ครับ	It's good to meet you all.
-52-049	Family and Friends	Marriage and the Future	polite	จะ แต่งงาน กัน เมื่อไหร่ ครับ	When are you two getting married?
-52-050	Family and Friends	Marriage and the Future	polite	จะ อยู่ เมืองไทย อีก นาน ไหม ครับ	Will you be staying in Thailand for a long time?
-52-051	Family and Friends	Marriage and the Future	everyday	มี ลูก กี่ คน แล้ว	How many children do you have?
-52-052	Family and Friends	Marriage and the Future	polite	ดูแล ลูกสาว ผม ดีๆ นะ ครับ	Take good care of my daughter.
-52-053	Family and Friends	Marriage and the Future	you	เรา ยัง ไม่ ได้ คิด เรื่อง แต่งงาน ครับ	We haven't thought about marriage yet.
-52-054	Family and Friends	Marriage and the Future	you	ผม จะ ดูแล เขา อย่าง ดี ครับ	I'll take good care of her.
+52-049	Family and Friends	The Future	polite	ปี หน้า จะ กลับ อังกฤษ ไหม ครับ	Will you go back to England next year?
+52-050	Family and Friends	The Future	polite	จะ อยู่ เมืองไทย อีก นาน ไหม ครับ	Will you be staying in Thailand for a long time?
+52-051	Family and Friends	The Future	everyday	มี ลูก กี่ คน แล้ว	How many children do you have?
+52-052	Family and Friends	The Future	polite	ดูแล ลูกสาว ผม ดีๆ นะ ครับ	Take good care of my daughter.
+52-053	Family and Friends	The Future	you	ผม จะ อยู่ เมืองไทย อีก นาน ครับ | ผม ชอบ ที่ นี่	I'll be in Thailand for a long time.  I like it here.
+52-054	Family and Friends	The Future	you	ผม จะ ดูแล เขา อย่าง ดี ครับ	I'll take good care of her.
 52-055	Family and Friends	Leaving	polite	กลับ ดีๆ นะ ครับ | ขับรถ ระวัง	Safe journey home.  Drive carefully.
 52-056	Family and Friends	Leaving	polite	มา เที่ยว อีก นะ ครับ	Come and visit again.
 52-057	Family and Friends	Leaving	everyday	ถึง บ้าน แล้ว โทร บอก ด้วย	Call to say when you're home.
