@@ -161,11 +161,12 @@ export function applyMark(rec, mark, today) {
 
 /**
  * Revision of one situation: every sentence in it that has been started and not dropped, finished ones
- * included, once each in a random order.  It reads the progress and changes nothing: a revision earns no
- * steps and leaves no record.
+ * included, once each in a random order.  With `all`, the sentences not yet started as well, for a run through
+ * a whole situation; dropped ones stay out.  It reads the progress and changes nothing: a revision earns no
+ * steps and leaves no record, so a sentence not yet started is still new afterwards.
  */
-export function revisionQueue(sentences, progress, situation, rand = Math.random) {
-  const ids = sentences.filter(s => s.situation === situation && progress[s.id] && !progress[s.id].dropped).map(s => s.id);
+export function revisionQueue(sentences, progress, situation, rand = Math.random, all = false) {
+  const ids = sentences.filter(s => s.situation === situation && (progress[s.id] ? !progress[s.id].dropped : all)).map(s => s.id);
   for (let i = ids.length - 1; i > 0; i--) { const j = Math.floor(rand() * (i + 1)); [ids[i], ids[j]] = [ids[j], ids[i]]; }
   return ids;
 }

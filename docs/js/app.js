@@ -132,10 +132,11 @@ async function prepare(seekTo) {
   }
 }
 
-// A revision of one situation: the sentences already started, once each, shuffled.  The session is held in
-// memory only and a session in hand stays saved, untouched, for afterwards.
+// A revision of one situation: the sentences already started (or all of them, by the choice on the Revise
+// screen), once each, shuffled.  The session is held in memory only and a session in hand stays saved,
+// untouched, for afterwards.
 async function startRevision(situation) {
-  const queue = revisionQueue(state.sentences, state.progress, situation);
+  const queue = revisionQueue(state.sentences, state.progress, situation, Math.random, !!state.settings.reviseAll);
   if (!queue.length) { toast('Nothing to revise there yet.'); return; }
   state.session = { id: 'revision', revise: true, situation, date: today(), queue, newIds: [], fast: state.settings.reviseFast ? queue : [],
     ends: [], total: 0, pos: 0, startedAt: new Date().toISOString(), hiddenTicks: 0, resumed: 0 };
@@ -356,10 +357,11 @@ function situations() {
 
 // Choose a situation to revise.  Each row says how many sentences it would play and for how long.
 function revise() {
-  const fast = !!state.settings.reviseFast;
-  const setFastAll = on => { store.saveSettings({ reviseFast: on }); state.settings = store.settings(); render(); };
+  const fast = !!state.settings.reviseFast, all = !!state.settings.reviseAll;
+  const choose = patch => { store.saveSettings(patch); state.settings = store.settings(); render(); };
+  const setFastAll = on => choose({ reviseFast: on });
   const rows = situationList().map(x => {
-    const ids = revisionQueue(state.sentences, state.progress, x.name, () => 0);
+    const ids = revisionQueue(state.sentences, state.progress, x.name, () => 0, all);
     const secs = ids.reduce((n, id) => { const s = state.byId.get(id); return n + (fast && s.fast ? s.fast : s.bytes); }, 0) / BYTES_PER_SECOND;
     return h('div.pick' + (ids.length ? '.on' : ''), { 'data-situation': x.name },
       h('button.pickmain', { type: 'button', 'data-action': 'revise-start', disabled: !ids.length, onclick: () => startRevision(x.name) },
@@ -370,7 +372,10 @@ function revise() {
   return [
     h('header.head.withback', h('button.back', { type: 'button', 'data-action': 'home', onclick: () => go('home') }, '‹ Back'), h('div.titles', h('h1', 'Revise'))),
     h('main.main.pad-bottom',
-      h('p.hint', 'Plays the sentences you have started in one situation, finished ones included, once each in a random order.  Nothing is recorded: no steps are earned, no session is saved, and a session in hand is left as it is.'),
+      h('p.hint', 'Plays one situation, once each in a random order: the sentences you have started, finished ones included, or all of them.  Nothing is recorded: no steps are earned, no session is saved, and a sentence you have not started stays not started.'),
+      h('p.section-title', 'Sentences'),
+      h('div.seg', h('button' + (all ? '' : '.on'), { type: 'button', 'data-revise-set': 'started', onclick: () => choose({ reviseAll: false }) }, 'Started'),
+        h('button' + (all ? '.on' : ''), { type: 'button', 'data-revise-set': 'all', onclick: () => choose({ reviseAll: true }) }, 'All')),
       h('p.section-title', 'Speed'),
       h('div.seg', h('button' + (fast ? '' : '.on'), { type: 'button', 'data-revise-speed': '80', onclick: () => setFastAll(false) }, '80%'),
         h('button' + (fast ? '.on' : ''), { type: 'button', 'data-revise-speed': '100', onclick: () => setFastAll(true) }, '100%')),

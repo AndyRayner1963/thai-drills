@@ -161,6 +161,10 @@ test('a revision plays the started sentences of one situation once each, and cha
   assert.equal(JSON.stringify(progress), before);
   assert.deepEqual(revisionQueue(list, progress, 'C'), []);
   assert.deepEqual(revisionQueue(list, {}, 'A'), []);
+  // With `all`: the one never started joins; the dropped one stays out; still nothing changes.
+  assert.deepEqual([...revisionQueue(list, progress, 'A', () => 0.5, true)].sort(), ['a1', 'a3', 'a4', 'a5']);
+  assert.equal(revisionQueue(list, {}, 'A', Math.random, true).length, 5);
+  assert.equal(JSON.stringify(progress), before);
   // The order is random: over many draws every sentence turns up first.
   const firsts = new Set(); for (let i = 0; i < 200; i++) firsts.add(revisionQueue(list, progress, 'A')[0]);
   assert.equal(firsts.size, 3);

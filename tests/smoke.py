@@ -162,6 +162,7 @@ with sync_playwright() as p:
     before = snapshot()
     prog = json.loads(before[0])
     want = sorted(i for i, r in prog.items() if i.startswith(first_no) and not r["dropped"])
+    all_first = page.evaluate("name => __drills.state.sentences.filter(s => s.situation === name).map(s => s.id)", first)
     assert slow not in want and quick in want and len(want) >= 3, want
     page.click('[data-action="revise"]'); page.wait_for_selector('[data-revise-speed="80"]')
     row = f'.pick[data-situation="{first}"]'
@@ -196,7 +197,24 @@ with sync_playwright() as p:
         page.click('[data-action="revise"]'); page.wait_for_selector('[data-revise-speed="100"]')
     assert len(orders) > 1, orders
     assert fetched and all(f.startswith("audio/fast/") for f in fetched), fetched[:6]
-    page.click('[data-revise-speed="80"]'); page.click('[data-action="home"]'); page.wait_for_selector('[data-action="build"]')
+    page.click('[data-revise-speed="80"]')
+    # All: a situation with nothing started can be played through, and its sentences are still not started afterwards.
+    page.click('[data-revise-set="all"]')
+    last_row = page.query_selector_all('.pick')[-1]; last_name = last_row.get_attribute("data-situation")
+    assert "60 sentences" in last_row.inner_text() and not last_row.query_selector('.pickmain').is_disabled()
+    assert f"{len(want) + sum(1 for s in all_first if s not in prog)} sentences" in page.inner_text(row)      # started and not started; the dropped one stays out
+    last_row.query_selector('.pickmain').click(); page.wait_for_selector('[data-action="play"]', timeout=60000)
+    q = page.evaluate("() => __drills.state.session.queue")
+    assert len(q) == 60 and len(set(q)) == 60 and not any(i in prog for i in q)
+    page.click('[data-action="play"]')
+    page.wait_for_function("() => __drills.audio.currentTime > 1 && !__drills.audio.paused", timeout=15000)
+    page.evaluate("() => { __drills.audio.currentTime = __drills.state.session.total - 2; }")
+    page.wait_for_function("() => __drills.audio.ended", timeout=15000)
+    page.click('[data-action="finish"]'); page.wait_for_selector('[data-action="build"]')
+    assert snapshot() == before
+    page.click('[data-action="revise"]'); page.click('[data-revise-set="started"]')
+    assert page.query_selector_all('.pick .pickmain')[-1].is_disabled()
+    page.click('[data-action="home"]'); page.wait_for_selector('[data-action="build"]')
     base = snapshot()
     assert base[:2] == before[:2]
 
