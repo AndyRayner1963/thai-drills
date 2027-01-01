@@ -128,6 +128,7 @@ with sync_playwright() as p:
     # The 100% switch for a whole situation: every started sentence still in rotation, and back again.
     page.click('[data-action="situations"]'); page.wait_for_selector('.pick')
     first = page.evaluate("() => __drills.state.sentences[0].situation")
+    first_no = page.evaluate("() => __drills.state.sentences[0].id.slice(0, 3)")
     row = f'.pick[data-situation="{first}"]'
     def live_fast():
         return page.evaluate("""name => { const st = __drills.state; const p = JSON.parse(localStorage.getItem('thai-drills.progress'));
@@ -154,6 +155,64 @@ with sync_playwright() as p:
     bottom.click()                                                                                    # a tick far down the list leaves it where it was
     assert abs(page.evaluate("() => document.querySelector('.main').scrollTop") - down) < 2
     page.query_selector_all('.pick .pickmain')[-1].click()
+
+    # Revise a situation: the started sentences of one situation, once each, and nothing at all recorded.
+    page.click('[data-action="home"]'); page.wait_for_selector('[data-action="build"]')
+    snapshot = lambda: page.evaluate("() => ['progress', 'pending', 'session'].map(k => localStorage.getItem('thai-drills.' + k))")
+    before = snapshot()
+    prog = json.loads(before[0])
+    want = sorted(i for i, r in prog.items() if i.startswith(first_no) and not r["dropped"])
+    assert slow not in want and quick in want and len(want) >= 3, want
+    page.click('[data-action="revise"]'); page.wait_for_selector('[data-revise-speed="80"]')
+    row = f'.pick[data-situation="{first}"]'
+    assert f"{len(want)} sentences" in page.inner_text(row)
+    assert page.query_selector_all('.pick .pickmain')[-1].is_disabled()                              # nothing started there
+    shot(page, "8-revise")
+    fetched.clear()
+    page.click(f'{row} .pickmain'); page.wait_for_selector('[data-action="play"]', timeout=30000)
+    ses = page.evaluate("() => ({revise: __drills.state.session.revise, queue: __drills.state.session.queue, fast: __drills.state.session.fast, total: __drills.state.session.total})")
+    assert ses["revise"] is True and sorted(ses["queue"]) == want and ses["fast"] == [], ses
+    assert not [f for f in fetched if f.startswith("audio/fast/")], fetched[:6]                       # 80% files, whatever the switches say
+    assert "Revision" in page.inner_text("header") and "Nothing is recorded" in page.inner_text("main")
+    page.click('[data-action="play"]')
+    page.wait_for_function("() => __drills.audio.currentTime > 1 && !__drills.audio.paused", timeout=15000)
+    assert abs(page.evaluate("() => __drills.audio.duration") - ses["total"]) < 1.5
+    page.evaluate("t => { __drills.audio.currentTime = t; }", ses["total"] - 2)
+    page.wait_for_function("() => __drills.audio.ended", timeout=15000)
+    page.wait_for_timeout(4500)                                                                       # past the player's own save interval
+    shot(page, "9-revision-player")
+    assert snapshot() == before                                                                       # heard to the end: still nothing saved
+    page.click('[data-action="finish"]'); page.wait_for_selector('[data-action="build"]')
+    assert snapshot() == before and page.evaluate("() => __drills.state.session") is None
+    assert page.is_enabled('[data-action="build"]')
+    # At 100%, and a second time in another order.
+    page.click('[data-action="revise"]'); page.click('[data-revise-speed="100"]')
+    fetched.clear(); orders = set()
+    for _ in range(6):
+        page.click(f'{row} .pickmain'); page.wait_for_selector('[data-action="play"]', timeout=30000)
+        q = page.evaluate("() => __drills.state.session.queue"); orders.add(tuple(q))
+        assert sorted(q) == want and sorted(page.evaluate("() => __drills.state.session.fast")) == want
+        page.click('[data-action="finish"]'); page.wait_for_selector('[data-action="build"]')
+        page.click('[data-action="revise"]'); page.wait_for_selector('[data-revise-speed="100"]')
+    assert len(orders) > 1, orders
+    assert fetched and all(f.startswith("audio/fast/") for f in fetched), fetched[:6]
+    page.click('[data-revise-speed="80"]'); page.click('[data-action="home"]'); page.wait_for_selector('[data-action="build"]')
+    base = snapshot()
+    assert base[:2] == before[:2]
+
+    # A session in hand is left exactly as it was by a revision.
+    page.click('[data-action="build"]'); page.wait_for_selector('[data-action="play"]', timeout=30000)
+    page.click('[data-action="play"]')
+    page.wait_for_function("() => __drills.audio.currentTime > 2", timeout=15000)
+    page.click('[data-action="play"]')
+    page.reload(); page.wait_for_selector('[data-action="resume"]')
+    held = snapshot(); assert held[2] is not None
+    page.click('[data-action="revise"]'); page.click(f'{row} .pickmain'); page.wait_for_selector('[data-action="play"]', timeout=30000)
+    page.click('[data-action="play"]')
+    page.wait_for_function("() => __drills.audio.currentTime > 1", timeout=15000)
+    page.wait_for_timeout(4500)
+    page.click('[data-action="finish"]'); page.wait_for_selector('[data-action="resume"]')
+    assert snapshot() == held
     assert not errors, errors
     browser.close()
 srv.shutdown()

@@ -158,3 +158,14 @@ export function applyMark(rec, mark, today) {
   if (mark === 'less') { const n = Math.min(INTERVALS.length + 1, rec.n + 2); return { ...rec, n, due: dueAfter(n, today) }; }
   return rec;
 }
+
+/**
+ * Revision of one situation: every sentence in it that has been started and not dropped, finished ones
+ * included, once each in a random order.  It reads the progress and changes nothing: a revision earns no
+ * steps and leaves no record.
+ */
+export function revisionQueue(sentences, progress, situation, rand = Math.random) {
+  const ids = sentences.filter(s => s.situation === situation && progress[s.id] && !progress[s.id].dropped).map(s => s.id);
+  for (let i = ids.length - 1; i > 0; i--) { const j = Math.floor(rand() * (i + 1)); [ids[i], ids[j]] = [ids[j], ids[i]]; }
+  return ids;
+}

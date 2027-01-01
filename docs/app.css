@@ -122,3 +122,8 @@ progress::-moz-progress-bar { background: var(--go); }
 .speed.some { border-color: #7a4a26; border-style: dashed; color: var(--go); }
 .speed.fixed { opacity: .55; }
 .speed:disabled:not(.on):not(.some) { opacity: .45; }
+
+/* revise a situation */
+.pick .chev { flex: none; margin: 0 14px 0 8px; color: var(--go); font-size: 13px; }
+.pickmain:disabled { opacity: .45; }
+.pickmain .names { flex: 1; }

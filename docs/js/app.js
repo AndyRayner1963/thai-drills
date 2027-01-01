@@ -8,8 +8,11 @@
 //   3. One <audio> element plays the clip.  The phone treats it like a podcast, so it should keep playing
 //      with the screen locked: no script has to run to move from one sentence to the next.
 //   4. Where playback has reached tells the app which sentences were heard.  Finish opens the review.
+//
+// A revision is the same clip and player for one situation, with a session marked `revise`.  Nothing about it is
+// kept: it is never saved on the phone, earns no steps and leaves no session record.
 
-import { buildSession, credit, applyMark, summary, status, isFast, fastBySchedule, setFast, BYTES_PER_SECOND } from './schedule.js';
+import { buildSession, credit, applyMark, summary, status, isFast, fastBySchedule, setFast, revisionQueue, BYTES_PER_SECOND } from './schedule.js';
 import { store } from './store.js';
 import { getRepo, getFile, putFile } from './github.js';
 
@@ -21,11 +24,11 @@ const audio = new Audio();
 audio.preload = 'auto';
 
 const state = {
-  screen: 'loading',      // loading | home | building | player | review | settings | error
+  screen: 'loading',      // loading | home | building | player | review | settings | situations | revise | error
   sentences: [], byId: new Map(),
   progress: store.progress(),
   settings: store.settings(),
-  session: null,           // { id, date, queue, ends[], total, pos, startedAt, hiddenTicks, resumed }
+  session: null,           // { id, date, queue, ends[], total, pos, startedAt, hiddenTicks, resumed }; a revision adds { revise: true, situation }
   blobUrl: null,
   marks: {},               // review screen: id -> more | ok | less | drop
   speeds: {},              // review screen: id -> true (100%) | false (80%), for the switches pressed
@@ -119,13 +122,37 @@ async function prepare(seekTo) {
     state.blobUrl = URL.createObjectURL(clip.blob);
     audio.src = state.blobUrl;
     state.seekTo = seekTo;
-    store.saveSession(sessionForStore());
+    keep();
+    nameClip();
     go('player');
   } catch (e) {
-    if (!store.session()) state.session = null;      // a new session that never loaded; a saved one stays on offer
+    if (ses.revise || !store.session()) state.session = null;      // a new session that never loaded; a saved one stays on offer
     state.error = `The audio could not be loaded (${e.message}).  Check the connection and try again.`;
     go('home');
   }
+}
+
+// A revision of one situation: the sentences already started, once each, shuffled.  The session is held in
+// memory only and a session in hand stays saved, untouched, for afterwards.
+async function startRevision(situation) {
+  const queue = revisionQueue(state.sentences, state.progress, situation);
+  if (!queue.length) { toast('Nothing to revise there yet.'); return; }
+  state.session = { id: 'revision', revise: true, situation, date: today(), queue, newIds: [], fast: state.settings.reviseFast ? queue : [],
+    ends: [], total: 0, pos: 0, startedAt: new Date().toISOString(), hiddenTicks: 0, resumed: 0 };
+  await prepare(0);
+}
+function endRevision() {
+  releaseClip(); state.session = null;
+  go('home');
+  toast('Revision finished.  Nothing was recorded.');
+}
+
+/** Save the session in hand on the phone.  A revision is never saved. */
+function keep() { if (state.session && !state.session.revise) store.saveSession(sessionForStore()); }
+function nameClip() {
+  if (!('mediaSession' in navigator)) return;
+  const ses = state.session;
+  try { navigator.mediaSession.metadata = new MediaMetadata({ title: 'Thai Drills', artist: ses && ses.revise ? `Revision · ${ses.situation}` : 'Listening session' }); } catch { /* optional */ }
 }
 
 function sessionForStore() {
@@ -139,7 +166,7 @@ function notePosition() {
   const t = audio.currentTime || 0;
   if (t > ses.pos) ses.pos = t;
   if (document.hidden) ses.hiddenTicks++;
-  if (!notePosition.last || Date.now() - notePosition.last > 4000) { notePosition.last = Date.now(); store.saveSession(sessionForStore()); }
+  if (!notePosition.last || Date.now() - notePosition.last > 4000) { notePosition.last = Date.now(); keep(); }
   renderPlayerLive();
 }
 
@@ -158,8 +185,9 @@ function endsFromIndex(queue, fast) {
 function finishSession() {
   const ses = state.session; if (!ses) return;
   audio.pause();
+  if (ses.revise) return endRevision();
   if ((audio.currentTime || 0) > ses.pos) ses.pos = audio.currentTime;
-  store.saveSession(sessionForStore());
+  keep();
   state.marks = {}; state.speeds = {};
   go('review');
 }
@@ -237,7 +265,7 @@ function renderStrip() { const old = document.getElementById('strip'); if (old) 
 
 function home() {
   const sum = summary(state.sentences, state.progress, today());
-  const saved = state.session || store.session();
+  const saved = (state.session && !state.session.revise ? state.session : null) || store.session();
   const kids = [];
   if (state.error) { kids.push(h('div.banner.bad', state.error)); state.error = ''; }
   if (saved && saved.queue && saved.queue.length) {
@@ -260,6 +288,8 @@ function home() {
   kids.push(h('button.big', { type: 'button', 'data-action': 'build', disabled: !!(saved && saved.queue && saved.queue.length), onclick: () => startSession(state.settings.minutes) }, 'Build session'));
   kids.push(h('p.hint', waiting ? `Up to ${Math.round(state.settings.minutes / 10 * state.settings.newPer10)} new sentences, after any that are due.  Stop whenever you like: the app counts only what you heard.`
     : 'No new sentences are left in the ticked situations, so a session will be reviews only.  Tick more situations to start new ones.'));
+  kids.push(h('button.btn.secondary.pickrow', { type: 'button', 'data-action': 'revise', onclick: () => go('revise') },
+    h('span', 'Revise a situation'), h('span.muted', 'not recorded  ›')));
   return [
     h('header.head', h('div.titles', h('h1', 'Thai Drills'), h('p', `${sum.total} sentences`)),
       h('button.end', { type: 'button', 'data-action': 'settings', onclick: () => go('settings') }, 'Settings')),
@@ -324,6 +354,31 @@ function situations() {
   ];
 }
 
+// Choose a situation to revise.  Each row says how many sentences it would play and for how long.
+function revise() {
+  const fast = !!state.settings.reviseFast;
+  const setFastAll = on => { store.saveSettings({ reviseFast: on }); state.settings = store.settings(); render(); };
+  const rows = situationList().map(x => {
+    const ids = revisionQueue(state.sentences, state.progress, x.name, () => 0);
+    const secs = ids.reduce((n, id) => { const s = state.byId.get(id); return n + (fast && s.fast ? s.fast : s.bytes); }, 0) / BYTES_PER_SECOND;
+    return h('div.pick' + (ids.length ? '.on' : ''), { 'data-situation': x.name },
+      h('button.pickmain', { type: 'button', 'data-action': 'revise-start', disabled: !ids.length, onclick: () => startRevision(x.name) },
+        h('span.names', h('span.name', x.name),
+          h('span.muted', ids.length ? `${ids.length} sentence${ids.length > 1 ? 's' : ''}  ·  about ${Math.max(1, Math.round(secs / 60))} min` : 'none started yet')),
+        ids.length ? h('span.chev', '▶') : null));
+  });
+  return [
+    h('header.head.withback', h('button.back', { type: 'button', 'data-action': 'home', onclick: () => go('home') }, '‹ Back'), h('div.titles', h('h1', 'Revise'))),
+    h('main.main.pad-bottom',
+      h('p.hint', 'Plays the sentences you have started in one situation, finished ones included, once each in a random order.  Nothing is recorded: no steps are earned, no session is saved, and a session in hand is left as it is.'),
+      h('p.section-title', 'Speed'),
+      h('div.seg', h('button' + (fast ? '' : '.on'), { type: 'button', 'data-revise-speed': '80', onclick: () => setFastAll(false) }, '80%'),
+        h('button' + (fast ? '.on' : ''), { type: 'button', 'data-revise-speed': '100', onclick: () => setFastAll(true) }, '100%')),
+      h('p.section-title', 'Situation'),
+      h('div.picks', rows)),
+  ];
+}
+
 function stat(n, label) { return h('div.stat', h('b', String(n)), h('span', label)); }
 
 async function resumeSaved() {
@@ -349,7 +404,7 @@ function player() {
   const ses = state.session;
   const show = state.settings.showText;
   return [
-    h('header.head', h('div.titles', h('h1', 'Session'), h('p', { id: 'count' }, '')),
+    h('header.head', h('div.titles', h('h1', ses.revise ? 'Revision' : 'Session'), h('p', { id: 'count' }, '')),
       h('button.end', { type: 'button', 'data-action': 'finish', onclick: finishSession }, 'Finish')),
     h('main.main.pad-bottom',
       h('div.card.center',
@@ -361,7 +416,8 @@ function player() {
       h('div.btnrow',
         h('button.btn.secondary', { type: 'button', 'data-action': 'back', onclick: () => skip(-1) }, '◀ Sentence'),
         h('button.btn.secondary', { type: 'button', 'data-action': 'next', onclick: () => skip(1) }, 'Sentence ▶')),
-      h('p.hint', 'Press play, lock the phone and listen.  When you stop, open the app and press Finish.')),
+      h('p.hint', ses.revise ? `Revising ${ses.situation}.  Nothing is recorded.  Press Finish when you have heard enough.`
+        : 'Press play, lock the phone and listen.  When you stop, open the app and press Finish.')),
   ];
 }
 
@@ -388,7 +444,7 @@ function renderPlayerLive() {
   const i = Math.min(indexAt(ses.ends, t), ses.queue.length - 1);
   const s = state.byId.get(ses.queue[i]);
   const set = (id, text) => { const el = document.getElementById(id); if (el && el.textContent !== text) el.textContent = text; };
-  set('count', `Sentence ${i + 1} of ${ses.queue.length}`);
+  set('count', `Sentence ${i + 1} of ${ses.queue.length}` + (ses.revise ? `  ·  ${ses.situation}` : ''));
   set('time', `${clock(t)} / ${clock(ses.total)}`);
   set('play', audio.paused ? '▶' : '❚❚');
   const bar = document.getElementById('bar'); if (bar) bar.value = Math.round(t);
@@ -474,7 +530,7 @@ async function testConnection() {
 }
 
 function render() {
-  const screens = { home, building, player, review, settings, situations,
+  const screens = { home, building, player, review, settings, situations, revise,
     loading: () => [h('main.main', h('p.hint', 'Loading…'))],
     error: () => [h('main.main', h('div.banner.bad', state.error))] };
   if (state.screen !== 'settings') state.confirmReset = false;
@@ -493,15 +549,15 @@ audio.addEventListener('loadedmetadata', () => {
   renderPlayerLive();
 });
 for (const ev of ['timeupdate', 'pause', 'play', 'ended', 'seeked']) audio.addEventListener(ev, notePosition);
-audio.addEventListener('ended', () => { if (state.session) { state.session.pos = state.session.total; store.saveSession(sessionForStore()); } });
+audio.addEventListener('ended', () => { if (state.session) { state.session.pos = state.session.total; keep(); } });
 audio.addEventListener('error', () => { if (state.screen === 'player') toast('The clip could not be played on this phone.'); });
 document.addEventListener('visibilitychange', () => {
   if (!state.session || state.screen !== 'player') return;
   if ((audio.currentTime || 0) > state.session.pos) state.session.pos = audio.currentTime;
-  store.saveSession(sessionForStore());
+  keep();
   renderPlayerLive();
 });
-window.addEventListener('pagehide', () => { if (state.session && state.screen === 'player') { if ((audio.currentTime || 0) > state.session.pos) state.session.pos = audio.currentTime; store.saveSession(sessionForStore()); } });
+window.addEventListener('pagehide', () => { if (state.session && state.screen === 'player') { if ((audio.currentTime || 0) > state.session.pos) state.session.pos = audio.currentTime; keep(); } });
 if ('mediaSession' in navigator) {
   try {
     navigator.mediaSession.metadata = new MediaMetadata({ title: 'Thai Drills', artist: 'Listening session' });

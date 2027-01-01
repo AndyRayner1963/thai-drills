@@ -2,7 +2,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
-import { INTERVALS, FAST_FROM, isFast, fastBySchedule, setFast, addDays, buildSession, credit, applyMark, status, summary, seconds } from '../docs/js/schedule.js';
+import { INTERVALS, FAST_FROM, isFast, fastBySchedule, setFast, revisionQueue, addDays, buildSession, credit, applyMark, status, summary, seconds } from '../docs/js/schedule.js';
 
 const DATA = JSON.parse(readFileSync(new URL('../docs/data/sentences.json', import.meta.url), 'utf8'));
 const S = DATA.sentences;
@@ -149,4 +149,19 @@ test('a switched sentence is planned from its full-speed file, by that file\'s l
   const plan = buildSession(list, { a: setFast(rec, true), b: rec }, '2027-01-03', 18, 8, () => 0.5);
   assert.deepEqual(plan.fast, ['a']);
   assert.equal(plan.seconds, 18);                        // 8 s for a at full speed, 10 s for b
+});
+
+test('a revision plays the started sentences of one situation once each, and changes nothing', () => {
+  const list = ['a1', 'a2', 'a3', 'a4', 'a5'].map(id => ({ id, situation: 'A', bytes: 60000 })).concat([{ id: 'b1', situation: 'B', bytes: 60000 }]);
+  const rec = n => ({ n, last: '2027-01-02', due: '2027-01-03', plays: n, dropped: false });
+  const progress = { a1: rec(1), a2: { ...rec(3), dropped: true }, a3: rec(INTERVALS.length + 1), a5: setFast(rec(2), true), b1: rec(1) };
+  const before = JSON.stringify(progress);
+  const q = revisionQueue(list, progress, 'A', () => 0.5);
+  assert.deepEqual([...q].sort(), ['a1', 'a3', 'a5']);     // not the dropped one, not the one never started, not another situation's; the finished one is in
+  assert.equal(JSON.stringify(progress), before);
+  assert.deepEqual(revisionQueue(list, progress, 'C'), []);
+  assert.deepEqual(revisionQueue(list, {}, 'A'), []);
+  // The order is random: over many draws every sentence turns up first.
+  const firsts = new Set(); for (let i = 0; i < 200; i++) firsts.add(revisionQueue(list, progress, 'A')[0]);
+  assert.equal(firsts.size, 3);
 });
