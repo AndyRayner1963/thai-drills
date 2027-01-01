@@ -13,7 +13,7 @@ A phone web app for Thai listening practice: recorded sentences, repeated on a s
 
 1. `docs/js/schedule.js` chooses a session: sentences that are due, then new ones at a set rate, then repeats to fill the time.
 2. `docs/js/app.js` joins that session's MP3s into one long clip and plays it, so the phone has nothing to do between sentences and can stay locked.
-3. Where playback stopped tells the app what was heard.  A sentence moves one step along its schedule for each day it is heard, and retires after eight.
+3. Where playback stopped tells the app what was heard.  A sentence earns one step on its schedule each day it is heard when new or due; the gaps between steps are 1, 1, 2, 3, 5, 8, 13, 21, 34 and 55 days, and it retires after the last.  Heard early, it earns nothing.  After the 34- and 55-day gaps it is played from `docs/audio/fast/`, with the Thai at full speed.
 4. At the end of a session each sentence can be marked More often, Less often or Drop.
 5. The Situations screen chooses which situations new sentences are started from.  Sentences already started keep returning whatever is ticked.
 
