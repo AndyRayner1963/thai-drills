@@ -1,8 +1,8 @@
 #!/bin/bash
 # Thai Drills on the Mac: set-up for the sync that feeds Helm.  Safe to run again.
 #   1. clones the private data repository into ~/thai-drills-data, if it is not there
-#   2. installs a launch agent that runs mac/drillsync.py every 15 minutes and at login
-#   3. runs the sync once and shows what it wrote
+#   2. runs the sync once and shows what it wrote
+#   3. installs a launch agent that runs mac/drillsync.py every 15 minutes and at login
 # Needs git signed in to GitHub on this Mac (the gh sign-in the other repositories already use).
 APP="$(cd "$(dirname "$0")/.." && pwd)"
 DATA="$HOME/thai-drills-data"
@@ -20,7 +20,16 @@ if [ ! -d "$DATA/.git" ]; then
 fi
 echo "$DATA at $(git -C "$DATA" rev-parse --short HEAD)"
 
-echo "-- 2 launch agent"
+echo "-- 2 first sync, run here"
+mkdir -p "$OUT"
+/usr/bin/python3 "$APP/mac/drillsync.py"; echo "drillsync exit $?"
+ls -l "$OUT" | sed 's/^/   /'
+/usr/bin/python3 - "$OUT/drills.json" <<'PY'
+import json, sys
+d = json.load(open(sys.argv[1], encoding="utf-8"))
+for k in ("sentences", "last 14 days", "pulled"): print("   %s: %s" % (k, d.get(k)))
+PY
+echo "-- 3 launch agent (its own first run follows at once, in the background)"
 mkdir -p "$HOME/Library/LaunchAgents" "$HOME/Library/Logs" "$OUT"
 cat > "$PLIST" <<PLIST
 <?xml version="1.0" encoding="UTF-8"?>
@@ -40,12 +49,4 @@ launchctl bootout "gui/$(id -u)/$LABEL" 2>/dev/null
 launchctl bootstrap "gui/$(id -u)" "$PLIST" || { echo "FAILED: launchctl would not load the agent"; exit 2; }
 launchctl print "gui/$(id -u)/$LABEL" 2>/dev/null | grep -E "state =|run interval|last exit code" | sed 's/^[[:space:]]*/   /'
 
-echo "-- 3 first sync, run here"
-/usr/bin/python3 "$APP/mac/drillsync.py"; echo "drillsync exit $?"
-ls -l "$OUT" | sed 's/^/   /'
-/usr/bin/python3 - "$OUT/drills.json" <<'PY'
-import json, sys
-d = json.load(open(sys.argv[1], encoding="utf-8"))
-for k in ("sentences", "last 14 days", "pulled"): print("   %s: %s" % (k, d.get(k)))
-PY
 echo "SETUP DONE"
