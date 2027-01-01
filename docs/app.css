@@ -104,9 +104,21 @@ progress::-moz-progress-bar { background: var(--go); }
 .pickrow { display: flex; justify-content: space-between; align-items: center; width: 100%; flex: none; text-align: left; }
 .pickrow .muted { font-size: 13.5px; }
 .picks { display: flex; flex-direction: column; gap: 8px; }
-.pick { display: flex; align-items: center; gap: 12px; width: 100%; padding: 13px 14px; border-radius: 14px; border: 1px solid var(--line); background: var(--card); color: var(--text); font: inherit; text-align: left; }
+.pick { display: flex; align-items: center; width: 100%; border-radius: 14px; border: 1px solid var(--line); background: var(--card); color: var(--text); }
+.pickmain { flex: 1; min-width: 0; display: flex; align-items: center; gap: 12px; padding: 11px 6px 11px 14px; background: none; border: 0; color: inherit; font: inherit; text-align: left; }
+.pick .names { display: flex; flex-direction: column; gap: 2px; min-width: 0; }
+.pick > .speed { margin-right: 12px; }
 .pick .tick { flex: none; width: 24px; height: 24px; border-radius: 7px; border: 1.5px solid var(--line); display: flex; align-items: center; justify-content: center; font-size: 15px; font-weight: 700; color: var(--go-ink); }
 .pick.on .tick { background: var(--go); border-color: var(--go); }
 .pick .name { flex: 1; font-size: 15.5px; font-weight: 600; }
-.pick .muted { font-size: 12.5px; white-space: nowrap; }
+.pick .muted { font-size: 12.5px; }
 .pick:not(.on) .name { color: var(--muted); }
+
+/* the 100% switch: on a review row and on a situation */
+.revtop { display: flex; align-items: flex-start; justify-content: space-between; gap: 10px; }
+.revtop .thai { flex: 1; min-width: 0; }
+.speed { flex: none; min-width: 62px; min-height: 44px; border-radius: 22px; border: 1.5px solid var(--line); background: none; color: var(--faint); font: 700 13.5px var(--font); font-variant-numeric: tabular-nums; padding: 0 10px; }
+.speed.on { border-color: var(--go); color: var(--go); background: #2E1D10; }
+.speed.some { border-color: #7a4a26; border-style: dashed; color: var(--go); }
+.speed.fixed { opacity: .55; }
+.speed:disabled:not(.on):not(.some) { opacity: .45; }

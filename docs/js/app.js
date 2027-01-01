@@ -9,7 +9,7 @@
 //      with the screen locked: no script has to run to move from one sentence to the next.
 //   4. Where playback has reached tells the app which sentences were heard.  Finish opens the review.
 
-import { buildSession, credit, applyMark, summary, BYTES_PER_SECOND } from './schedule.js';
+import { buildSession, credit, applyMark, summary, status, isFast, fastBySchedule, setFast, BYTES_PER_SECOND } from './schedule.js';
 import { store } from './store.js';
 import { getRepo, getFile, putFile } from './github.js';
 
@@ -28,6 +28,7 @@ const state = {
   session: null,           // { id, date, queue, ends[], total, pos, startedAt, hiddenTicks, resumed }
   blobUrl: null,
   marks: {},               // review screen: id -> more | ok | less | drop
+  speeds: {},              // review screen: id -> true (100%) | false (80%), for the switches pressed
   sync: { state: 'idle', text: '' },
   error: '',
 };
@@ -159,7 +160,7 @@ function finishSession() {
   audio.pause();
   if ((audio.currentTime || 0) > ses.pos) ses.pos = audio.currentTime;
   store.saveSession(sessionForStore());
-  state.marks = {};
+  state.marks = {}; state.speeds = {};
   go('review');
 }
 
@@ -169,6 +170,7 @@ async function saveReview() {
   const day = ses.date;
   let progress = credit(state.progress, plays, day);
   for (const [id, mark] of Object.entries(state.marks)) if (progress[id]) progress[id] = applyMark(progress[id], mark, day);
+  for (const [id, on] of Object.entries(state.speeds)) if (progress[id]) progress[id] = setFast(progress[id], on);
   state.progress = progress; store.saveProgress(progress);
   const record = {
     format: 1, id: ses.id, date: day, startedAt: ses.startedAt, finishedAt: new Date().toISOString(),
@@ -187,9 +189,13 @@ async function saveReview() {
 // ---------------------------------------------------------------- copy to the private data repository
 function cfg() { const s = state.settings; return { token: s.token, owner: s.owner, repo: s.repo }; }
 
+// A change made outside a session (the 100% switch on the Situations screen) is copied a few seconds after the last press.
+let syncTimer = null, syncAgain = false;
+function syncSoon() { clearTimeout(syncTimer); syncTimer = setTimeout(syncNow, 4000); }
+
 async function syncNow() {
   if (!state.settings.token) { state.sync = { state: 'notoken', text: '' }; renderStrip(); return; }
-  if (state.sync.state === 'busy') return;
+  if (state.sync.state === 'busy') { syncAgain = true; return; }
   state.sync = { state: 'busy', text: '' }; renderStrip();
   try {
     let pending = store.pending();
@@ -210,6 +216,7 @@ async function syncNow() {
     state.sync = { state: e.kind === 'offline' ? 'offline' : 'bad', text: why };
   }
   renderStrip();
+  if (syncAgain) { syncAgain = false; if (state.sync.state === 'ok') syncNow(); }
 }
 
 // ---------------------------------------------------------------- screens
@@ -237,7 +244,7 @@ function home() {
     kids.push(h('div.banner', `A session from ${saved.date} stopped at ${clock(saved.pos || 0)} of ${clock(saved.total || 0)}.`,
       h('div.btnrow',
         h('button.btn.primary', { type: 'button', 'data-action': 'resume', onclick: resumeSaved }, 'Carry on'),
-        h('button.btn.secondary', { type: 'button', 'data-action': 'finish-saved', onclick: () => { state.session = { ...saved, ends: [], hiddenTicks: saved.hiddenTicks || 0, resumed: saved.resumed || 0 }; state.marks = {}; go('review'); } }, 'Finish and review'))));
+        h('button.btn.secondary', { type: 'button', 'data-action': 'finish-saved', onclick: () => { state.session = { ...saved, ends: [], hiddenTicks: saved.hiddenTicks || 0, resumed: saved.resumed || 0 }; state.marks = {}; state.speeds = {}; go('review'); } }, 'Finish and review'))));
   }
   kids.push(h('div.stats',
     stat(sum.due, 'due today'), stat(sum.active, 'in rotation'), stat(sum.fresh, 'not started'), stat(sum.retired + sum.dropped, 'finished')));
@@ -274,16 +281,42 @@ function situationList() {
 }
 function setOff(list) { store.saveSettings({ off: list }); state.settings = store.settings(); render(); }
 
+// The 100% switch for a whole situation.  It covers the sentences already started and still in rotation; ones
+// started later begin at 80%.  A sentence at full speed by the schedule stays there whatever is pressed.
+function situationSpeed(name) {
+  const live = state.sentences.filter(s => s.situation === name && status(state.progress[s.id]) === 'active');
+  const mine = live.filter(s => !fastBySchedule(state.progress[s.id]));
+  const fast = live.filter(s => isFast(state.progress[s.id])).length;
+  return { fast, all: live.length > 0 && fast === live.length, mine };
+}
+function toggleSituationSpeed(name) {
+  const sp = situationSpeed(name);
+  if (!sp.mine.length) return;
+  const progress = { ...state.progress };
+  for (const s of sp.mine) progress[s.id] = setFast(progress[s.id], !sp.all);
+  state.progress = progress; store.saveProgress(progress);
+  render(); syncSoon();
+}
+
 function situations() {
   const sits = situationList();
   const off = new Set(state.settings.off || []);
-  const rows = sits.map(x => h('button.pick' + (x.on ? '.on' : ''), { type: 'button', 'data-situation': x.name, 'aria-pressed': x.on ? 'true' : 'false',
-    onclick: () => { if (off.has(x.name)) off.delete(x.name); else off.add(x.name); setOff([...off]); } },
-    h('span.tick', x.on ? '✓' : ''), h('span.name', x.name), h('span.muted', `${x.total - x.fresh} of ${x.total} started`)));
+  const rows = sits.map(x => {
+    const sp = situationSpeed(x.name);
+    return h('div.pick' + (x.on ? '.on' : ''), { 'data-situation': x.name },
+      h('button.pickmain', { type: 'button', 'data-action': 'tick', 'aria-pressed': x.on ? 'true' : 'false',
+        onclick: () => { if (off.has(x.name)) off.delete(x.name); else off.add(x.name); setOff([...off]); } },
+        h('span.tick', x.on ? '✓' : ''),
+        h('span.names', h('span.name', x.name),
+          h('span.muted', `${x.total - x.fresh} of ${x.total} started` + (sp.fast ? `  ·  ${sp.all ? 'all' : sp.fast} at 100%` : '')))),
+      h('button.speed' + (sp.all ? '.on' : sp.fast ? '.some' : ''), { type: 'button', 'data-action': 'speed', disabled: !sp.mine.length,
+        'aria-pressed': sp.all ? 'true' : 'false', 'aria-label': `${x.name}: 100% speed`, onclick: () => toggleSituationSpeed(x.name) }, '100%'));
+  });
   return [
     h('header.head.withback', h('button.back', { type: 'button', 'data-action': 'home', onclick: () => go('home') }, '‹ Back'), h('div.titles', h('h1', 'Situations'))),
     h('main.main.pad-bottom',
       h('p.hint', 'New sentences come only from the ticked situations.  A sentence you have already started keeps coming back until it is finished, ticked or not.'),
+      h('p.hint', '100% plays the sentences you have started in a situation at full speed from the next session.  Press again to go back to 80%.'),
       h('div.btnrow',
         h('button.btn.secondary', { type: 'button', 'data-action': 'all', onclick: () => setOff([]) }, 'Tick all'),
         h('button.btn.secondary', { type: 'button', 'data-action': 'none', onclick: () => setOff(sits.map(x => x.name)) }, 'Untick all')),
@@ -371,8 +404,14 @@ function review() {
   const ids = Object.keys(plays);
   const rows = ids.map(id => {
     const s = state.byId.get(id); const mark = state.marks[id] || 'ok';
+    // The 100% switch: lit and fixed where the schedule already plays the sentence at full speed.
+    const rec = state.progress[id]; const fixed = fastBySchedule(rec);
+    const on = fixed || (id in state.speeds ? state.speeds[id] : !!(rec && rec.fast));
     return h('div.card.rev', { 'data-id': id },
-      h('p.thai', s.th), h('p.en', `${s.en}  ·  heard ${plays[id]}×`), s.nw ? h('p.new', newWords(s)) : null,
+      h('div.revtop', h('p.thai', s.th),
+        h('button.speed' + (on ? '.on' : '') + (fixed ? '.fixed' : ''), { type: 'button', 'data-speed': on ? 'fast' : 'slow', disabled: fixed,
+          'aria-pressed': on ? 'true' : 'false', 'aria-label': '100% speed', onclick: () => { state.speeds[id] = !on; render(); } }, '100%')),
+      h('p.en', `${s.en}  ·  heard ${plays[id]}×${fixed ? '  ·  100% by schedule' : ''}`), s.nw ? h('p.new', newWords(s)) : null,
       h('div.seg.small', [['more', 'More often'], ['ok', 'OK'], ['less', 'Less often'], ['drop', 'Drop']].map(([m, label]) =>
         h('button' + (m === mark ? '.on' : ''), { type: 'button', 'data-mark': m, onclick: () => { state.marks[id] = m; render(); } }, label))));
   });
@@ -381,7 +420,7 @@ function review() {
   return [
     h('header.head', h('div.titles', h('h1', 'Review'), h('p', `${ids.length} sentences · ${clock(Math.min(ses.pos, ses.total || ses.pos))} heard`))),
     h('main.main',
-      ids.length ? h('p.hint', 'Leave a sentence on OK, or say how often you want it.  Drop removes it for good.') :
+      ids.length ? h('p.hint', 'Leave a sentence on OK, or say how often you want it.  Drop removes it for good.  100% plays it at full speed from the next session; press again to go back to 80%.') :
         h('div.banner', 'No sentence was heard to the end, so nothing will be recorded.'),
       fresh.size ? h('div.card.words', h('p.section-title', 'New words in this session'),
         [...fresh].map(([th, en]) => h('p.word', h('span.thai', th), h('span.en', en)))) : null,

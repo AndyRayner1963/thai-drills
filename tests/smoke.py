@@ -56,12 +56,19 @@ with sync_playwright() as p:
     heard = page.evaluate("() => __drills.state.session.queue.slice(0, 3)")
     assert len(rows) == len(set(heard)), (len(rows), heard)
     page.click(f'.rev[data-id="{heard[0]}"] [data-mark="drop"]')
+    # The 100% switch: on for one sentence; pressed on and off again for another, which stays at 80%.
+    slow, quick = list(dict.fromkeys(heard))
+    page.click(f'.rev[data-id="{quick}"] .speed')
+    assert page.get_attribute(f'.rev[data-id="{quick}"] .speed', "aria-pressed") == "true"
+    page.click(f'.rev[data-id="{slow}"] .speed'); page.click(f'.rev[data-id="{slow}"] .speed')
     shot(page, "4-review")
     page.click('[data-action="save-review"]')
     page.wait_for_selector('[data-action="build"]')
     prog = json.loads(page.evaluate("() => localStorage.getItem('thai-drills.progress')"))
     pend = json.loads(page.evaluate("() => localStorage.getItem('thai-drills.pending')"))
     assert prog[heard[0]]["dropped"] is True and prog[heard[0]]["n"] == 1
+    assert prog[quick].get("fast") is True and prog[quick]["n"] == 1, prog[quick]     # switched, and no further along the schedule
+    assert "fast" not in prog[slow]
     assert set(prog) == set(heard) and len(pend) == 1 and pend[0]["sentencesComplete"] == 3
     assert page.evaluate("() => localStorage.getItem('thai-drills.session')") is None
     shot(page, "5-home-after")
@@ -84,6 +91,53 @@ with sync_playwright() as p:
     page.wait_for_selector('[data-action="settings"]'); page.click('[data-action="settings"]')
     page.wait_for_selector('[data-action="save-token"]')
     shot(page, "6-settings")
+
+    # A switched sentence that is due is fetched from audio/fast/, and the others from audio/.
+    page.click('[data-action="home"]'); page.wait_for_selector('[data-action="build"]')
+    page.evaluate("""ids => { const p = JSON.parse(localStorage.getItem('thai-drills.progress'));
+        for (const id of ids) { p[id].last = '2000-01-01'; p[id].due = '2000-01-02'; }
+        localStorage.setItem('thai-drills.progress', JSON.stringify(p)); }""", [quick])
+    page.reload(); page.wait_for_selector('[data-action="build"]')
+    fetched = []
+    page.on("request", lambda r: fetched.append(r.url.split("/", 3)[3]) if "/audio/" in r.url else None)
+    page.click('[data-minutes="10"]'); page.click('[data-action="build"]')
+    page.wait_for_selector('[data-action="play"]', timeout=30000)
+    plan = page.evaluate("() => ({queue: __drills.state.session.queue, fast: __drills.state.session.fast, total: __drills.state.session.total})")
+    assert plan["fast"] == [quick] and quick in plan["queue"], plan["fast"]
+    assert f"audio/fast/{quick}.mp3" in fetched and f"audio/{quick}.mp3" not in fetched, fetched[:8]
+    assert len(fetched) > 1 and [f for f in fetched if f.startswith("audio/fast/")] == [f"audio/fast/{quick}.mp3"], fetched[:8]
+    page.click('[data-action="play"]')
+    page.wait_for_function("() => __drills.audio.currentTime > 1 && !__drills.audio.paused", timeout=15000)
+    assert abs(page.evaluate("() => __drills.audio.duration") - plan["total"]) < 1.5                  # the clip with a full-speed file is still exact
+    page.evaluate("t => { __drills.audio.currentTime = t; }", plan["total"] - 3)
+    page.wait_for_function("t => __drills.audio.currentTime > t || __drills.audio.ended", arg=plan["total"] - 1.5, timeout=15000)
+    page.click('[data-action="finish"]'); page.wait_for_selector('[data-action="save-review"]')
+    assert page.get_attribute(f'.rev[data-id="{quick}"] .speed', "aria-pressed") == "true"          # the review shows the switch as it stands
+    assert page.get_attribute(f'.rev[data-id="{plan["queue"][0]}"] .speed', "aria-pressed") == "false"
+    page.click('[data-action="save-review"]'); page.wait_for_selector('[data-action="build"]')
+
+    # The 100% switch for a whole situation: every started sentence still in rotation, and back again.
+    page.click('[data-action="situations"]'); page.wait_for_selector('.pick')
+    first = page.evaluate("() => __drills.state.sentences[0].situation")
+    row = f'.pick[data-situation="{first}"]'
+    def live_fast():
+        return page.evaluate("""name => { const st = __drills.state; const p = JSON.parse(localStorage.getItem('thai-drills.progress'));
+            const live = st.sentences.filter(s => s.situation === name && p[s.id] && !p[s.id].dropped);
+            return [live.length, live.filter(s => p[s.id].fast === true).length, Object.keys(p).length]; }""", first)
+    n_live, n_fast, n_all = live_fast()
+    assert n_live >= 2 and 0 < n_fast < n_live, (n_live, n_fast)
+    assert page.get_attribute(f'{row} .speed', "aria-pressed") == "false" and "at 100%" in page.inner_text(row)
+    page.click(f'{row} .speed')
+    assert live_fast() == [n_live, n_live, n_all] and page.get_attribute(f'{row} .speed', "aria-pressed") == "true" and "all at 100%" in page.inner_text(row)
+    shot(page, "7-situations-fast")
+    page.click(f'{row} .speed')
+    assert live_fast() == [n_live, 0, n_all] and "at 100%" not in page.inner_text(row)
+    ticked = page.get_attribute(f'{row} .pickmain', "aria-pressed")
+    page.click(f'{row} .pickmain')                                                                    # the tick still works beside the switch
+    assert page.get_attribute(f'{row} .pickmain', "aria-pressed") != ticked
+    page.click(f'{row} .pickmain')
+    other = page.query_selector_all('.pick .speed')[-1]
+    assert other.is_disabled()                                                                        # nothing started there: nothing to switch
     assert not errors, errors
     browser.close()
 srv.shutdown()

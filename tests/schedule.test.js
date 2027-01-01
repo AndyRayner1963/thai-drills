@@ -2,7 +2,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
-import { INTERVALS, FAST_FROM, isFast, addDays, buildSession, credit, applyMark, status, summary, seconds } from '../docs/js/schedule.js';
+import { INTERVALS, FAST_FROM, isFast, fastBySchedule, setFast, addDays, buildSession, credit, applyMark, status, summary, seconds } from '../docs/js/schedule.js';
 
 const DATA = JSON.parse(readFileSync(new URL('../docs/data/sentences.json', import.meta.url), 'utf8'));
 const S = DATA.sentences;
@@ -116,4 +116,37 @@ test('hearing a sentence before it is due earns no step', () => {
   p = credit(p, { a: 1 }, '2027-01-03');                 // due: step 3, due on the 5th
   p = credit(p, { a: 3 }, '2027-01-04');                 // early: plays counted, nothing else
   assert.equal(p.a.n, 3); assert.equal(p.a.due, '2027-01-05'); assert.equal(p.a.plays, 7);
+});
+
+test('the 100% switch: full speed early, and back again, without touching the schedule', () => {
+  const rec = { n: 3, last: '2027-01-03', due: '2027-01-05', plays: 6, dropped: false };
+  assert.equal(isFast(rec), false);
+  const on = setFast(rec, true);
+  assert.deepEqual(on, { ...rec, fast: true });          // nothing else moves
+  assert.equal(isFast(on), true); assert.equal(fastBySchedule(on), false);
+  const off = setFast(on, false);
+  assert.deepEqual(off, rec);                            // the field is removed, not set to false
+  assert.equal('fast' in off, false);
+  assert.equal(setFast(undefined, true), undefined);     // a sentence not yet started has no record to switch
+  assert.equal(isFast({ ...rec, fast: false }), false);
+  // The schedule's own full speed cannot be switched off.
+  const late = { ...rec, n: FAST_FROM };
+  assert.equal(fastBySchedule(late), true); assert.equal(isFast(setFast(late, false)), true);
+});
+
+test('a switched sentence keeps its switch through listening and marks', () => {
+  let p = { a: setFast({ n: 2, last: '2027-01-02', due: '2027-01-03', plays: 4, dropped: false }, true) };
+  p = credit(p, { a: 2 }, '2027-01-03');
+  assert.equal(p.a.fast, true); assert.equal(p.a.n, 3); assert.equal(p.a.due, '2027-01-05');
+  assert.equal(applyMark(p.a, 'more', '2027-01-03').fast, true);
+  assert.equal(applyMark(p.a, 'less', '2027-01-03').fast, true);
+  assert.equal(applyMark(p.a, 'drop', '2027-01-03').fast, true);
+});
+
+test('a switched sentence is planned from its full-speed file, by that file\'s length', () => {
+  const list = [{ id: 'a', situation: 'A', bytes: 60000, fast: 48000 }, { id: 'b', situation: 'A', bytes: 60000, fast: 48000 }];
+  const rec = { n: 2, last: '2027-01-02', due: '2027-01-03', plays: 4, dropped: false };
+  const plan = buildSession(list, { a: setFast(rec, true), b: rec }, '2027-01-03', 18, 8, () => 0.5);
+  assert.deepEqual(plan.fast, ['a']);
+  assert.equal(plan.seconds, 18);                        // 8 s for a at full speed, 10 s for b
 });

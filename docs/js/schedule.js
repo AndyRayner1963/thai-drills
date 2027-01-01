@@ -1,20 +1,31 @@
 // The schedule: which sentences a session plays, and what a day's listening does to a sentence.
 // Pure functions, no DOM and no storage, so they can be tested with node.
 //
-// A sentence's record: { n, last, due, plays, dropped }
+// A sentence's record: { n, last, due, plays, dropped, fast }
 //   n       steps earned: days on which it was heard when new or due
 //   last    the last such day (YYYY-MM-DD)
 //   due     the day it is next due
 //   plays   every play, for interest only
 //   dropped true once Andy has marked it "Drop"
+//   fast    true while Andy has the sentence switched to 100% speed; absent otherwise
 // A sentence with no record is new.  It retires once it has been heard after the last gap: n > INTERVALS.length.
-// From FAST_FROM listening days onwards it is played from its full-speed file, where there is one.
+// It is played from its full-speed file, where there is one, from FAST_FROM listening days onwards, and before
+// that whenever Andy has switched it to 100%.  Speed and spacing are separate: the switch never moves a sentence
+// along the schedule.
 
 /** Days until a sentence is due again after the nth day on which it was heard. */
 export const INTERVALS = [1, 1, 2, 3, 5, 8, 13, 21, 34, 55];
 /** A sentence already heard on this many days is played at 100% speed: the hearings after the 34- and 55-day gaps. */
 export const FAST_FROM = 9;
-export function isFast(rec) { return !!rec && rec.n >= FAST_FROM; }
+/** Full speed because of where the sentence is on the schedule; Andy's switch cannot turn this off. */
+export function fastBySchedule(rec) { return !!rec && rec.n >= FAST_FROM; }
+export function isFast(rec) { return !!rec && (rec.n >= FAST_FROM || rec.fast === true); }
+/** Andy's 100% switch for one sentence.  Returns a new record; the schedule is untouched.  A sentence with no record has none to switch. */
+export function setFast(rec, on) {
+  if (!rec) return rec;
+  const { fast, ...rest } = rec;
+  return on ? { ...rest, fast: true } : rest;
+}
 /** Every audio file is 48 kbit/s constant bit rate: 6000 bytes a second, exactly. */
 export const BYTES_PER_SECOND = 6000;
 
